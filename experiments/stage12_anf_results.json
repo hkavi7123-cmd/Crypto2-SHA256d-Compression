@@ -1,0 +1,5290 @@
+{
+  "track": "A",
+  "name": "ANF_Complexity",
+  "degree_ladder": [
+    {
+      "m": 4,
+      "rounds": 1,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 4,
+      "rounds": 2,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 4,
+      "rounds": 3,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 4,
+      "rounds": 4,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 4,
+      "rounds": 5,
+      "target": "mid",
+      "degree": 4,
+      "num_monomials": 6,
+      "density": 0.375,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 4,
+      "rounds": 6,
+      "target": "mid",
+      "degree": 2,
+      "num_monomials": 3,
+      "density": 0.1875,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 4,
+      "rounds": 7,
+      "target": "mid",
+      "degree": 4,
+      "num_monomials": 10,
+      "density": 0.625,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 4,
+      "rounds": 8,
+      "target": "mid",
+      "degree": 4,
+      "num_monomials": 11,
+      "density": 0.6875,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 4,
+      "rounds": 10,
+      "target": "mid",
+      "degree": 4,
+      "num_monomials": 6,
+      "density": 0.375,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 4,
+      "rounds": 12,
+      "target": "mid",
+      "degree": 3,
+      "num_monomials": 8,
+      "density": 0.5,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 4,
+      "rounds": 16,
+      "target": "mid",
+      "degree": 3,
+      "num_monomials": 7,
+      "density": 0.4375,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 4,
+      "rounds": 24,
+      "target": "mid",
+      "degree": 4,
+      "num_monomials": 8,
+      "density": 0.5,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 4,
+      "rounds": 32,
+      "target": "mid",
+      "degree": 4,
+      "num_monomials": 8,
+      "density": 0.5,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 4,
+      "rounds": 48,
+      "target": "mid",
+      "degree": 3,
+      "num_monomials": 10,
+      "density": 0.625,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 4,
+      "rounds": 64,
+      "target": "mid",
+      "degree": 3,
+      "num_monomials": 9,
+      "density": 0.5625,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 6,
+      "rounds": 1,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 6,
+      "rounds": 2,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 6,
+      "rounds": 3,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 6,
+      "rounds": 4,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 6,
+      "rounds": 5,
+      "target": "mid",
+      "degree": 5,
+      "num_monomials": 28,
+      "density": 0.4375,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 6,
+      "rounds": 6,
+      "target": "mid",
+      "degree": 6,
+      "num_monomials": 30,
+      "density": 0.46875,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 6,
+      "rounds": 7,
+      "target": "mid",
+      "degree": 6,
+      "num_monomials": 34,
+      "density": 0.53125,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 6,
+      "rounds": 8,
+      "target": "mid",
+      "degree": 6,
+      "num_monomials": 37,
+      "density": 0.578125,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 6,
+      "rounds": 10,
+      "target": "mid",
+      "degree": 6,
+      "num_monomials": 29,
+      "density": 0.453125,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 6,
+      "rounds": 12,
+      "target": "mid",
+      "degree": 5,
+      "num_monomials": 26,
+      "density": 0.40625,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 6,
+      "rounds": 16,
+      "target": "mid",
+      "degree": 6,
+      "num_monomials": 28,
+      "density": 0.4375,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 6,
+      "rounds": 24,
+      "target": "mid",
+      "degree": 6,
+      "num_monomials": 34,
+      "density": 0.53125,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 6,
+      "rounds": 32,
+      "target": "mid",
+      "degree": 5,
+      "num_monomials": 33,
+      "density": 0.515625,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 6,
+      "rounds": 48,
+      "target": "mid",
+      "degree": 6,
+      "num_monomials": 38,
+      "density": 0.59375,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 6,
+      "rounds": 64,
+      "target": "mid",
+      "degree": 6,
+      "num_monomials": 34,
+      "density": 0.53125,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 8,
+      "rounds": 1,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 8,
+      "rounds": 2,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 8,
+      "rounds": 3,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 8,
+      "rounds": 4,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 8,
+      "rounds": 5,
+      "target": "mid",
+      "degree": 8,
+      "num_monomials": 124,
+      "density": 0.484375,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 8,
+      "rounds": 6,
+      "target": "mid",
+      "degree": 8,
+      "num_monomials": 123,
+      "density": 0.48046875,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 8,
+      "rounds": 7,
+      "target": "mid",
+      "degree": 8,
+      "num_monomials": 128,
+      "density": 0.5,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 8,
+      "rounds": 8,
+      "target": "mid",
+      "degree": 7,
+      "num_monomials": 141,
+      "density": 0.55078125,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 8,
+      "rounds": 10,
+      "target": "mid",
+      "degree": 7,
+      "num_monomials": 114,
+      "density": 0.4453125,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 8,
+      "rounds": 12,
+      "target": "mid",
+      "degree": 8,
+      "num_monomials": 121,
+      "density": 0.47265625,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 8,
+      "rounds": 16,
+      "target": "mid",
+      "degree": 7,
+      "num_monomials": 138,
+      "density": 0.5390625,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 8,
+      "rounds": 24,
+      "target": "mid",
+      "degree": 7,
+      "num_monomials": 127,
+      "density": 0.49609375,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 8,
+      "rounds": 32,
+      "target": "mid",
+      "degree": 8,
+      "num_monomials": 130,
+      "density": 0.5078125,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 8,
+      "rounds": 48,
+      "target": "mid",
+      "degree": 6,
+      "num_monomials": 133,
+      "density": 0.51953125,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 8,
+      "rounds": 64,
+      "target": "mid",
+      "degree": 7,
+      "num_monomials": 121,
+      "density": 0.47265625,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 10,
+      "rounds": 1,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 10,
+      "rounds": 2,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 10,
+      "rounds": 3,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 10,
+      "rounds": 4,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 10,
+      "rounds": 5,
+      "target": "mid",
+      "degree": 10,
+      "num_monomials": 510,
+      "density": 0.498046875,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 10,
+      "rounds": 6,
+      "target": "mid",
+      "degree": 10,
+      "num_monomials": 486,
+      "density": 0.474609375,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 10,
+      "rounds": 7,
+      "target": "mid",
+      "degree": 10,
+      "num_monomials": 528,
+      "density": 0.515625,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 10,
+      "rounds": 8,
+      "target": "mid",
+      "degree": 9,
+      "num_monomials": 521,
+      "density": 0.5087890625,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 10,
+      "rounds": 10,
+      "target": "mid",
+      "degree": 9,
+      "num_monomials": 480,
+      "density": 0.46875,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 10,
+      "rounds": 12,
+      "target": "mid",
+      "degree": 10,
+      "num_monomials": 485,
+      "density": 0.4736328125,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 10,
+      "rounds": 16,
+      "target": "mid",
+      "degree": 9,
+      "num_monomials": 502,
+      "density": 0.490234375,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 10,
+      "rounds": 24,
+      "target": "mid",
+      "degree": 10,
+      "num_monomials": 501,
+      "density": 0.4892578125,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 10,
+      "rounds": 32,
+      "target": "mid",
+      "degree": 9,
+      "num_monomials": 504,
+      "density": 0.4921875,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 10,
+      "rounds": 48,
+      "target": "mid",
+      "degree": 9,
+      "num_monomials": 511,
+      "density": 0.4990234375,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 10,
+      "rounds": 64,
+      "target": "mid",
+      "degree": 9,
+      "num_monomials": 498,
+      "density": 0.486328125,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 12,
+      "rounds": 1,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 12,
+      "rounds": 2,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 12,
+      "rounds": 3,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 12,
+      "rounds": 4,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 12,
+      "rounds": 5,
+      "target": "mid",
+      "degree": 12,
+      "num_monomials": 2043,
+      "density": 0.498779296875,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 12,
+      "rounds": 6,
+      "target": "mid",
+      "degree": 11,
+      "num_monomials": 1973,
+      "density": 0.481689453125,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 12,
+      "rounds": 7,
+      "target": "mid",
+      "degree": 12,
+      "num_monomials": 2067,
+      "density": 0.504638671875,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 12,
+      "rounds": 8,
+      "target": "mid",
+      "degree": 11,
+      "num_monomials": 2012,
+      "density": 0.4912109375,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 12,
+      "rounds": 10,
+      "target": "mid",
+      "degree": 11,
+      "num_monomials": 1969,
+      "density": 0.480712890625,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 12,
+      "rounds": 12,
+      "target": "mid",
+      "degree": 11,
+      "num_monomials": 2061,
+      "density": 0.503173828125,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 12,
+      "rounds": 16,
+      "target": "mid",
+      "degree": 12,
+      "num_monomials": 2042,
+      "density": 0.49853515625,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 12,
+      "rounds": 24,
+      "target": "mid",
+      "degree": 12,
+      "num_monomials": 2029,
+      "density": 0.495361328125,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 12,
+      "rounds": 32,
+      "target": "mid",
+      "degree": 12,
+      "num_monomials": 2010,
+      "density": 0.49072265625,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 12,
+      "rounds": 48,
+      "target": "mid",
+      "degree": 11,
+      "num_monomials": 2025,
+      "density": 0.494384765625,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 12,
+      "rounds": 64,
+      "target": "mid",
+      "degree": 12,
+      "num_monomials": 2024,
+      "density": 0.494140625,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 14,
+      "rounds": 1,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 14,
+      "rounds": 2,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 14,
+      "rounds": 3,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 14,
+      "rounds": 4,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 14,
+      "rounds": 5,
+      "target": "mid",
+      "degree": 14,
+      "num_monomials": 8131,
+      "density": 0.49627685546875,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 14,
+      "rounds": 6,
+      "target": "mid",
+      "degree": 14,
+      "num_monomials": 8103,
+      "density": 0.49456787109375,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 14,
+      "rounds": 7,
+      "target": "mid",
+      "degree": 14,
+      "num_monomials": 8288,
+      "density": 0.505859375,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 14,
+      "rounds": 8,
+      "target": "mid",
+      "degree": 13,
+      "num_monomials": 8092,
+      "density": 0.493896484375,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 14,
+      "rounds": 10,
+      "target": "mid",
+      "degree": 13,
+      "num_monomials": 8161,
+      "density": 0.49810791015625,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 14,
+      "rounds": 12,
+      "target": "mid",
+      "degree": 13,
+      "num_monomials": 8256,
+      "density": 0.50390625,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 14,
+      "rounds": 16,
+      "target": "mid",
+      "degree": 14,
+      "num_monomials": 8184,
+      "density": 0.49951171875,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 14,
+      "rounds": 24,
+      "target": "mid",
+      "degree": 14,
+      "num_monomials": 8125,
+      "density": 0.49591064453125,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 14,
+      "rounds": 32,
+      "target": "mid",
+      "degree": 13,
+      "num_monomials": 8230,
+      "density": 0.5023193359375,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 14,
+      "rounds": 48,
+      "target": "mid",
+      "degree": 13,
+      "num_monomials": 8147,
+      "density": 0.49725341796875,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 14,
+      "rounds": 64,
+      "target": "mid",
+      "degree": 14,
+      "num_monomials": 8189,
+      "density": 0.49981689453125,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 16,
+      "rounds": 1,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 16,
+      "rounds": 2,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 16,
+      "rounds": 3,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 16,
+      "rounds": 4,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 16,
+      "rounds": 5,
+      "target": "mid",
+      "degree": 15,
+      "num_monomials": 32719,
+      "density": 0.4992523193359375,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 16,
+      "rounds": 6,
+      "target": "mid",
+      "degree": 15,
+      "num_monomials": 32694,
+      "density": 0.498870849609375,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 16,
+      "rounds": 7,
+      "target": "mid",
+      "degree": 16,
+      "num_monomials": 32938,
+      "density": 0.502593994140625,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 16,
+      "rounds": 8,
+      "target": "mid",
+      "degree": 15,
+      "num_monomials": 32843,
+      "density": 0.5011444091796875,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 16,
+      "rounds": 10,
+      "target": "mid",
+      "degree": 16,
+      "num_monomials": 32625,
+      "density": 0.4978179931640625,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 16,
+      "rounds": 12,
+      "target": "mid",
+      "degree": 15,
+      "num_monomials": 32908,
+      "density": 0.50213623046875,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 16,
+      "rounds": 16,
+      "target": "mid",
+      "degree": 15,
+      "num_monomials": 32941,
+      "density": 0.5026397705078125,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 16,
+      "rounds": 24,
+      "target": "mid",
+      "degree": 16,
+      "num_monomials": 32691,
+      "density": 0.4988250732421875,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 16,
+      "rounds": 32,
+      "target": "mid",
+      "degree": 15,
+      "num_monomials": 32916,
+      "density": 0.50225830078125,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 16,
+      "rounds": 48,
+      "target": "mid",
+      "degree": 16,
+      "num_monomials": 32761,
+      "density": 0.4998931884765625,
+      "reconstruction_ok": true
+    },
+    {
+      "m": 16,
+      "rounds": 64,
+      "target": "mid",
+      "degree": 15,
+      "num_monomials": 32733,
+      "density": 0.4994659423828125,
+      "reconstruction_ok": true
+    }
+  ],
+  "degree_ladder_full": {
+    "m4_r1": {
+      "m": 4,
+      "rounds": 1,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m4_r2": {
+      "m": 4,
+      "rounds": 2,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m4_r3": {
+      "m": 4,
+      "rounds": 3,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m4_r4": {
+      "m": 4,
+      "rounds": 4,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m4_r5": {
+      "m": 4,
+      "rounds": 5,
+      "target": "mid",
+      "degree": 4,
+      "num_monomials": 6,
+      "density": 0.375,
+      "reconstruction_ok": true
+    },
+    "m4_r6": {
+      "m": 4,
+      "rounds": 6,
+      "target": "mid",
+      "degree": 2,
+      "num_monomials": 3,
+      "density": 0.1875,
+      "reconstruction_ok": true
+    },
+    "m4_r7": {
+      "m": 4,
+      "rounds": 7,
+      "target": "mid",
+      "degree": 4,
+      "num_monomials": 10,
+      "density": 0.625,
+      "reconstruction_ok": true
+    },
+    "m4_r8": {
+      "m": 4,
+      "rounds": 8,
+      "target": "mid",
+      "degree": 4,
+      "num_monomials": 11,
+      "density": 0.6875,
+      "reconstruction_ok": true
+    },
+    "m4_r10": {
+      "m": 4,
+      "rounds": 10,
+      "target": "mid",
+      "degree": 4,
+      "num_monomials": 6,
+      "density": 0.375,
+      "reconstruction_ok": true
+    },
+    "m4_r12": {
+      "m": 4,
+      "rounds": 12,
+      "target": "mid",
+      "degree": 3,
+      "num_monomials": 8,
+      "density": 0.5,
+      "reconstruction_ok": true
+    },
+    "m4_r16": {
+      "m": 4,
+      "rounds": 16,
+      "target": "mid",
+      "degree": 3,
+      "num_monomials": 7,
+      "density": 0.4375,
+      "reconstruction_ok": true
+    },
+    "m4_r24": {
+      "m": 4,
+      "rounds": 24,
+      "target": "mid",
+      "degree": 4,
+      "num_monomials": 8,
+      "density": 0.5,
+      "reconstruction_ok": true
+    },
+    "m4_r32": {
+      "m": 4,
+      "rounds": 32,
+      "target": "mid",
+      "degree": 4,
+      "num_monomials": 8,
+      "density": 0.5,
+      "reconstruction_ok": true
+    },
+    "m4_r48": {
+      "m": 4,
+      "rounds": 48,
+      "target": "mid",
+      "degree": 3,
+      "num_monomials": 10,
+      "density": 0.625,
+      "reconstruction_ok": true
+    },
+    "m4_r64": {
+      "m": 4,
+      "rounds": 64,
+      "target": "mid",
+      "degree": 3,
+      "num_monomials": 9,
+      "density": 0.5625,
+      "reconstruction_ok": true
+    },
+    "m6_r1": {
+      "m": 6,
+      "rounds": 1,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m6_r2": {
+      "m": 6,
+      "rounds": 2,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m6_r3": {
+      "m": 6,
+      "rounds": 3,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m6_r4": {
+      "m": 6,
+      "rounds": 4,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m6_r5": {
+      "m": 6,
+      "rounds": 5,
+      "target": "mid",
+      "degree": 5,
+      "num_monomials": 28,
+      "density": 0.4375,
+      "reconstruction_ok": true
+    },
+    "m6_r6": {
+      "m": 6,
+      "rounds": 6,
+      "target": "mid",
+      "degree": 6,
+      "num_monomials": 30,
+      "density": 0.46875,
+      "reconstruction_ok": true
+    },
+    "m6_r7": {
+      "m": 6,
+      "rounds": 7,
+      "target": "mid",
+      "degree": 6,
+      "num_monomials": 34,
+      "density": 0.53125,
+      "reconstruction_ok": true
+    },
+    "m6_r8": {
+      "m": 6,
+      "rounds": 8,
+      "target": "mid",
+      "degree": 6,
+      "num_monomials": 37,
+      "density": 0.578125,
+      "reconstruction_ok": true
+    },
+    "m6_r10": {
+      "m": 6,
+      "rounds": 10,
+      "target": "mid",
+      "degree": 6,
+      "num_monomials": 29,
+      "density": 0.453125,
+      "reconstruction_ok": true
+    },
+    "m6_r12": {
+      "m": 6,
+      "rounds": 12,
+      "target": "mid",
+      "degree": 5,
+      "num_monomials": 26,
+      "density": 0.40625,
+      "reconstruction_ok": true
+    },
+    "m6_r16": {
+      "m": 6,
+      "rounds": 16,
+      "target": "mid",
+      "degree": 6,
+      "num_monomials": 28,
+      "density": 0.4375,
+      "reconstruction_ok": true
+    },
+    "m6_r24": {
+      "m": 6,
+      "rounds": 24,
+      "target": "mid",
+      "degree": 6,
+      "num_monomials": 34,
+      "density": 0.53125,
+      "reconstruction_ok": true
+    },
+    "m6_r32": {
+      "m": 6,
+      "rounds": 32,
+      "target": "mid",
+      "degree": 5,
+      "num_monomials": 33,
+      "density": 0.515625,
+      "reconstruction_ok": true
+    },
+    "m6_r48": {
+      "m": 6,
+      "rounds": 48,
+      "target": "mid",
+      "degree": 6,
+      "num_monomials": 38,
+      "density": 0.59375,
+      "reconstruction_ok": true
+    },
+    "m6_r64": {
+      "m": 6,
+      "rounds": 64,
+      "target": "mid",
+      "degree": 6,
+      "num_monomials": 34,
+      "density": 0.53125,
+      "reconstruction_ok": true
+    },
+    "m8_r1": {
+      "m": 8,
+      "rounds": 1,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m8_r2": {
+      "m": 8,
+      "rounds": 2,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m8_r3": {
+      "m": 8,
+      "rounds": 3,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m8_r4": {
+      "m": 8,
+      "rounds": 4,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m8_r5": {
+      "m": 8,
+      "rounds": 5,
+      "target": "mid",
+      "degree": 8,
+      "num_monomials": 124,
+      "density": 0.484375,
+      "reconstruction_ok": true
+    },
+    "m8_r6": {
+      "m": 8,
+      "rounds": 6,
+      "target": "mid",
+      "degree": 8,
+      "num_monomials": 123,
+      "density": 0.48046875,
+      "reconstruction_ok": true
+    },
+    "m8_r7": {
+      "m": 8,
+      "rounds": 7,
+      "target": "mid",
+      "degree": 8,
+      "num_monomials": 128,
+      "density": 0.5,
+      "reconstruction_ok": true
+    },
+    "m8_r8": {
+      "m": 8,
+      "rounds": 8,
+      "target": "mid",
+      "degree": 7,
+      "num_monomials": 141,
+      "density": 0.55078125,
+      "reconstruction_ok": true
+    },
+    "m8_r10": {
+      "m": 8,
+      "rounds": 10,
+      "target": "mid",
+      "degree": 7,
+      "num_monomials": 114,
+      "density": 0.4453125,
+      "reconstruction_ok": true
+    },
+    "m8_r12": {
+      "m": 8,
+      "rounds": 12,
+      "target": "mid",
+      "degree": 8,
+      "num_monomials": 121,
+      "density": 0.47265625,
+      "reconstruction_ok": true
+    },
+    "m8_r16": {
+      "m": 8,
+      "rounds": 16,
+      "target": "mid",
+      "degree": 7,
+      "num_monomials": 138,
+      "density": 0.5390625,
+      "reconstruction_ok": true
+    },
+    "m8_r24": {
+      "m": 8,
+      "rounds": 24,
+      "target": "mid",
+      "degree": 7,
+      "num_monomials": 127,
+      "density": 0.49609375,
+      "reconstruction_ok": true
+    },
+    "m8_r32": {
+      "m": 8,
+      "rounds": 32,
+      "target": "mid",
+      "degree": 8,
+      "num_monomials": 130,
+      "density": 0.5078125,
+      "reconstruction_ok": true
+    },
+    "m8_r48": {
+      "m": 8,
+      "rounds": 48,
+      "target": "mid",
+      "degree": 6,
+      "num_monomials": 133,
+      "density": 0.51953125,
+      "reconstruction_ok": true
+    },
+    "m8_r64": {
+      "m": 8,
+      "rounds": 64,
+      "target": "mid",
+      "degree": 7,
+      "num_monomials": 121,
+      "density": 0.47265625,
+      "reconstruction_ok": true
+    },
+    "m10_r1": {
+      "m": 10,
+      "rounds": 1,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m10_r2": {
+      "m": 10,
+      "rounds": 2,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m10_r3": {
+      "m": 10,
+      "rounds": 3,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m10_r4": {
+      "m": 10,
+      "rounds": 4,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m10_r5": {
+      "m": 10,
+      "rounds": 5,
+      "target": "mid",
+      "degree": 10,
+      "num_monomials": 510,
+      "density": 0.498046875,
+      "reconstruction_ok": true
+    },
+    "m10_r6": {
+      "m": 10,
+      "rounds": 6,
+      "target": "mid",
+      "degree": 10,
+      "num_monomials": 486,
+      "density": 0.474609375,
+      "reconstruction_ok": true
+    },
+    "m10_r7": {
+      "m": 10,
+      "rounds": 7,
+      "target": "mid",
+      "degree": 10,
+      "num_monomials": 528,
+      "density": 0.515625,
+      "reconstruction_ok": true
+    },
+    "m10_r8": {
+      "m": 10,
+      "rounds": 8,
+      "target": "mid",
+      "degree": 9,
+      "num_monomials": 521,
+      "density": 0.5087890625,
+      "reconstruction_ok": true
+    },
+    "m10_r10": {
+      "m": 10,
+      "rounds": 10,
+      "target": "mid",
+      "degree": 9,
+      "num_monomials": 480,
+      "density": 0.46875,
+      "reconstruction_ok": true
+    },
+    "m10_r12": {
+      "m": 10,
+      "rounds": 12,
+      "target": "mid",
+      "degree": 10,
+      "num_monomials": 485,
+      "density": 0.4736328125,
+      "reconstruction_ok": true
+    },
+    "m10_r16": {
+      "m": 10,
+      "rounds": 16,
+      "target": "mid",
+      "degree": 9,
+      "num_monomials": 502,
+      "density": 0.490234375,
+      "reconstruction_ok": true
+    },
+    "m10_r24": {
+      "m": 10,
+      "rounds": 24,
+      "target": "mid",
+      "degree": 10,
+      "num_monomials": 501,
+      "density": 0.4892578125,
+      "reconstruction_ok": true
+    },
+    "m10_r32": {
+      "m": 10,
+      "rounds": 32,
+      "target": "mid",
+      "degree": 9,
+      "num_monomials": 504,
+      "density": 0.4921875,
+      "reconstruction_ok": true
+    },
+    "m10_r48": {
+      "m": 10,
+      "rounds": 48,
+      "target": "mid",
+      "degree": 9,
+      "num_monomials": 511,
+      "density": 0.4990234375,
+      "reconstruction_ok": true
+    },
+    "m10_r64": {
+      "m": 10,
+      "rounds": 64,
+      "target": "mid",
+      "degree": 9,
+      "num_monomials": 498,
+      "density": 0.486328125,
+      "reconstruction_ok": true
+    },
+    "m12_r1": {
+      "m": 12,
+      "rounds": 1,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m12_r2": {
+      "m": 12,
+      "rounds": 2,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m12_r3": {
+      "m": 12,
+      "rounds": 3,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m12_r4": {
+      "m": 12,
+      "rounds": 4,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m12_r5": {
+      "m": 12,
+      "rounds": 5,
+      "target": "mid",
+      "degree": 12,
+      "num_monomials": 2043,
+      "density": 0.498779296875,
+      "reconstruction_ok": true
+    },
+    "m12_r6": {
+      "m": 12,
+      "rounds": 6,
+      "target": "mid",
+      "degree": 11,
+      "num_monomials": 1973,
+      "density": 0.481689453125,
+      "reconstruction_ok": true
+    },
+    "m12_r7": {
+      "m": 12,
+      "rounds": 7,
+      "target": "mid",
+      "degree": 12,
+      "num_monomials": 2067,
+      "density": 0.504638671875,
+      "reconstruction_ok": true
+    },
+    "m12_r8": {
+      "m": 12,
+      "rounds": 8,
+      "target": "mid",
+      "degree": 11,
+      "num_monomials": 2012,
+      "density": 0.4912109375,
+      "reconstruction_ok": true
+    },
+    "m12_r10": {
+      "m": 12,
+      "rounds": 10,
+      "target": "mid",
+      "degree": 11,
+      "num_monomials": 1969,
+      "density": 0.480712890625,
+      "reconstruction_ok": true
+    },
+    "m12_r12": {
+      "m": 12,
+      "rounds": 12,
+      "target": "mid",
+      "degree": 11,
+      "num_monomials": 2061,
+      "density": 0.503173828125,
+      "reconstruction_ok": true
+    },
+    "m12_r16": {
+      "m": 12,
+      "rounds": 16,
+      "target": "mid",
+      "degree": 12,
+      "num_monomials": 2042,
+      "density": 0.49853515625,
+      "reconstruction_ok": true
+    },
+    "m12_r24": {
+      "m": 12,
+      "rounds": 24,
+      "target": "mid",
+      "degree": 12,
+      "num_monomials": 2029,
+      "density": 0.495361328125,
+      "reconstruction_ok": true
+    },
+    "m12_r32": {
+      "m": 12,
+      "rounds": 32,
+      "target": "mid",
+      "degree": 12,
+      "num_monomials": 2010,
+      "density": 0.49072265625,
+      "reconstruction_ok": true
+    },
+    "m12_r48": {
+      "m": 12,
+      "rounds": 48,
+      "target": "mid",
+      "degree": 11,
+      "num_monomials": 2025,
+      "density": 0.494384765625,
+      "reconstruction_ok": true
+    },
+    "m12_r64": {
+      "m": 12,
+      "rounds": 64,
+      "target": "mid",
+      "degree": 12,
+      "num_monomials": 2024,
+      "density": 0.494140625,
+      "reconstruction_ok": true
+    },
+    "m14_r1": {
+      "m": 14,
+      "rounds": 1,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m14_r2": {
+      "m": 14,
+      "rounds": 2,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m14_r3": {
+      "m": 14,
+      "rounds": 3,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m14_r4": {
+      "m": 14,
+      "rounds": 4,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m14_r5": {
+      "m": 14,
+      "rounds": 5,
+      "target": "mid",
+      "degree": 14,
+      "num_monomials": 8131,
+      "density": 0.49627685546875,
+      "reconstruction_ok": true
+    },
+    "m14_r6": {
+      "m": 14,
+      "rounds": 6,
+      "target": "mid",
+      "degree": 14,
+      "num_monomials": 8103,
+      "density": 0.49456787109375,
+      "reconstruction_ok": true
+    },
+    "m14_r7": {
+      "m": 14,
+      "rounds": 7,
+      "target": "mid",
+      "degree": 14,
+      "num_monomials": 8288,
+      "density": 0.505859375,
+      "reconstruction_ok": true
+    },
+    "m14_r8": {
+      "m": 14,
+      "rounds": 8,
+      "target": "mid",
+      "degree": 13,
+      "num_monomials": 8092,
+      "density": 0.493896484375,
+      "reconstruction_ok": true
+    },
+    "m14_r10": {
+      "m": 14,
+      "rounds": 10,
+      "target": "mid",
+      "degree": 13,
+      "num_monomials": 8161,
+      "density": 0.49810791015625,
+      "reconstruction_ok": true
+    },
+    "m14_r12": {
+      "m": 14,
+      "rounds": 12,
+      "target": "mid",
+      "degree": 13,
+      "num_monomials": 8256,
+      "density": 0.50390625,
+      "reconstruction_ok": true
+    },
+    "m14_r16": {
+      "m": 14,
+      "rounds": 16,
+      "target": "mid",
+      "degree": 14,
+      "num_monomials": 8184,
+      "density": 0.49951171875,
+      "reconstruction_ok": true
+    },
+    "m14_r24": {
+      "m": 14,
+      "rounds": 24,
+      "target": "mid",
+      "degree": 14,
+      "num_monomials": 8125,
+      "density": 0.49591064453125,
+      "reconstruction_ok": true
+    },
+    "m14_r32": {
+      "m": 14,
+      "rounds": 32,
+      "target": "mid",
+      "degree": 13,
+      "num_monomials": 8230,
+      "density": 0.5023193359375,
+      "reconstruction_ok": true
+    },
+    "m14_r48": {
+      "m": 14,
+      "rounds": 48,
+      "target": "mid",
+      "degree": 13,
+      "num_monomials": 8147,
+      "density": 0.49725341796875,
+      "reconstruction_ok": true
+    },
+    "m14_r64": {
+      "m": 14,
+      "rounds": 64,
+      "target": "mid",
+      "degree": 14,
+      "num_monomials": 8189,
+      "density": 0.49981689453125,
+      "reconstruction_ok": true
+    },
+    "m16_r1": {
+      "m": 16,
+      "rounds": 1,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m16_r2": {
+      "m": 16,
+      "rounds": 2,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m16_r3": {
+      "m": 16,
+      "rounds": 3,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m16_r4": {
+      "m": 16,
+      "rounds": 4,
+      "target": "mid",
+      "degree": 0,
+      "num_monomials": 0,
+      "density": 0.0,
+      "reconstruction_ok": true
+    },
+    "m16_r5": {
+      "m": 16,
+      "rounds": 5,
+      "target": "mid",
+      "degree": 15,
+      "num_monomials": 32719,
+      "density": 0.4992523193359375,
+      "reconstruction_ok": true
+    },
+    "m16_r6": {
+      "m": 16,
+      "rounds": 6,
+      "target": "mid",
+      "degree": 15,
+      "num_monomials": 32694,
+      "density": 0.498870849609375,
+      "reconstruction_ok": true
+    },
+    "m16_r7": {
+      "m": 16,
+      "rounds": 7,
+      "target": "mid",
+      "degree": 16,
+      "num_monomials": 32938,
+      "density": 0.502593994140625,
+      "reconstruction_ok": true
+    },
+    "m16_r8": {
+      "m": 16,
+      "rounds": 8,
+      "target": "mid",
+      "degree": 15,
+      "num_monomials": 32843,
+      "density": 0.5011444091796875,
+      "reconstruction_ok": true
+    },
+    "m16_r10": {
+      "m": 16,
+      "rounds": 10,
+      "target": "mid",
+      "degree": 16,
+      "num_monomials": 32625,
+      "density": 0.4978179931640625,
+      "reconstruction_ok": true
+    },
+    "m16_r12": {
+      "m": 16,
+      "rounds": 12,
+      "target": "mid",
+      "degree": 15,
+      "num_monomials": 32908,
+      "density": 0.50213623046875,
+      "reconstruction_ok": true
+    },
+    "m16_r16": {
+      "m": 16,
+      "rounds": 16,
+      "target": "mid",
+      "degree": 15,
+      "num_monomials": 32941,
+      "density": 0.5026397705078125,
+      "reconstruction_ok": true
+    },
+    "m16_r24": {
+      "m": 16,
+      "rounds": 24,
+      "target": "mid",
+      "degree": 16,
+      "num_monomials": 32691,
+      "density": 0.4988250732421875,
+      "reconstruction_ok": true
+    },
+    "m16_r32": {
+      "m": 16,
+      "rounds": 32,
+      "target": "mid",
+      "degree": 15,
+      "num_monomials": 32916,
+      "density": 0.50225830078125,
+      "reconstruction_ok": true
+    },
+    "m16_r48": {
+      "m": 16,
+      "rounds": 48,
+      "target": "mid",
+      "degree": 16,
+      "num_monomials": 32761,
+      "density": 0.4998931884765625,
+      "reconstruction_ok": true
+    },
+    "m16_r64": {
+      "m": 16,
+      "rounds": 64,
+      "target": "mid",
+      "degree": 15,
+      "num_monomials": 32733,
+      "density": 0.4994659423828125,
+      "reconstruction_ok": true
+    }
+  },
+  "multi_target_results": {
+    "high": {
+      "target_hex": "0x1000000000000000000000000000000000000000000000000000000000000000",
+      "anf_metrics": {
+        "m": 8,
+        "n": 256,
+        "degree": 7,
+        "num_monomials": 72,
+        "density": 0.28125,
+        "degree_distribution": {
+          "2": 1,
+          "3": 8,
+          "4": 19,
+          "5": 25,
+          "6": 16,
+          "7": 3
+        },
+        "variable_participation": {
+          "0": {
+            "monomial_count": 50,
+            "max_degree": 7,
+            "normalized": 0.1953125
+          },
+          "1": {
+            "monomial_count": 40,
+            "max_degree": 7,
+            "normalized": 0.15625
+          },
+          "2": {
+            "monomial_count": 34,
+            "max_degree": 7,
+            "normalized": 0.1328125
+          },
+          "3": {
+            "monomial_count": 38,
+            "max_degree": 7,
+            "normalized": 0.1484375
+          },
+          "4": {
+            "monomial_count": 38,
+            "max_degree": 7,
+            "normalized": 0.1484375
+          },
+          "5": {
+            "monomial_count": 66,
+            "max_degree": 7,
+            "normalized": 0.2578125
+          },
+          "6": {
+            "monomial_count": 38,
+            "max_degree": 7,
+            "normalized": 0.1484375
+          },
+          "7": {
+            "monomial_count": 40,
+            "max_degree": 7,
+            "normalized": 0.15625
+          }
+        },
+        "constant_term": 0,
+        "highest_degree_present": true
+      },
+      "spectral": {
+        "m": 8,
+        "walsh_max": 232,
+        "walsh_max_nondC": 20,
+        "nonlinearity": 12,
+        "weight": 12,
+        "density": 0.046875,
+        "bias": 0.453125,
+        "parseval_ok": true,
+        "parseval_sum": 65536,
+        "top1_energy_fraction": 0.8212890625,
+        "top4_energy_fraction": 0.835205078125
+      },
+      "reconstruction_ok": true
+    },
+    "mid": {
+      "target_hex": "0x8000000000000000000000000000000000000000000000000000000000000000",
+      "anf_metrics": {
+        "m": 8,
+        "n": 256,
+        "degree": 7,
+        "num_monomials": 121,
+        "density": 0.47265625,
+        "degree_distribution": {
+          "0": 1,
+          "1": 4,
+          "2": 13,
+          "3": 26,
+          "4": 31,
+          "5": 24,
+          "6": 17,
+          "7": 5
+        },
+        "variable_participation": {
+          "0": {
+            "monomial_count": 65,
+            "max_degree": 7,
+            "normalized": 0.25390625
+          },
+          "1": {
+            "monomial_count": 57,
+            "max_degree": 7,
+            "normalized": 0.22265625
+          },
+          "2": {
+            "monomial_count": 67,
+            "max_degree": 7,
+            "normalized": 0.26171875
+          },
+          "3": {
+            "monomial_count": 65,
+            "max_degree": 7,
+            "normalized": 0.25390625
+          },
+          "4": {
+            "monomial_count": 63,
+            "max_degree": 7,
+            "normalized": 0.24609375
+          },
+          "5": {
+            "monomial_count": 58,
+            "max_degree": 7,
+            "normalized": 0.2265625
+          },
+          "6": {
+            "monomial_count": 48,
+            "max_degree": 7,
+            "normalized": 0.1875
+          },
+          "7": {
+            "monomial_count": 66,
+            "max_degree": 7,
+            "normalized": 0.2578125
+          }
+        },
+        "constant_term": 1,
+        "highest_degree_present": true
+      },
+      "spectral": {
+        "m": 8,
+        "walsh_max": 48,
+        "walsh_max_nondC": 48,
+        "nonlinearity": 104,
+        "weight": 114,
+        "density": 0.4453125,
+        "bias": 0.0546875,
+        "parseval_ok": true,
+        "parseval_sum": 65536,
+        "top1_energy_fraction": 0.03515625,
+        "top4_energy_fraction": 0.124267578125
+      },
+      "reconstruction_ok": true
+    },
+    "low": {
+      "target_hex": "0x80000000000000000000000000000000000000000000000000000000000000",
+      "anf_metrics": {
+        "m": 8,
+        "n": 256,
+        "degree": 8,
+        "num_monomials": 8,
+        "density": 0.03125,
+        "degree_distribution": {
+          "5": 1,
+          "6": 3,
+          "7": 3,
+          "8": 1
+        },
+        "variable_participation": {
+          "0": {
+            "monomial_count": 4,
+            "max_degree": 8,
+            "normalized": 0.015625
+          },
+          "1": {
+            "monomial_count": 4,
+            "max_degree": 8,
+            "normalized": 0.015625
+          },
+          "2": {
+            "monomial_count": 8,
+            "max_degree": 8,
+            "normalized": 0.03125
+          },
+          "3": {
+            "monomial_count": 8,
+            "max_degree": 8,
+            "normalized": 0.03125
+          },
+          "4": {
+            "monomial_count": 4,
+            "max_degree": 8,
+            "normalized": 0.015625
+          },
+          "5": {
+            "monomial_count": 8,
+            "max_degree": 8,
+            "normalized": 0.03125
+          },
+          "6": {
+            "monomial_count": 8,
+            "max_degree": 8,
+            "normalized": 0.03125
+          },
+          "7": {
+            "monomial_count": 8,
+            "max_degree": 8,
+            "normalized": 0.03125
+          }
+        },
+        "constant_term": 0,
+        "highest_degree_present": true
+      },
+      "spectral": {
+        "m": 8,
+        "walsh_max": 254,
+        "walsh_max_nondC": 2,
+        "nonlinearity": 1,
+        "weight": 1,
+        "density": 0.00390625,
+        "bias": 0.49609375,
+        "parseval_ok": true,
+        "parseval_sum": 65536,
+        "top1_energy_fraction": 0.98443603515625,
+        "top4_energy_fraction": 0.984619140625
+      },
+      "reconstruction_ok": true
+    },
+    "boundary": {
+      "target_hex": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "anf_metrics": {
+        "m": 8,
+        "n": 256,
+        "degree": 0,
+        "num_monomials": 1,
+        "density": 0.00390625,
+        "degree_distribution": {
+          "0": 1
+        },
+        "variable_participation": {
+          "0": {
+            "monomial_count": 0,
+            "max_degree": 0,
+            "normalized": 0.0
+          },
+          "1": {
+            "monomial_count": 0,
+            "max_degree": 0,
+            "normalized": 0.0
+          },
+          "2": {
+            "monomial_count": 0,
+            "max_degree": 0,
+            "normalized": 0.0
+          },
+          "3": {
+            "monomial_count": 0,
+            "max_degree": 0,
+            "normalized": 0.0
+          },
+          "4": {
+            "monomial_count": 0,
+            "max_degree": 0,
+            "normalized": 0.0
+          },
+          "5": {
+            "monomial_count": 0,
+            "max_degree": 0,
+            "normalized": 0.0
+          },
+          "6": {
+            "monomial_count": 0,
+            "max_degree": 0,
+            "normalized": 0.0
+          },
+          "7": {
+            "monomial_count": 0,
+            "max_degree": 0,
+            "normalized": 0.0
+          }
+        },
+        "constant_term": 1,
+        "highest_degree_present": true
+      },
+      "spectral": {
+        "m": 8,
+        "walsh_max": 256,
+        "walsh_max_nondC": 0,
+        "nonlinearity": 0,
+        "weight": 256,
+        "density": 1.0,
+        "bias": 0.5,
+        "parseval_ok": true,
+        "parseval_sum": 65536,
+        "top1_energy_fraction": 1.0,
+        "top4_energy_fraction": 1.0
+      },
+      "reconstruction_ok": true
+    },
+    "zero": {
+      "target_hex": "0x0",
+      "anf_metrics": {
+        "m": 8,
+        "n": 256,
+        "degree": 0,
+        "num_monomials": 0,
+        "density": 0.0,
+        "degree_distribution": {},
+        "variable_participation": {
+          "0": {
+            "monomial_count": 0,
+            "max_degree": 0,
+            "normalized": 0.0
+          },
+          "1": {
+            "monomial_count": 0,
+            "max_degree": 0,
+            "normalized": 0.0
+          },
+          "2": {
+            "monomial_count": 0,
+            "max_degree": 0,
+            "normalized": 0.0
+          },
+          "3": {
+            "monomial_count": 0,
+            "max_degree": 0,
+            "normalized": 0.0
+          },
+          "4": {
+            "monomial_count": 0,
+            "max_degree": 0,
+            "normalized": 0.0
+          },
+          "5": {
+            "monomial_count": 0,
+            "max_degree": 0,
+            "normalized": 0.0
+          },
+          "6": {
+            "monomial_count": 0,
+            "max_degree": 0,
+            "normalized": 0.0
+          },
+          "7": {
+            "monomial_count": 0,
+            "max_degree": 0,
+            "normalized": 0.0
+          }
+        },
+        "constant_term": 0,
+        "highest_degree_present": false
+      },
+      "spectral": {
+        "m": 8,
+        "walsh_max": 256,
+        "walsh_max_nondC": 0,
+        "nonlinearity": 0,
+        "weight": 0,
+        "density": 0.0,
+        "bias": 0.5,
+        "parseval_ok": true,
+        "parseval_sum": 65536,
+        "top1_energy_fraction": 1.0,
+        "top4_energy_fraction": 1.0
+      },
+      "reconstruction_ok": true
+    },
+    "rand1": {
+      "target_hex": "0x4107344ab3ec332495af0a387e316e894cd83ccc8fad161ca82360b2b5d0e135",
+      "anf_metrics": {
+        "m": 8,
+        "n": 256,
+        "degree": 8,
+        "num_monomials": 130,
+        "density": 0.5078125,
+        "degree_distribution": {
+          "0": 1,
+          "1": 5,
+          "2": 16,
+          "3": 35,
+          "4": 38,
+          "5": 20,
+          "6": 10,
+          "7": 4,
+          "8": 1
+        },
+        "variable_participation": {
+          "0": {
+            "monomial_count": 66,
+            "max_degree": 8,
+            "normalized": 0.2578125
+          },
+          "1": {
+            "monomial_count": 68,
+            "max_degree": 8,
+            "normalized": 0.265625
+          },
+          "2": {
+            "monomial_count": 52,
+            "max_degree": 8,
+            "normalized": 0.203125
+          },
+          "3": {
+            "monomial_count": 62,
+            "max_degree": 8,
+            "normalized": 0.2421875
+          },
+          "4": {
+            "monomial_count": 66,
+            "max_degree": 8,
+            "normalized": 0.2578125
+          },
+          "5": {
+            "monomial_count": 58,
+            "max_degree": 8,
+            "normalized": 0.2265625
+          },
+          "6": {
+            "monomial_count": 60,
+            "max_degree": 8,
+            "normalized": 0.234375
+          },
+          "7": {
+            "monomial_count": 58,
+            "max_degree": 8,
+            "normalized": 0.2265625
+          }
+        },
+        "constant_term": 1,
+        "highest_degree_present": true
+      },
+      "spectral": {
+        "m": 8,
+        "walsh_max": 146,
+        "walsh_max_nondC": 38,
+        "nonlinearity": 55,
+        "weight": 55,
+        "density": 0.21484375,
+        "bias": 0.28515625,
+        "parseval_ok": true,
+        "parseval_sum": 65536,
+        "top1_energy_fraction": 0.32525634765625,
+        "top4_energy_fraction": 0.386962890625
+      },
+      "reconstruction_ok": true
+    },
+    "rand2": {
+      "target_hex": "0x306894d3247061072b7c6c3e38adeeebe334f7738c473ca1c47436d593bcca64",
+      "anf_metrics": {
+        "m": 8,
+        "n": 256,
+        "degree": 8,
+        "num_monomials": 134,
+        "density": 0.5234375,
+        "degree_distribution": {
+          "0": 1,
+          "1": 7,
+          "2": 20,
+          "3": 27,
+          "4": 36,
+          "5": 26,
+          "6": 12,
+          "7": 4,
+          "8": 1
+        },
+        "variable_participation": {
+          "0": {
+            "monomial_count": 64,
+            "max_degree": 8,
+            "normalized": 0.25
+          },
+          "1": {
+            "monomial_count": 62,
+            "max_degree": 8,
+            "normalized": 0.2421875
+          },
+          "2": {
+            "monomial_count": 64,
+            "max_degree": 8,
+            "normalized": 0.25
+          },
+          "3": {
+            "monomial_count": 62,
+            "max_degree": 8,
+            "normalized": 0.2421875
+          },
+          "4": {
+            "monomial_count": 72,
+            "max_degree": 8,
+            "normalized": 0.28125
+          },
+          "5": {
+            "monomial_count": 66,
+            "max_degree": 8,
+            "normalized": 0.2578125
+          },
+          "6": {
+            "monomial_count": 52,
+            "max_degree": 8,
+            "normalized": 0.203125
+          },
+          "7": {
+            "monomial_count": 68,
+            "max_degree": 8,
+            "normalized": 0.265625
+          }
+        },
+        "constant_term": 1,
+        "highest_degree_present": true
+      },
+      "spectral": {
+        "m": 8,
+        "walsh_max": 174,
+        "walsh_max_nondC": 38,
+        "nonlinearity": 41,
+        "weight": 41,
+        "density": 0.16015625,
+        "bias": 0.33984375,
+        "parseval_ok": true,
+        "parseval_sum": 65536,
+        "top1_energy_fraction": 0.46197509765625,
+        "top4_energy_fraction": 0.515380859375
+      },
+      "reconstruction_ok": true
+    }
+  },
+  "spectral_by_round": {
+    "r4": {
+      "rounds": 4,
+      "nonlinearity": 0,
+      "walsh_max": 256,
+      "density": 0.0,
+      "degree": 0,
+      "num_monomials": 0
+    },
+    "r8": {
+      "rounds": 8,
+      "nonlinearity": 102,
+      "walsh_max": 52,
+      "density": 0.515625,
+      "degree": 7,
+      "num_monomials": 141
+    },
+    "r16": {
+      "rounds": 16,
+      "nonlinearity": 106,
+      "walsh_max": 44,
+      "density": 0.4375,
+      "degree": 7,
+      "num_monomials": 138
+    },
+    "r32": {
+      "rounds": 32,
+      "nonlinearity": 105,
+      "walsh_max": 46,
+      "density": 0.51953125,
+      "degree": 8,
+      "num_monomials": 130
+    },
+    "r64": {
+      "rounds": 64,
+      "nonlinearity": 104,
+      "walsh_max": 48,
+      "density": 0.4453125,
+      "degree": 7,
+      "num_monomials": 121
+    }
+  },
+  "derivative_cross_check": {
+    "r4": {
+      "rounds": 4,
+      "fmt_degree": 0,
+      "deriv_degree": 0,
+      "agree": true
+    },
+    "r8": {
+      "rounds": 8,
+      "fmt_degree": 7,
+      "deriv_degree": 7,
+      "agree": true
+    },
+    "r16": {
+      "rounds": 16,
+      "fmt_degree": 7,
+      "deriv_degree": 6,
+      "agree": false
+    },
+    "r32": {
+      "rounds": 32,
+      "fmt_degree": 8,
+      "deriv_degree": 8,
+      "agree": true
+    },
+    "r64": {
+      "rounds": 64,
+      "fmt_degree": 7,
+      "deriv_degree": 7,
+      "agree": true
+    }
+  },
+  "restriction_analysis": {
+    "original_m": 8,
+    "original_degree": 7,
+    "random_restrictions": [
+      {
+        "fixed_vars": {
+          "4": 0,
+          "3": 0,
+          "7": 0,
+          "2": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "4": 1,
+          "7": 1,
+          "3": 1,
+          "0": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 5,
+        "density": 0.3125
+      },
+      {
+        "fixed_vars": {
+          "0": 1,
+          "5": 1,
+          "3": 0,
+          "7": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "3": 1,
+          "6": 0,
+          "0": 0,
+          "5": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "3": 1,
+          "4": 0,
+          "7": 1,
+          "2": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 10,
+        "density": 0.625
+      },
+      {
+        "fixed_vars": {
+          "0": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "3": 1,
+          "2": 0,
+          "4": 1,
+          "6": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 5,
+        "density": 0.3125
+      },
+      {
+        "fixed_vars": {
+          "5": 0,
+          "7": 1,
+          "6": 0,
+          "4": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "1": 1,
+          "7": 1,
+          "0": 1,
+          "5": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 11,
+        "density": 0.6875
+      },
+      {
+        "fixed_vars": {
+          "4": 0,
+          "1": 1,
+          "3": 1,
+          "7": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "1": 0,
+          "5": 0,
+          "6": 1,
+          "2": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "4": 1,
+          "3": 1,
+          "1": 1,
+          "2": 0
+        },
+        "m_prime": 4,
+        "degree": 2,
+        "num_monomials": 4,
+        "density": 0.25
+      },
+      {
+        "fixed_vars": {
+          "3": 0,
+          "1": 0,
+          "4": 1,
+          "2": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "2": 1,
+          "3": 0,
+          "1": 1,
+          "4": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "5": 0,
+          "4": 1,
+          "0": 0,
+          "2": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 5,
+        "density": 0.3125
+      },
+      {
+        "fixed_vars": {
+          "0": 0,
+          "3": 1,
+          "7": 0,
+          "6": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "7": 1,
+          "1": 0,
+          "3": 0,
+          "2": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 5,
+        "density": 0.3125
+      },
+      {
+        "fixed_vars": {
+          "5": 1,
+          "0": 1,
+          "1": 1,
+          "7": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "6": 1,
+          "2": 1,
+          "3": 1,
+          "7": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "1": 1,
+          "3": 1,
+          "5": 0,
+          "2": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "0": 0,
+          "6": 1,
+          "2": 0,
+          "3": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "4": 0,
+          "1": 1,
+          "6": 1,
+          "2": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "6": 1,
+          "5": 1,
+          "1": 0,
+          "0": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "7": 1,
+          "5": 1,
+          "6": 0,
+          "0": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "4": 1,
+          "3": 0,
+          "0": 0,
+          "6": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "2": 1,
+          "3": 0,
+          "7": 1,
+          "5": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "7": 1,
+          "4": 1,
+          "0": 0,
+          "3": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "6": 1,
+          "1": 1,
+          "4": 1,
+          "5": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "6": 0,
+          "0": 1,
+          "5": 1,
+          "3": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "6": 0,
+          "7": 0,
+          "3": 1,
+          "5": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "5": 0,
+          "6": 1,
+          "4": 0,
+          "3": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "5": 1,
+          "3": 1,
+          "0": 1,
+          "7": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "7": 1,
+          "6": 1,
+          "2": 1,
+          "0": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "1": 0,
+          "4": 0,
+          "0": 0,
+          "3": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 5,
+        "density": 0.3125
+      },
+      {
+        "fixed_vars": {
+          "1": 0,
+          "5": 1,
+          "3": 1,
+          "7": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "7": 1,
+          "2": 1,
+          "6": 1,
+          "1": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 5,
+        "density": 0.3125
+      },
+      {
+        "fixed_vars": {
+          "0": 0,
+          "6": 0,
+          "5": 1,
+          "3": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "6": 0,
+          "4": 0,
+          "7": 0,
+          "3": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "0": 0,
+          "7": 0,
+          "3": 0,
+          "1": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "3": 1,
+          "6": 0,
+          "1": 0,
+          "5": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "6": 0,
+          "5": 0,
+          "1": 1,
+          "7": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "2": 0,
+          "3": 1,
+          "6": 1,
+          "5": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "2": 1,
+          "6": 1,
+          "4": 1,
+          "7": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "0": 1,
+          "4": 1,
+          "6": 1,
+          "5": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 11,
+        "density": 0.6875
+      },
+      {
+        "fixed_vars": {
+          "7": 1,
+          "1": 1,
+          "5": 0,
+          "0": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 5,
+        "density": 0.3125
+      },
+      {
+        "fixed_vars": {
+          "1": 0,
+          "2": 1,
+          "0": 1,
+          "4": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "1": 0,
+          "2": 0,
+          "0": 0,
+          "5": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 10,
+        "density": 0.625
+      },
+      {
+        "fixed_vars": {
+          "1": 0,
+          "2": 0,
+          "6": 0,
+          "7": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 4,
+        "density": 0.25
+      },
+      {
+        "fixed_vars": {
+          "1": 0,
+          "3": 0,
+          "4": 1,
+          "2": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 11,
+        "density": 0.6875
+      },
+      {
+        "fixed_vars": {
+          "5": 0,
+          "1": 0,
+          "2": 1,
+          "7": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "6": 0,
+          "7": 0,
+          "1": 1,
+          "2": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "0": 1,
+          "1": 1,
+          "3": 1,
+          "7": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "7": 0,
+          "5": 0,
+          "6": 1,
+          "2": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "7": 0,
+          "6": 0,
+          "5": 0,
+          "4": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "2": 0,
+          "7": 1,
+          "5": 1,
+          "3": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 12,
+        "density": 0.75
+      },
+      {
+        "fixed_vars": {
+          "3": 0,
+          "4": 1,
+          "6": 0,
+          "2": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "3": 1,
+          "1": 0,
+          "6": 1,
+          "2": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "1": 1,
+          "7": 0,
+          "5": 1,
+          "3": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "7": 0,
+          "4": 1,
+          "2": 0,
+          "0": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 3,
+        "density": 0.1875
+      },
+      {
+        "fixed_vars": {
+          "5": 1,
+          "4": 1,
+          "2": 0,
+          "1": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 10,
+        "density": 0.625
+      },
+      {
+        "fixed_vars": {
+          "6": 1,
+          "3": 1,
+          "0": 1,
+          "5": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 11,
+        "density": 0.6875
+      },
+      {
+        "fixed_vars": {
+          "7": 1,
+          "2": 0,
+          "6": 0,
+          "4": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "5": 0,
+          "0": 1,
+          "2": 1,
+          "4": 1
+        },
+        "m_prime": 4,
+        "degree": 2,
+        "num_monomials": 3,
+        "density": 0.1875
+      },
+      {
+        "fixed_vars": {
+          "0": 1,
+          "2": 1,
+          "1": 1,
+          "5": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "7": 1,
+          "6": 1,
+          "1": 1,
+          "4": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "6": 1,
+          "0": 0,
+          "5": 0,
+          "3": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 5,
+        "density": 0.3125
+      },
+      {
+        "fixed_vars": {
+          "6": 0,
+          "7": 0,
+          "4": 1,
+          "1": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "2": 0,
+          "4": 0,
+          "7": 1,
+          "0": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "6": 1,
+          "0": 0,
+          "1": 1,
+          "5": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "2": 1,
+          "0": 0,
+          "3": 1,
+          "5": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "0": 0,
+          "7": 1,
+          "6": 0,
+          "4": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 5,
+        "density": 0.3125
+      },
+      {
+        "fixed_vars": {
+          "0": 0,
+          "4": 1,
+          "2": 1,
+          "3": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 10,
+        "density": 0.625
+      },
+      {
+        "fixed_vars": {
+          "0": 0,
+          "3": 1,
+          "1": 1,
+          "6": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "2": 1,
+          "1": 1,
+          "3": 1,
+          "6": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "1": 1,
+          "0": 0,
+          "2": 0,
+          "3": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "7": 0,
+          "6": 1,
+          "3": 0,
+          "5": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 12,
+        "density": 0.75
+      },
+      {
+        "fixed_vars": {
+          "1": 0,
+          "3": 0,
+          "2": 0,
+          "6": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "7": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "6": 1,
+          "1": 1,
+          "0": 0,
+          "4": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "5": 1,
+          "7": 0,
+          "6": 0,
+          "1": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "5": 0,
+          "7": 0,
+          "1": 0,
+          "0": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 10,
+        "density": 0.625
+      },
+      {
+        "fixed_vars": {
+          "3": 0,
+          "0": 0,
+          "6": 0,
+          "1": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "5": 1,
+          "1": 1,
+          "4": 1,
+          "3": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "6": 1,
+          "0": 1,
+          "2": 1,
+          "3": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "2": 1,
+          "1": 0,
+          "0": 0,
+          "7": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "1": 1,
+          "6": 1,
+          "7": 0,
+          "3": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "1": 1,
+          "5": 1,
+          "2": 1,
+          "7": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 11,
+        "density": 0.6875
+      },
+      {
+        "fixed_vars": {
+          "7": 1,
+          "1": 0,
+          "5": 0,
+          "4": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "1": 0,
+          "5": 0,
+          "7": 1,
+          "2": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "0": 0,
+          "4": 1,
+          "1": 1,
+          "3": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "7": 0,
+          "2": 1,
+          "6": 1,
+          "0": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "2": 0,
+          "4": 1,
+          "6": 0,
+          "3": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 5,
+        "density": 0.3125
+      },
+      {
+        "fixed_vars": {
+          "5": 0,
+          "2": 0,
+          "4": 0,
+          "0": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 4,
+        "density": 0.25
+      },
+      {
+        "fixed_vars": {
+          "0": 0,
+          "7": 0,
+          "4": 0,
+          "1": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "1": 1,
+          "7": 1,
+          "0": 0,
+          "5": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "6": 0,
+          "0": 0,
+          "1": 1,
+          "3": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "3": 0,
+          "0": 1,
+          "7": 1,
+          "5": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "5": 0,
+          "1": 1,
+          "2": 1,
+          "4": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 11,
+        "density": 0.6875
+      },
+      {
+        "fixed_vars": {
+          "0": 1,
+          "7": 0,
+          "4": 0,
+          "2": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "5": 0,
+          "3": 0,
+          "6": 1,
+          "2": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 11,
+        "density": 0.6875
+      },
+      {
+        "fixed_vars": {
+          "0": 0,
+          "5": 1,
+          "1": 1,
+          "4": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 4,
+        "density": 0.25
+      },
+      {
+        "fixed_vars": {
+          "1": 0,
+          "7": 1,
+          "0": 1,
+          "5": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "2": 1,
+          "5": 1,
+          "0": 0,
+          "4": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 10,
+        "density": 0.625
+      },
+      {
+        "fixed_vars": {
+          "1": 0,
+          "2": 1,
+          "7": 0,
+          "4": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 11,
+        "density": 0.6875
+      },
+      {
+        "fixed_vars": {
+          "7": 1,
+          "2": 1,
+          "5": 1,
+          "0": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "7": 0,
+          "0": 1,
+          "1": 0,
+          "5": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 10,
+        "density": 0.625
+      },
+      {
+        "fixed_vars": {
+          "1": 0,
+          "5": 0,
+          "7": 1,
+          "2": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "6": 1,
+          "0": 0,
+          "2": 0,
+          "5": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "2": 0,
+          "5": 1,
+          "0": 0,
+          "3": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "1": 1,
+          "3": 1,
+          "4": 1,
+          "0": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "1": 1,
+          "7": 1,
+          "4": 0,
+          "0": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "7": 1,
+          "6": 1,
+          "4": 1,
+          "2": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 11,
+        "density": 0.6875
+      },
+      {
+        "fixed_vars": {
+          "7": 1,
+          "1": 1,
+          "6": 0,
+          "4": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "4": 0,
+          "7": 1,
+          "0": 1,
+          "1": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 4,
+        "density": 0.25
+      },
+      {
+        "fixed_vars": {
+          "4": 0,
+          "1": 1,
+          "2": 1,
+          "3": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "5": 1,
+          "7": 1,
+          "0": 1,
+          "3": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "0": 1,
+          "2": 0,
+          "1": 0,
+          "7": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "2": 1,
+          "4": 1,
+          "0": 1,
+          "7": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "7": 0,
+          "6": 0,
+          "4": 1,
+          "0": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "5": 1,
+          "6": 0,
+          "2": 1,
+          "4": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "5": 0,
+          "1": 1,
+          "4": 1,
+          "3": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "0": 0,
+          "6": 1,
+          "7": 1,
+          "3": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 10,
+        "density": 0.625
+      },
+      {
+        "fixed_vars": {
+          "0": 1,
+          "1": 1,
+          "6": 1,
+          "2": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 12,
+        "density": 0.75
+      },
+      {
+        "fixed_vars": {
+          "6": 0,
+          "7": 1,
+          "3": 0,
+          "4": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 5,
+        "density": 0.3125
+      },
+      {
+        "fixed_vars": {
+          "6": 1,
+          "4": 1,
+          "0": 1,
+          "2": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "7": 0,
+          "0": 0,
+          "5": 0,
+          "2": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "3": 0,
+          "4": 1,
+          "0": 1,
+          "2": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 11,
+        "density": 0.6875
+      },
+      {
+        "fixed_vars": {
+          "3": 1,
+          "7": 1,
+          "4": 0,
+          "6": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "4": 1,
+          "6": 0,
+          "0": 1,
+          "2": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 5,
+        "density": 0.3125
+      },
+      {
+        "fixed_vars": {
+          "2": 0,
+          "3": 1,
+          "1": 0,
+          "5": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "7": 0,
+          "3": 0,
+          "6": 1,
+          "1": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "7": 1,
+          "1": 1,
+          "2": 0,
+          "6": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "7": 1,
+          "1": 0,
+          "5": 0,
+          "0": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "4": 0,
+          "3": 0,
+          "2": 1,
+          "0": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "2": 1,
+          "7": 0,
+          "5": 1,
+          "1": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "1": 1,
+          "2": 1,
+          "7": 1,
+          "0": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "7": 0,
+          "4": 0,
+          "5": 1,
+          "3": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "4": 1,
+          "1": 0,
+          "2": 1,
+          "6": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "4": 0,
+          "2": 1,
+          "3": 0,
+          "7": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "2": 0,
+          "3": 0,
+          "5": 1,
+          "1": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "5": 1,
+          "3": 0,
+          "1": 1,
+          "7": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "3": 1,
+          "7": 0,
+          "2": 1,
+          "0": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "1": 1,
+          "5": 1,
+          "6": 0,
+          "3": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "2": 0,
+          "7": 0,
+          "3": 1,
+          "5": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 10,
+        "density": 0.625
+      },
+      {
+        "fixed_vars": {
+          "5": 0,
+          "1": 1,
+          "3": 1,
+          "6": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "1": 1,
+          "7": 0,
+          "6": 1,
+          "2": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 5,
+        "density": 0.3125
+      },
+      {
+        "fixed_vars": {
+          "6": 0,
+          "7": 0,
+          "1": 1,
+          "3": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 10,
+        "density": 0.625
+      },
+      {
+        "fixed_vars": {
+          "0": 1,
+          "5": 1,
+          "4": 1,
+          "6": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "4": 0,
+          "5": 1,
+          "1": 1,
+          "2": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "6": 0,
+          "0": 0,
+          "2": 0,
+          "7": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "0": 0,
+          "6": 0,
+          "5": 0,
+          "3": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "4": 1,
+          "5": 1,
+          "1": 0,
+          "7": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "7": 0,
+          "4": 1,
+          "0": 0,
+          "6": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "1": 1,
+          "2": 0,
+          "5": 1,
+          "6": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "5": 1,
+          "1": 0,
+          "0": 1,
+          "3": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "1": 0,
+          "5": 1,
+          "3": 0,
+          "7": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "3": 1,
+          "6": 0,
+          "7": 1,
+          "5": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "6": 1,
+          "5": 0,
+          "2": 1,
+          "3": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "2": 1,
+          "3": 0,
+          "5": 0,
+          "6": 0
+        },
+        "m_prime": 4,
+        "degree": 2,
+        "num_monomials": 4,
+        "density": 0.25
+      },
+      {
+        "fixed_vars": {
+          "3": 0,
+          "7": 0,
+          "0": 0,
+          "6": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "7": 1,
+          "2": 1,
+          "4": 0,
+          "6": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 10,
+        "density": 0.625
+      },
+      {
+        "fixed_vars": {
+          "2": 0,
+          "7": 0,
+          "1": 0,
+          "4": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "5": 1,
+          "3": 0,
+          "4": 1,
+          "6": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 4,
+        "density": 0.25
+      },
+      {
+        "fixed_vars": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "5": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 11,
+        "density": 0.6875
+      },
+      {
+        "fixed_vars": {
+          "5": 1,
+          "4": 1,
+          "6": 0,
+          "0": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 5,
+        "density": 0.3125
+      },
+      {
+        "fixed_vars": {
+          "4": 0,
+          "2": 0,
+          "6": 0,
+          "5": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 11,
+        "density": 0.6875
+      },
+      {
+        "fixed_vars": {
+          "4": 0,
+          "5": 0,
+          "2": 0,
+          "3": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "3": 0,
+          "5": 0,
+          "2": 0,
+          "0": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "2": 1,
+          "5": 1,
+          "3": 0,
+          "7": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 10,
+        "density": 0.625
+      },
+      {
+        "fixed_vars": {
+          "1": 1,
+          "2": 0,
+          "7": 0,
+          "4": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 4,
+        "density": 0.25
+      },
+      {
+        "fixed_vars": {
+          "0": 0,
+          "4": 0,
+          "2": 0,
+          "1": 1
+        },
+        "m_prime": 4,
+        "degree": 2,
+        "num_monomials": 5,
+        "density": 0.3125
+      },
+      {
+        "fixed_vars": {
+          "2": 0,
+          "4": 1,
+          "5": 1,
+          "7": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "5": 0,
+          "4": 1,
+          "2": 1,
+          "7": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 5,
+        "density": 0.3125
+      },
+      {
+        "fixed_vars": {
+          "7": 1,
+          "1": 1,
+          "0": 0,
+          "3": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "0": 0,
+          "3": 1,
+          "2": 0,
+          "7": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 5,
+        "density": 0.3125
+      },
+      {
+        "fixed_vars": {
+          "3": 0,
+          "1": 0,
+          "5": 1,
+          "4": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "6": 1,
+          "3": 0,
+          "2": 0,
+          "1": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "0": 1,
+          "1": 0,
+          "3": 1,
+          "5": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "7": 0,
+          "2": 1,
+          "6": 0,
+          "0": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "1": 1,
+          "2": 0,
+          "6": 1,
+          "4": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "1": 1,
+          "4": 1,
+          "0": 0,
+          "2": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "2": 1,
+          "6": 0,
+          "4": 0,
+          "0": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "2": 0,
+          "0": 0,
+          "7": 1,
+          "5": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "0": 0,
+          "2": 1,
+          "1": 1,
+          "7": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "5": 1,
+          "7": 0,
+          "4": 1,
+          "1": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 7,
+        "density": 0.4375
+      },
+      {
+        "fixed_vars": {
+          "2": 1,
+          "4": 0,
+          "1": 0,
+          "6": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "7": 1,
+          "1": 0,
+          "4": 1,
+          "5": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "3": 1,
+          "6": 0,
+          "5": 0,
+          "7": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "0": 0,
+          "7": 1,
+          "4": 1,
+          "5": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "1": 0,
+          "0": 1,
+          "5": 0,
+          "7": 1
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 6,
+        "density": 0.375
+      },
+      {
+        "fixed_vars": {
+          "1": 0,
+          "0": 0,
+          "4": 0,
+          "6": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      {
+        "fixed_vars": {
+          "1": 1,
+          "5": 1,
+          "7": 0,
+          "2": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 10,
+        "density": 0.625
+      },
+      {
+        "fixed_vars": {
+          "1": 0,
+          "3": 1,
+          "2": 1,
+          "6": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "1": 1,
+          "0": 1,
+          "4": 1,
+          "2": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 10,
+        "density": 0.625
+      },
+      {
+        "fixed_vars": {
+          "2": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        },
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 11,
+        "density": 0.6875
+      },
+      {
+        "fixed_vars": {
+          "2": 1,
+          "0": 1,
+          "5": 1,
+          "4": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 10,
+        "density": 0.625
+      },
+      {
+        "fixed_vars": {
+          "5": 0,
+          "3": 1,
+          "1": 1,
+          "6": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 11,
+        "density": 0.6875
+      },
+      {
+        "fixed_vars": {
+          "0": 0,
+          "4": 0,
+          "7": 1,
+          "3": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "5": 1,
+          "2": 1,
+          "4": 1,
+          "1": 0
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      },
+      {
+        "fixed_vars": {
+          "7": 1,
+          "3": 0,
+          "5": 1,
+          "1": 1
+        },
+        "m_prime": 4,
+        "degree": 4,
+        "num_monomials": 8,
+        "density": 0.5
+      }
+    ],
+    "structured_restrictions": {
+      "prefix_1_zeros": {
+        "m_prime": 7,
+        "degree": 7,
+        "num_monomials": 55,
+        "density": 0.4296875
+      },
+      "prefix_2_zeros": {
+        "m_prime": 6,
+        "degree": 6,
+        "num_monomials": 34,
+        "density": 0.53125
+      },
+      "prefix_3_zeros": {
+        "m_prime": 5,
+        "degree": 5,
+        "num_monomials": 17,
+        "density": 0.53125
+      },
+      "prefix_4_zeros": {
+        "m_prime": 4,
+        "degree": 3,
+        "num_monomials": 9,
+        "density": 0.5625
+      },
+      "prefix_5_zeros": {
+        "m_prime": 3,
+        "degree": 3,
+        "num_monomials": 5,
+        "density": 0.625
+      }
+    },
+    "original_num_monomials": 121,
+    "restriction_summary": {
+      "min_degree_after_restriction": 2,
+      "max_degree_after_restriction": 4,
+      "mean_degree_after_restriction": 3.44,
+      "degree_reduced_count": 200,
+      "degree_reduced_fraction": 1.0
+    }
+  },
+  "sensitivity": {
+    "m": 8,
+    "sensitivity": 8,
+    "min_sensitivity": 0,
+    "avg_sensitivity": 3.890625,
+    "sensitivity_distribution": {
+      "0": 2,
+      "1": 7,
+      "2": 31,
+      "3": 55,
+      "4": 80,
+      "5": 52,
+      "6": 22,
+      "7": 6,
+      "8": 1
+    },
+    "note": "Exact over complete domain."
+  },
+  "bit_anf_results": {
+    "bit0": {
+      "bit_index": 0,
+      "anf_metrics": {
+        "m": 8,
+        "n": 256,
+        "degree": 7,
+        "num_monomials": 120,
+        "density": 0.46875,
+        "degree_distribution": {
+          "1": 4,
+          "2": 13,
+          "3": 26,
+          "4": 31,
+          "5": 24,
+          "6": 17,
+          "7": 5
+        },
+        "variable_participation": {
+          "0": {
+            "monomial_count": 65,
+            "max_degree": 7,
+            "normalized": 0.25390625
+          },
+          "1": {
+            "monomial_count": 57,
+            "max_degree": 7,
+            "normalized": 0.22265625
+          },
+          "2": {
+            "monomial_count": 67,
+            "max_degree": 7,
+            "normalized": 0.26171875
+          },
+          "3": {
+            "monomial_count": 65,
+            "max_degree": 7,
+            "normalized": 0.25390625
+          },
+          "4": {
+            "monomial_count": 63,
+            "max_degree": 7,
+            "normalized": 0.24609375
+          },
+          "5": {
+            "monomial_count": 58,
+            "max_degree": 7,
+            "normalized": 0.2265625
+          },
+          "6": {
+            "monomial_count": 48,
+            "max_degree": 7,
+            "normalized": 0.1875
+          },
+          "7": {
+            "monomial_count": 66,
+            "max_degree": 7,
+            "normalized": 0.2578125
+          }
+        },
+        "constant_term": 0,
+        "highest_degree_present": true
+      },
+      "reconstruction_ok": true
+    },
+    "bit1": {
+      "bit_index": 1,
+      "anf_metrics": {
+        "m": 8,
+        "n": 256,
+        "degree": 8,
+        "num_monomials": 121,
+        "density": 0.47265625,
+        "degree_distribution": {
+          "1": 2,
+          "2": 17,
+          "3": 24,
+          "5": 28,
+          "4": 29,
+          "6": 17,
+          "7": 3,
+          "8": 1
+        },
+        "variable_participation": {
+          "0": {
+            "monomial_count": 64,
+            "max_degree": 8,
+            "normalized": 0.25
+          },
+          "1": {
+            "monomial_count": 62,
+            "max_degree": 8,
+            "normalized": 0.2421875
+          },
+          "2": {
+            "monomial_count": 63,
+            "max_degree": 8,
+            "normalized": 0.24609375
+          },
+          "3": {
+            "monomial_count": 59,
+            "max_degree": 8,
+            "normalized": 0.23046875
+          },
+          "4": {
+            "monomial_count": 67,
+            "max_degree": 8,
+            "normalized": 0.26171875
+          },
+          "5": {
+            "monomial_count": 62,
+            "max_degree": 8,
+            "normalized": 0.2421875
+          },
+          "6": {
+            "monomial_count": 60,
+            "max_degree": 8,
+            "normalized": 0.234375
+          },
+          "7": {
+            "monomial_count": 58,
+            "max_degree": 8,
+            "normalized": 0.2265625
+          }
+        },
+        "constant_term": 0,
+        "highest_degree_present": true
+      },
+      "reconstruction_ok": true
+    },
+    "bit2": {
+      "bit_index": 2,
+      "anf_metrics": {
+        "m": 8,
+        "n": 256,
+        "degree": 7,
+        "num_monomials": 129,
+        "density": 0.50390625,
+        "degree_distribution": {
+          "0": 1,
+          "1": 2,
+          "2": 13,
+          "3": 26,
+          "4": 41,
+          "5": 30,
+          "6": 13,
+          "7": 3
+        },
+        "variable_participation": {
+          "0": {
+            "monomial_count": 69,
+            "max_degree": 7,
+            "normalized": 0.26953125
+          },
+          "1": {
+            "monomial_count": 69,
+            "max_degree": 7,
+            "normalized": 0.26953125
+          },
+          "2": {
+            "monomial_count": 62,
+            "max_degree": 7,
+            "normalized": 0.2421875
+          },
+          "3": {
+            "monomial_count": 71,
+            "max_degree": 7,
+            "normalized": 0.27734375
+          },
+          "4": {
+            "monomial_count": 68,
+            "max_degree": 7,
+            "normalized": 0.265625
+          },
+          "5": {
+            "monomial_count": 60,
+            "max_degree": 7,
+            "normalized": 0.234375
+          },
+          "6": {
+            "monomial_count": 62,
+            "max_degree": 7,
+            "normalized": 0.2421875
+          },
+          "7": {
+            "monomial_count": 58,
+            "max_degree": 7,
+            "normalized": 0.2265625
+          }
+        },
+        "constant_term": 1,
+        "highest_degree_present": true
+      },
+      "reconstruction_ok": true
+    },
+    "bit127": {
+      "bit_index": 127,
+      "anf_metrics": {
+        "m": 8,
+        "n": 256,
+        "degree": 8,
+        "num_monomials": 124,
+        "density": 0.484375,
+        "degree_distribution": {
+          "2": 12,
+          "1": 2,
+          "3": 27,
+          "4": 32,
+          "5": 30,
+          "6": 15,
+          "7": 5,
+          "8": 1
+        },
+        "variable_participation": {
+          "0": {
+            "monomial_count": 65,
+            "max_degree": 8,
+            "normalized": 0.25390625
+          },
+          "1": {
+            "monomial_count": 60,
+            "max_degree": 8,
+            "normalized": 0.234375
+          },
+          "2": {
+            "monomial_count": 58,
+            "max_degree": 8,
+            "normalized": 0.2265625
+          },
+          "3": {
+            "monomial_count": 64,
+            "max_degree": 8,
+            "normalized": 0.25
+          },
+          "4": {
+            "monomial_count": 69,
+            "max_degree": 8,
+            "normalized": 0.26953125
+          },
+          "5": {
+            "monomial_count": 65,
+            "max_degree": 8,
+            "normalized": 0.25390625
+          },
+          "6": {
+            "monomial_count": 65,
+            "max_degree": 8,
+            "normalized": 0.25390625
+          },
+          "7": {
+            "monomial_count": 72,
+            "max_degree": 8,
+            "normalized": 0.28125
+          }
+        },
+        "constant_term": 0,
+        "highest_degree_present": true
+      },
+      "reconstruction_ok": true
+    },
+    "bit255": {
+      "bit_index": 255,
+      "anf_metrics": {
+        "m": 8,
+        "n": 256,
+        "degree": 7,
+        "num_monomials": 121,
+        "density": 0.47265625,
+        "degree_distribution": {
+          "0": 1,
+          "1": 2,
+          "2": 9,
+          "3": 26,
+          "4": 37,
+          "5": 28,
+          "6": 14,
+          "7": 4
+        },
+        "variable_participation": {
+          "0": {
+            "monomial_count": 64,
+            "max_degree": 7,
+            "normalized": 0.25
+          },
+          "1": {
+            "monomial_count": 61,
+            "max_degree": 7,
+            "normalized": 0.23828125
+          },
+          "2": {
+            "monomial_count": 63,
+            "max_degree": 7,
+            "normalized": 0.24609375
+          },
+          "3": {
+            "monomial_count": 58,
+            "max_degree": 7,
+            "normalized": 0.2265625
+          },
+          "4": {
+            "monomial_count": 57,
+            "max_degree": 7,
+            "normalized": 0.22265625
+          },
+          "5": {
+            "monomial_count": 62,
+            "max_degree": 7,
+            "normalized": 0.2421875
+          },
+          "6": {
+            "monomial_count": 69,
+            "max_degree": 7,
+            "normalized": 0.26953125
+          },
+          "7": {
+            "monomial_count": 64,
+            "max_degree": 7,
+            "normalized": 0.25
+          }
+        },
+        "constant_term": 1,
+        "highest_degree_present": true
+      },
+      "reconstruction_ok": true
+    }
+  }
+}

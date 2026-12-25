@@ -1,0 +1,22 @@
+{
+  "reduced_width_mitm": {
+    "width": 4,
+    "total_state_bits": 32,
+    "meet_point_bits": 32,
+    "forward_table_entries": 65536,
+    "memory_bytes": 524288,
+    "time_complexity_ops": 131072,
+    "tractable": true,
+    "scaling_law": "O(2^(32/2))"
+  },
+  "full_width_scaling": {
+    "state_bits": 256,
+    "mitm_table_entries_log2": 128,
+    "mitm_memory_bytes_log2": 133,
+    "mitm_time_ops_log2": 128,
+    "forward_poW_scan_cost_ops_log2": 32,
+    "mitm_vs_forward_ratio": "2^96 x SLOWER",
+    "tractable": false,
+    "conclusion": "MITM requires O(2^128) memory and O(2^128) time, which is 2^96 times MORE work than the forward scan cost of 2^32. Backward inversion through non-linear ARX rounds lacks any efficient algebraic shortcut, rendering MITM strictly infeasible."
+  }
+}

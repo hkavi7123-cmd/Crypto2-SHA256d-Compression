@@ -1,0 +1,64 @@
+{
+  "batch_search": [
+    {
+      "batch_size": 5000000,
+      "batch_m": 5.0,
+      "mean_mhs": 102.95,
+      "mean_package_w": 20.79,
+      "mean_pp0_w": 14.77,
+      "mean_uncore_w": 6.0,
+      "mean_j_per_hash": 2.018551e-07,
+      "mean_ecf": 69.68
+    },
+    {
+      "batch_size": 10000000,
+      "batch_m": 10.0,
+      "mean_mhs": 106.97,
+      "mean_package_w": 19.77,
+      "mean_pp0_w": 13.71,
+      "mean_uncore_w": 6.05,
+      "mean_j_per_hash": 1.847446e-07,
+      "mean_ecf": 76.48
+    },
+    {
+      "batch_size": 20000000,
+      "batch_m": 20.0,
+      "mean_mhs": 107.3,
+      "mean_package_w": 16.23,
+      "mean_pp0_w": 10.3,
+      "mean_uncore_w": 5.92,
+      "mean_j_per_hash": 1.51222e-07,
+      "mean_ecf": 93.13
+    },
+    {
+      "batch_size": 30000000,
+      "batch_m": 30.0,
+      "mean_mhs": 107.03,
+      "mean_package_w": 19.34,
+      "mean_pp0_w": 13.39,
+      "mean_uncore_w": 5.95,
+      "mean_j_per_hash": 1.807623e-07,
+      "mean_ecf": 77.78
+    },
+    {
+      "batch_size": 40000000,
+      "batch_m": 40.0,
+      "mean_mhs": 107.31,
+      "mean_package_w": 18.66,
+      "mean_pp0_w": 12.81,
+      "mean_uncore_w": 5.77,
+      "mean_j_per_hash": 1.738843e-07,
+      "mean_ecf": 80.86
+    },
+    {
+      "batch_size": 60000000,
+      "batch_m": 60.0,
+      "mean_mhs": 107.68,
+      "mean_package_w": 19.71,
+      "mean_pp0_w": 13.94,
+      "mean_uncore_w": 5.76,
+      "mean_j_per_hash": 1.8302085e-07,
+      "mean_ecf": 76.83
+    }
+  ]
+}

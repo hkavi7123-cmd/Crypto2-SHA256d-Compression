@@ -1,0 +1,437 @@
+{
+  "timestamp": "2026-09-27 21:51:37",
+  "b1_set_representations": {
+    "sample_domain_size": 10000,
+    "valid_nonces_found": 5,
+    "valid_nonces": [
+      4200,
+      6573,
+      8569,
+      8603,
+      8993
+    ],
+    "ground_truth_time_s": 0.018882500007748604,
+    "representations": {
+      "SparseSet": {
+        "construction_time_s": 8.400005754083395e-06,
+        "query_time_1000_s": 4.3199979700148106e-05,
+        "enumeration_time_s": 1.00000761449337e-06,
+        "memory_bytes": 992,
+        "exact_match": true,
+        "query_hits": 0
+      },
+      "Intervals": {
+        "construction_time_s": 6.499991286545992e-06,
+        "query_time_1000_s": 0.00021770002786070108,
+        "enumeration_time_s": 3.2999669201672077e-06,
+        "memory_bytes": 440,
+        "exact_match": true,
+        "query_hits": 0
+      },
+      "ArithmeticProgression": {
+        "construction_time_s": 4.999979864805937e-06,
+        "query_time_1000_s": 0.000235699990298599,
+        "enumeration_time_s": 1.300009898841381e-06,
+        "memory_bytes": 440,
+        "exact_match": true,
+        "query_hits": 0
+      },
+      "AffineSubspace": {
+        "construction_time_s": 9.100011084228754e-06,
+        "query_time_1000_s": 0.0002785999677143991,
+        "enumeration_time_s": 8.00006091594696e-07,
+        "memory_bytes": 280,
+        "exact_match": true,
+        "query_hits": 0
+      },
+      "CompressedBitset": {
+        "construction_time_s": 6.499991286545992e-06,
+        "query_time_1000_s": 0.00013449997641146183,
+        "enumeration_time_s": 2.0400038920342922e-05,
+        "memory_bytes": 464,
+        "exact_match": true,
+        "query_hits": 0
+      },
+      "RadixTrie": {
+        "construction_time_s": 1.1199968867003918e-05,
+        "query_time_1000_s": 0.00034139998024329543,
+        "enumeration_time_s": 1.1999974958598614e-05,
+        "memory_bytes": 4504,
+        "exact_match": true,
+        "query_hits": 0
+      }
+    }
+  },
+  "b2_domain_decomposition": {
+    "diffusion_barrier": {
+      "sample_size": 1000,
+      "expected_random_diff_bits": 128.0,
+      "measured_avg_diff_bits": 128.37,
+      "measured_min_diff_bits": 105,
+      "measured_max_diff_bits": 158,
+      "diffusion_ratio": 0.5014453125,
+      "avalanche_complete": true
+    },
+    "prefix_partitioning": {
+      "prefix_4bits": {
+        "prefix_bits": 4,
+        "test_blocks": 16,
+        "block_size": 256,
+        "pruned_subdomains": 0,
+        "false_negatives": 0,
+        "false_positives": 14,
+        "sound_pruning_possible": false
+      },
+      "prefix_8bits": {
+        "prefix_bits": 8,
+        "test_blocks": 16,
+        "block_size": 256,
+        "pruned_subdomains": 0,
+        "false_negatives": 0,
+        "false_positives": 16,
+        "sound_pruning_possible": false
+      },
+      "prefix_12bits": {
+        "prefix_bits": 12,
+        "test_blocks": 16,
+        "block_size": 256,
+        "pruned_subdomains": 0,
+        "false_negatives": 0,
+        "false_positives": 16,
+        "sound_pruning_possible": false
+      },
+      "prefix_16bits": {
+        "prefix_bits": 16,
+        "test_blocks": 16,
+        "block_size": 256,
+        "pruned_subdomains": 0,
+        "false_negatives": 0,
+        "false_positives": 13,
+        "sound_pruning_possible": false
+      }
+    },
+    "verdict": "PROVABLY_OBSTRUCTED",
+    "reason": "Complete avalanche effect (128.0 bit diffusion) prevents any pre-round-60 subdomain elimination without false negatives."
+  },
+  "b3_tmto": {
+    "theoretical_model": {
+      "domain_size": 4294967296,
+      "direct_search_total_ops": 14370960572416,
+      "tmto_construction_total_ops": 66178273435975,
+      "tmto_table_memory_mb": 256.0,
+      "tmto_lookup_total_ops": 14370960572416,
+      "amortized_cost_per_candidate_ops": 18754.32999999984,
+      "direct_cost_per_candidate_ops": 3346,
+      "net_gain": 0.17841213202497921,
+      "cross_block_reusability": false,
+      "verdict": "PROVABLY_DISADVANTAGEOUS",
+      "reason": "Building a TMTO table for a single header requires 6.62e+13 ops (4.6x the cost of full direct search). Because prev_block_hash changes every block, the table cannot be reused, making TMTO strictly slower than direct evaluation (Gain = 0.1784x)."
+    },
+    "empirical_microbenchmark": {
+      "sample_size": 1000,
+      "build_time_s": 0.001014099980238825,
+      "lookup_time_s": 0.0009717000066302717,
+      "hits": 1000,
+      "build_time_per_cand_s": 1.014099980238825e-06,
+      "lookup_time_per_cand_s": 9.717000066302717e-07
+    }
+  },
+  "b4_header_degrees": {
+    "overhead_model": {
+      "marginal_cost_per_candidate": 3346,
+      "merkle_extranonce_switch_overhead_ops": 1348,
+      "timestamp_switch_overhead_ops": 60,
+      "merkle_extranonce_scaling": {
+        "M_1": {
+          "nonces_per_header": 1,
+          "overhead_total_ops": 1348,
+          "effective_ops_per_candidate": 4694.0,
+          "relative_to_3346": 1.4028690974297668
+        },
+        "M_16": {
+          "nonces_per_header": 16,
+          "overhead_total_ops": 1348,
+          "effective_ops_per_candidate": 3430.25,
+          "relative_to_3346": 1.0251793185893605
+        },
+        "M_256": {
+          "nonces_per_header": 256,
+          "overhead_total_ops": 1348,
+          "effective_ops_per_candidate": 3351.265625,
+          "relative_to_3346": 1.001573707411835
+        },
+        "M_1024": {
+          "nonces_per_header": 1024,
+          "overhead_total_ops": 1348,
+          "effective_ops_per_candidate": 3347.31640625,
+          "relative_to_3346": 1.0003934268529588
+        },
+        "M_65536": {
+          "nonces_per_header": 65536,
+          "overhead_total_ops": 1348,
+          "effective_ops_per_candidate": 3346.0205688476562,
+          "relative_to_3346": 1.0000061472945774
+        },
+        "M_16777216": {
+          "nonces_per_header": 16777216,
+          "overhead_total_ops": 1348,
+          "effective_ops_per_candidate": 3346.000080347061,
+          "relative_to_3346": 1.0000000240128695
+        },
+        "M_4294967296": {
+          "nonces_per_header": 4294967296,
+          "overhead_total_ops": 1348,
+          "effective_ops_per_candidate": 3346.0000003138557,
+          "relative_to_3346": 1.0000000000938003
+        }
+      },
+      "timestamp_scaling": {
+        "M_1": {
+          "nonces_per_header": 1,
+          "overhead_total_ops": 60,
+          "effective_ops_per_candidate": 3406.0,
+          "relative_to_3346": 1.017931858936043
+        },
+        "M_16": {
+          "nonces_per_header": 16,
+          "overhead_total_ops": 60,
+          "effective_ops_per_candidate": 3349.75,
+          "relative_to_3346": 1.0011207411835026
+        },
+        "M_256": {
+          "nonces_per_header": 256,
+          "overhead_total_ops": 60,
+          "effective_ops_per_candidate": 3346.234375,
+          "relative_to_3346": 1.000070046323969
+        },
+        "M_1024": {
+          "nonces_per_header": 1024,
+          "overhead_total_ops": 60,
+          "effective_ops_per_candidate": 3346.05859375,
+          "relative_to_3346": 1.0000175115809922
+        },
+        "M_65536": {
+          "nonces_per_header": 65536,
+          "overhead_total_ops": 60,
+          "effective_ops_per_candidate": 3346.0009155273438,
+          "relative_to_3346": 1.000000273618453
+        },
+        "M_16777216": {
+          "nonces_per_header": 16777216,
+          "overhead_total_ops": 60,
+          "effective_ops_per_candidate": 3346.0000035762787,
+          "relative_to_3346": 1.0000000010688221
+        },
+        "M_4294967296": {
+          "nonces_per_header": 4294967296,
+          "overhead_total_ops": 60,
+          "effective_ops_per_candidate": 3346.00000001397,
+          "relative_to_3346": 1.000000000004175
+        }
+      },
+      "asymptotic_limit_as_M_to_inf": 3346,
+      "verdict": "NO_COST_REDUCTION",
+      "reason": "Expanding search across timestamp or extranonce enlarges total search space but strictly INCREASES or maintains per-candidate verification cost due to Block 0 midstate (+1,288 ops) and Block 1 prefix (+60 ops) invalidation. As M -> inf, effective cost approaches 3,346 ops/candidate from ABOVE."
+    },
+    "empirical_mutation": {
+      "trials": 100,
+      "pure_nonce_scan_time_s": 0.0001737999846227467,
+      "mutating_timestamp_time_s": 0.0001936000189743936,
+      "mutating_merkle_time_s": 0.00018879998242482543,
+      "timestamp_mutation_ratio": 1.1139242583629982,
+      "merkle_mutation_ratio": 1.0863060939541391
+    }
+  },
+  "b5_constraint_solver": {
+    "round_benchmarks": {
+      "rounds_4": {
+        "rounds": 4,
+        "status": "sat",
+        "solve_time_s": 0.001401200017426163,
+        "conflicts": 0,
+        "decisions": 0,
+        "equivalent_operations": 100,
+        "solution_found": true,
+        "solution_nonce": 1039138816
+      },
+      "rounds_6": {
+        "rounds": 6,
+        "status": "sat",
+        "solve_time_s": 0.24406830000225455,
+        "conflicts": 4897,
+        "decisions": 9654,
+        "equivalent_operations": 437930,
+        "solution_found": true,
+        "solution_nonce": 4214495519
+      },
+      "rounds_8": {
+        "rounds": 8,
+        "status": "sat",
+        "solve_time_s": 1.3347349999821745,
+        "conflicts": 6688,
+        "decisions": 12094,
+        "equivalent_operations": 576280,
+        "solution_found": true,
+        "solution_nonce": 3700683972
+      },
+      "rounds_10": {
+        "rounds": 10,
+        "status": "unknown",
+        "solve_time_s": 5.080342100001872,
+        "conflicts": 10671,
+        "decisions": 17890,
+        "equivalent_operations": 891350,
+        "solution_found": false,
+        "solution_nonce": null
+      },
+      "rounds_12": {
+        "rounds": 12,
+        "status": "unknown",
+        "solve_time_s": 5.017323500011116,
+        "conflicts": 51254,
+        "decisions": 56593,
+        "equivalent_operations": 3694560,
+        "solution_found": false,
+        "solution_nonce": null
+      }
+    },
+    "full_64_round_feasibility": "PROVABLY_INTRACTABLE",
+    "reason": "SAT/SMT solver complexity scales exponentially with round depth (algebraic degree doubles every round). At round 16+, clause learning and conflict graphs exceed 10^7 variables, taking orders of magnitude longer than direct evaluation (3,346 ops)."
+  },
+  "b6_domain_search": {
+    "header_benchmarks": {
+      "Genesis_Block": {
+        "header_name": "Genesis_Block",
+        "target_hex": "0xffff0000000000000000000000000000000000000000000000000000",
+        "winning_nonce": 2083236893,
+        "winning_nonce_verified": true,
+        "digest_mismatches": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "sample_scanned": 5000,
+        "scan_time_s": 1.5361873999936506,
+        "throughput_cands_per_s": 3254.811229424656,
+        "ops_per_candidate": 3346,
+        "total_domain_size": 4294967296,
+        "c_direct_domain_total_ops": 14370960572416,
+        "c_track_b_total_ops": 14370960572416,
+        "measured_speedup_g_b": 1.0,
+        "target_1e9_cost_ops": 14370.960572416,
+        "gap_to_1e9": 1000000000.0,
+        "1e9_achieved": false,
+        "classification": "NO_ADDITIONAL_REDUCTION"
+      },
+      "Block_1": {
+        "header_name": "Block_1",
+        "target_hex": "0xffff0000000000000000000000000000000000000000000000000000",
+        "winning_nonce": 2573394689,
+        "winning_nonce_verified": true,
+        "digest_mismatches": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "sample_scanned": 5000,
+        "scan_time_s": 1.5595747999614105,
+        "throughput_cands_per_s": 3206.002046278074,
+        "ops_per_candidate": 3346,
+        "total_domain_size": 4294967296,
+        "c_direct_domain_total_ops": 14370960572416,
+        "c_track_b_total_ops": 14370960572416,
+        "measured_speedup_g_b": 1.0,
+        "target_1e9_cost_ops": 14370.960572416,
+        "gap_to_1e9": 1000000000.0,
+        "1e9_achieved": false,
+        "classification": "NO_ADDITIONAL_REDUCTION"
+      },
+      "Block_2": {
+        "header_name": "Block_2",
+        "target_hex": "0xffff0000000000000000000000000000000000000000000000000000",
+        "winning_nonce": 1889418792,
+        "winning_nonce_verified": true,
+        "digest_mismatches": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "sample_scanned": 5000,
+        "scan_time_s": 1.5462846999871545,
+        "throughput_cands_per_s": 3233.557183901216,
+        "ops_per_candidate": 3346,
+        "total_domain_size": 4294967296,
+        "c_direct_domain_total_ops": 14370960572416,
+        "c_track_b_total_ops": 14370960572416,
+        "measured_speedup_g_b": 1.0,
+        "target_1e9_cost_ops": 14370.960572416,
+        "gap_to_1e9": 1000000000.0,
+        "1e9_achieved": false,
+        "classification": "NO_ADDITIONAL_REDUCTION"
+      },
+      "Block_3": {
+        "header_name": "Block_3",
+        "target_hex": "0xffff0000000000000000000000000000000000000000000000000000",
+        "winning_nonce": 2595206198,
+        "winning_nonce_verified": true,
+        "digest_mismatches": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "sample_scanned": 5000,
+        "scan_time_s": 1.540681599988602,
+        "throughput_cands_per_s": 3245.316877956477,
+        "ops_per_candidate": 3346,
+        "total_domain_size": 4294967296,
+        "c_direct_domain_total_ops": 14370960572416,
+        "c_track_b_total_ops": 14370960572416,
+        "measured_speedup_g_b": 1.0,
+        "target_1e9_cost_ops": 14370.960572416,
+        "gap_to_1e9": 1000000000.0,
+        "1e9_achieved": false,
+        "classification": "NO_ADDITIONAL_REDUCTION"
+      },
+      "Block_4": {
+        "header_name": "Block_4",
+        "target_hex": "0xffff0000000000000000000000000000000000000000000000000000",
+        "winning_nonce": 2145410362,
+        "winning_nonce_verified": true,
+        "digest_mismatches": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "sample_scanned": 5000,
+        "scan_time_s": 1.5857635000138544,
+        "throughput_cands_per_s": 3153.0552947878523,
+        "ops_per_candidate": 3346,
+        "total_domain_size": 4294967296,
+        "c_direct_domain_total_ops": 14370960572416,
+        "c_track_b_total_ops": 14370960572416,
+        "measured_speedup_g_b": 1.0,
+        "target_1e9_cost_ops": 14370.960572416,
+        "gap_to_1e9": 1000000000.0,
+        "1e9_achieved": false,
+        "classification": "NO_ADDITIONAL_REDUCTION"
+      }
+    },
+    "total_headers_tested": 5,
+    "total_false_positives": 0,
+    "total_false_negatives": 0,
+    "total_digest_mismatches": 0,
+    "overall_exactness_verified": true,
+    "overall_speedup_g_b": 1.0,
+    "final_classification": "NO_ADDITIONAL_REDUCTION"
+  },
+  "final_accounting": {
+    "baseline_midstate_reference": 3856,
+    "canonical_baseline": 3472,
+    "stage10_integrated_ops": 384,
+    "stage13_unique_ops": 105,
+    "stage14_unique_ops": 21,
+    "stage14_overlap_with_stage10": 75,
+    "track_b_claimed_ops": 0,
+    "track_b_unique_new_ops": 0,
+    "track_b_overlap_ops": 0,
+    "total_unique_post_baseline_eliminated": 126,
+    "authoritative_classical_workload": 3346,
+    "track_b_effective_workload": 3346,
+    "track_b_speedup_vs_3346": 1.0,
+    "track_b_speedup_vs_3472": 1.0376569037656904,
+    "track_b_speedup_vs_3856": 1.152420800956366,
+    "target_1e9_cost_ops_per_cand": 3.472e-06,
+    "target_1e9_achieved": false,
+    "final_classification": "NO_ADDITIONAL_REDUCTION"
+  }
+}

@@ -1,0 +1,1283 @@
+{
+  "worker_topology": [
+    {
+      "name": "Topology_1_Workers",
+      "parameters": {
+        "count": 30000000,
+        "threads": 1,
+        "affinity": "0F00",
+        "priority": "critical"
+      },
+      "summary": {
+        "mean_mhs": 27.203333333333333,
+        "mean_pkg_power_w": 16.666666666666668,
+        "mean_pkg_j_per_hash": 6.126528333333334e-07,
+        "mean_pkg_compression": 22.94917975569089,
+        "mean_pp0_power_w": 9.986666666666666,
+        "mean_pp0_j_per_hash": 3.671386666666667e-07,
+        "mean_pp0_compression": 38.295830095077605,
+        "mean_uncore_power_w": 6.68,
+        "mean_uncore_pct": 41.04802505121469
+      },
+      "trials": [
+        {
+          "mhs": 27.21,
+          "cycles_per_hash": 98.78,
+          "pkg_joules": 16.5772,
+          "pkg_power_w": 15.04,
+          "pkg_j_per_hash": 5.525726e-07,
+          "pkg_compression": 25.44,
+          "pp0_joules": 9.3693,
+          "pp0_power_w": 8.5,
+          "pp0_j_per_hash": 3.123098e-07,
+          "pp0_compression": 45.02,
+          "uncore_power_w": 6.54,
+          "uncore_pct": 43.48404255319149,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 27.2,
+          "cycles_per_hash": 98.83,
+          "pkg_joules": 23.0463,
+          "pkg_power_w": 20.89,
+          "pkg_j_per_hash": 7.682116e-07,
+          "pkg_compression": 18.3,
+          "pp0_joules": 15.2986,
+          "pp0_power_w": 13.87,
+          "pp0_j_per_hash": 5.099519e-07,
+          "pp0_compression": 27.57,
+          "uncore_power_w": 7.02,
+          "uncore_pct": 33.60459550023935,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 27.2,
+          "cycles_per_hash": 98.81,
+          "pkg_joules": 15.5152,
+          "pkg_power_w": 14.07,
+          "pkg_j_per_hash": 5.171743e-07,
+          "pkg_compression": 27.19,
+          "pp0_joules": 8.3746,
+          "pp0_power_w": 7.59,
+          "pp0_j_per_hash": 2.791543e-07,
+          "pp0_compression": 50.37,
+          "uncore_power_w": 6.48,
+          "uncore_pct": 46.05543710021322,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "name": "Topology_2_Workers",
+      "parameters": {
+        "count": 30000000,
+        "threads": 2,
+        "affinity": "0F00",
+        "priority": "critical"
+      },
+      "summary": {
+        "mean_mhs": 54.31666666666666,
+        "mean_pkg_power_w": 20.63,
+        "mean_pkg_j_per_hash": 3.798416e-07,
+        "mean_pkg_compression": 37.01511366843442,
+        "mean_pp0_power_w": 13.42,
+        "mean_pp0_j_per_hash": 2.470371e-07,
+        "mean_pp0_compression": 56.91404246568633,
+        "mean_uncore_power_w": 7.216666666666666,
+        "mean_uncore_pct": 35.10154149095581
+      },
+      "trials": [
+        {
+          "mhs": 54.17,
+          "cycles_per_hash": 49.62,
+          "pkg_joules": 10.6072,
+          "pkg_power_w": 19.15,
+          "pkg_j_per_hash": 3.535723e-07,
+          "pkg_compression": 39.77,
+          "pp0_joules": 6.8329,
+          "pp0_power_w": 12.34,
+          "pp0_j_per_hash": 2.277638e-07,
+          "pp0_compression": 61.73,
+          "uncore_power_w": 6.82,
+          "uncore_pct": 35.6135770234987,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 54.41,
+          "cycles_per_hash": 49.41,
+          "pkg_joules": 11.0896,
+          "pkg_power_w": 20.11,
+          "pkg_j_per_hash": 3.696539e-07,
+          "pkg_compression": 38.04,
+          "pp0_joules": 6.9507,
+          "pp0_power_w": 12.61,
+          "pp0_j_per_hash": 2.316902e-07,
+          "pp0_compression": 60.68,
+          "uncore_power_w": 7.51,
+          "uncore_pct": 37.344604674291396,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 54.37,
+          "cycles_per_hash": 49.44,
+          "pkg_joules": 12.489,
+          "pkg_power_w": 22.63,
+          "pkg_j_per_hash": 4.162986e-07,
+          "pkg_compression": 33.77,
+          "pp0_joules": 8.4497,
+          "pp0_power_w": 15.31,
+          "pp0_j_per_hash": 2.816573e-07,
+          "pp0_compression": 49.92,
+          "uncore_power_w": 7.32,
+          "uncore_pct": 32.346442775077335,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "name": "Topology_3_Workers",
+      "parameters": {
+        "count": 30000000,
+        "threads": 3,
+        "affinity": "0F00",
+        "priority": "critical"
+      },
+      "summary": {
+        "mean_mhs": 81.48666666666666,
+        "mean_pkg_power_w": 29.043333333333333,
+        "mean_pkg_j_per_hash": 3.5631589999999995e-07,
+        "mean_pkg_compression": 39.45903059616481,
+        "mean_pp0_power_w": 19.94333333333333,
+        "mean_pp0_j_per_hash": 2.446838666666667e-07,
+        "mean_pp0_compression": 57.461410069809794,
+        "mean_uncore_power_w": 9.1,
+        "mean_uncore_pct": 32.58652076536754
+      },
+      "trials": [
+        {
+          "mhs": 81.37,
+          "cycles_per_hash": 33.03,
+          "pkg_joules": 7.1845,
+          "pkg_power_w": 19.49,
+          "pkg_j_per_hash": 2.394819e-07,
+          "pkg_compression": 58.71,
+          "pp0_joules": 4.3128,
+          "pp0_power_w": 11.7,
+          "pp0_j_per_hash": 1.437607e-07,
+          "pp0_compression": 97.8,
+          "uncore_power_w": 7.79,
+          "uncore_pct": 39.969214982042075,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 81.57,
+          "cycles_per_hash": 32.95,
+          "pkg_joules": 12.9057,
+          "pkg_power_w": 35.09,
+          "pkg_j_per_hash": 4.301903e-07,
+          "pkg_compression": 32.68,
+          "pp0_joules": 9.3544,
+          "pp0_power_w": 25.43,
+          "pp0_j_per_hash": 3.118137e-07,
+          "pp0_compression": 45.09,
+          "uncore_power_w": 9.66,
+          "uncore_pct": 27.52921060131091,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 81.52,
+          "cycles_per_hash": 32.97,
+          "pkg_joules": 11.9783,
+          "pkg_power_w": 32.55,
+          "pkg_j_per_hash": 3.992755e-07,
+          "pkg_compression": 35.21,
+          "pp0_joules": 8.3543,
+          "pp0_power_w": 22.7,
+          "pp0_j_per_hash": 2.784772e-07,
+          "pp0_compression": 50.49,
+          "uncore_power_w": 9.85,
+          "uncore_pct": 30.26113671274962,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "name": "Topology_4_Workers",
+      "parameters": {
+        "count": 30000000,
+        "threads": 4,
+        "affinity": "0F00",
+        "priority": "critical"
+      },
+      "summary": {
+        "mean_mhs": 106.93333333333334,
+        "mean_pkg_power_w": 22.843333333333334,
+        "mean_pkg_j_per_hash": 2.1387683333333333e-07,
+        "mean_pkg_compression": 65.73820914061909,
+        "mean_pp0_power_w": 14.696666666666667,
+        "mean_pp0_j_per_hash": 1.3766143333333334e-07,
+        "mean_pp0_compression": 102.1337615013452,
+        "mean_uncore_power_w": 8.146666666666667,
+        "mean_uncore_pct": 36.21737994864238
+      },
+      "trials": [
+        {
+          "mhs": 105.78,
+          "cycles_per_hash": 25.41,
+          "pkg_joules": 7.7754,
+          "pkg_power_w": 27.41,
+          "pkg_j_per_hash": 2.591788e-07,
+          "pkg_compression": 54.25,
+          "pp0_joules": 5.2919,
+          "pp0_power_w": 18.66,
+          "pp0_j_per_hash": 1.763978e-07,
+          "pp0_compression": 79.71,
+          "uncore_power_w": 8.76,
+          "uncore_pct": 31.95913900036483,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 107.57,
+          "cycles_per_hash": 24.99,
+          "pkg_joules": 5.2514,
+          "pkg_power_w": 18.83,
+          "pkg_j_per_hash": 1.750456e-07,
+          "pkg_compression": 80.32,
+          "pp0_joules": 3.1046,
+          "pp0_power_w": 11.13,
+          "pp0_j_per_hash": 1.034865e-07,
+          "pp0_compression": 135.86,
+          "uncore_power_w": 7.7,
+          "uncore_pct": 40.89219330855019,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 107.45,
+          "cycles_per_hash": 25.02,
+          "pkg_joules": 6.2222,
+          "pkg_power_w": 22.29,
+          "pkg_j_per_hash": 2.074061e-07,
+          "pkg_compression": 67.79,
+          "pp0_joules": 3.993,
+          "pp0_power_w": 14.3,
+          "pp0_j_per_hash": 1.331e-07,
+          "pp0_compression": 105.63,
+          "uncore_power_w": 7.98,
+          "uncore_pct": 35.80080753701211,
+          "trial_idx": 3
+        }
+      ]
+    }
+  ],
+  "core_placement": [
+    {
+      "name": "Mask_0x0F00_All4_Ecores",
+      "parameters": {
+        "count": 30000000,
+        "threads": 4,
+        "affinity": "0F00",
+        "priority": "critical"
+      },
+      "summary": {
+        "mean_mhs": 107.71666666666665,
+        "mean_pkg_power_w": 19.91,
+        "mean_pkg_j_per_hash": 1.8484083333333334e-07,
+        "mean_pkg_compression": 76.0647944853455,
+        "mean_pp0_power_w": 12.07,
+        "mean_pp0_j_per_hash": 1.1202785666666667e-07,
+        "mean_pp0_compression": 125.50342761474474,
+        "mean_uncore_power_w": 7.84,
+        "mean_uncore_pct": 39.490105479407596
+      },
+      "trials": [
+        {
+          "mhs": 107.3,
+          "cycles_per_hash": 25.05,
+          "pkg_joules": 5.3191,
+          "pkg_power_w": 19.02,
+          "pkg_j_per_hash": 1.773026e-07,
+          "pkg_compression": 79.3,
+          "pp0_joules": 2.9248,
+          "pp0_power_w": 10.46,
+          "pp0_j_per_hash": 9.749427e-08,
+          "pp0_compression": 144.21,
+          "uncore_power_w": 8.56,
+          "uncore_pct": 45.00525762355416,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 108.0,
+          "cycles_per_hash": 24.89,
+          "pkg_joules": 5.5777,
+          "pkg_power_w": 20.08,
+          "pkg_j_per_hash": 1.859219e-07,
+          "pkg_compression": 75.62,
+          "pp0_joules": 3.5907,
+          "pp0_power_w": 12.93,
+          "pp0_j_per_hash": 1.196901e-07,
+          "pp0_compression": 117.47,
+          "uncore_power_w": 7.15,
+          "uncore_pct": 35.607569721115546,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 107.85,
+          "cycles_per_hash": 24.92,
+          "pkg_joules": 5.7389,
+          "pkg_power_w": 20.63,
+          "pkg_j_per_hash": 1.91298e-07,
+          "pkg_compression": 73.5,
+          "pp0_joules": 3.567,
+          "pp0_power_w": 12.82,
+          "pp0_j_per_hash": 1.188992e-07,
+          "pp0_compression": 118.25,
+          "uncore_power_w": 7.81,
+          "uncore_pct": 37.85748909355308,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "name": "Mask_0x0300_Ecores_8_9",
+      "parameters": {
+        "count": 30000000,
+        "threads": 2,
+        "affinity": "0300",
+        "priority": "critical"
+      },
+      "summary": {
+        "mean_mhs": 54.300000000000004,
+        "mean_pkg_power_w": 27.856666666666666,
+        "mean_pkg_j_per_hash": 5.129632666666666e-07,
+        "mean_pkg_compression": 27.409136118778616,
+        "mean_pp0_power_w": 18.37333333333333,
+        "mean_pp0_j_per_hash": 3.383663333333333e-07,
+        "mean_pp0_compression": 41.55224268765904,
+        "mean_uncore_power_w": 9.483333333333333,
+        "mean_uncore_pct": 34.689141419489566
+      },
+      "trials": [
+        {
+          "mhs": 54.44,
+          "cycles_per_hash": 49.37,
+          "pkg_joules": 13.9782,
+          "pkg_power_w": 25.37,
+          "pkg_j_per_hash": 4.659404e-07,
+          "pkg_compression": 30.18,
+          "pp0_joules": 8.8586,
+          "pp0_power_w": 16.08,
+          "pp0_j_per_hash": 2.952868e-07,
+          "pp0_compression": 47.61,
+          "uncore_power_w": 9.29,
+          "uncore_pct": 36.618052818289314,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 54.14,
+          "cycles_per_hash": 49.65,
+          "pkg_joules": 13.2109,
+          "pkg_power_w": 23.84,
+          "pkg_j_per_hash": 4.403631e-07,
+          "pkg_compression": 31.93,
+          "pp0_joules": 8.1708,
+          "pp0_power_w": 14.74,
+          "pp0_j_per_hash": 2.723589e-07,
+          "pp0_compression": 51.62,
+          "uncore_power_w": 9.1,
+          "uncore_pct": 38.171140939597315,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 54.32,
+          "cycles_per_hash": 49.49,
+          "pkg_joules": 18.9776,
+          "pkg_power_w": 34.36,
+          "pkg_j_per_hash": 6.325863e-07,
+          "pkg_compression": 22.23,
+          "pp0_joules": 13.4236,
+          "pp0_power_w": 24.3,
+          "pp0_j_per_hash": 4.474533e-07,
+          "pp0_compression": 31.42,
+          "uncore_power_w": 10.06,
+          "uncore_pct": 29.278230500582076,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "name": "Mask_0x0C00_Ecores_10_11",
+      "parameters": {
+        "count": 30000000,
+        "threads": 2,
+        "affinity": "0C00",
+        "priority": "critical"
+      },
+      "summary": {
+        "mean_mhs": 54.29,
+        "mean_pkg_power_w": 21.573333333333334,
+        "mean_pkg_j_per_hash": 3.973743333333333e-07,
+        "mean_pkg_compression": 35.381953036725236,
+        "mean_pp0_power_w": 12.223333333333334,
+        "mean_pp0_j_per_hash": 2.2517543333333334e-07,
+        "mean_pp0_compression": 62.43967111273091,
+        "mean_uncore_power_w": 9.35,
+        "mean_uncore_pct": 43.388076855006695
+      },
+      "trials": [
+        {
+          "mhs": 54.44,
+          "cycles_per_hash": 49.37,
+          "pkg_joules": 11.6926,
+          "pkg_power_w": 21.22,
+          "pkg_j_per_hash": 3.897534e-07,
+          "pkg_compression": 36.07,
+          "pp0_joules": 6.74,
+          "pp0_power_w": 12.23,
+          "pp0_j_per_hash": 2.246671e-07,
+          "pp0_compression": 62.58,
+          "uncore_power_w": 8.99,
+          "uncore_pct": 42.36569274269557,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 54.25,
+          "cycles_per_hash": 49.55,
+          "pkg_joules": 11.5495,
+          "pkg_power_w": 20.89,
+          "pkg_j_per_hash": 3.849832e-07,
+          "pkg_compression": 36.52,
+          "pp0_joules": 6.2346,
+          "pp0_power_w": 11.27,
+          "pp0_j_per_hash": 2.078189e-07,
+          "pp0_compression": 67.65,
+          "uncore_power_w": 9.61,
+          "uncore_pct": 46.002872187649594,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 54.18,
+          "cycles_per_hash": 49.62,
+          "pkg_joules": 12.5216,
+          "pkg_power_w": 22.61,
+          "pkg_j_per_hash": 4.173864e-07,
+          "pkg_compression": 33.69,
+          "pp0_joules": 7.2912,
+          "pp0_power_w": 13.17,
+          "pp0_j_per_hash": 2.430403e-07,
+          "pp0_compression": 57.85,
+          "uncore_power_w": 9.45,
+          "uncore_pct": 41.795665634674926,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "name": "Mask_0x0500_Ecores_8_10",
+      "parameters": {
+        "count": 30000000,
+        "threads": 2,
+        "affinity": "0500",
+        "priority": "critical"
+      },
+      "summary": {
+        "mean_mhs": 54.32333333333333,
+        "mean_pkg_power_w": 21.8,
+        "mean_pkg_j_per_hash": 4.012640666666666e-07,
+        "mean_pkg_compression": 35.038971011774294,
+        "mean_pp0_power_w": 12.903333333333334,
+        "mean_pp0_j_per_hash": 2.3750756666666668e-07,
+        "mean_pp0_compression": 59.19760872179931,
+        "mean_uncore_power_w": 8.896666666666667,
+        "mean_uncore_pct": 40.852576422214575
+      },
+      "trials": [
+        {
+          "mhs": 54.25,
+          "cycles_per_hash": 49.55,
+          "pkg_joules": 11.4061,
+          "pkg_power_w": 20.63,
+          "pkg_j_per_hash": 3.802028e-07,
+          "pkg_compression": 36.98,
+          "pp0_joules": 6.5911,
+          "pp0_power_w": 11.92,
+          "pp0_j_per_hash": 2.197037e-07,
+          "pp0_compression": 63.99,
+          "uncore_power_w": 8.71,
+          "uncore_pct": 42.22006786233641,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 54.39,
+          "cycles_per_hash": 49.42,
+          "pkg_joules": 12.5767,
+          "pkg_power_w": 22.8,
+          "pkg_j_per_hash": 4.192245e-07,
+          "pkg_compression": 33.54,
+          "pp0_joules": 7.5779,
+          "pp0_power_w": 13.74,
+          "pp0_j_per_hash": 2.525969e-07,
+          "pp0_compression": 55.66,
+          "uncore_power_w": 9.06,
+          "uncore_pct": 39.73684210526316,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 54.33,
+          "cycles_per_hash": 49.47,
+          "pkg_joules": 12.1309,
+          "pkg_power_w": 21.97,
+          "pkg_j_per_hash": 4.043649e-07,
+          "pkg_compression": 34.77,
+          "pp0_joules": 7.2067,
+          "pp0_power_w": 13.05,
+          "pp0_j_per_hash": 2.402221e-07,
+          "pp0_compression": 58.53,
+          "uncore_power_w": 8.92,
+          "uncore_pct": 40.600819299044154,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "name": "Mask_0x0700_Ecores_8_9_10",
+      "parameters": {
+        "count": 30000000,
+        "threads": 3,
+        "affinity": "0700",
+        "priority": "critical"
+      },
+      "summary": {
+        "mean_mhs": 81.25666666666667,
+        "mean_pkg_power_w": 22.876666666666665,
+        "mean_pkg_j_per_hash": 2.8155293333333333e-07,
+        "mean_pkg_compression": 49.93689759699419,
+        "mean_pp0_power_w": 15.423333333333334,
+        "mean_pp0_j_per_hash": 1.8979e-07,
+        "mean_pp0_compression": 74.08124769482059,
+        "mean_uncore_power_w": 7.456666666666667,
+        "mean_uncore_pct": 32.65211863981204
+      },
+      "trials": [
+        {
+          "mhs": 81.22,
+          "cycles_per_hash": 33.09,
+          "pkg_joules": 9.7203,
+          "pkg_power_w": 26.32,
+          "pkg_j_per_hash": 3.240096e-07,
+          "pkg_compression": 43.39,
+          "pp0_joules": 6.625,
+          "pp0_power_w": 17.94,
+          "pp0_j_per_hash": 2.208322e-07,
+          "pp0_compression": 63.67,
+          "uncore_power_w": 8.38,
+          "uncore_pct": 31.838905775075993,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 81.37,
+          "cycles_per_hash": 33.03,
+          "pkg_joules": 7.7245,
+          "pkg_power_w": 20.95,
+          "pkg_j_per_hash": 2.57483e-07,
+          "pkg_compression": 54.61,
+          "pp0_joules": 5.2239,
+          "pp0_power_w": 14.17,
+          "pp0_j_per_hash": 1.741286e-07,
+          "pp0_compression": 80.74,
+          "uncore_power_w": 6.78,
+          "uncore_pct": 32.36276849642005,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 81.18,
+          "cycles_per_hash": 33.11,
+          "pkg_joules": 7.895,
+          "pkg_power_w": 21.36,
+          "pkg_j_per_hash": 2.631662e-07,
+          "pkg_compression": 53.43,
+          "pp0_joules": 5.2323,
+          "pp0_power_w": 14.16,
+          "pp0_j_per_hash": 1.744092e-07,
+          "pp0_compression": 80.61,
+          "uncore_power_w": 7.21,
+          "uncore_pct": 33.754681647940075,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "name": "Mask_0x0E00_Ecores_9_10_11",
+      "parameters": {
+        "count": 30000000,
+        "threads": 3,
+        "affinity": "0E00",
+        "priority": "critical"
+      },
+      "summary": {
+        "mean_mhs": 80.44333333333333,
+        "mean_pkg_power_w": 21.919999999999998,
+        "mean_pkg_j_per_hash": 2.7257173333333335e-07,
+        "mean_pkg_compression": 51.58231129860371,
+        "mean_pp0_power_w": 14.996666666666668,
+        "mean_pp0_j_per_hash": 1.8650413333333332e-07,
+        "mean_pp0_compression": 75.38642575213704,
+        "mean_uncore_power_w": 6.919999999999999,
+        "mean_uncore_pct": 31.924350108308108
+      },
+      "trials": [
+        {
+          "mhs": 81.64,
+          "cycles_per_hash": 32.93,
+          "pkg_joules": 6.8703,
+          "pkg_power_w": 18.7,
+          "pkg_j_per_hash": 2.290103e-07,
+          "pkg_compression": 61.39,
+          "pp0_joules": 4.4731,
+          "pp0_power_w": 12.17,
+          "pp0_j_per_hash": 1.491023e-07,
+          "pp0_compression": 94.3,
+          "uncore_power_w": 6.52,
+          "uncore_pct": 34.8663101604278,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 78.66,
+          "cycles_per_hash": 34.17,
+          "pkg_joules": 8.1916,
+          "pkg_power_w": 21.48,
+          "pkg_j_per_hash": 2.730523e-07,
+          "pkg_compression": 51.49,
+          "pp0_joules": 5.5157,
+          "pp0_power_w": 14.46,
+          "pp0_j_per_hash": 1.838581e-07,
+          "pp0_compression": 76.47,
+          "uncore_power_w": 7.02,
+          "uncore_pct": 32.68156424581005,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 81.03,
+          "cycles_per_hash": 33.17,
+          "pkg_joules": 9.4696,
+          "pkg_power_w": 25.58,
+          "pkg_j_per_hash": 3.156526e-07,
+          "pkg_compression": 44.54,
+          "pp0_joules": 6.7966,
+          "pp0_power_w": 18.36,
+          "pp0_j_per_hash": 2.26552e-07,
+          "pp0_compression": 62.06,
+          "uncore_power_w": 7.22,
+          "uncore_pct": 28.225175918686475,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "name": "Mask_0x000F_Pcores_0_1_2_3",
+      "parameters": {
+        "count": 30000000,
+        "threads": 4,
+        "affinity": "000F",
+        "priority": "critical"
+      },
+      "summary": {
+        "mean_mhs": 39.416666666666664,
+        "mean_pkg_power_w": 34.71666666666667,
+        "mean_pkg_j_per_hash": 8.812778666666666e-07,
+        "mean_pkg_compression": 15.953969266447027,
+        "mean_pp0_power_w": 27.676666666666666,
+        "mean_pp0_j_per_hash": 7.026718666666666e-07,
+        "mean_pp0_compression": 20.009168812602717,
+        "mean_uncore_power_w": 7.04,
+        "mean_uncore_pct": 20.383969422556262
+      },
+      "trials": [
+        {
+          "mhs": 39.49,
+          "cycles_per_hash": 68.07,
+          "pkg_joules": 23.9265,
+          "pkg_power_w": 31.49,
+          "pkg_j_per_hash": 7.975486e-07,
+          "pkg_compression": 17.63,
+          "pp0_joules": 18.5312,
+          "pp0_power_w": 24.39,
+          "pp0_j_per_hash": 6.177063e-07,
+          "pp0_compression": 22.76,
+          "uncore_power_w": 7.1,
+          "uncore_pct": 22.54684026675135,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 39.95,
+          "cycles_per_hash": 67.29,
+          "pkg_joules": 26.3865,
+          "pkg_power_w": 35.14,
+          "pkg_j_per_hash": 8.795509e-07,
+          "pkg_compression": 15.99,
+          "pp0_joules": 21.238,
+          "pp0_power_w": 28.28,
+          "pp0_j_per_hash": 7.079335e-07,
+          "pp0_compression": 19.86,
+          "uncore_power_w": 6.86,
+          "uncore_pct": 19.52191235059761,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 38.81,
+          "cycles_per_hash": 69.26,
+          "pkg_joules": 29.002,
+          "pkg_power_w": 37.52,
+          "pkg_j_per_hash": 9.667341e-07,
+          "pkg_compression": 14.54,
+          "pp0_joules": 23.4713,
+          "pp0_power_w": 30.36,
+          "pp0_j_per_hash": 7.823758e-07,
+          "pp0_compression": 17.97,
+          "uncore_power_w": 7.16,
+          "uncore_pct": 19.083155650319828,
+          "trial_idx": 3
+        }
+      ]
+    }
+  ],
+  "thread_priority": [
+    {
+      "name": "Priority_NORMAL",
+      "parameters": {
+        "count": 30000000,
+        "threads": 4,
+        "affinity": "0F00",
+        "priority": "normal"
+      },
+      "summary": {
+        "mean_mhs": 103.42,
+        "mean_pkg_power_w": 20.16,
+        "mean_pkg_j_per_hash": 1.9614076666666666e-07,
+        "mean_pkg_compression": 71.68259938482957,
+        "mean_pp0_power_w": 13.906666666666666,
+        "mean_pp0_j_per_hash": 1.3538613333333332e-07,
+        "mean_pp0_compression": 103.8502219823596,
+        "mean_uncore_power_w": 6.256666666666667,
+        "mean_uncore_pct": 31.150381859377973
+      },
+      "trials": [
+        {
+          "mhs": 96.92,
+          "cycles_per_hash": 27.73,
+          "pkg_joules": 6.9749,
+          "pkg_power_w": 22.53,
+          "pkg_j_per_hash": 2.324954e-07,
+          "pkg_compression": 60.47,
+          "pp0_joules": 4.9181,
+          "pp0_power_w": 15.89,
+          "pp0_j_per_hash": 1.639375e-07,
+          "pp0_compression": 85.76,
+          "uncore_power_w": 6.64,
+          "uncore_pct": 29.471815357301374,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 107.59,
+          "cycles_per_hash": 24.98,
+          "pkg_joules": 5.0925,
+          "pkg_power_w": 18.26,
+          "pkg_j_per_hash": 1.697508e-07,
+          "pkg_compression": 82.83,
+          "pp0_joules": 3.4286,
+          "pp0_power_w": 12.3,
+          "pp0_j_per_hash": 1.142876e-07,
+          "pp0_compression": 123.02,
+          "uncore_power_w": 5.97,
+          "uncore_pct": 32.69441401971522,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 105.75,
+          "cycles_per_hash": 25.42,
+          "pkg_joules": 5.5853,
+          "pkg_power_w": 19.69,
+          "pkg_j_per_hash": 1.861761e-07,
+          "pkg_compression": 75.52,
+          "pp0_joules": 3.838,
+          "pp0_power_w": 13.53,
+          "pp0_j_per_hash": 1.279333e-07,
+          "pp0_compression": 109.9,
+          "uncore_power_w": 6.16,
+          "uncore_pct": 31.28491620111732,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "name": "Priority_HIGH",
+      "parameters": {
+        "count": 30000000,
+        "threads": 4,
+        "affinity": "0F00",
+        "priority": "high"
+      },
+      "summary": {
+        "mean_mhs": 95.84333333333332,
+        "mean_pkg_power_w": 22.406666666666666,
+        "mean_pkg_j_per_hash": 2.3513466666666665e-07,
+        "mean_pkg_compression": 59.79501108584584,
+        "mean_pp0_power_w": 15.696666666666667,
+        "mean_pp0_j_per_hash": 1.6482333333333334e-07,
+        "mean_pp0_compression": 85.30272817360002,
+        "mean_uncore_power_w": 6.713333333333334,
+        "mean_uncore_pct": 30.03422028934085
+      },
+      "trials": [
+        {
+          "mhs": 92.36,
+          "cycles_per_hash": 29.1,
+          "pkg_joules": 7.5991,
+          "pkg_power_w": 23.39,
+          "pkg_j_per_hash": 2.533025e-07,
+          "pkg_compression": 55.51,
+          "pp0_joules": 5.3617,
+          "pp0_power_w": 16.51,
+          "pp0_j_per_hash": 1.787239e-07,
+          "pp0_compression": 78.67,
+          "uncore_power_w": 6.89,
+          "uncore_pct": 29.4570329200513,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 92.54,
+          "cycles_per_hash": 29.05,
+          "pkg_joules": 7.6291,
+          "pkg_power_w": 23.53,
+          "pkg_j_per_hash": 2.543029e-07,
+          "pkg_compression": 55.29,
+          "pp0_joules": 5.4114,
+          "pp0_power_w": 16.69,
+          "pp0_j_per_hash": 1.80379e-07,
+          "pp0_compression": 77.95,
+          "uncore_power_w": 6.84,
+          "uncore_pct": 29.069273268168295,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 102.63,
+          "cycles_per_hash": 26.19,
+          "pkg_joules": 5.934,
+          "pkg_power_w": 20.3,
+          "pkg_j_per_hash": 1.977986e-07,
+          "pkg_compression": 71.08,
+          "pp0_joules": 4.061,
+          "pp0_power_w": 13.89,
+          "pp0_j_per_hash": 1.353671e-07,
+          "pp0_compression": 103.86,
+          "uncore_power_w": 6.41,
+          "uncore_pct": 31.576354679802954,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "name": "Priority_CRITICAL",
+      "parameters": {
+        "count": 30000000,
+        "threads": 4,
+        "affinity": "0F00",
+        "priority": "critical"
+      },
+      "summary": {
+        "mean_mhs": 101.36666666666667,
+        "mean_pkg_power_w": 23.72666666666667,
+        "mean_pkg_j_per_hash": 2.3689553333333333e-07,
+        "mean_pkg_compression": 59.350549173151705,
+        "mean_pp0_power_w": 17.403333333333332,
+        "mean_pp0_j_per_hash": 1.7402013333333332e-07,
+        "mean_pp0_compression": 80.79455940347133,
+        "mean_uncore_power_w": 6.326666666666667,
+        "mean_uncore_pct": 27.132590740052066
+      },
+      "trials": [
+        {
+          "mhs": 108.72,
+          "cycles_per_hash": 24.72,
+          "pkg_joules": 5.1776,
+          "pkg_power_w": 18.76,
+          "pkg_j_per_hash": 1.725853e-07,
+          "pkg_compression": 81.47,
+          "pp0_joules": 3.5418,
+          "pp0_power_w": 12.84,
+          "pp0_j_per_hash": 1.180594e-07,
+          "pp0_compression": 119.09,
+          "uncore_power_w": 5.93,
+          "uncore_pct": 31.60980810234541,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 92.58,
+          "cycles_per_hash": 29.03,
+          "pkg_joules": 8.5139,
+          "pkg_power_w": 26.28,
+          "pkg_j_per_hash": 2.837964e-07,
+          "pkg_compression": 49.54,
+          "pp0_joules": 6.3577,
+          "pp0_power_w": 19.62,
+          "pp0_j_per_hash": 2.119242e-07,
+          "pp0_compression": 66.34,
+          "uncore_power_w": 6.65,
+          "uncore_pct": 25.30441400304414,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 102.8,
+          "cycles_per_hash": 26.15,
+          "pkg_joules": 7.6291,
+          "pkg_power_w": 26.14,
+          "pkg_j_per_hash": 2.543049e-07,
+          "pkg_compression": 55.29,
+          "pp0_joules": 5.7623,
+          "pp0_power_w": 19.75,
+          "pp0_j_per_hash": 1.920768e-07,
+          "pp0_compression": 73.2,
+          "uncore_power_w": 6.4,
+          "uncore_pct": 24.483550114766643,
+          "trial_idx": 3
+        }
+      ]
+    }
+  ],
+  "batch_size": [
+    {
+      "name": "Batch_16M",
+      "parameters": {
+        "count": 16000000,
+        "threads": 4,
+        "affinity": "0F00",
+        "priority": "critical"
+      },
+      "summary": {
+        "mean_mhs": 107.38333333333333,
+        "mean_pkg_power_w": 24.173333333333332,
+        "mean_pkg_j_per_hash": 2.2532003333333332e-07,
+        "mean_pkg_compression": 62.3996002130895,
+        "mean_pp0_power_w": 18.416666666666668,
+        "mean_pp0_j_per_hash": 1.716857666666667e-07,
+        "mean_pp0_compression": 81.8931019907882,
+        "mean_uncore_power_w": 5.75,
+        "mean_uncore_pct": 23.628804008380598
+      },
+      "trials": [
+        {
+          "mhs": 106.88,
+          "cycles_per_hash": 25.15,
+          "pkg_joules": 3.9231,
+          "pkg_power_w": 26.21,
+          "pkg_j_per_hash": 2.451933e-07,
+          "pkg_compression": 57.34,
+          "pp0_joules": 2.9842,
+          "pp0_power_w": 19.93,
+          "pp0_j_per_hash": 1.865113e-07,
+          "pp0_compression": 75.38,
+          "uncore_power_w": 6.27,
+          "uncore_pct": 23.922167111789392,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 106.69,
+          "cycles_per_hash": 25.2,
+          "pkg_joules": 3.9488,
+          "pkg_power_w": 26.33,
+          "pkg_j_per_hash": 2.467984e-07,
+          "pkg_compression": 56.97,
+          "pp0_joules": 2.9563,
+          "pp0_power_w": 19.71,
+          "pp0_j_per_hash": 1.84769e-07,
+          "pp0_compression": 76.09,
+          "uncore_power_w": 6.62,
+          "uncore_pct": 25.142423091530574,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 108.58,
+          "cycles_per_hash": 24.76,
+          "pkg_joules": 2.9435,
+          "pkg_power_w": 19.98,
+          "pkg_j_per_hash": 1.839684e-07,
+          "pkg_compression": 76.43,
+          "pp0_joules": 2.3004,
+          "pp0_power_w": 15.61,
+          "pp0_j_per_hash": 1.43777e-07,
+          "pp0_compression": 97.79,
+          "uncore_power_w": 4.36,
+          "uncore_pct": 21.821821821821825,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "name": "Batch_32M",
+      "parameters": {
+        "count": 32000000,
+        "threads": 4,
+        "affinity": "0F00",
+        "priority": "critical"
+      },
+      "summary": {
+        "mean_mhs": 103.31666666666668,
+        "mean_pkg_power_w": 21.666666666666668,
+        "mean_pkg_j_per_hash": 2.1042396666666667e-07,
+        "mean_pkg_compression": 66.81691359935394,
+        "mean_pp0_power_w": 14.973333333333334,
+        "mean_pp0_j_per_hash": 1.4554279999999998e-07,
+        "mean_pp0_compression": 96.60306109268203,
+        "mean_uncore_power_w": 6.6933333333333325,
+        "mean_uncore_pct": 30.956307389455358
+      },
+      "trials": [
+        {
+          "mhs": 108.12,
+          "cycles_per_hash": 24.86,
+          "pkg_joules": 5.9992,
+          "pkg_power_w": 20.27,
+          "pkg_j_per_hash": 1.87474e-07,
+          "pkg_compression": 75.0,
+          "pp0_joules": 4.0244,
+          "pp0_power_w": 13.6,
+          "pp0_j_per_hash": 1.257629e-07,
+          "pp0_compression": 111.8,
+          "uncore_power_w": 6.67,
+          "uncore_pct": 32.90577207696103,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 104.43,
+          "cycles_per_hash": 25.74,
+          "pkg_joules": 6.8384,
+          "pkg_power_w": 22.32,
+          "pkg_j_per_hash": 2.137002e-07,
+          "pkg_compression": 65.79,
+          "pp0_joules": 4.729,
+          "pp0_power_w": 15.43,
+          "pp0_j_per_hash": 1.477801e-07,
+          "pp0_compression": 95.14,
+          "uncore_power_w": 6.88,
+          "uncore_pct": 30.824372759856626,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 97.4,
+          "cycles_per_hash": 27.6,
+          "pkg_joules": 7.3631,
+          "pkg_power_w": 22.41,
+          "pkg_j_per_hash": 2.300977e-07,
+          "pkg_compression": 61.1,
+          "pp0_joules": 5.2187,
+          "pp0_power_w": 15.89,
+          "pp0_j_per_hash": 1.630854e-07,
+          "pp0_compression": 86.21,
+          "uncore_power_w": 6.53,
+          "uncore_pct": 29.138777331548415,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "name": "Batch_64M",
+      "parameters": {
+        "count": 64000000,
+        "threads": 4,
+        "affinity": "0F00",
+        "priority": "critical"
+      },
+      "summary": {
+        "mean_mhs": 102.3,
+        "mean_pkg_power_w": 21.186666666666667,
+        "mean_pkg_j_per_hash": 2.0868576666666664e-07,
+        "mean_pkg_compression": 67.37344968264087,
+        "mean_pp0_power_w": 14.94,
+        "mean_pp0_j_per_hash": 1.468391e-07,
+        "mean_pp0_compression": 95.75024635808855,
+        "mean_uncore_power_w": 6.25,
+        "mean_uncore_pct": 29.513606398043567
+      },
+      "trials": [
+        {
+          "mhs": 89.4,
+          "cycles_per_hash": 30.07,
+          "pkg_joules": 14.9458,
+          "pkg_power_w": 20.88,
+          "pkg_j_per_hash": 2.33528e-07,
+          "pkg_compression": 60.21,
+          "pp0_joules": 10.235,
+          "pp0_power_w": 14.3,
+          "pp0_j_per_hash": 1.59922e-07,
+          "pp0_compression": 87.92,
+          "uncore_power_w": 6.58,
+          "uncore_pct": 31.513409961685824,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 108.68,
+          "cycles_per_hash": 24.73,
+          "pkg_joules": 12.5925,
+          "pkg_power_w": 21.38,
+          "pkg_j_per_hash": 1.967574e-07,
+          "pkg_compression": 71.46,
+          "pp0_joules": 8.9446,
+          "pp0_power_w": 15.19,
+          "pp0_j_per_hash": 1.397596e-07,
+          "pp0_compression": 100.6,
+          "uncore_power_w": 6.19,
+          "uncore_pct": 28.952291861552858,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 108.82,
+          "cycles_per_hash": 24.7,
+          "pkg_joules": 12.5294,
+          "pkg_power_w": 21.3,
+          "pkg_j_per_hash": 1.957719e-07,
+          "pkg_compression": 71.82,
+          "pp0_joules": 9.0135,
+          "pp0_power_w": 15.33,
+          "pp0_j_per_hash": 1.408357e-07,
+          "pp0_compression": 99.83,
+          "uncore_power_w": 5.98,
+          "uncore_pct": 28.075117370892023,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "name": "Batch_128M",
+      "parameters": {
+        "count": 128000000,
+        "threads": 4,
+        "affinity": "0F00",
+        "priority": "critical"
+      },
+      "summary": {
+        "mean_mhs": 108.71666666666665,
+        "mean_pkg_power_w": 20.723333333333333,
+        "mean_pkg_j_per_hash": 1.9064976666666665e-07,
+        "mean_pkg_compression": 73.74716605125664,
+        "mean_pp0_power_w": 14.713333333333333,
+        "mean_pp0_j_per_hash": 1.3532086666666667e-07,
+        "mean_pp0_compression": 103.90031002855928,
+        "mean_uncore_power_w": 6.016666666666667,
+        "mean_uncore_pct": 29.03880512875425
+      },
+      "trials": [
+        {
+          "mhs": 108.5,
+          "cycles_per_hash": 24.77,
+          "pkg_joules": 24.519,
+          "pkg_power_w": 20.78,
+          "pkg_j_per_hash": 1.915543e-07,
+          "pkg_compression": 73.4,
+          "pp0_joules": 17.3507,
+          "pp0_power_w": 14.71,
+          "pp0_j_per_hash": 1.35552e-07,
+          "pp0_compression": 103.72,
+          "uncore_power_w": 6.08,
+          "uncore_pct": 29.25890279114533,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 108.95,
+          "cycles_per_hash": 24.67,
+          "pkg_joules": 23.8175,
+          "pkg_power_w": 20.27,
+          "pkg_j_per_hash": 1.860743e-07,
+          "pkg_compression": 75.56,
+          "pp0_joules": 16.8226,
+          "pp0_power_w": 14.32,
+          "pp0_j_per_hash": 1.314264e-07,
+          "pp0_compression": 106.98,
+          "uncore_power_w": 5.95,
+          "uncore_pct": 29.353724716329555,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 108.7,
+          "cycles_per_hash": 24.73,
+          "pkg_joules": 24.8731,
+          "pkg_power_w": 21.12,
+          "pkg_j_per_hash": 1.943207e-07,
+          "pkg_compression": 72.35,
+          "pp0_joules": 17.79,
+          "pp0_power_w": 15.11,
+          "pp0_j_per_hash": 1.389842e-07,
+          "pp0_compression": 101.16,
+          "uncore_power_w": 6.02,
+          "uncore_pct": 28.503787878787872,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "name": "Batch_256M",
+      "parameters": {
+        "count": 256000000,
+        "threads": 4,
+        "affinity": "0F00",
+        "priority": "critical"
+      },
+      "summary": {
+        "mean_mhs": 108.67666666666666,
+        "mean_pkg_power_w": 20.353333333333335,
+        "mean_pkg_j_per_hash": 1.8729683333333334e-07,
+        "mean_pkg_compression": 75.06736632849282,
+        "mean_pp0_power_w": 14.336666666666668,
+        "mean_pp0_j_per_hash": 1.31912e-07,
+        "mean_pp0_compression": 106.58529929043604,
+        "mean_uncore_power_w": 6.016666666666667,
+        "mean_uncore_pct": 29.558414833036903
+      },
+      "trials": [
+        {
+          "mhs": 108.84,
+          "cycles_per_hash": 24.7,
+          "pkg_joules": 48.2483,
+          "pkg_power_w": 20.51,
+          "pkg_j_per_hash": 1.884697e-07,
+          "pkg_compression": 74.6,
+          "pp0_joules": 34.038,
+          "pp0_power_w": 14.47,
+          "pp0_j_per_hash": 1.329609e-07,
+          "pp0_compression": 105.74,
+          "uncore_power_w": 6.04,
+          "uncore_pct": 29.449049244271087,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 108.66,
+          "cycles_per_hash": 24.74,
+          "pkg_joules": 47.4243,
+          "pkg_power_w": 20.13,
+          "pkg_j_per_hash": 1.852513e-07,
+          "pkg_compression": 75.9,
+          "pp0_joules": 33.6827,
+          "pp0_power_w": 14.3,
+          "pp0_j_per_hash": 1.315729e-07,
+          "pp0_compression": 106.86,
+          "uncore_power_w": 5.83,
+          "uncore_pct": 28.961748633879786,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 108.53,
+          "cycles_per_hash": 24.77,
+          "pkg_joules": 48.1714,
+          "pkg_power_w": 20.42,
+          "pkg_j_per_hash": 1.881695e-07,
+          "pkg_compression": 74.72,
+          "pp0_joules": 33.5878,
+          "pp0_power_w": 14.24,
+          "pp0_j_per_hash": 1.312022e-07,
+          "pp0_compression": 107.16,
+          "uncore_power_w": 6.18,
+          "uncore_pct": 30.264446620959838,
+          "trial_idx": 3
+        }
+      ]
+    }
+  ]
+}

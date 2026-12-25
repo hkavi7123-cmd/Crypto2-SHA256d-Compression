@@ -1,0 +1,42 @@
+{
+  "audit_name": "Stage 10 + Stage 13 + Stage 14 Combined Exact Reduction Audit",
+  "date": "2026-09-27",
+  "baseline_operations": 3472,
+  "naive_sum_claimed_savings": 585,
+  "double_counted_operations": 459,
+  "genuine_operations_eliminated": 126,
+  "actual_effective_operations": 3346,
+  "actual_combined_gain_vs_3472": 1.0376569037656904,
+  "actual_combined_gain_vs_midstate": 1.152420800956366,
+  "actual_combined_gain_vs_naive": 1.5373580394500896,
+  "naive_fallacy_multiplied_gain": 1.1777758404479999,
+  "overlap_breakdown": {
+    "stage10_resubtraction_double_count": 384,
+    "stage14_early_exit_overlap_with_stage10": 75,
+    "stage13_genuine_incremental_savings": 105,
+    "stage14_genuine_incremental_savings": 21
+  },
+  "benchmarks": {
+    "num_candidates": 10000,
+    "precomputation_setup_seconds": 0.00019180000526830554,
+    "naive_runtime_seconds": 0.01218770002014935,
+    "combined_runtime_seconds": 56.5432667999994,
+    "naive_throughput_cands_per_sec": 820499.3545515126,
+    "combined_throughput_cands_per_sec": 176.85571715145588,
+    "measured_wall_clock_speedup": 0.00021554644274903267,
+    "peak_memory_bytes": 5795,
+    "peak_memory_kb": 5.6591796875,
+    "winning_nonce_correctly_identified": true,
+    "survived_count": 0,
+    "rejected_count": 10000,
+    "rejection_rate": 1.0
+  },
+  "correctness": {
+    "false_positives": 0,
+    "false_negatives": 0,
+    "genesis_block_verified": true,
+    "block1_verified": true
+  },
+  "verdict": "MINOR_REDUCTION",
+  "1e9_target_achieved": false
+}

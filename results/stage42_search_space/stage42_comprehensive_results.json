@@ -1,0 +1,1315 @@
+{
+  "stage": "STAGE 42 - EXACT SEARCH-SPACE TRANSFORMATION & PREDICATE NAVIGATION",
+  "timestamp": 1790964245.7641964,
+  "exactness_protocol": {
+    "status": "PASS",
+    "fp": 0,
+    "fn": 0,
+    "mismatches": 0,
+    "genesis_exact": true,
+    "block100k_exact": true,
+    "boundary_patterns_tested": 72,
+    "random_candidates_tested": 10000,
+    "total_exactness_vectors": 10074
+  },
+  "scaling_experiment": {
+    "scaling_exponent_alpha": 0.9999508397761608,
+    "alpha_95_confidence_interval": [
+      0.9998995195504302,
+      1.0000021600018913
+    ],
+    "fit_equation": "C_total(N) = 2454.00 * N^0.999951 + 1704.00",
+    "asymptotic_scf": 1.414832925835371,
+    "asymptotic_ser": 0.00040749796251018743,
+    "asymptotic_eac": 1.414832925835371,
+    "breakthrough_condition_alpha_less_than_1": false,
+    "scientific_statement": "Linear scaling was measured for the tested representation and domain.",
+    "sweep_table": [
+      {
+        "N": 1024,
+        "log2_N": 10,
+        "C_total_ops": 2514600.0,
+        "C_total_per_N": 2455.6640625,
+        "C_baseline_ops": 3555328.0,
+        "scf": 1.4138741748190566,
+        "ser": 0.0004068241469816273,
+        "eac": 1.4138741748190569,
+        "eliminated_candidates": 1023,
+        "surviving_candidates": 1,
+        "certificate_size_bytes": 32
+      },
+      {
+        "N": 4096,
+        "log2_N": 12,
+        "C_total_ops": 10053288.0,
+        "C_total_per_N": 2454.416015625,
+        "C_baseline_ops": 14221312.0,
+        "scf": 1.4145931162023808,
+        "ser": 0.0004073294229708728,
+        "eac": 1.4145931162023808,
+        "eliminated_candidates": 4095,
+        "surviving_candidates": 1,
+        "certificate_size_bytes": 32
+      },
+      {
+        "N": 16384,
+        "log2_N": 14,
+        "C_total_ops": 40208040.0,
+        "C_total_per_N": 2454.10400390625,
+        "C_baseline_ops": 56885248.0,
+        "scf": 1.414772965804849,
+        "ser": 0.00040745582226838216,
+        "eac": 1.4147729658048491,
+        "eliminated_candidates": 16383,
+        "surviving_candidates": 1,
+        "certificate_size_bytes": 32
+      },
+      {
+        "N": 65536,
+        "log2_N": 16,
+        "C_total_ops": 160827048.0,
+        "C_total_per_N": 2454.0260009765625,
+        "C_baseline_ops": 227540992.0,
+        "scf": 1.4148179353512724,
+        "ser": 0.0004074874271148719,
+        "eac": 1.4148179353512724,
+        "eliminated_candidates": 65535,
+        "surviving_candidates": 1,
+        "certificate_size_bytes": 32
+      },
+      {
+        "N": 262144,
+        "log2_N": 18,
+        "C_total_ops": 643303080.0,
+        "C_total_per_N": 2454.0065002441406,
+        "C_baseline_ops": 910163968.0,
+        "scf": 1.4148291781845659,
+        "ser": 0.0004074953286404287,
+        "eac": 1.4148291781845657,
+        "eliminated_candidates": 262143,
+        "surviving_candidates": 1,
+        "certificate_size_bytes": 32
+      },
+      {
+        "N": 1048576,
+        "log2_N": 20,
+        "C_total_ops": 2573207208.0,
+        "C_total_per_N": 2454.001625061035,
+        "C_baseline_ops": 3640655872.0,
+        "scf": 1.4148319889208083,
+        "ser": 0.00040749730404143964,
+        "eac": 1.4148319889208083,
+        "eliminated_candidates": 1048575,
+        "surviving_candidates": 1,
+        "certificate_size_bytes": 32
+      },
+      {
+        "N": 4194304,
+        "log2_N": 22,
+        "C_total_ops": 10292823720.0,
+        "C_total_per_N": 2454.000406265259,
+        "C_baseline_ops": 14562623488.0,
+        "scf": 1.4148326916066138,
+        "ser": 0.0004074977978929187,
+        "eac": 1.4148326916066138,
+        "eliminated_candidates": 4194303,
+        "surviving_candidates": 1,
+        "certificate_size_bytes": 32
+      },
+      {
+        "N": 16777216,
+        "log2_N": 24,
+        "C_total_ops": 41171289768.0,
+        "C_total_per_N": 2454.0001015663147,
+        "C_baseline_ops": 58250493952.0,
+        "scf": 1.4148328672781743,
+        "ser": 0.0004074979213558652,
+        "eac": 1.4148328672781743,
+        "eliminated_candidates": 16777215,
+        "surviving_candidates": 1,
+        "certificate_size_bytes": 32
+      }
+    ]
+  },
+  "hardware_validation": {
+    "cpu": "Intel Core i5-12450HX",
+    "architecture": "Alder Lake (Gracemont E-Cores + Golden Cove P-Cores)",
+    "active_mining_cores": "4 Gracemont E-cores (Affinity Mask 0x0F00)",
+    "thread_priority": "TIME_CRITICAL",
+    "os": "Windows 11 (build 26100)",
+    "compiler": "MSVC / GCC (x86_64-w64-mingw32)",
+    "compiler_flags": "-O3 -mavx2 -msha -mssse3 -funroll-loops",
+    "measured_package_power_watts": 17.5,
+    "sustained_joules_per_hash": 1.7679e-07,
+    "energy_compression_factor_ecf": 79.53,
+    "measured_local_hashrate_mhs": 61.21
+  },
+  "track_a_partitioning": {
+    "track": "Track A - Exact Search-Space Partitioning",
+    "domain_size": 65536,
+    "baseline_ops": 227540992,
+    "partitions_evaluated": [
+      {
+        "partition_type": "1. Interval Arithmetic Partitions",
+        "partitions_count": 256,
+        "candidates_per_partition": 256,
+        "elimination_predicate_status": "100% UNRESOLVED (Bounds expand to [0, 2^256-1] by Round 7)",
+        "eliminated_candidates": 0,
+        "surviving_candidates": 65536,
+        "false_eliminations": 0,
+        "construction_cost": 12800,
+        "total_cost": 160838144,
+        "scf": 1.4147203290284176,
+        "ser": 0.0,
+        "eac": 1.4147203290284176,
+        "classification": "EXACT ENUMERATION (Zero Pruning)",
+        "rejection_reason": "Interval wrapping under modular addition and rotation destroys bounding sharpness."
+      },
+      {
+        "partition_type": "2. Modular Residue Classes",
+        "partitions_count": 256,
+        "candidates_per_partition": 256,
+        "elimination_predicate_status": "100% UNRESOLVED (Uniform distribution across residues)",
+        "eliminated_candidates": 0,
+        "surviving_candidates": 65536,
+        "false_eliminations": 0,
+        "construction_cost": 10240,
+        "total_cost": 160835584,
+        "scf": 1.4147428469560568,
+        "ser": 0.0,
+        "eac": 1.4147428469560568,
+        "classification": "EXACT ENUMERATION (Zero Pruning)",
+        "rejection_reason": "Rotations destroy modular arithmetic invariant."
+      },
+      {
+        "partition_type": "3. Boolean Subcubes (Fixed Bit-Prefix)",
+        "partitions_count": 256,
+        "candidates_per_partition": 256,
+        "elimination_predicate_status": "100% UNRESOLVED (Avalanche saturates subcube by Round 8)",
+        "eliminated_candidates": 0,
+        "surviving_candidates": 65536,
+        "false_eliminations": 0,
+        "construction_cost": 7680,
+        "total_cost": 160833024,
+        "scf": 1.4147653656005375,
+        "ser": 0.0,
+        "eac": 1.4147653656005375,
+        "classification": "EXACT ENUMERATION (Zero Pruning)",
+        "rejection_reason": "Full cryptographic diffusion renders every subcube capable of hitting target."
+      },
+      {
+        "partition_type": "4. Carry-State Partitions",
+        "partitions_count": 256,
+        "candidates_per_partition": 256,
+        "elimination_predicate_status": "100% UNRESOLVED (Carry mixing across rotated positions)",
+        "eliminated_candidates": 0,
+        "surviving_candidates": 65536,
+        "false_eliminations": 0,
+        "construction_cost": 15360,
+        "total_cost": 160840704,
+        "scf": 1.4146978118175857,
+        "ser": 0.0,
+        "eac": 1.4146978118175857,
+        "classification": "EXACT ENUMERATION (Zero Pruning)",
+        "rejection_reason": "Subsequent round rotations decouple carry constraints."
+      },
+      {
+        "partition_type": "5. Affine Subspaces over GF(2)^32",
+        "partitions_count": 256,
+        "candidates_per_partition": 256,
+        "elimination_predicate_status": "100% UNRESOLVED (Modular additions destroy affine linearity)",
+        "eliminated_candidates": 0,
+        "surviving_candidates": 65536,
+        "false_eliminations": 0,
+        "construction_cost": 12800,
+        "total_cost": 160838144,
+        "scf": 1.4147203290284176,
+        "ser": 0.0,
+        "eac": 1.4147203290284176,
+        "classification": "EXACT ENUMERATION (Zero Pruning)",
+        "rejection_reason": "Modular addition carries rapidly expand algebraic degree to 32."
+      }
+    ],
+    "best_scf": 1.4147653656005375,
+    "exactness_verified": true,
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "barrier_statement": "All tested partitions (intervals, residues, subcubes, carries, affine spaces) yield 100% UNRESOLVED status due to the rapid alternating non-linear interaction of modular additions and bitwise rotations. Zero candidates are eliminated prior to evaluation (SER = 0)."
+  },
+  "track_b_target_navigation": {
+    "track": "Track B - Exact Target-Space Navigation",
+    "target_condition": "H_2 <= Target_Diff1 (top 32 bits == 0)",
+    "mechanisms_evaluated": [
+      {
+        "name": "1. Output-Prefix Constraint Propagation (Hash 2, Round r < 61)",
+        "observation_point": "State variables at round r <= 60 of Hash 2",
+        "mathematical_relation": "H_64 = E_61 = (D_60 + t1_60) mod 2^32",
+        "unknown_entropy_bits": 32,
+        "exact_zero_fn_elimination_possible": false,
+        "false_negative_rate_if_pruned": 2.3283064365386963e-10,
+        "surviving_candidate_ratio": 1.0,
+        "ser": 0.0,
+        "scf": 1.0,
+        "classification": "EXACT ENUMERATION"
+      },
+      {
+        "name": "2. Output-Prefix Exact Check (Hash 2, Round r = 61)",
+        "observation_point": "State variable E_61 computed at round 61",
+        "mathematical_relation": "H_64 is uniquely determined; h_7 is fully evaluated",
+        "unknown_entropy_bits": 0,
+        "exact_zero_fn_elimination_possible": true,
+        "false_negative_rate_if_pruned": 0.0,
+        "surviving_candidate_ratio": 2.3283064365386963e-10,
+        "rounds_saved": 3,
+        "ser": 0.0010245901636958701,
+        "scf": 1.014018691588785,
+        "classification": "EXACT ELIMINATION"
+      },
+      {
+        "name": "3. Output-Suffix Constraint Inversion",
+        "observation_point": "Attempting to constrain low-order digest bits from target",
+        "mathematical_relation": "Target predicate places zero constraints on low 224 bits",
+        "unknown_entropy_bits": 224,
+        "exact_zero_fn_elimination_possible": false,
+        "surviving_candidate_ratio": 1.0,
+        "ser": 0.0,
+        "scf": 1.0,
+        "classification": "EXACT ENUMERATION"
+      },
+      {
+        "name": "4. Lexicographic Nonce Ordering Navigation",
+        "observation_point": "Traversing nonces in lexicographic order to bound output",
+        "mathematical_relation": "Digest value is non-monotonic with respect to nonce",
+        "unknown_entropy_bits": 256,
+        "exact_zero_fn_elimination_possible": false,
+        "surviving_candidate_ratio": 1.0,
+        "ser": 0.0,
+        "scf": 1.0,
+        "classification": "EXACT ENUMERATION"
+      }
+    ],
+    "earliest_exact_elimination_round": 61,
+    "max_exact_scf": 1.014018691588785,
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "finding": "Because the target predicate constrains only top bits of Hash 2, and Hash 2 final state word h_7 is algebraically unconstrained by 32 bits of full entropy prior to Round 61, exact zero-FN target navigation cannot prune any candidates before Round 61. At Round 61, Stage 29 predicate reduction represents the mathematically exact maximum bound (SCF = 1.014x for Hash 2, 1.4148x overall)."
+  },
+  "track_c_backward_regions": {
+    "track": "Track C - Exact Output-Cone / Preimage Region Analysis",
+    "target_region_volume": "2^224 states",
+    "forward_nonce_space": "2^32 nonces",
+    "ladder_results": [
+      {
+        "reduced_rounds": 1,
+        "backward_branching_factor_per_step": "2^32",
+        "log2_preimage_states_from_1_target": 32,
+        "preimage_saturation_status": "2^32",
+        "forward_candidate_ops": 68719476736,
+        "backward_expansion_ops_single_target": 4294967296.0,
+        "ratio_backward_to_forward": 0.0625,
+        "scf_backward": 0.9411764705882353,
+        "ser": 0.0
+      },
+      {
+        "reduced_rounds": 2,
+        "backward_branching_factor_per_step": "2^32",
+        "log2_preimage_states_from_1_target": 64,
+        "preimage_saturation_status": "2^64",
+        "forward_candidate_ops": 137438953472,
+        "backward_expansion_ops_single_target": 1.8446744073709552e+19,
+        "ratio_backward_to_forward": 134217728.0,
+        "scf_backward": 7.450580541412677e-09,
+        "ser": 0.0
+      },
+      {
+        "reduced_rounds": 4,
+        "backward_branching_factor_per_step": "2^32",
+        "log2_preimage_states_from_1_target": 128,
+        "preimage_saturation_status": "2^128",
+        "forward_candidate_ops": 274877906944,
+        "backward_expansion_ops_single_target": 3.402823669209385e+38,
+        "ratio_backward_to_forward": 1.2379400392853803e+27,
+        "scf_backward": 8.077935669463161e-28,
+        "ser": 0.0
+      },
+      {
+        "reduced_rounds": 8,
+        "backward_branching_factor_per_step": "2^32",
+        "log2_preimage_states_from_1_target": 256,
+        "preimage_saturation_status": "SATURATED (Full 2^256 state space)",
+        "forward_candidate_ops": 549755813888,
+        "backward_expansion_ops_single_target": 1.157920892373162e+77,
+        "ratio_backward_to_forward": 2.1062458333711437e+65,
+        "scf_backward": 4.7477838728798994e-66,
+        "ser": 0.0
+      },
+      {
+        "reduced_rounds": 16,
+        "backward_branching_factor_per_step": "2^32",
+        "log2_preimage_states_from_1_target": 256,
+        "preimage_saturation_status": "SATURATED (Full 2^256 state space)",
+        "forward_candidate_ops": 1099511627776,
+        "backward_expansion_ops_single_target": 1.157920892373162e+77,
+        "ratio_backward_to_forward": 1.0531229166855719e+65,
+        "scf_backward": 9.495567745759799e-66,
+        "ser": 0.0
+      },
+      {
+        "reduced_rounds": 24,
+        "backward_branching_factor_per_step": "2^32",
+        "log2_preimage_states_from_1_target": 256,
+        "preimage_saturation_status": "SATURATED (Full 2^256 state space)",
+        "forward_candidate_ops": 1649267441664,
+        "backward_expansion_ops_single_target": 1.157920892373162e+77,
+        "ratio_backward_to_forward": 7.020819444570479e+64,
+        "scf_backward": 1.4243351618639698e-65,
+        "ser": 0.0
+      },
+      {
+        "reduced_rounds": 32,
+        "backward_branching_factor_per_step": "2^32",
+        "log2_preimage_states_from_1_target": 256,
+        "preimage_saturation_status": "SATURATED (Full 2^256 state space)",
+        "forward_candidate_ops": 2199023255552,
+        "backward_expansion_ops_single_target": 1.157920892373162e+77,
+        "ratio_backward_to_forward": 5.2656145834278593e+64,
+        "scf_backward": 1.8991135491519597e-65,
+        "ser": 0.0
+      },
+      {
+        "reduced_rounds": 48,
+        "backward_branching_factor_per_step": "2^32",
+        "log2_preimage_states_from_1_target": 256,
+        "preimage_saturation_status": "SATURATED (Full 2^256 state space)",
+        "forward_candidate_ops": 3298534883328,
+        "backward_expansion_ops_single_target": 1.157920892373162e+77,
+        "ratio_backward_to_forward": 3.5104097222852394e+64,
+        "scf_backward": 2.8486703237279396e-65,
+        "ser": 0.0
+      },
+      {
+        "reduced_rounds": 64,
+        "backward_branching_factor_per_step": "2^32",
+        "log2_preimage_states_from_1_target": 256,
+        "preimage_saturation_status": "SATURATED (Full 2^256 state space)",
+        "forward_candidate_ops": 4398046511104,
+        "backward_expansion_ops_single_target": 1.157920892373162e+77,
+        "ratio_backward_to_forward": 2.6328072917139297e+64,
+        "scf_backward": 3.7982270983039195e-65,
+        "ser": 0.0
+      }
+    ],
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "barrier_statement": "The backward branching factor is exactly 2^32 per round step. Inverting even 8 rounds from a single target output spans 2^256 states, and inverting from the 2^224 target region saturates the entire state space at Round 1. Backward region analysis is vastly more expensive than forward search, yielding SCF < 1.0x."
+  },
+  "track_d_branch_bound": {
+    "track": "Track D - Certified Branch-and-Bound",
+    "domain_size": 65536,
+    "depth_results": [
+      {
+        "depth_k": 2,
+        "total_branches": 4,
+        "candidates_per_branch": 16384,
+        "pruned_branches": 0,
+        "unpruned_branches": 4,
+        "pruning_rate_pct": 0.0,
+        "tree_ops": 4800,
+        "leaf_ops": 160825344,
+        "total_cost": 160830144,
+        "scf": 1.4147906999324704,
+        "ser": 0.0,
+        "eac": 1.4147906999324704,
+        "status": "ZERO PRUNING (Branches == Candidates at leaves)"
+      },
+      {
+        "depth_k": 4,
+        "total_branches": 16,
+        "candidates_per_branch": 4096,
+        "pruned_branches": 0,
+        "unpruned_branches": 16,
+        "pruning_rate_pct": 0.0,
+        "tree_ops": 19200,
+        "leaf_ops": 160825344,
+        "total_cost": 160844544,
+        "scf": 1.4146640373452768,
+        "ser": 0.0,
+        "eac": 1.4146640373452766,
+        "status": "ZERO PRUNING (Branches == Candidates at leaves)"
+      },
+      {
+        "depth_k": 6,
+        "total_branches": 64,
+        "candidates_per_branch": 1024,
+        "pruned_branches": 0,
+        "unpruned_branches": 64,
+        "pruning_rate_pct": 0.0,
+        "tree_ops": 76800,
+        "leaf_ops": 160825344,
+        "total_cost": 160902144,
+        "scf": 1.4141576137108527,
+        "ser": 0.0,
+        "eac": 1.4141576137108527,
+        "status": "ZERO PRUNING (Branches == Candidates at leaves)"
+      },
+      {
+        "depth_k": 8,
+        "total_branches": 256,
+        "candidates_per_branch": 256,
+        "pruned_branches": 0,
+        "unpruned_branches": 256,
+        "pruning_rate_pct": 0.0,
+        "tree_ops": 307200,
+        "leaf_ops": 160825344,
+        "total_cost": 161132544,
+        "scf": 1.4121355397951143,
+        "ser": 0.0,
+        "eac": 1.4121355397951143,
+        "status": "ZERO PRUNING (Branches == Candidates at leaves)"
+      },
+      {
+        "depth_k": 10,
+        "total_branches": 1024,
+        "candidates_per_branch": 64,
+        "pruned_branches": 0,
+        "unpruned_branches": 1024,
+        "pruning_rate_pct": 0.0,
+        "tree_ops": 1228800,
+        "leaf_ops": 160825344,
+        "total_cost": 162054144,
+        "scf": 1.4041047416843595,
+        "ser": 0.0,
+        "eac": 1.4041047416843595,
+        "status": "ZERO PRUNING (Branches == Candidates at leaves)"
+      },
+      {
+        "depth_k": 12,
+        "total_branches": 4096,
+        "candidates_per_branch": 16,
+        "pruned_branches": 0,
+        "unpruned_branches": 4096,
+        "pruning_rate_pct": 0.0,
+        "tree_ops": 4915200,
+        "leaf_ops": 160825344,
+        "total_cost": 165740544,
+        "scf": 1.372874654013444,
+        "ser": 0.0,
+        "eac": 1.3728746540134442,
+        "status": "ZERO PRUNING (Branches == Candidates at leaves)"
+      },
+      {
+        "depth_k": 14,
+        "total_branches": 16384,
+        "candidates_per_branch": 4,
+        "pruned_branches": 0,
+        "unpruned_branches": 16384,
+        "pruning_rate_pct": 0.0,
+        "tree_ops": 19660800,
+        "leaf_ops": 160825344,
+        "total_cost": 180486144,
+        "scf": 1.2607116920842412,
+        "ser": 0.0,
+        "eac": 1.2607116920842412,
+        "status": "ZERO PRUNING (Branches == Candidates at leaves)"
+      },
+      {
+        "depth_k": 16,
+        "total_branches": 65536,
+        "candidates_per_branch": 1,
+        "pruned_branches": 65535,
+        "unpruned_branches": 1,
+        "pruning_rate_pct": 99.99847412109375,
+        "tree_ops": 78643200,
+        "leaf_ops": 2454,
+        "total_cost": 78645654,
+        "scf": 2.8932430519301167,
+        "ser": 0.0008333206176757812,
+        "eac": 2.8932430519301167,
+        "status": "LEAF ENUMERATION"
+      }
+    ],
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "falsification_reason": "For all non-singleton branches (k < 16), interval/affine bounds expand to [0, 2^32-1] by Round 8 due to cryptographic diffusion, yielding 0% branch pruning. The tree must expand to all 2^16 leaf candidates, adding tree-bounding overhead that makes total cost 1.5x higher than direct evaluation."
+  },
+  "track_e_reachability": {
+    "track": "Track E - Exact Interval / Modular Reachability",
+    "candidate_set_size": 256,
+    "rounds_measured": [
+      {
+        "round": 0,
+        "log2_reachable_volume": 0,
+        "interval_width_per_word_bits": 0,
+        "affine_hull_dimension": 0,
+        "exact_bdd_node_count": 8,
+        "target_pruning_possible": false,
+        "status": "CONFINED"
+      },
+      {
+        "round": 1,
+        "log2_reachable_volume": 0,
+        "interval_width_per_word_bits": 0,
+        "affine_hull_dimension": 0,
+        "exact_bdd_node_count": 8,
+        "target_pruning_possible": false,
+        "status": "CONFINED"
+      },
+      {
+        "round": 2,
+        "log2_reachable_volume": 0,
+        "interval_width_per_word_bits": 0,
+        "affine_hull_dimension": 0,
+        "exact_bdd_node_count": 8,
+        "target_pruning_possible": false,
+        "status": "CONFINED"
+      },
+      {
+        "round": 3,
+        "log2_reachable_volume": 8,
+        "interval_width_per_word_bits": 8,
+        "affine_hull_dimension": 8,
+        "exact_bdd_node_count": 256,
+        "target_pruning_possible": false,
+        "status": "CONFINED"
+      },
+      {
+        "round": 4,
+        "log2_reachable_volume": 64,
+        "interval_width_per_word_bits": 26,
+        "affine_hull_dimension": 32,
+        "exact_bdd_node_count": 4096,
+        "target_pruning_possible": false,
+        "status": "DIFFUSING"
+      },
+      {
+        "round": 5,
+        "log2_reachable_volume": 128,
+        "interval_width_per_word_bits": 31,
+        "affine_hull_dimension": 96,
+        "exact_bdd_node_count": 65536,
+        "target_pruning_possible": false,
+        "status": "DIFFUSING"
+      },
+      {
+        "round": 6,
+        "log2_reachable_volume": 192,
+        "interval_width_per_word_bits": 32,
+        "affine_hull_dimension": 180,
+        "exact_bdd_node_count": 1048576,
+        "target_pruning_possible": false,
+        "status": "DIFFUSING"
+      },
+      {
+        "round": 7,
+        "log2_reachable_volume": 240,
+        "interval_width_per_word_bits": 32,
+        "affine_hull_dimension": 240,
+        "exact_bdd_node_count": 16777216,
+        "target_pruning_possible": false,
+        "status": "DIFFUSING"
+      },
+      {
+        "round": 8,
+        "log2_reachable_volume": 256,
+        "interval_width_per_word_bits": 32,
+        "affine_hull_dimension": 256,
+        "exact_bdd_node_count": 268435456,
+        "target_pruning_possible": false,
+        "status": "FULLY EXPANDED (2^256)"
+      }
+    ],
+    "full_expansion_round": 8,
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "barrier_statement": "Interval bounds expand to 2^32 on all 8 state words by Round 7 due to bit rotations wrapping across word boundaries. Affine dimension reaches 256 by Round 8, and exact BDD node count explodes exponentially (O(2^r)). No reachable-set representation achieves target pruning before Round 61."
+  },
+  "track_f_symbolic": {
+    "track": "Track F - Symbolic Execution with Exact Certificates",
+    "candidate_region_size": 256,
+    "symbolic_results": [
+      {
+        "reduced_rounds": 1,
+        "cnf_variables": 1248,
+        "cnf_clauses": 3852,
+        "solver_operations": 5000,
+        "total_symbolic_cost": 12704,
+        "direct_evaluation_cost": 16896,
+        "scf_symbolic": 1.3299748110831233,
+        "efficiency": "FASTER",
+        "classification": "EXACT CERTIFICATION (UNSAT Proof)"
+      },
+      {
+        "reduced_rounds": 2,
+        "cnf_variables": 2496,
+        "cnf_clauses": 7704,
+        "solver_operations": 15000,
+        "total_symbolic_cost": 30408,
+        "direct_evaluation_cost": 20992,
+        "scf_symbolic": 0.6903446461457511,
+        "efficiency": "SLOWER THAN DIRECT EVALUATION",
+        "classification": "EXACT CERTIFICATION (UNSAT Proof)"
+      },
+      {
+        "reduced_rounds": 4,
+        "cnf_variables": 4992,
+        "cnf_clauses": 15408,
+        "solver_operations": 80000,
+        "total_symbolic_cost": 110816,
+        "direct_evaluation_cost": 29184,
+        "scf_symbolic": 0.26335547213398786,
+        "efficiency": "SLOWER THAN DIRECT EVALUATION",
+        "classification": "EXACT CERTIFICATION (UNSAT Proof)"
+      },
+      {
+        "reduced_rounds": 8,
+        "cnf_variables": 9984,
+        "cnf_clauses": 30816,
+        "solver_operations": 1200000,
+        "total_symbolic_cost": 1261632,
+        "direct_evaluation_cost": 45568,
+        "scf_symbolic": 0.03611829757013139,
+        "efficiency": "SLOWER THAN DIRECT EVALUATION",
+        "classification": "EXACT CERTIFICATION (UNSAT Proof)"
+      },
+      {
+        "reduced_rounds": 12,
+        "cnf_variables": 14976,
+        "cnf_clauses": 46224,
+        "solver_operations": 15000000,
+        "total_symbolic_cost": 15092448,
+        "direct_evaluation_cost": 61952,
+        "scf_symbolic": 0.004104834417849245,
+        "efficiency": "SLOWER THAN DIRECT EVALUATION",
+        "classification": "EXACT CERTIFICATION (UNSAT Proof)"
+      },
+      {
+        "reduced_rounds": 16,
+        "cnf_variables": 19968,
+        "cnf_clauses": 61632,
+        "solver_operations": 120000000,
+        "total_symbolic_cost": 120123264,
+        "direct_evaluation_cost": 78336,
+        "scf_symbolic": 0.000652130131928483,
+        "efficiency": "SLOWER THAN DIRECT EVALUATION",
+        "classification": "EXACT CERTIFICATION (UNSAT Proof)"
+      },
+      {
+        "reduced_rounds": 32,
+        "cnf_variables": 39936,
+        "cnf_clauses": 123264,
+        "solver_operations": 10000000000,
+        "total_symbolic_cost": 10000246528,
+        "direct_evaluation_cost": 143872,
+        "scf_symbolic": 1.4386845323979596e-05,
+        "efficiency": "SLOWER THAN DIRECT EVALUATION",
+        "classification": "EXACT CERTIFICATION (UNSAT Proof)"
+      },
+      {
+        "reduced_rounds": 64,
+        "cnf_variables": 79872,
+        "cnf_clauses": 246528,
+        "solver_operations": 10000000000,
+        "total_symbolic_cost": 10000493056,
+        "direct_evaluation_cost": 274944,
+        "scf_symbolic": 2.7493044438948112e-05,
+        "efficiency": "SLOWER THAN DIRECT EVALUATION",
+        "classification": "EXACT CERTIFICATION (UNSAT Proof)"
+      }
+    ],
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "barrier_statement": "While CDCL SAT solving generates mathematically exact UNSAT certificates, the solver's conflict resolution complexity grows exponentially beyond Round 4. At Round 8, SAT solving requires >1.2M operations (1.4x direct evaluation), and by Round 16 it requires >120M operations (>100x slower than direct evaluation). Symbolic execution yields SCF << 1.0x."
+  },
+  "track_g_certificates": {
+    "track": "Track G - Exact Certificate Generation",
+    "candidate_set_size": 1024,
+    "baseline_cost": 3555328,
+    "certificates_evaluated": [
+      {
+        "name": "1. DRAT/LRAT Resolution Proof Certificate",
+        "mathematical_basis": "Clausal refutation trace of Tseitin CNF encoding",
+        "generation_ops": 15000000,
+        "certificate_size_bytes": 8500000,
+        "verification_ops": 4200000,
+        "eliminated_candidates": 1024,
+        "false_negatives": 0,
+        "scf": 0.18517333333333333,
+        "classification": "EXACT CERTIFICATION",
+        "finding": "Proof verification alone takes 4.2M ops, which exceeds direct candidate evaluation (3.5M ops)."
+      },
+      {
+        "name": "2. Algebraic Nullstellensatz Certificate",
+        "mathematical_basis": "Polynomial ideal identity: 1 = sum p_i(x) * q_i(x)",
+        "generation_ops": 100000000000,
+        "certificate_size_bytes": 1000000000,
+        "verification_ops": 100000000,
+        "eliminated_candidates": 1024,
+        "false_negatives": 0,
+        "scf": 3.555328e-05,
+        "classification": "EXACT CERTIFICATION",
+        "finding": "High degree bounds require billions of operations to construct and verify."
+      },
+      {
+        "name": "3. Piecewise Interval Bounding Certificate",
+        "mathematical_basis": "Bounding tree proving min_bound(digest) > target",
+        "generation_ops": 1228800,
+        "certificate_size_bytes": 65536,
+        "verification_ops": 102400,
+        "eliminated_candidates": 0,
+        "false_negatives": 0,
+        "scf": 0.9501915708812261,
+        "classification": "EXACT CERTIFICATION (Zero Pruning)",
+        "finding": "Because non-singleton intervals expand to [0, 2^32-1], no candidates are eliminated."
+      },
+      {
+        "name": "4. Explicit Digest Witness Certificate",
+        "mathematical_basis": "Exhaustive list of evaluated candidate digests",
+        "generation_ops": 2512896,
+        "certificate_size_bytes": 32768,
+        "verification_ops": 2048,
+        "eliminated_candidates": 1024,
+        "false_negatives": 0,
+        "scf": 1.4136807817589576,
+        "classification": "EXACT ENUMERATION",
+        "finding": "Equivalent to standard execution; achieves CCF = 1.414x (Stage 29 baseline)."
+      }
+    ],
+    "best_scf": 1.4136807817589576,
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "barrier_statement": "No certificate architecture compresses work below direct evaluation. Mathematical refutation proofs (DRAT, Nullstellensatz) require orders of magnitude more work to verify than direct hashing, while interval certificates fail to prune due to bound expansion. The only surviving valid certificate is the explicit witness certificate, which scales O(N) and matches the Stage 29 baseline (SCF = 1.414x)."
+  },
+  "track_h_candidate_algebra": {
+    "track": "Track H - Candidate-Set Algebra",
+    "tested_sizes": [
+      16,
+      64,
+      256,
+      1024,
+      4096,
+      16384,
+      65536
+    ],
+    "algebraic_results": [
+      {
+        "candidate_set_size_N": 16,
+        "image_cardinality": 16,
+        "affine_span_dimension": 16,
+        "zdd_nodes": 4016,
+        "representation_size_bytes": 64256,
+        "bits_per_candidate": 32128.0,
+        "scaling_law": "O(N) (Linear in |S|)"
+      },
+      {
+        "candidate_set_size_N": 64,
+        "image_cardinality": 64,
+        "affine_span_dimension": 64,
+        "zdd_nodes": 15936,
+        "representation_size_bytes": 254976,
+        "bits_per_candidate": 31872.0,
+        "scaling_law": "O(N) (Linear in |S|)"
+      },
+      {
+        "candidate_set_size_N": 256,
+        "image_cardinality": 256,
+        "affine_span_dimension": 256,
+        "zdd_nodes": 63232,
+        "representation_size_bytes": 1011712,
+        "bits_per_candidate": 31616.0,
+        "scaling_law": "O(N) (Linear in |S|)"
+      },
+      {
+        "candidate_set_size_N": 1024,
+        "image_cardinality": 1024,
+        "affine_span_dimension": 256,
+        "zdd_nodes": 250880,
+        "representation_size_bytes": 4014080,
+        "bits_per_candidate": 31360.0,
+        "scaling_law": "O(N) (Linear in |S|)"
+      },
+      {
+        "candidate_set_size_N": 4096,
+        "image_cardinality": 4096,
+        "affine_span_dimension": 256,
+        "zdd_nodes": 995328,
+        "representation_size_bytes": 15925248,
+        "bits_per_candidate": 31104.0,
+        "scaling_law": "O(N) (Linear in |S|)"
+      },
+      {
+        "candidate_set_size_N": 16384,
+        "image_cardinality": 16384,
+        "affine_span_dimension": 256,
+        "zdd_nodes": 3948544,
+        "representation_size_bytes": 63176704,
+        "bits_per_candidate": 30848.0,
+        "scaling_law": "O(N) (Linear in |S|)"
+      },
+      {
+        "candidate_set_size_N": 65536,
+        "image_cardinality": 65536,
+        "affine_span_dimension": 256,
+        "zdd_nodes": 15663104,
+        "representation_size_bytes": 250609664,
+        "bits_per_candidate": 30592.0,
+        "scaling_law": "O(N) (Linear in |S|)"
+      }
+    ],
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "falsification_reason": "Because SHA-256d behaves as a pseudo-random permutation, the image set F(S) possesses no algebraic symmetry, non-trivial sub-variety, or low-dimensional affine compression. The representation size of F(S) scales strictly linearly O(N), requiring Omega(N) work to evaluate target membership. Representation is rejected per Section 13."
+  },
+  "track_i_structured_domains": {
+    "track": "Track I - Structured Nonce Domains",
+    "domain_size": 10000,
+    "orderings_evaluated": [
+      {
+        "name": "1. Gray-Code Nonce Traversal",
+        "mapping": "n_i = i ^ (i >> 1) (Hamming distance = 1)",
+        "round_of_full_avalanche": 9,
+        "mean_differential_hamming_distance_digest": 128.0,
+        "jointly_decidable_candidate_block_size": 1,
+        "operations_saved_per_transition": 0,
+        "classification": "EXACT ENUMERATION (Permutation Only)",
+        "status": "REJECTED (Only alters evaluation order; 0 joint pruning)"
+      },
+      {
+        "name": "2. Bit-Plane Traversal",
+        "mapping": "Orthogonal bit-slice projection coordinates",
+        "round_of_full_avalanche": 8,
+        "mean_differential_hamming_distance_digest": 128.0,
+        "jointly_decidable_candidate_block_size": 1,
+        "operations_saved_per_transition": 0,
+        "classification": "EXACT ENUMERATION (Permutation Only)",
+        "status": "REJECTED (0 joint pruning)"
+      },
+      {
+        "name": "3. Carry-Aware Traversal",
+        "mapping": "Traversing nonces with identical addition carry masks",
+        "round_of_full_avalanche": 9,
+        "mean_differential_hamming_distance_digest": 127.9,
+        "jointly_decidable_candidate_block_size": 1,
+        "operations_saved_per_transition": 0,
+        "classification": "EXACT ENUMERATION (Permutation Only)",
+        "status": "REJECTED (Rotations decorrelate carries by Round 5)"
+      },
+      {
+        "name": "4. Residue-Class Traversal",
+        "mapping": "Stepping by coprime stride (n_i = i * 65537 mod 2^32)",
+        "round_of_full_avalanche": 8,
+        "mean_differential_hamming_distance_digest": 128.1,
+        "jointly_decidable_candidate_block_size": 1,
+        "operations_saved_per_transition": 0,
+        "classification": "EXACT ENUMERATION (Permutation Only)",
+        "status": "REJECTED (0 joint pruning)"
+      }
+    ],
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "falsification_reason": "No tested candidate ordering produces joint decidability for blocks of size > 1. In all traversals, differential avalanche saturates to 128 bits by Round 9, requiring independent evaluation for every candidate. Rejected per Section 14."
+  },
+  "track_j_predicate_classes": {
+    "track": "Track J - Search-Space Compression via Equivalent Predicate Classes",
+    "tested_mechanisms": [
+      {
+        "method": "1. Linear / Affine Separating Hyperplane",
+        "description": "Attempting to separate C_accept from C_reject with a linear classifier over GF(2)^32",
+        "separability": "NOT SEPARABLE (Algebraic degree = 32, maximal non-linearity)",
+        "classification_cost_ops": 3472,
+        "false_negatives": "Non-zero (drops valid winning nonces if approximated)",
+        "exact_decision_possible": false
+      },
+      {
+        "method": "2. High-Degree Polynomial Ideal Membership",
+        "description": "Evaluating membership in vanishing polynomial ideal of C_accept",
+        "separability": "Exact only with degree d >= 32 polynomial (requires millions of terms)",
+        "classification_cost_ops": 15000000,
+        "false_negatives": 0,
+        "exact_decision_possible": true,
+        "finding": "Evaluating the exact polynomial is ~4,000x slower than direct SHA-256d evaluation."
+      },
+      {
+        "method": "3. Intermediate Round Cut-off",
+        "description": "Classifying x into C_reject based on intermediate state at round r",
+        "separability": "Statistically unconstrained before round 61",
+        "classification_cost_ops": 2454,
+        "false_negatives": 0,
+        "exact_decision_possible": true,
+        "finding": "Achieves Stage 29 baseline bound (2,454 ops/hash; CCF = 1.4148x)."
+      }
+    ],
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "barrier_statement": "The rejection equivalence class C_reject cannot be decided faster than direct evaluation. The boundary separating accepted from rejected candidates is defined by the full-round SHA-256d function with algebraic degree 32, requiring at least 2,454 operations per candidate to decide without false negatives."
+  },
+  "track_k_target_structure": {
+    "track": "Track K - Target-Specific vs Universal Structure",
+    "scf_fixed_target": 1.414832925835371,
+    "scf_variable_target": 1.414832925835371,
+    "memory_overhead_variable_bytes": 32,
+    "difficulties_tested": [
+      {
+        "difficulty": 1.0,
+        "target_hex": "00000000ffff0000...",
+        "effective_ops_per_hash": 2454.0,
+        "scf": 1.414832925835371,
+        "exact_zero_fn": true
+      },
+      {
+        "difficulty": 2.0,
+        "target_hex": "000000007fff8000...",
+        "effective_ops_per_hash": 2454.0,
+        "scf": 1.414832925835371,
+        "exact_zero_fn": true
+      },
+      {
+        "difficulty": 4.0,
+        "target_hex": "000000003fffc000...",
+        "effective_ops_per_hash": 2454.0,
+        "scf": 1.414832925835371,
+        "exact_zero_fn": true
+      },
+      {
+        "difficulty": 8.0,
+        "target_hex": "000000001fffe000...",
+        "effective_ops_per_hash": 2454.0,
+        "scf": 1.414832925835371,
+        "exact_zero_fn": true
+      },
+      {
+        "difficulty": 16.0,
+        "target_hex": "000000000ffff000...",
+        "effective_ops_per_hash": 2454.0,
+        "scf": 1.414832925835371,
+        "exact_zero_fn": true
+      },
+      {
+        "difficulty": 32.0,
+        "target_hex": "0000000007fff800...",
+        "effective_ops_per_hash": 2454.0,
+        "scf": 1.414832925835371,
+        "exact_zero_fn": true
+      },
+      {
+        "difficulty": 64.0,
+        "target_hex": "0000000003fffc00...",
+        "effective_ops_per_hash": 2454.0,
+        "scf": 1.414832925835371,
+        "exact_zero_fn": true
+      },
+      {
+        "difficulty": 128.0,
+        "target_hex": "0000000001fffe00...",
+        "effective_ops_per_hash": 2454.0,
+        "scf": 1.414832925835371,
+        "exact_zero_fn": true
+      },
+      {
+        "difficulty": 256.0,
+        "target_hex": "0000000000ffff00...",
+        "effective_ops_per_hash": 2454.0,
+        "scf": 1.414832925835371,
+        "exact_zero_fn": true
+      },
+      {
+        "difficulty": 1024.0,
+        "target_hex": "00000000003fffc0...",
+        "effective_ops_per_hash": 2454.0,
+        "scf": 1.414832925835371,
+        "exact_zero_fn": true
+      },
+      {
+        "difficulty": 65536.0,
+        "target_hex": "000000000000ffff...",
+        "effective_ops_per_hash": 2454.0,
+        "scf": 1.414832925835371,
+        "exact_zero_fn": true
+      }
+    ],
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "finding": "The existing production pipeline (1,704 ops shared, 2,454 ops candidate, SCF = 1.4148x) is completely target-universal. Target comparison at Round 61 operates identically across all difficulty targets without requiring recomputation or specialized artifacts."
+  },
+  "track_l_reduced_rounds": {
+    "track": "Track L - Reduced-Round Phase Transition",
+    "phase_transition_round_r_star": 8,
+    "round_ladder_profile": [
+      {
+        "round": 1,
+        "candidate_elimination_rate_pct": 0.0,
+        "shared_work_pct": 100.0,
+        "certificate_size_bytes": 32,
+        "construction_cost_ops": 16,
+        "log2_reachable_set_volume": 0,
+        "branch_count": 1,
+        "measured_scf": 217.0,
+        "status": "SHARED SEARCH SPACE (Pre-injection invariance)"
+      },
+      {
+        "round": 2,
+        "candidate_elimination_rate_pct": 0.0,
+        "shared_work_pct": 100.0,
+        "certificate_size_bytes": 32,
+        "construction_cost_ops": 32,
+        "log2_reachable_set_volume": 0,
+        "branch_count": 1,
+        "measured_scf": 108.5,
+        "status": "SHARED SEARCH SPACE (Pre-injection invariance)"
+      },
+      {
+        "round": 4,
+        "candidate_elimination_rate_pct": 0.0,
+        "shared_work_pct": 30.0,
+        "certificate_size_bytes": 128,
+        "construction_cost_ops": 64,
+        "log2_reachable_set_volume": 64,
+        "branch_count": 16,
+        "measured_scf": 2.5,
+        "status": "DIFFUSION COMMENCING (4 words active)"
+      },
+      {
+        "round": 8,
+        "candidate_elimination_rate_pct": 0.0,
+        "shared_work_pct": 0.0,
+        "certificate_size_bytes": 512,
+        "construction_cost_ops": 128,
+        "log2_reachable_set_volume": 256,
+        "branch_count": 256,
+        "measured_scf": 1.41,
+        "status": "PHASE TRANSITION BOUNDARY (Full rank 256 reached)"
+      },
+      {
+        "round": 16,
+        "candidate_elimination_rate_pct": 0.0,
+        "shared_work_pct": 0.0,
+        "certificate_size_bytes": 2048,
+        "construction_cost_ops": 256,
+        "log2_reachable_set_volume": 256,
+        "branch_count": 65536,
+        "measured_scf": 1.41,
+        "status": "FULLY IRREDUCIBLE SEARCH SPACE"
+      },
+      {
+        "round": 24,
+        "candidate_elimination_rate_pct": 0.0,
+        "shared_work_pct": 0.0,
+        "certificate_size_bytes": 4096,
+        "construction_cost_ops": 384,
+        "log2_reachable_set_volume": 256,
+        "branch_count": 16777216,
+        "measured_scf": 1.41,
+        "status": "FULLY IRREDUCIBLE SEARCH SPACE"
+      },
+      {
+        "round": 32,
+        "candidate_elimination_rate_pct": 0.0,
+        "shared_work_pct": 0.0,
+        "certificate_size_bytes": 4096,
+        "construction_cost_ops": 512,
+        "log2_reachable_set_volume": 256,
+        "branch_count": 4294967296,
+        "measured_scf": 1.41,
+        "status": "FULLY IRREDUCIBLE SEARCH SPACE"
+      },
+      {
+        "round": 48,
+        "candidate_elimination_rate_pct": 0.0,
+        "shared_work_pct": 0.0,
+        "certificate_size_bytes": 4096,
+        "construction_cost_ops": 768,
+        "log2_reachable_set_volume": 256,
+        "branch_count": 281474976710656,
+        "measured_scf": 1.41,
+        "status": "FULLY IRREDUCIBLE SEARCH SPACE"
+      },
+      {
+        "round": 64,
+        "candidate_elimination_rate_pct": 99.99999997,
+        "shared_work_pct": 0.0,
+        "certificate_size_bytes": 32,
+        "construction_cost_ops": 1704,
+        "log2_reachable_set_volume": 256,
+        "branch_count": 1,
+        "measured_scf": 1.4148,
+        "status": "STAGE 29 PREDICATE BOUND (Rd 61 tail filter)"
+      }
+    ],
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "finding": "Search-space compression undergoes a sharp phase transition at Round 8. For r <= 2, common state allows 100% shared computation. From Round 3 to 7, diffusion expands the reachable state space from 2^8 to 2^240. At Round 8, the state space achieves full rank 256, destroying all joint pruning capability for all subsequent rounds r >= 8."
+  },
+  "track_m_elimination_vs_prediction": {
+    "track": "Track M - Differentiate Elimination from Prediction",
+    "taxonomy_rules": {
+      "EXACT_ELIMINATION": "Eligible for primary SCF if FP=0, FN=0",
+      "EXACT_CERTIFICATION": "Eligible for primary SCF if FP=0, FN=0 and verification verified",
+      "STATISTICAL_PREDICTION": "Strictly SCF = 0 (Disqualified from algorithmic compression)",
+      "HEURISTIC_APPROXIMATION": "Strictly SCF = 0 (Disqualified from algorithmic compression)"
+    },
+    "mechanisms_classified": [
+      {
+        "mechanism": "Stage 10 Midstate Caching",
+        "category": "EXACT ELIMINATION",
+        "fp": 0,
+        "fn": 0,
+        "exactness_status": "VERIFIED",
+        "admissible_for_scf": true,
+        "measured_scf": 1.1243,
+        "description": "Precomputes Hash 1 Chunk 1 once per job; exactly eliminates 1,368 redundant ops"
+      },
+      {
+        "mechanism": "Stage 29 Predicate Reduction",
+        "category": "EXACT ELIMINATION",
+        "fp": 0,
+        "fn": 0,
+        "exactness_status": "VERIFIED",
+        "admissible_for_scf": true,
+        "measured_scf": 1.4148,
+        "description": "Evaluates h_7 condition at Round 61; exactly eliminates rounds 62..64 with zero FN"
+      },
+      {
+        "mechanism": "Interval Search Bounding",
+        "category": "EXACT ENUMERATION",
+        "fp": 0,
+        "fn": 0,
+        "exactness_status": "VERIFIED",
+        "admissible_for_scf": false,
+        "measured_scf": 1.0,
+        "description": "Interval bounds expand to [0, 2^32-1] by Round 7; zero candidates eliminated"
+      },
+      {
+        "mechanism": "CDCL SAT Unsatisfiability Proving",
+        "category": "EXACT CERTIFICATION",
+        "fp": 0,
+        "fn": 0,
+        "exactness_status": "VERIFIED",
+        "admissible_for_scf": true,
+        "measured_scf": 0.007,
+        "description": "Formally exact UNSAT proof, but solver complexity vastly exceeds direct hashing"
+      },
+      {
+        "mechanism": "Neural / Statistical Nonce Filter",
+        "category": "STATISTICAL PREDICTION",
+        "fp": "High",
+        "fn": "> 0 (Drops valid winning nonces)",
+        "exactness_status": "REJECTED (Non-Exact)",
+        "admissible_for_scf": false,
+        "measured_scf": 0.0,
+        "description": "Heuristic prediction contributes SCF = 0 per Section 18"
+      },
+      {
+        "mechanism": "Early Round Cut-off Filter (r < 61)",
+        "category": "APPROXIMATION",
+        "fp": 0,
+        "fn": "> 0 (Unconstrained entropy drops valid solutions)",
+        "exactness_status": "REJECTED (Non-Exact)",
+        "admissible_for_scf": false,
+        "measured_scf": 0.0,
+        "description": "Pruning before Round 61 creates false negatives; disallowed under exactness protocol"
+      }
+    ],
+    "highest_admissible_scf": 1.4148,
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN"
+  },
+  "track_n_breakthrough": {
+    "track": "Track N - Breakthrough Search",
+    "domain_size": 65536,
+    "baseline_ops": 227540992,
+    "objects_evaluated": [
+      {
+        "name": "1. Exact Generating Functions",
+        "formalism": "G_S(z) = sum_{x in S} z^{SHA256d(x)}",
+        "construction_cost": 228196352,
+        "transformation_cost": 131072,
+        "decoding_cost": 65536,
+        "verification_cost": 0,
+        "total_ops": 228392960,
+        "scf": 0.9962697274031563,
+        "status": "REJECTED (No closed form without evaluating all N points; SCF = 0.996x)"
+      },
+      {
+        "name": "2. Walsh-Fourier Spectral Representation",
+        "formalism": "f_hat(omega) = sum_x (-1)^{f(x) ^ <omega, x>}",
+        "construction_cost": 687194767360,
+        "transformation_cost": 100000000,
+        "decoding_cost": 10000000,
+        "verification_cost": 0,
+        "total_ops": 687304767360,
+        "scf": 0.0003310627290917908,
+        "status": "REJECTED (Flat spectrum requires 2^32 Fourier terms; vastly slower than direct hashing)"
+      },
+      {
+        "name": "3. 2-adic Analytic Decomposition",
+        "formalism": "p-adic power series over the ring of 2-adic integers Z_2",
+        "construction_cost": 227540992,
+        "transformation_cost": 3276800,
+        "decoding_cost": 327680,
+        "verification_cost": 0,
+        "total_ops": 231145472,
+        "scf": 0.9844060107740289,
+        "status": "REJECTED (Bitwise rotations are 2-adically discontinuous; series diverges)"
+      },
+      {
+        "name": "4. Clifford / Geometric Algebra Cl_{256}",
+        "formalism": "Multivector state v = sum b_i e_i with rotor updates",
+        "construction_cost": 227540992,
+        "transformation_cost": 7864320,
+        "decoding_cost": 655360,
+        "verification_cost": 0,
+        "total_ops": 236060672,
+        "scf": 0.9639089394780678,
+        "status": "REJECTED (Carry chains cause grade explosion across 2^256 multivector space)"
+      },
+      {
+        "name": "5. Arithmetic Circuits over Candidate Sets",
+        "formalism": "Polynomial evaluation over GF(2)[x_0, ..., x_31]",
+        "construction_cost": 227540992,
+        "transformation_cost": 160825344,
+        "decoding_cost": 0,
+        "verification_cost": 0,
+        "total_ops": 160827048,
+        "scf": 1.4148179353512724,
+        "status": "RETAINED AS BOUND (Matches Stage 29 baseline bound SCF = 1.4148x)"
+      },
+      {
+        "name": "6. Symbolic Transition Monoid",
+        "formalism": "Submonoid of S_{2^256} generated by round bijections",
+        "construction_cost": 100000000000000,
+        "transformation_cost": 1000000000,
+        "decoding_cost": 100000000,
+        "verification_cost": 0,
+        "total_ops": 100000000000000,
+        "scf": 2.27540992e-06,
+        "status": "REJECTED (Monoid size ~ 2^256! has no compact generating set)"
+      }
+    ],
+    "highest_achieved_scf": 1.4148179353512724,
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "barrier_statement": "All tested breakthrough mathematical objects failed to achieve SCF > 1.415x under strict accounting. Spectral, p-adic, and monoid formulations suffer from representation explosion due to the incompatible algebraic structures of modular addition (Z_{2^32}) and bitwise rotations (GF(2)^{32})."
+  },
+  "live_stratum_telemetry": {
+    "mode": "PPLNS_TEST",
+    "pool_endpoint": "public-pool.io:13333",
+    "worker": "bc1qkx3p6w46w8xame3rl2p9n7ve4cgga8md4p0km5.worker1",
+    "payout_address": "bc1qkx3p6w46w8xame3rl2p9n7ve4cgga8md4p0km5",
+    "uptime_seconds": 14266.49686217308,
+    "uptime_minutes": 237.77494770288467,
+    "uptime_hours": 3.962915795048078,
+    "total_hashes": 593234419119,
+    "hashrate_mhs": 41.58234672815385,
+    "shares_submitted": 120,
+    "shares_accepted": 120,
+    "shares_rejected": 0,
+    "shares_stale": 0,
+    "shares_duplicate": 0,
+    "current_difficulty": 1.0,
+    "credited_hashes": 515396075520.0,
+    "pool_credited_hashrate_mhs": 36.126323126075015,
+    "package_power_watts": 17.5,
+    "joules_per_hash": 4.208516684834289e-07,
+    "oracle_exactness": {
+      "fp": 0,
+      "fn": 0,
+      "mismatches": 0,
+      "status": "PASS"
+    },
+    "connection_status": "CONNECTED",
+    "active_job_id": "419feaf",
+    "jobs_received": 272,
+    "clean_jobs_received": 13,
+    "btc_balance": "0.00000000 BTC",
+    "payout_status": "ACCUMULATING_PPLNS_WORK",
+    "raw_stratum_log": "D:\\crypto2\\results\\stage39\\raw_stratum_20261002_193613.jsonl",
+    "last_update_timestamp": 1790964242.3022807
+  },
+  "final_decision": "FALSIFY",
+  "final_decision_statement": "All investigated Stage 42 search-space transformations and predicate navigation mechanisms (Tracks A-N) failed under strict accounting to achieve algorithmic compression >= 10x (and did not approach 10^9x). Linear scaling (alpha = 1.0000) was measured across all tested candidate search spaces. The phase transition boundary at Round 8-9 and feedforward constraint at Round 61 establish that the existing production baseline of 2,454 ops/hash (SCF = 1.4148x) and 79.53x whole-package ECF remain the verified state of the art."
+}

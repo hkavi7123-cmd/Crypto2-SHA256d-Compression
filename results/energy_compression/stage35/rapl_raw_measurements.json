@@ -1,0 +1,308 @@
+{
+  "protocol": "Stage35_RAPL_MSR_Validation",
+  "timestamp": "2026-10-02T09:06:26Z",
+  "sensor": "Intel RAPL MSR_PKG_ENERGY_STATUS (Windows PDH)",
+  "trials_count": 30,
+  "measurements": [
+    {
+      "trial_id": 1,
+      "raw_delta_counts": 503419445,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.8123,
+      "elapsed_seconds": 0.0929,
+      "mean_watts": 19.51,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 2,
+      "raw_delta_counts": 472428056,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.7007,
+      "elapsed_seconds": 0.0943,
+      "mean_watts": 18.03,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 3,
+      "raw_delta_counts": 635281111,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 2.287,
+      "elapsed_seconds": 0.094,
+      "mean_watts": 24.33,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 4,
+      "raw_delta_counts": 518974445,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.8683,
+      "elapsed_seconds": 0.0932,
+      "mean_watts": 20.05,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 5,
+      "raw_delta_counts": 445232222,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.6028,
+      "elapsed_seconds": 0.0938,
+      "mean_watts": 17.08,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 6,
+      "raw_delta_counts": 528192222,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.9015,
+      "elapsed_seconds": 0.0933,
+      "mean_watts": 20.38,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 7,
+      "raw_delta_counts": 449197222,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.6171,
+      "elapsed_seconds": 0.0932,
+      "mean_watts": 17.35,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 8,
+      "raw_delta_counts": 520516389,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.8739,
+      "elapsed_seconds": 0.0966,
+      "mean_watts": 19.41,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 9,
+      "raw_delta_counts": 509197500,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.8331,
+      "elapsed_seconds": 0.0938,
+      "mean_watts": 19.55,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 10,
+      "raw_delta_counts": 503826111,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.8138,
+      "elapsed_seconds": 0.0932,
+      "mean_watts": 19.47,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 11,
+      "raw_delta_counts": 435353611,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.5673,
+      "elapsed_seconds": 0.0933,
+      "mean_watts": 16.79,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 12,
+      "raw_delta_counts": 445147500,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.6025,
+      "elapsed_seconds": 0.0979,
+      "mean_watts": 16.38,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 13,
+      "raw_delta_counts": 513433611,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.8484,
+      "elapsed_seconds": 0.0941,
+      "mean_watts": 19.63,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 14,
+      "raw_delta_counts": 399973611,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.4399,
+      "elapsed_seconds": 0.0945,
+      "mean_watts": 15.24,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 15,
+      "raw_delta_counts": 451467778,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.6253,
+      "elapsed_seconds": 0.0947,
+      "mean_watts": 17.17,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 16,
+      "raw_delta_counts": 465006389,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.674,
+      "elapsed_seconds": 0.0936,
+      "mean_watts": 17.88,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 17,
+      "raw_delta_counts": 434048888,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.5626,
+      "elapsed_seconds": 0.0941,
+      "mean_watts": 16.6,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 18,
+      "raw_delta_counts": 412919166,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.4865,
+      "elapsed_seconds": 0.0955,
+      "mean_watts": 15.57,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 19,
+      "raw_delta_counts": 532902778,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.9185,
+      "elapsed_seconds": 0.0995,
+      "mean_watts": 19.28,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 20,
+      "raw_delta_counts": 527988889,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.9008,
+      "elapsed_seconds": 0.0942,
+      "mean_watts": 20.18,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 21,
+      "raw_delta_counts": 498302223,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.7939,
+      "elapsed_seconds": 0.0943,
+      "mean_watts": 19.03,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 22,
+      "raw_delta_counts": 426118888,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.534,
+      "elapsed_seconds": 0.0935,
+      "mean_watts": 16.4,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 23,
+      "raw_delta_counts": 498675000,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.7952,
+      "elapsed_seconds": 0.0931,
+      "mean_watts": 19.27,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 24,
+      "raw_delta_counts": 541968056,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.9511,
+      "elapsed_seconds": 0.093,
+      "mean_watts": 20.98,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 25,
+      "raw_delta_counts": 464006667,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.6704,
+      "elapsed_seconds": 0.0931,
+      "mean_watts": 17.94,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 26,
+      "raw_delta_counts": 497844723,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.7922,
+      "elapsed_seconds": 0.0949,
+      "mean_watts": 18.88,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 27,
+      "raw_delta_counts": 618658611,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 2.2272,
+      "elapsed_seconds": 0.0933,
+      "mean_watts": 23.88,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 28,
+      "raw_delta_counts": 406327777,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.4628,
+      "elapsed_seconds": 0.0951,
+      "mean_watts": 15.38,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 29,
+      "raw_delta_counts": 453382500,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.6322,
+      "elapsed_seconds": 0.0956,
+      "mean_watts": 17.08,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 30,
+      "raw_delta_counts": 512315278,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.8443,
+      "elapsed_seconds": 0.0929,
+      "mean_watts": 19.85,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS (Windows PDH rapl_package0_pkg)",
+      "wraparound_handled": true
+    }
+  ]
+}

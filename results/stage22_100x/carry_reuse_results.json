@@ -1,0 +1,9 @@
+{
+  "trial_count": 200000,
+  "avg_bit_flips_per_increment": 1.999995,
+  "silicon_addition_latency_cycles": 1,
+  "silicon_addition_throughput_per_cycle": 4,
+  "software_carry_update_latency_cycles": 6,
+  "carry_reuse_viable_in_software": false,
+  "falsification_reason": "Native silicon CLA adder completes 32-bit addition in 1 cycle on 4 execution ports. Software carry-tracking costs >= 6 cycles, yielding a 6x slowdown."
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+<rect width="800" height="450" fill="#1e1e2e" rx="8"/>
+<text x="400.0" y="36" fill="#cdd6f4" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Graph 9: SHA-256 Round Count vs Operator Amplification Factor OAF</text>
+<text x="25" y="225.0" fill="#a6adc8" font-family="sans-serif" font-size="13" transform="rotate(-90 25 225.0)" text-anchor="middle">OAF across Rounds (Pass 1 & Pass 2)</text>
+<text x="400.0" y="430" fill="#a6adc8" font-family="sans-serif" font-size="13" text-anchor="middle">SHA Round Count</text>
+<line x1="90" y1="370.0" x2="750" y2="370.0" stroke="#313244" stroke-dasharray="4"/>
+<text x="80" y="374.0" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">0.00</text>
+<line x1="90" y1="292.5" x2="750" y2="292.5" stroke="#313244" stroke-dasharray="4"/>
+<text x="80" y="296.5" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">0.29</text>
+<line x1="90" y1="215.0" x2="750" y2="215.0" stroke="#313244" stroke-dasharray="4"/>
+<text x="80" y="219.0" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">0.57</text>
+<line x1="90" y1="137.5" x2="750" y2="137.5" stroke="#313244" stroke-dasharray="4"/>
+<text x="80" y="141.5" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">0.86</text>
+<line x1="90" y1="60.0" x2="750" y2="60.0" stroke="#313244" stroke-dasharray="4"/>
+<text x="80" y="64.0" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">1.15</text>
+<line x1="90" y1="100.43478260869563" x2="750" y2="100.43478260869563" stroke="#f38ba8" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="740" y="92.43478260869563" fill="#f38ba8" font-family="sans-serif" font-size="11" text-anchor="end">Break-even OAF = 1.0</text>
+<path d="M 90.0,181.1 L 172.5,147.9 L 255.0,126.4 L 337.5,114.1 L 420.0,107.4 L 502.5,105.1 L 585.0,104.0 L 667.5,102.8 L 750.0,102.2" fill="none" stroke="#b4befe" stroke-width="3"/>
+<circle cx="90.0" cy="181.1" r="5" fill="#b4befe" stroke="#1e1e2e" stroke-width="2"/>
+<text x="90.0" y="394" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">R1</text>
+<circle cx="172.5" cy="147.9" r="5" fill="#b4befe" stroke="#1e1e2e" stroke-width="2"/>
+<text x="172.5" y="394" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">R2</text>
+<circle cx="255.0" cy="126.4" r="5" fill="#b4befe" stroke="#1e1e2e" stroke-width="2"/>
+<text x="255.0" y="394" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">R4</text>
+<circle cx="337.5" cy="114.1" r="5" fill="#b4befe" stroke="#1e1e2e" stroke-width="2"/>
+<text x="337.5" y="394" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">R8</text>
+<circle cx="420.0" cy="107.4" r="5" fill="#b4befe" stroke="#1e1e2e" stroke-width="2"/>
+<text x="420.0" y="394" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">R16</text>
+<circle cx="502.5" cy="105.1" r="5" fill="#b4befe" stroke="#1e1e2e" stroke-width="2"/>
+<text x="502.5" y="394" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">R24</text>
+<circle cx="585.0" cy="104.0" r="5" fill="#b4befe" stroke="#1e1e2e" stroke-width="2"/>
+<text x="585.0" y="394" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">R32</text>
+<circle cx="667.5" cy="102.8" r="5" fill="#b4befe" stroke="#1e1e2e" stroke-width="2"/>
+<text x="667.5" y="394" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">R48</text>
+<circle cx="750.0" cy="102.2" r="5" fill="#b4befe" stroke="#1e1e2e" stroke-width="2"/>
+<text x="750.0" y="394" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">R64</text>
+</svg>

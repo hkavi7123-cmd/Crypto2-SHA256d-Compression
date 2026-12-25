@@ -1,0 +1,95 @@
+{
+  "frozen_baseline_energy_j": 1.405988e-05,
+  "frozen_78x_energy_j": 1.786591e-07,
+  "target_100x_energy_j": 1.405988e-07,
+  "candidates": {
+    "Candidate_A_MsgSched_Precomp": {
+      "status": "VALID_INCREMENTAL",
+      "description": "Precompute Hash 1 Rounds 0-1 outside nonce loop",
+      "logical_op_saving_pct": 1.56,
+      "instruction_saving_per_pair": 4,
+      "inner_loop_instructions_baseline": 256,
+      "inner_loop_instructions_opt": 252,
+      "physical_speedup_factor": 1.0158730158730158
+    },
+    "Candidate_B_Nonce_Increment": {
+      "status": "FALSIFIED",
+      "description": "Incremental sigma tracking across consecutive nonces",
+      "logical_op_saving_pct": 0.0,
+      "physical_speedup_factor": 0.125,
+      "rejection_reason": "Avalanche diffusion in sig0/sig1 makes incremental update cost 8 uOps vs 1 uOp hardware sha256msg1."
+    },
+    "Candidate_C_Carry_Reuse": {
+      "status": "FALSIFIED",
+      "description": "Carry generate/propagate tracking in modular additions",
+      "logical_op_saving_pct": 0.0,
+      "physical_speedup_factor": 0.167,
+      "rejection_reason": "Hardware 64-bit CLA adder executes in 1 cycle across 4 execution ports. Software carry tracking takes 6 cycles."
+    },
+    "Candidate_D_Cross_Nonce_DAG": {
+      "status": "FALSIFIED",
+      "description": "Unified DAG for N nonces to share common subexpressions",
+      "logical_op_saving_pct": 0.0,
+      "physical_speedup_factor": 0.22,
+      "rejection_reason": "Shared Computation Fraction SCF -> O(1/N) -> 0. Memory footprint exceeds 74 GB for N=2^20; cache misses destroy throughput."
+    },
+    "Candidate_E_Functional_Factorization": {
+      "status": "FALSIFIED",
+      "description": "Exact algebraic factorization into G(header) + H(nonce) + Interaction",
+      "logical_op_saving_pct": 0.0,
+      "physical_speedup_factor": 0.0,
+      "rejection_reason": "Double SHA-256 algebraic degree reaches 32 within 4 rounds. Interaction term is cryptographically irreducible and requires full computation."
+    },
+    "Candidate_F_Target_Slicing": {
+      "status": "LOGICAL_ONLY",
+      "description": "Hash 2 Round 60 early rejection on Word 7",
+      "logical_op_saving_pct": 0.78,
+      "instruction_saving_per_pair": 2,
+      "physical_speedup_factor": 1.0,
+      "rejection_reason": "On 2-way SHA-NI, lane divergence and vector extraction (pextrd) + conditional branch penalties (15-20 cycles) cancel out the 4-cycle instruction saving."
+    },
+    "Candidate_G_Operation_Fusion": {
+      "status": "FROZEN_IN_78X",
+      "description": "SHA-NI hardware round fusion + Precomputed K+W padding tables",
+      "logical_op_saving_pct": 0.0,
+      "physical_speedup_factor": 1.0,
+      "rejection_reason": "Already included in frozen 78.70x reference. Cannot be double counted."
+    },
+    "Candidate_H_Memory_Compression": {
+      "status": "FROZEN_IN_78X",
+      "description": "Zero stack spills, 100% register residency in 4-register sliding window",
+      "logical_op_saving_pct": 0.0,
+      "physical_speedup_factor": 1.0,
+      "rejection_reason": "Already included in frozen 78.70x reference. Cannot be double counted."
+    }
+  },
+  "valid_incremental_candidates": [
+    "Candidate_A_MsgSched_Precomp"
+  ],
+  "falsified_candidates": [
+    "Candidate_B_Nonce_Increment",
+    "Candidate_C_Carry_Reuse",
+    "Candidate_D_Cross_Nonce_DAG",
+    "Candidate_E_Functional_Factorization"
+  ],
+  "already_included_candidates": [
+    "Candidate_G_Operation_Fusion",
+    "Candidate_H_Memory_Compression"
+  ],
+  "logical_only_candidates": [
+    "Candidate_F_Target_Slicing"
+  ],
+  "measured_combined_instruction_reduction_pct": 1.5625,
+  "measured_incremental_gain": 1.0158730158730158,
+  "projected_new_energy_j": 1.758675515625e-07,
+  "projected_total_compression": 79.94584489909944,
+  "milestone_100x_achieved": false,
+  "classification": "RESULT_B_GREATER_THAN_78X_BUT_LESS_THAN_100X",
+  "remaining_gap_factor": 1.250746875,
+  "bottleneck_analysis": {
+    "silicon_instruction_ceiling": "Gracemont E-cores have 1 vector execution port for SHA-NI (Port 0). Latency of sha256rnds2 is 4 cycles. Throughput is strictly bound at 1 round-pair every 4 cycles.",
+    "uncore_power_floor_watts": 6.06,
+    "uncore_energy_penalty_j_per_hash": 5.61e-08,
+    "uncore_barrier_explanation": "The laptop CPU package possesses an irreducible ~6.06 W static uncore floor (System Agent, PCIe, Memory Controller, Ring Bus). At 108 MH/s, this floor alone contributes 5.61e-8 J/hash. To reach 1.405988e-7 J/hash, total power cannot exceed 15.1 W, requiring active cores to consume under 9.0 W at 108 MH/s or throughput to exceed 142 MH/s, which exceeds physical Gracemont vector port capacity."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "aggregate": {
+    "CCF": 0.3957780931642183,
+    "FN": 0,
+    "FP": 0,
+    "alpha_measured": null,
+    "candidate_groups": 64010,
+    "candidates_covered_by_reusable_groups": 512,
+    "candidates_tested": 512,
+    "canonical_oracle_verification_work": 3604992,
+    "definition_names": [
+      "RepA_FullContinuationState",
+      "RepB_MinimalActiveRecurrenceState",
+      "RepC_WorkingStateOnly"
+    ],
+    "digest_mismatches": 0,
+    "exact": true,
+    "grouping_reconstruction_overhead": 66560,
+    "groups_containing_multiple_candidates": 10,
+    "headers_tested": 2,
+    "largest_reusable_group": 256,
+    "net_operations_eliminated": -66560,
+    "predicate_mismatches": 0,
+    "reduced_state_definitions_tested": 3,
+    "same_model_canonical_baseline_work": 2404944,
+    "sha256_operations_eliminated": 0,
+    "state_mismatches": 0,
+    "total_experimental_work": 6076496,
+    "transition_points": 66560
+  },
+  "definition_summaries": [
+    {
+      "candidates_count": 256,
+      "checkpoints_evaluated": 33280,
+      "digest_mismatches": 0,
+      "groups_gt_1": 5,
+      "largest_group": 256,
+      "reduced_state_groups": 32005,
+      "reusable_candidates": 256,
+      "template_name": "genesis"
+    },
+    {
+      "candidates_count": 256,
+      "checkpoints_evaluated": 33280,
+      "digest_mismatches": 0,
+      "groups_gt_1": 5,
+      "largest_group": 256,
+      "reduced_state_groups": 32005,
+      "reusable_candidates": 256,
+      "template_name": "block1"
+    }
+  ],
+  "interpretation": "Evaluated 3 reduced-state definitions across 512 candidates and 130 checkpoints (66,560 state evaluations). Minimal active recurrence states (registers + 16-word active schedule window) are mathematically sufficient but yield zero multi-candidate groups. Zero SHA-256 operations eliminated. Net eliminated ops = -66,560 (accounting for 66,560 overhead ops). CCF = 0.395778.",
+  "stage": "STAGE 53 PART 2 \u2014 EXACT STATE-TRANSITION EQUIVALENCE WITH REDUCED STATES"
+}

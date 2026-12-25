@@ -1,0 +1,35 @@
+{
+  "authoritative_baseline_operations_per_candidate": 3346,
+  "operations": [
+    {
+      "id": "NOVEL.PRIMITIVE.MONOID.TRANSITION",
+      "category": "CANDIDATE_1_MONOID",
+      "status": "FALSIFIED_OVERHEAD_DOMINATED",
+      "operations_per_candidate": 3350,
+      "net_savings": -4,
+      "notes": "Composed monoid transition requires 3350 ops (> 3346)"
+    },
+    {
+      "id": "NOVEL.PRIMITIVE.MULTIPOINT.DIVISION",
+      "category": "CANDIDATE_2_MULTIPOINT",
+      "status": "FALSIFIED_ASTRONOMICAL_DEGREE",
+      "operations_per_batch": 137455730688,
+      "falsification_ratio": 626.84,
+      "notes": "Degree exceeds 2^32; subproduct tree cost exceeds baseline by 625x+"
+    },
+    {
+      "id": "NOVEL.PRIMITIVE.RESIDUE.CRT_ROTATION",
+      "category": "CANDIDATE_3_RESIDUE_SIEVE",
+      "status": "FALSIFIED_CRT_PENALTY",
+      "operations_per_candidate": 231900,
+      "falsification_ratio": 69.31,
+      "notes": "CRT reconstruction cost makes RNS 110x more expensive than baseline"
+    }
+  ],
+  "summary": {
+    "total_new_operations_eliminated": 0,
+    "final_canonical_workload": 3346,
+    "net_ccr": 1.0,
+    "overall_classification": "NOVEL_PRIMITIVE_NO_MEANINGFUL_COMPRESSION"
+  }
+}

@@ -1,0 +1,1 @@
+"""Stage 48 Part 1: algebraic/differential operator composition discovery."""

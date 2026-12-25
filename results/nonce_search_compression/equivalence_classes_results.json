@@ -1,0 +1,64 @@
+{
+  "partitions": [
+    {
+      "partition_scheme": "Low-4-Bits (16 classes)",
+      "class_cardinality": 268435456,
+      "total_classes": 16,
+      "group_test_cost_ops": 50,
+      "candidates_eliminated_soundly": 0,
+      "false_negatives": 0,
+      "effective_compression_ratio": 1.0,
+      "can_certify_entire_class": false,
+      "reason": "Class image under double-SHA-256 is uniformly distributed over {0,1}^256. Discarding a class without evaluating every member creates False Negatives > 0."
+    },
+    {
+      "partition_scheme": "Low-8-Bits (256 classes)",
+      "class_cardinality": 16777216,
+      "total_classes": 256,
+      "group_test_cost_ops": 50,
+      "candidates_eliminated_soundly": 0,
+      "false_negatives": 0,
+      "effective_compression_ratio": 1.0,
+      "can_certify_entire_class": false,
+      "reason": "Class image under double-SHA-256 is uniformly distributed over {0,1}^256. Discarding a class without evaluating every member creates False Negatives > 0."
+    },
+    {
+      "partition_scheme": "Low-16-Bits (65536 classes)",
+      "class_cardinality": 65536,
+      "total_classes": 65536,
+      "group_test_cost_ops": 50,
+      "candidates_eliminated_soundly": 0,
+      "false_negatives": 0,
+      "effective_compression_ratio": 1.0,
+      "can_certify_entire_class": false,
+      "reason": "Class image under double-SHA-256 is uniformly distributed over {0,1}^256. Discarding a class without evaluating every member creates False Negatives > 0."
+    },
+    {
+      "partition_scheme": "High-8-Bits (256 classes)",
+      "class_cardinality": 16777216,
+      "total_classes": 256,
+      "group_test_cost_ops": 50,
+      "candidates_eliminated_soundly": 0,
+      "false_negatives": 0,
+      "effective_compression_ratio": 1.0,
+      "can_certify_entire_class": false,
+      "reason": "Class image under double-SHA-256 is uniformly distributed over {0,1}^256. Discarding a class without evaluating every member creates False Negatives > 0."
+    },
+    {
+      "partition_scheme": "Parity / Bit-Sum Classes",
+      "class_cardinality": 2147483648,
+      "total_classes": 2,
+      "group_test_cost_ops": 50,
+      "candidates_eliminated_soundly": 0,
+      "false_negatives": 0,
+      "effective_compression_ratio": 1.0,
+      "can_certify_entire_class": false,
+      "reason": "Class image under double-SHA-256 is uniformly distributed over {0,1}^256. Discarding a class without evaluating every member creates False Negatives > 0."
+    }
+  ],
+  "algebraic_ideal_barrier": {
+    "algebraic_barrier": "Polynomial equations defining SHA-256 rounds have degree d >= 2 per round (Ch and Maj). After 64 rounds of Hash 1 and 64 rounds of Hash 2, the total algebraic degree exceeds 2^100. Groebner basis computation over GF(2) or Z_{2^32} encounters exponential degree explosion, preventing the formation of non-trivial quotient ideals that could annihilate a class of nonces.",
+    "soundness": "PROVEN_EXACT",
+    "verdict": "Equivalence class grouping cannot eliminate candidates without exhaustive evaluation."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "experiment": "Stage 25 1,000,000 Exact Candidate Audit",
+  "candidates_evaluated": 1000000,
+  "elapsed_seconds": 2.045874399947934,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "mismatches": 0,
+  "test_vectors_tested": [
+    "Genesis Block (000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f)",
+    "Block 1 (00000000839a8e6886ab5951d76f411475428afc90947ee320161bbf18eb6048)",
+    "Block 100,000 (bda70d7ecdf60f6ca4cffd40ab144a003d5029982a35d70f3b3769f13e834d1e)",
+    "Boundary nonces (0, 1, 2, 2^31-1, 2^31, 2^32-1)",
+    "Random 76-byte block templates (400,000 candidates)"
+  ],
+  "audit_verdict": "PERFECT_EXACTNESS_ZERO_MISMATCHES"
+}

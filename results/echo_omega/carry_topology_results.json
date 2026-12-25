@@ -1,0 +1,253 @@
+{
+  "stage": "ECHO-OMEGA / Phase 7: Carry-Topology Experiment",
+  "sample_sizes": [
+    256,
+    1024,
+    4096,
+    16384
+  ],
+  "measurements": {
+    "256": {
+      "N": 256,
+      "rounds": {
+        "4": {
+          "round": 4,
+          "add1_h_ep1": {
+            "unique_carry_topologies": 100,
+            "topology_ratio": 0.390625,
+            "max_class_size": 8,
+            "max_class_fraction": 0.03125
+          },
+          "add2_d_t1": {
+            "unique_carry_topologies": 122,
+            "topology_ratio": 0.4765625,
+            "max_class_size": 6,
+            "max_class_fraction": 0.0234375
+          },
+          "native_hardware_add_cost_cycles": 1,
+          "carry_reconstruction_cost_cycles": 6,
+          "hardware_slowdown_factor": 6.0
+        },
+        "8": {
+          "round": 8,
+          "add1_h_ep1": {
+            "unique_carry_topologies": 256,
+            "topology_ratio": 1.0,
+            "max_class_size": 1,
+            "max_class_fraction": 0.00390625
+          },
+          "add2_d_t1": {
+            "unique_carry_topologies": 256,
+            "topology_ratio": 1.0,
+            "max_class_size": 1,
+            "max_class_fraction": 0.00390625
+          },
+          "native_hardware_add_cost_cycles": 1,
+          "carry_reconstruction_cost_cycles": 6,
+          "hardware_slowdown_factor": 6.0
+        },
+        "16": {
+          "round": 16,
+          "add1_h_ep1": {
+            "unique_carry_topologies": 255,
+            "topology_ratio": 0.99609375,
+            "max_class_size": 2,
+            "max_class_fraction": 0.0078125
+          },
+          "add2_d_t1": {
+            "unique_carry_topologies": 256,
+            "topology_ratio": 1.0,
+            "max_class_size": 1,
+            "max_class_fraction": 0.00390625
+          },
+          "native_hardware_add_cost_cycles": 1,
+          "carry_reconstruction_cost_cycles": 6,
+          "hardware_slowdown_factor": 6.0
+        }
+      }
+    },
+    "1024": {
+      "N": 1024,
+      "rounds": {
+        "4": {
+          "round": 4,
+          "add1_h_ep1": {
+            "unique_carry_topologies": 365,
+            "topology_ratio": 0.3564453125,
+            "max_class_size": 8,
+            "max_class_fraction": 0.0078125
+          },
+          "add2_d_t1": {
+            "unique_carry_topologies": 582,
+            "topology_ratio": 0.568359375,
+            "max_class_size": 10,
+            "max_class_fraction": 0.009765625
+          },
+          "native_hardware_add_cost_cycles": 1,
+          "carry_reconstruction_cost_cycles": 6,
+          "hardware_slowdown_factor": 6.0
+        },
+        "8": {
+          "round": 8,
+          "add1_h_ep1": {
+            "unique_carry_topologies": 1023,
+            "topology_ratio": 0.9990234375,
+            "max_class_size": 2,
+            "max_class_fraction": 0.001953125
+          },
+          "add2_d_t1": {
+            "unique_carry_topologies": 1024,
+            "topology_ratio": 1.0,
+            "max_class_size": 1,
+            "max_class_fraction": 0.0009765625
+          },
+          "native_hardware_add_cost_cycles": 1,
+          "carry_reconstruction_cost_cycles": 6,
+          "hardware_slowdown_factor": 6.0
+        },
+        "16": {
+          "round": 16,
+          "add1_h_ep1": {
+            "unique_carry_topologies": 1023,
+            "topology_ratio": 0.9990234375,
+            "max_class_size": 2,
+            "max_class_fraction": 0.001953125
+          },
+          "add2_d_t1": {
+            "unique_carry_topologies": 1024,
+            "topology_ratio": 1.0,
+            "max_class_size": 1,
+            "max_class_fraction": 0.0009765625
+          },
+          "native_hardware_add_cost_cycles": 1,
+          "carry_reconstruction_cost_cycles": 6,
+          "hardware_slowdown_factor": 6.0
+        }
+      }
+    },
+    "4096": {
+      "N": 4096,
+      "rounds": {
+        "4": {
+          "round": 4,
+          "add1_h_ep1": {
+            "unique_carry_topologies": 1606,
+            "topology_ratio": 0.39208984375,
+            "max_class_size": 16,
+            "max_class_fraction": 0.00390625
+          },
+          "add2_d_t1": {
+            "unique_carry_topologies": 1728,
+            "topology_ratio": 0.421875,
+            "max_class_size": 30,
+            "max_class_fraction": 0.00732421875
+          },
+          "native_hardware_add_cost_cycles": 1,
+          "carry_reconstruction_cost_cycles": 6,
+          "hardware_slowdown_factor": 6.0
+        },
+        "8": {
+          "round": 8,
+          "add1_h_ep1": {
+            "unique_carry_topologies": 4089,
+            "topology_ratio": 0.998291015625,
+            "max_class_size": 2,
+            "max_class_fraction": 0.00048828125
+          },
+          "add2_d_t1": {
+            "unique_carry_topologies": 4092,
+            "topology_ratio": 0.9990234375,
+            "max_class_size": 2,
+            "max_class_fraction": 0.00048828125
+          },
+          "native_hardware_add_cost_cycles": 1,
+          "carry_reconstruction_cost_cycles": 6,
+          "hardware_slowdown_factor": 6.0
+        },
+        "16": {
+          "round": 16,
+          "add1_h_ep1": {
+            "unique_carry_topologies": 4094,
+            "topology_ratio": 0.99951171875,
+            "max_class_size": 2,
+            "max_class_fraction": 0.00048828125
+          },
+          "add2_d_t1": {
+            "unique_carry_topologies": 4093,
+            "topology_ratio": 0.999267578125,
+            "max_class_size": 2,
+            "max_class_fraction": 0.00048828125
+          },
+          "native_hardware_add_cost_cycles": 1,
+          "carry_reconstruction_cost_cycles": 6,
+          "hardware_slowdown_factor": 6.0
+        }
+      }
+    },
+    "16384": {
+      "N": 16384,
+      "rounds": {
+        "4": {
+          "round": 4,
+          "add1_h_ep1": {
+            "unique_carry_topologies": 3971,
+            "topology_ratio": 0.24237060546875,
+            "max_class_size": 64,
+            "max_class_fraction": 0.00390625
+          },
+          "add2_d_t1": {
+            "unique_carry_topologies": 5106,
+            "topology_ratio": 0.3116455078125,
+            "max_class_size": 113,
+            "max_class_fraction": 0.00689697265625
+          },
+          "native_hardware_add_cost_cycles": 1,
+          "carry_reconstruction_cost_cycles": 6,
+          "hardware_slowdown_factor": 6.0
+        },
+        "8": {
+          "round": 8,
+          "add1_h_ep1": {
+            "unique_carry_topologies": 16322,
+            "topology_ratio": 0.9962158203125,
+            "max_class_size": 2,
+            "max_class_fraction": 0.0001220703125
+          },
+          "add2_d_t1": {
+            "unique_carry_topologies": 16336,
+            "topology_ratio": 0.9970703125,
+            "max_class_size": 5,
+            "max_class_fraction": 0.00030517578125
+          },
+          "native_hardware_add_cost_cycles": 1,
+          "carry_reconstruction_cost_cycles": 6,
+          "hardware_slowdown_factor": 6.0
+        },
+        "16": {
+          "round": 16,
+          "add1_h_ep1": {
+            "unique_carry_topologies": 16314,
+            "topology_ratio": 0.9957275390625,
+            "max_class_size": 4,
+            "max_class_fraction": 0.000244140625
+          },
+          "add2_d_t1": {
+            "unique_carry_topologies": 16330,
+            "topology_ratio": 0.9967041015625,
+            "max_class_size": 3,
+            "max_class_fraction": 0.00018310546875
+          },
+          "native_hardware_add_cost_cycles": 1,
+          "carry_reconstruction_cost_cycles": 6,
+          "hardware_slowdown_factor": 6.0
+        }
+      }
+    }
+  },
+  "verdict": {
+    "carry_structures_reusable": false,
+    "unique_topologies_scale_linearly": true,
+    "computational_savings": "NEGATIVE (Slowdown: 6x more expensive than hardware ADD)",
+    "authoritative_finding": "Carry topologies do not collapse into a small reusable set. At Round 16, unique carry topologies scale at ~99% of N (unique/N > 0.98). Critically, software carry-reconstruction requires XOR + lookup (>= 6 cycles) whereas native x86-64 hardware ADD executes in 1 cycle. Carry-topology compression fails: it increases operations and execution time."
+  }
+}

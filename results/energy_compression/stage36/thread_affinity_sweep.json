@@ -1,0 +1,76 @@
+{
+  "thread_affinity_points": [
+    {
+      "threads": 1,
+      "affinity": "0800",
+      "priority": "critical",
+      "description": "1 Thread on Core 11",
+      "mhs": 26.79,
+      "package_w": 13.31,
+      "pp0_w": 7.03,
+      "uncore_w": 6.28,
+      "j_per_hash": 4.966376e-07,
+      "ecf": 28.31
+    },
+    {
+      "threads": 2,
+      "affinity": "0C00",
+      "priority": "critical",
+      "description": "2 Threads on Cores 10, 11",
+      "mhs": 53.63,
+      "package_w": 16.44,
+      "pp0_w": 9.63,
+      "uncore_w": 6.8,
+      "j_per_hash": 3.064701e-07,
+      "ecf": 45.88
+    },
+    {
+      "threads": 3,
+      "affinity": "0E00",
+      "priority": "critical",
+      "description": "3 Threads on Cores 9, 10, 11",
+      "mhs": 80.54,
+      "package_w": 18.33,
+      "pp0_w": 12.6,
+      "uncore_w": 5.72,
+      "j_per_hash": 2.27591e-07,
+      "ecf": 61.78
+    },
+    {
+      "threads": 4,
+      "affinity": "0F00",
+      "priority": "critical",
+      "description": "4 Threads on Cores 8, 9, 10, 11 (Standard)",
+      "mhs": 104.71,
+      "package_w": 18.25,
+      "pp0_w": 12.02,
+      "uncore_w": 6.22,
+      "j_per_hash": 1.743136e-07,
+      "ecf": 80.66
+    },
+    {
+      "threads": 4,
+      "affinity": "0F00",
+      "priority": "high",
+      "description": "4 Threads at HIGH priority",
+      "mhs": 105.45,
+      "package_w": 19.84,
+      "pp0_w": 11.85,
+      "uncore_w": 7.98,
+      "j_per_hash": 1.881057e-07,
+      "ecf": 74.74
+    },
+    {
+      "threads": 4,
+      "affinity": "0F00",
+      "priority": "normal",
+      "description": "4 Threads at NORMAL priority",
+      "mhs": 106.98,
+      "package_w": 21.73,
+      "pp0_w": 13.8,
+      "uncore_w": 7.92,
+      "j_per_hash": 2.030934e-07,
+      "ecf": 69.23
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "workload_hashes": 20000000,
+  "throughput_mhs": 108.15,
+  "package_power_watts": 26.04,
+  "pp0_power_watts": 18.01,
+  "uncore_power_watts": 8.02,
+  "energy_per_hash_pkg": 2.40828e-07,
+  "energy_per_hash_pp0": 1.665514e-07,
+  "whole_package_ecf": 58.38,
+  "pp0_silicon_ecf": 84.42,
+  "peak_working_set_mb": 11.43,
+  "private_commit_mb": 4.34,
+  "system_ram_mb": 11995,
+  "temperature_c": 0.0,
+  "100x_target_achieved": false
+}

@@ -1,0 +1,10 @@
+{
+  "configuration_name": "Gracemont 4 E-Cores (Affinity 0x0F00), 4 Threads, TIME_CRITICAL, 4-Way B, 15s Settle",
+  "threads": 4,
+  "affinity": "0F00",
+  "priority": "critical",
+  "kernel": "4way_b",
+  "count": 10000000,
+  "settle_s": 15.0,
+  "selection_rationale": "Empirical sweeps confirm Gracemont 4 E-cores minimize whole-package power (12.47W-18.76W) while maintaining 107 MH/s. 15s deep-settle enables C-state uncore relaxation down to 1.67W-3.70W."
+}

@@ -1,0 +1,90 @@
+{
+  "experiment": "Authoritative 30-Trial Physical Validation Gate",
+  "configuration": "Variant B (Pipelined Dual-Lane MASM) on 4 Gracemont E-cores (0x0F00)",
+  "trials_count": 30,
+  "total_hashes": 750000000,
+  "energy_per_hash_stats": {
+    "min": 1.908568e-07,
+    "max": 3.196717e-07,
+    "median": 2.407853e-07,
+    "mean": 2.397139e-07,
+    "stddev": 2.5001976787156592e-08,
+    "cv_percent": 10.429923666152273,
+    "ci95_low": 2.3076705750988312e-07,
+    "ci95_high": 2.486607424901168e-07
+  },
+  "throughput_mhs_stats": {
+    "min": 103.35,
+    "max": 109.31,
+    "median": 107.96000000000001,
+    "mean": 107.51066666666667,
+    "stddev": 1.578788128287957,
+    "cv_percent": 1.4684944082645663,
+    "ci95_low": 106.94570459069534,
+    "ci95_high": 108.07562874263799
+  },
+  "package_power_watts_stats": {
+    "min": 20.73,
+    "max": 33.18,
+    "median": 26.045,
+    "mean": 25.757333333333335,
+    "stddev": 2.541127815500953,
+    "cv_percent": 9.865647901572185,
+    "ci95_low": 24.848002422978254,
+    "ci95_high": 26.666664243688416
+  },
+  "pp0_power_watts_stats": {
+    "min": 12.59,
+    "max": 23.82,
+    "median": 16.89,
+    "mean": 17.025333333333332,
+    "stddev": 2.425068407614349,
+    "cv_percent": 14.243882102833124,
+    "ci95_low": 16.157533748708904,
+    "ci95_high": 17.89313291795776
+  },
+  "uncore_power_watts_stats": {
+    "min": 7.99,
+    "max": 9.35,
+    "median": 8.71,
+    "mean": 8.719666666666667,
+    "stddev": 0.326902741344961,
+    "cv_percent": 3.749027959917745,
+    "ci95_low": 8.602686023043992,
+    "ci95_high": 8.836647310289342
+  },
+  "ecf_pkg_stats": {
+    "min": 43.98,
+    "max": 73.67,
+    "median": 58.39,
+    "mean": 59.22966666666667,
+    "stddev": 5.809188015747025,
+    "cv_percent": 9.807902597932946,
+    "ci95_low": 57.15087543288463,
+    "ci95_high": 61.3084579004487
+  },
+  "ecf_pp0_stats": {
+    "min": 61.26,
+    "max": 121.28,
+    "median": 89.59,
+    "mean": 90.44866666666667,
+    "stddev": 12.389568675059799,
+    "cv_percent": 13.697900844375594,
+    "ci95_low": 86.01511645582143,
+    "ci95_high": 94.88221687751191
+  },
+  "peak_working_set_mb_stats": {
+    "min": 9.95,
+    "max": 15.31,
+    "median": 10.33,
+    "mean": 10.9,
+    "stddev": 1.309627480595545,
+    "cv_percent": 12.014931014638028,
+    "ci95_low": 10.431355824806785,
+    "ci95_high": 11.368644175193216
+  },
+  "trials_meeting_100x": 0,
+  "target_100x_achieved": false,
+  "milestone_verdict": "WHOLE_PACKAGE_100X_NOT_ACHIEVED",
+  "primary_measured_bottleneck": "Active silicon compute (PP0) achieves 89.59x median compression (16.89 W). However, the irreducible static uncore floor (8.71 W) consumes 33.4% of total package power, limiting sustained whole-package median to 58.39x (2.407853e-07 J/hash)."
+}

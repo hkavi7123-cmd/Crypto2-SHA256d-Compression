@@ -1,0 +1,100 @@
+{
+  "topologies": [
+    {
+      "name": "4_Gracemont_E_Cores",
+      "description": "All 4 E-cores (8,9,10,11)",
+      "threads": 4,
+      "affinity": "0F00",
+      "mean_mhs": 107.09,
+      "mean_package_w": 18.73,
+      "mean_pp0_w": 12.71,
+      "mean_uncore_w": 6.01,
+      "mean_j_per_hash": 1.7490835000000002e-07,
+      "mean_ecf": 80.59
+    },
+    {
+      "name": "3_Gracemont_E_Cores",
+      "description": "3 E-cores (9,10,11)",
+      "threads": 3,
+      "affinity": "0E00",
+      "mean_mhs": 79.85,
+      "mean_package_w": 18.75,
+      "mean_pp0_w": 12.59,
+      "mean_uncore_w": 6.16,
+      "mean_j_per_hash": 2.3480425e-07,
+      "mean_ecf": 59.88
+    },
+    {
+      "name": "2_Gracemont_E_Cores",
+      "description": "2 E-cores (10,11)",
+      "threads": 2,
+      "affinity": "0C00",
+      "mean_mhs": 53.58,
+      "mean_package_w": 17.44,
+      "mean_pp0_w": 10.91,
+      "mean_uncore_w": 6.54,
+      "mean_j_per_hash": 3.254777e-07,
+      "mean_ecf": 43.34
+    },
+    {
+      "name": "1_Gracemont_E_Core",
+      "description": "1 E-core (11)",
+      "threads": 1,
+      "affinity": "0800",
+      "mean_mhs": 26.83,
+      "mean_package_w": 14.1,
+      "mean_pp0_w": 7.88,
+      "mean_uncore_w": 6.21,
+      "mean_j_per_hash": 5.2529845e-07,
+      "mean_ecf": 26.77
+    },
+    {
+      "name": "4_GoldenCove_P_Cores",
+      "description": "All 4 P-cores (0,1,2,3)",
+      "threads": 4,
+      "affinity": "000F",
+      "mean_mhs": 36.17,
+      "mean_package_w": 24.67,
+      "mean_pp0_w": 17.68,
+      "mean_uncore_w": 6.99,
+      "mean_j_per_hash": 6.819312e-07,
+      "mean_ecf": 20.82
+    },
+    {
+      "name": "2_GoldenCove_P_Cores",
+      "description": "2 P-cores (0,1)",
+      "threads": 2,
+      "affinity": "0003",
+      "mean_mhs": 18.3,
+      "mean_package_w": 18.73,
+      "mean_pp0_w": 12.52,
+      "mean_uncore_w": 6.13,
+      "mean_j_per_hash": 1.0238637e-06,
+      "mean_ecf": 13.78
+    },
+    {
+      "name": "1_GoldenCove_P_Core",
+      "description": "1 P-core (0)",
+      "threads": 1,
+      "affinity": "0001",
+      "mean_mhs": 17.39,
+      "mean_package_w": 17.76,
+      "mean_pp0_w": 11.52,
+      "mean_uncore_w": 6.24,
+      "mean_j_per_hash": 1.0208870000000001e-06,
+      "mean_ecf": 13.77
+    },
+    {
+      "name": "Mixed_4E_2P",
+      "description": "4 E-cores + 2 P-cores",
+      "threads": 6,
+      "affinity": "0F03",
+      "mean_mhs": 51.81,
+      "mean_package_w": 21.23,
+      "mean_pp0_w": 14.87,
+      "mean_uncore_w": 6.25,
+      "mean_j_per_hash": 4.1126505e-07,
+      "mean_ecf": 34.45
+    }
+  ]
+}

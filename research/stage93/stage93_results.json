@@ -1,0 +1,47 @@
+{
+  "stage": "Stage 93",
+  "title": "Execution Port & Dynamic Operation-Mix Analysis",
+  "description": "Exact primitive operation mix across Canonical, Stage 57/61/64, and Stage 70; notes PMC counters unavailable.",
+  "outcome": "INCONCLUSIVE",
+  "hypothesis_status": "VERIFIED NO-GAIN",
+  "dynamic_op_mix": {
+    "canonical": {
+      "add32": 1200,
+      "xor": 1280,
+      "and": 640,
+      "or": 0,
+      "not": 128,
+      "shr": 192,
+      "rotr": 1152,
+      "total": 4592
+    },
+    "stage57_61_64": {
+      "add32": 1092,
+      "xor": 1183,
+      "and": 611,
+      "or": 0,
+      "not": 123,
+      "shr": 162,
+      "rotr": 1062,
+      "total": 4233
+    },
+    "stage70_boolean_min": {
+      "add32": 1092,
+      "xor": 1304,
+      "and": 367,
+      "or": 0,
+      "not": 0,
+      "shr": 162,
+      "rotr": 1062,
+      "total": 3987
+    }
+  },
+  "hardware_port_pmc_counters": "NOT MEASURED ON CURRENT HARDWARE (requires perf/VTune/uProf kernel driver)",
+  "aggregate_summary": {
+    "stage70_add32_share_pct": 27.39,
+    "stage70_bitwise_share_pct": 72.61,
+    "additional_arithmetic_ops_saved": 0,
+    "exactness_verified": true
+  },
+  "interpretation": "Dynamic op mix for Stage 70 (3987 ops): add32=1092 (27.4%), xor=1304, and=367, rotr=1062, shr=162, not=0. Marked INCONCLUSIVE for hardware port contention because CPU PMC counters are unavailable on this host."
+}

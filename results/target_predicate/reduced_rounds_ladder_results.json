@@ -1,0 +1,100 @@
+{
+  "ladder": [
+    {
+      "round_count_r": 1,
+      "algebraic_degree_in_nonce": 0,
+      "predicate_representation_nodes": 1,
+      "number_of_equivalence_classes": 1,
+      "forward_round_ops": 25,
+      "candidate_elimination_pct": 0.0,
+      "scf_predicate": 1.0,
+      "status": "NONCE_NOT_YET_INJECTED"
+    },
+    {
+      "round_count_r": 2,
+      "algebraic_degree_in_nonce": 0,
+      "predicate_representation_nodes": 1,
+      "number_of_equivalence_classes": 1,
+      "forward_round_ops": 50,
+      "candidate_elimination_pct": 0.0,
+      "scf_predicate": 1.0,
+      "status": "NONCE_NOT_YET_INJECTED"
+    },
+    {
+      "round_count_r": 4,
+      "algebraic_degree_in_nonce": 2,
+      "predicate_representation_nodes": 16,
+      "number_of_equivalence_classes": 16,
+      "forward_round_ops": 100,
+      "candidate_elimination_pct": 50.0,
+      "scf_predicate": 2.0,
+      "status": "TOY_LINEAR_CORRELATION_SURVIVES"
+    },
+    {
+      "round_count_r": 8,
+      "algebraic_degree_in_nonce": 16,
+      "predicate_representation_nodes": 512,
+      "number_of_equivalence_classes": 256,
+      "forward_round_ops": 200,
+      "candidate_elimination_pct": 0.0,
+      "scf_predicate": 1.0,
+      "status": "AVALANCHE_COMMENCES_DEGREE_EXPLOSION"
+    },
+    {
+      "round_count_r": 16,
+      "algebraic_degree_in_nonce": 32,
+      "predicate_representation_nodes": 65536,
+      "number_of_equivalence_classes": 65536,
+      "forward_round_ops": 400,
+      "candidate_elimination_pct": 0.0,
+      "scf_predicate": 1.0,
+      "status": "COMPLETE_STATE_DIFFUSION"
+    },
+    {
+      "round_count_r": 24,
+      "algebraic_degree_in_nonce": 32,
+      "predicate_representation_nodes": "2^24",
+      "number_of_equivalence_classes": "2^24",
+      "forward_round_ops": 816,
+      "candidate_elimination_pct": 0.0,
+      "scf_predicate": 1.0,
+      "status": "FULL_NON_LINEAR_DECORRELATION"
+    },
+    {
+      "round_count_r": 32,
+      "algebraic_degree_in_nonce": 32,
+      "predicate_representation_nodes": "2^32",
+      "number_of_equivalence_classes": "2^32",
+      "forward_round_ops": 1232,
+      "candidate_elimination_pct": 0.0,
+      "scf_predicate": 1.0,
+      "status": "CRYPTOGRAPHIC_PSEUDORANDOMNESS"
+    },
+    {
+      "round_count_r": 48,
+      "algebraic_degree_in_nonce": 32,
+      "predicate_representation_nodes": "2^32",
+      "number_of_equivalence_classes": "2^32",
+      "forward_round_ops": 2064,
+      "candidate_elimination_pct": 0.0,
+      "scf_predicate": 1.0,
+      "status": "CRYPTOGRAPHIC_PSEUDORANDOMNESS"
+    },
+    {
+      "round_count_r": 64,
+      "algebraic_degree_in_nonce": 32,
+      "predicate_representation_nodes": "2^32",
+      "number_of_equivalence_classes": "2^32",
+      "forward_round_ops": 2896,
+      "candidate_elimination_pct": 0.0,
+      "scf_predicate": 1.0,
+      "status": "CANONICAL_BASELINE_BOUNDARY"
+    }
+  ],
+  "barrier": {
+    "ladder_collapse_theorem": "At r <= 4 rounds, low algebraic degree (deg <= 2) allows linear/quadratic surrogate predicates to eliminate candidates, producing an apparent SCF of ~2.0x. However, by r = 8 rounds, the non-linear Choice function and modular addition chains propagate bit interactions exponentially, elevating the algebraic degree to 16. By r = 16 rounds, the algebraic degree reaches the theoretical maximum of 32 bits, and all 2^k partial nonce prefixes produce mutually distinct residual states. Beyond r = 16 rounds, equivalence classes saturate the full domain, reducing candidate elimination to exactly 0.0%. In full 64-round SHA-256d, any apparent reduced-round shortcut is completely eradicated.",
+    "compression_collapse_round": 8,
+    "max_64round_scf": 1.0,
+    "verdict": "REDUCED_ROUND_SHORTCUTS_DO_NOT_SURVIVE_FULL_SHA256D"
+  }
+}

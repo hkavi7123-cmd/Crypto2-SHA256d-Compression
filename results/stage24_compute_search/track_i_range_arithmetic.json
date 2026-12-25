@@ -1,0 +1,11 @@
+{
+  "initial_range_width": 16,
+  "round3_modular_addition_contiguous": true,
+  "round4_rotr6_disjoint_components": 16,
+  "round4_rotr11_disjoint_components": 16,
+  "round4_sigma1_disjoint_components": 16,
+  "exact_range_collapse_round": 4,
+  "collapse_mechanism": "Bit rotation + XOR shatters contiguous intervals into N disjoint singleton intervals",
+  "memory_growth_verdict": "DEGENERATES_TO_EXHAUSTIVE_POINT_ENUMERATION",
+  "mathematical_proof": "Let R = [a, b] be a contiguous integer interval with width w = b - a + 1. Under modular addition (+ mod 2^32), R remains contiguous unless it crosses 2^32, in which case it splits into 2 intervals. However, under circular bit rotation ROTR_k, adjacent integers x and x+1 differ by 2^(32-k) whenever a bit crosses the boundary. Applying Sigma_1 = ROTR6 ^ ROTR11 ^ ROTR25 immediately shatters the interval into w completely disconnected components separated by large power-of-two gaps. Tracking the exact range requires storing w disjoint intervals, which is isomorphic to enumerating all w individual points. If interval union/bounding box is used instead, the interval expands to [0, 2^32 - 1] at Round 4. Exact range arithmetic cannot compress SHA-256 state evaluations."
+}

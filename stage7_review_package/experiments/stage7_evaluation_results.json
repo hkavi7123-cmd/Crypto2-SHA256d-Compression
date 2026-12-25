@@ -1,0 +1,44 @@
+{
+  "candidate_algorithms": {
+    "algorithm_1_mitm": {
+      "name": "Bidirectional Meet-in-the-Middle (MitM)",
+      "split_round": 32,
+      "c_forward_ops": 768,
+      "c_backward_ops": 896,
+      "c_new_ops": 1664,
+      "c_precompute": 0,
+      "gain": 1.0048076923076923,
+      "poW_feasibility": "Fails for PoW search because target interval H < T spans 2^224 states, precluding a unique backward starting state.",
+      "decision": "REJECT"
+    },
+    "algorithm_2_divide_and_conquer": {
+      "name": "Recursive Divide-and-Conquer Dyadic Evaluation",
+      "c_new_ops": 1532,
+      "c_precompute": 140,
+      "gain": 1.0913838120104438,
+      "decision": "PARTIAL (Equivalent to Streamlined Pipeline)"
+    },
+    "algorithm_3_drdp": {
+      "name": "Streamlined Dual-Register Direct Pipeline (DRDP)",
+      "c_baseline_ops": 1672,
+      "c_new_ops": 1532,
+      "c_precompute_ops": 140,
+      "fundamental_gain": 1.0913838120104438,
+      "reduction_pct": 8.373205741626794,
+      "formally_verified": true,
+      "benchmark_trials": 50000,
+      "runtime_seconds": 4.619750200014096,
+      "status": "BEST VALIDATED EXACT ALGORITHM"
+    },
+    "algorithm_4_table_interpolation": {
+      "name": "Hybrid Symbolic-Concrete Table Interpolation",
+      "memory_footprint_bytes": 1048576,
+      "cache_penalty": "L1 cache latency (4 cycles) exceeds ALU latency (1 cycle)",
+      "measured_software_speedup": 0.45,
+      "decision": "REJECT (Regression)"
+    }
+  },
+  "best_algorithm_name": "Streamlined Dual-Register Direct Pipeline (DRDP)",
+  "best_fundamental_gain": 1.0913838120104438,
+  "remaining_deficit_to_10e9": 916267942.5837321
+}

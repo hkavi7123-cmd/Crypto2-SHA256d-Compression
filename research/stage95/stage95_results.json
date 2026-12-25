@@ -1,0 +1,30 @@
+{
+  "stage": "Stage 95",
+  "title": "Energy Efficiency & Power-Telemetry Assessment",
+  "description": "Honest assessment separating analytical operation ratios from unmeasured physical electrical energy.",
+  "outcome": "INCONCLUSIVE",
+  "hypothesis_status": "HARDWARE-LIMITED",
+  "physical_measurements": {
+    "joules_per_hash": "NOT MEASURED ON CURRENT HARDWARE",
+    "package_power_watts": "NOT MEASURED ON CURRENT HARDWARE",
+    "pp0_core_power_watts": "NOT MEASURED ON CURRENT HARDWARE",
+    "uncore_power_watts": "NOT MEASURED ON CURRENT HARDWARE",
+    "hashes_per_joule": "NOT MEASURED ON CURRENT HARDWARE",
+    "reason": "NOT MEASURED ON CURRENT HARDWARE (requires privileged RAPL/uProf/external power meter)",
+    "reproduction_requirements": "Linux perf power/energy-pkg/ or AMD uProf / Intel RAPL / external wall power meter over >=60s steady-state load."
+  },
+  "analytical_op_ratio_not_energy": {
+    "canonical_primitive_ops": 4592,
+    "stage57_61_64_primitive_ops": 4233,
+    "stage70_primitive_ops": 3987,
+    "stage64_op_ratio_vs_canonical": 0.921821,
+    "stage70_op_ratio_vs_canonical": 0.868249,
+    "warning": "Operation ratios DO NOT equal physical Joules/hash reduction due to static leakage, memory/uncore power, and ISA instruction fusion."
+  },
+  "aggregate_summary": {
+    "physical_energy_measured": false,
+    "exactness_verified": true,
+    "additional_arithmetic_ops_saved": 0
+  },
+  "interpretation": "Physical Joules/hash and package power are NOT MEASURED ON CURRENT HARDWARE (privileged RAPL/uProf/external power meter required). Previously hardcoded 9.0435% J/hash reduction was removed because op count ratio does not establish physical energy savings. Analytical op ratio is reported separately (Stage 64: 0.9218, Stage 70: 0.8682 vs canonical)."
+}

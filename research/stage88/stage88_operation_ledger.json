@@ -1,0 +1,35 @@
+{
+  "stage": "Stage 88",
+  "scaling_results": [
+    {
+      "workers": 1,
+      "elapsed_sec": 0.056957,
+      "throughput_hps": 71914.2,
+      "speedup_vs_1_worker": 1.0,
+      "parallel_efficiency": 1.0
+    },
+    {
+      "workers": 2,
+      "elapsed_sec": 0.112288,
+      "throughput_hps": 36477.8,
+      "speedup_vs_1_worker": 0.507,
+      "parallel_efficiency": 0.254
+    },
+    {
+      "workers": 4,
+      "elapsed_sec": 0.274502,
+      "throughput_hps": 14921.6,
+      "speedup_vs_1_worker": 0.207,
+      "parallel_efficiency": 0.052
+    },
+    {
+      "workers": 8,
+      "elapsed_sec": 0.556709,
+      "throughput_hps": 7357.5,
+      "speedup_vs_1_worker": 0.102,
+      "parallel_efficiency": 0.013
+    }
+  ],
+  "hypothesis_status": "VERIFIED NO-GAIN",
+  "outcome": "PASS"
+}

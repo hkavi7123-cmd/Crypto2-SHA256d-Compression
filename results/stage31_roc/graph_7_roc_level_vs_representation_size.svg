@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+<rect width="800" height="450" fill="#1e1e2e" rx="8"/>
+<text x="400.0" y="36" fill="#cdd6f4" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Graph 7: Recursive ROC Level vs Memory Footprint (Bytes / Candidate)</text>
+<text x="25" y="225.0" fill="#a6adc8" font-family="sans-serif" font-size="13" transform="rotate(-90 25 225.0)" text-anchor="middle">Representation Footprint (Bytes / Hash)</text>
+<line x1="90" y1="370.0" x2="750" y2="370.0" stroke="#313244" stroke-dasharray="4"/>
+<text x="80" y="374.0" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">0.0</text>
+<line x1="90" y1="292.5" x2="750" y2="292.5" stroke="#313244" stroke-dasharray="4"/>
+<text x="80" y="296.5" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">18.4</text>
+<line x1="90" y1="215.0" x2="750" y2="215.0" stroke="#313244" stroke-dasharray="4"/>
+<text x="80" y="219.0" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">36.8</text>
+<line x1="90" y1="137.5" x2="750" y2="137.5" stroke="#313244" stroke-dasharray="4"/>
+<text x="80" y="141.5" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">55.2</text>
+<line x1="90" y1="60.0" x2="750" y2="60.0" stroke="#313244" stroke-dasharray="4"/>
+<text x="80" y="64.0" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">73.6</text>
+<rect x="113.1" y="235.2" width="85.8" height="134.8" fill="#f9e2af" rx="4"/>
+<text x="156.0" y="227.2173913043478" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">32.0</text>
+<text x="156.0" y="394" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="middle">Level 0</text>
+<rect x="245.1" y="201.5" width="85.8" height="168.5" fill="#f9e2af" rx="4"/>
+<text x="288.0" y="193.52173913043475" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">40.0</text>
+<text x="288.0" y="394" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="middle">Level 1</text>
+<rect x="377.1" y="167.8" width="85.8" height="202.2" fill="#f9e2af" rx="4"/>
+<text x="420.0" y="159.82608695652175" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">48.0</text>
+<text x="420.0" y="394" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="middle">Level 2</text>
+<rect x="509.1" y="134.1" width="85.8" height="235.9" fill="#f9e2af" rx="4"/>
+<text x="552.0" y="126.13043478260869" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">56.0</text>
+<text x="552.0" y="394" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="middle">Level 3</text>
+<rect x="641.1" y="100.4" width="85.8" height="269.6" fill="#f9e2af" rx="4"/>
+<text x="684.0" y="92.43478260869563" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">64.0</text>
+<text x="684.0" y="394" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="middle">Level 4</text>
+</svg>

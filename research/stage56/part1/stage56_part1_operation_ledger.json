@@ -1,0 +1,50 @@
+{
+  "aggregate": {
+    "FN": 0,
+    "FP": 0,
+    "Factorized_Engine_CCF": 1.0059496720653192,
+    "Total_Experimental_CCF": 0.39677373372612373,
+    "alpha_measured": 0.9940855171679673,
+    "candidate_specific_schedule_operations": 673848,
+    "candidates": 512,
+    "canonical_oracle_verification_work": 3604992,
+    "canonical_schedule_work": 688128,
+    "digest_mismatches": 0,
+    "exact": true,
+    "factorization_setup_operations": 56,
+    "factorized_schedule_work": 673904,
+    "full_sha256d_baseline_work": 2404944,
+    "full_sha256d_factorized_work": 2390720,
+    "gross_operations_eliminated": 14280,
+    "headers": 2,
+    "net_operations_eliminated": 14224,
+    "predicate_mismatches": 0,
+    "reconstruction_mismatches": 0,
+    "reusable_schedule_operations": 28,
+    "schedule_verification_work": 65536,
+    "setup_overhead": 56,
+    "state_mismatches": 0,
+    "total_experimental_work": 6061248
+  },
+  "header_results": [
+    {
+      "candidates_count": 256,
+      "canonical_schedule_work": 344064,
+      "factorized_schedule_work": 336924,
+      "gross_ops_eliminated": 7140,
+      "net_ops_eliminated": 7112,
+      "setup_ops": 28,
+      "template_name": "genesis"
+    },
+    {
+      "candidates_count": 256,
+      "canonical_schedule_work": 344064,
+      "factorized_schedule_work": 336924,
+      "gross_ops_eliminated": 7140,
+      "net_ops_eliminated": 7112,
+      "setup_ops": 28,
+      "template_name": "block1"
+    }
+  ],
+  "interpretation": "Independently validated Stage 55 factorization across 512 candidates. Gross schedule ops eliminated: 14,280. Setup overhead: 56. Net SHA-256 operations eliminated: 14,224. Factorized Engine CCF: 1.005950, alpha: 0.994086 (< 1.0). Zero reconstruction, state, digest, or predicate mismatches."
+}

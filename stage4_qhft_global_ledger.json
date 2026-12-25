@@ -1,0 +1,8 @@
+{
+  "stage": "STAGE4.QHFT",
+  "ledger_name": "stage4_qhft_global_ledger",
+  "classical_baseline": 3346.0,
+  "unique_new_credits": 0,
+  "historical_baseline_integrated_count": 510,
+  "status": "AUTHORITATIVE_BASELINE_PRESERVED"
+}

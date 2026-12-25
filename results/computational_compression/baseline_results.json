@@ -1,0 +1,7 @@
+{
+  "num_candidates": 1000,
+  "elapsed_seconds": 0.4326,
+  "hashes_per_second": 2311.51,
+  "canonical_ops_per_candidate": 3346,
+  "total_logical_operations": 3346000
+}

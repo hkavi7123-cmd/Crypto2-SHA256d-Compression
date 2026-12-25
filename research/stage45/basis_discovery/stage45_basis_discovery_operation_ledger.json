@@ -1,0 +1,100 @@
+{
+  "operation_model": {
+    "schedule_expansion_word": 14,
+    "round": 26,
+    "feedforward_add": 1,
+    "full_compression": 2344,
+    "sha256d_three_compression_baseline": 7032,
+    "xor_basis_vector_elimination": "one unit per executed 64-bit vector XOR and per pivot probe",
+    "coefficient_generation": "one unit per coordinate XOR and set coefficient bit emitted",
+    "encoding": "one unit per residual information bit scanned plus fixed-width coefficient bits written",
+    "verification": "one unit per residual/full-state equality field and one unit per digest-byte comparison plus FP/FN bit count event",
+    "oracle": "same SHA logical-operation model applied to three canonical SHA-256 compression blocks, plus oracle invocation count in JSON"
+  },
+  "per_N_operation_counts": {
+    "16": {
+      "C_basis_construction": 74,
+      "C_encoding": 1152,
+      "C_coefficient_generation": 82,
+      "C_residual_generation": 75168,
+      "C_preprocessing": 2422,
+      "C_reconstruction": 62793,
+      "C_verification": 1584,
+      "C_oracle": 112512,
+      "C_total": 255787
+    },
+    "64": {
+      "C_basis_construction": 532,
+      "C_encoding": 5120,
+      "C_coefficient_generation": 544,
+      "C_residual_generation": 300672,
+      "C_preprocessing": 2422,
+      "C_reconstruction": 251280,
+      "C_verification": 6336,
+      "C_oracle": 450048,
+      "C_total": 1016954
+    },
+    "256": {
+      "C_basis_construction": 2738,
+      "C_encoding": 20480,
+      "C_coefficient_generation": 2752,
+      "C_residual_generation": 1202688,
+      "C_preprocessing": 2422,
+      "C_reconstruction": 1005408,
+      "C_verification": 25344,
+      "C_oracle": 1800192,
+      "C_total": 4062024
+    },
+    "1024": {
+      "C_basis_construction": 13039,
+      "C_encoding": 90112,
+      "C_coefficient_generation": 13056,
+      "C_residual_generation": 4810752,
+      "C_preprocessing": 2422,
+      "C_reconstruction": 4022656,
+      "C_verification": 101376,
+      "C_oracle": 7200768,
+      "C_total": 16254181
+    },
+    "4096": {
+      "C_basis_construction": 66026,
+      "C_encoding": 360448,
+      "C_coefficient_generation": 66048,
+      "C_residual_generation": 19243008,
+      "C_preprocessing": 2422,
+      "C_reconstruction": 16097536,
+      "C_verification": 405504,
+      "C_oracle": 28803072,
+      "C_total": 65044064
+    },
+    "16384": {
+      "C_basis_construction": 349158,
+      "C_encoding": 1572864,
+      "C_coefficient_generation": 349184,
+      "C_residual_generation": 76972032,
+      "C_preprocessing": 2422,
+      "C_reconstruction": 64432640,
+      "C_verification": 1622016,
+      "C_oracle": 115212288,
+      "C_total": 260512604
+    }
+  },
+  "category_totals": {
+    "C_basis_construction": 431567,
+    "C_encoding": 2050176,
+    "C_coefficient_generation": 431666,
+    "C_residual_generation": 102604320,
+    "C_preprocessing": 14532,
+    "C_reconstruction": 85872313,
+    "C_verification": 2162160,
+    "C_oracle": 153578880,
+    "C_total": 347145614
+  },
+  "C_total": 347145614,
+  "candidate_count": 21840,
+  "C_per_candidate": 15894.945695970697,
+  "canonical_baseline_work_same_model": 153578880,
+  "CCF_vs_same_model_baseline": 0.44240478291049357,
+  "accounting_identity_holds": true,
+  "scope_note": "Discovery experiment includes residual trace extraction and complete reconstructed SHA-256d continuation; it does not evaluate whether transforming the basis is cheaper than direct candidate processing."
+}

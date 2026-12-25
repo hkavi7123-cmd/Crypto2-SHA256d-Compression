@@ -1,0 +1,23 @@
+{
+  "project": "Crypto2 SHA-256d Platform",
+  "status": "Complete & Validated",
+  "stage_range": "Stage 1 to Stage 66",
+  "verified_stage_ceiling": "Stage 65",
+  "compression_floor_stage": "Stage 66 (FALSIFIED Lower Bound)",
+  "canonical_ops_per_candidate": 4688,
+  "cumulative_engine_ops_per_candidate": 4264,
+  "gross_ops_saved_per_candidate": 424,
+  "header_setup_ops": 163,
+  "max_engine_ccf": 1.0996915,
+  "asymptotic_alpha": 0.909346,
+  "cumulative_net_ops_eliminated": 13875174,
+  "exactness_verified": true,
+  "hash_mismatches": 0,
+  "state_mismatches": 0,
+  "digest_mismatches": 0,
+  "predicate_mismatches": 0,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "blockchain_vectors_verified": 6,
+  "active_tests_passed": 45
+}

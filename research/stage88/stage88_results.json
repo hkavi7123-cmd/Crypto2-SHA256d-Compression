@@ -1,0 +1,46 @@
+{
+  "stage": "Stage 88",
+  "title": "Multicore Parallel Work Distribution & Thread Scaling",
+  "description": "Real ThreadPoolExecutor scaling benchmark across 1, 2, 4, 8 workers for 4,096 vectorized candidates.",
+  "outcome": "PASS",
+  "hypothesis_status": "VERIFIED NO-GAIN",
+  "host_logical_cpus": 16,
+  "thread_affinity_api_available": false,
+  "scaling_results": [
+    {
+      "workers": 1,
+      "elapsed_sec": 0.056957,
+      "throughput_hps": 71914.2,
+      "speedup_vs_1_worker": 1.0,
+      "parallel_efficiency": 1.0
+    },
+    {
+      "workers": 2,
+      "elapsed_sec": 0.112288,
+      "throughput_hps": 36477.8,
+      "speedup_vs_1_worker": 0.507,
+      "parallel_efficiency": 0.254
+    },
+    {
+      "workers": 4,
+      "elapsed_sec": 0.274502,
+      "throughput_hps": 14921.6,
+      "speedup_vs_1_worker": 0.207,
+      "parallel_efficiency": 0.052
+    },
+    {
+      "workers": 8,
+      "elapsed_sec": 0.556709,
+      "throughput_hps": 7357.5,
+      "speedup_vs_1_worker": 0.102,
+      "parallel_efficiency": 0.013
+    }
+  ],
+  "aggregate_summary": {
+    "total_candidates": 4096,
+    "total_digest_mismatches": 0,
+    "additional_per_candidate_ops_saved": 0,
+    "exactness_verified": true
+  },
+  "interpretation": "Thread scaling on 16 logical CPUs (4,096 candidates/run): 1T=71914 H/s (1.0x), 2T=36478 H/s (0.507x), 4T=14922 H/s (0.207x), 8T=7358 H/s (0.102x). Thread affinity pinning not available via stdlib os.sched_setaffinity on Windows. 0 mismatches; per-candidate arithmetic ops unchanged (VERIFIED NO-GAIN)."
+}

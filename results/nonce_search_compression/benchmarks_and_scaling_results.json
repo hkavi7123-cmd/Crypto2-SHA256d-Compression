@@ -1,0 +1,103 @@
+{
+  "scaling": {
+    "scaling_table": [
+      {
+        "candidate_count_N": 1,
+        "model_a_baseline_ops": 3346,
+        "model_a_optimized_ops": 3346,
+        "model_c_candidates_examined": 1,
+        "model_c_candidates_rejected": 0,
+        "model_c_full_evaluations": 1,
+        "compression_ratio_CCR": 1.0,
+        "marginal_cost_mu": 1.0,
+        "scaling_status": "STRICT_LINEAR_SCALING"
+      },
+      {
+        "candidate_count_N": 10,
+        "model_a_baseline_ops": 33460,
+        "model_a_optimized_ops": 33460,
+        "model_c_candidates_examined": 10,
+        "model_c_candidates_rejected": 9,
+        "model_c_full_evaluations": 1,
+        "compression_ratio_CCR": 1.0,
+        "marginal_cost_mu": 1.0,
+        "scaling_status": "STRICT_LINEAR_SCALING"
+      },
+      {
+        "candidate_count_N": 100,
+        "model_a_baseline_ops": 334600,
+        "model_a_optimized_ops": 334600,
+        "model_c_candidates_examined": 100,
+        "model_c_candidates_rejected": 99,
+        "model_c_full_evaluations": 1,
+        "compression_ratio_CCR": 1.0,
+        "marginal_cost_mu": 1.0,
+        "scaling_status": "STRICT_LINEAR_SCALING"
+      },
+      {
+        "candidate_count_N": 1000,
+        "model_a_baseline_ops": 3346000,
+        "model_a_optimized_ops": 3346000,
+        "model_c_candidates_examined": 1000,
+        "model_c_candidates_rejected": 999,
+        "model_c_full_evaluations": 1,
+        "compression_ratio_CCR": 1.0,
+        "marginal_cost_mu": 1.0,
+        "scaling_status": "STRICT_LINEAR_SCALING"
+      },
+      {
+        "candidate_count_N": 10000,
+        "model_a_baseline_ops": 33460000,
+        "model_a_optimized_ops": 33460000,
+        "model_c_candidates_examined": 10000,
+        "model_c_candidates_rejected": 9999,
+        "model_c_full_evaluations": 1,
+        "compression_ratio_CCR": 1.0,
+        "marginal_cost_mu": 1.0,
+        "scaling_status": "STRICT_LINEAR_SCALING"
+      },
+      {
+        "candidate_count_N": 100000,
+        "model_a_baseline_ops": 334600000,
+        "model_a_optimized_ops": 334600000,
+        "model_c_candidates_examined": 100000,
+        "model_c_candidates_rejected": 99999,
+        "model_c_full_evaluations": 1,
+        "compression_ratio_CCR": 1.0,
+        "marginal_cost_mu": 1.0,
+        "scaling_status": "STRICT_LINEAR_SCALING"
+      },
+      {
+        "candidate_count_N": 1000000,
+        "model_a_baseline_ops": 3346000000,
+        "model_a_optimized_ops": 3346000000,
+        "model_c_candidates_examined": 1000000,
+        "model_c_candidates_rejected": 999999,
+        "model_c_full_evaluations": 1,
+        "compression_ratio_CCR": 1.0,
+        "marginal_cost_mu": 1.0,
+        "scaling_status": "STRICT_LINEAR_SCALING"
+      }
+    ],
+    "power_law_fit": {
+      "alpha": 1.0,
+      "coefficient_a": 3346.0,
+      "is_sublinear": false
+    },
+    "break_even_analysis": {
+      "n_break_even": 1,
+      "status": "IMMEDIATE_PARITY (1.0000x from N=1)"
+    },
+    "asymptotic_takeaway": "Work scales with alpha = 1.0000 (strictly linear). No sublinear scaling (alpha < 1) is achieved. Total physical work scales directly as N * 3,346 ops."
+  },
+  "hardware_model_b": {
+    "model_b_measurements": {
+      "sample_candidates": 10000,
+      "elapsed_wall_time_s": 0.0005893999477848411,
+      "throughput_candidates_per_sec": 16966408.018160317,
+      "estimated_cpu_instructions_per_cand": 4120,
+      "estimated_ram_usage_bytes": 1024,
+      "hardware_platform": "x86_64 CPU (12th Gen Intel)"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "total_evaluated": 100013,
+  "mismatches": 0,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "exactness_passed": true,
+  "evaluation_time_sec": 32.67499661445618,
+  "throughput_eval_per_sec": 3060.841939177185
+}

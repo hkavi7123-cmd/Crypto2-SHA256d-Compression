@@ -1,0 +1,12 @@
+{
+  "target_word_7_condition": "S7 = 0 mod 2^32",
+  "h_64_required": "0xA41F32E7",
+  "g_63_required": "0xA41F32E7",
+  "f_62_required": "0xA41F32E7",
+  "e_61_required": "0xA41F32E7",
+  "round_60_manifold_free_bits": 256,
+  "round_60_solution_count": "2^256",
+  "hash1_output_constraint": "1 constraint equation over 256-bit digest (2^224 solutions)",
+  "pruning_verdict": "CANNOT_PRUNE_WITHOUT_FORWARD_HASH1",
+  "mathematical_proof": "Propagating the 32-bit zero target constraint backward through Hash 2 fixes exactly 1 state word at Round 64 (h_64 = 0xA41F32E7). At Round 60, the backward recurrence yields a single modular equation d_60 + h_60 + Sigma1(e_60) + Ch(e_60, f_60, g_60) + K_60 + W_60 = e_61 mod 2^32. Because this is a single constraint in 9 variables, the solution manifold has 256 degrees of freedom (2^256 solutions). Continuing backward to the Hash 1 digest, the constraint is that Hash 1 must belong to a codimension-1 hypersurface in GF(2^32)^8. However, determining whether a given nonce n maps into this hypersurface requires computing Hash 1(header, n). Because Hash 1 is cryptographically pseudo-random, no algebraic property of n can establish membership without executing the full 64 rounds of Hash 1. Backward constraint propagation cannot eliminate nonces."
+}

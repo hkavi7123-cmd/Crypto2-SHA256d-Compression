@@ -1,0 +1,90 @@
+{
+  "analysis": "EXACT_NONCE_INTERVAL_PRUNING_FALSIFIED",
+  "intervals_evaluated": {
+    "k_2": {
+      "interval_size": 2,
+      "round3_state_width": 1,
+      "round4_sigma1_span": 65011584,
+      "round4_space_coverage_pct": 1.5136688951201898,
+      "actual_hashes_min": "0x039e273100f675d09555b4ec1142c06f15388911a049b7789ad65a55b7a10949",
+      "actual_hashes_max": "0xffa4a1b084e6a0da3067051d9c7f67a2746a0dfb2ec0b90b2a192d8bbc67d7b7",
+      "conservative_interval_min": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "conservative_interval_max": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "interval_pruning_possible": false,
+      "falsification_reason": "Conservative interval lower bound wraps to 0 within 4 rounds. Because 0 <= Target, the interval bound ALWAYS contains the target and zero intervals can be pruned without full evaluation."
+    },
+    "k_4": {
+      "interval_size": 4,
+      "round3_state_width": 3,
+      "round4_sigma1_span": 195034752,
+      "round4_space_coverage_pct": 4.5410066853605695,
+      "actual_hashes_min": "0x039e273100f675d09555b4ec1142c06f15388911a049b7789ad65a55b7a10949",
+      "actual_hashes_max": "0xffa4a1b084e6a0da3067051d9c7f67a2746a0dfb2ec0b90b2a192d8bbc67d7b7",
+      "conservative_interval_min": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "conservative_interval_max": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "interval_pruning_possible": false,
+      "falsification_reason": "Conservative interval lower bound wraps to 0 within 4 rounds. Because 0 <= Target, the interval bound ALWAYS contains the target and zero intervals can be pruned without full evaluation."
+    },
+    "k_8": {
+      "interval_size": 8,
+      "round3_state_width": 7,
+      "round4_sigma1_span": 455081088,
+      "round4_space_coverage_pct": 10.59568226584133,
+      "actual_hashes_min": "0x039e273100f675d09555b4ec1142c06f15388911a049b7789ad65a55b7a10949",
+      "actual_hashes_max": "0xffa4a1b084e6a0da3067051d9c7f67a2746a0dfb2ec0b90b2a192d8bbc67d7b7",
+      "conservative_interval_min": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "conservative_interval_max": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "interval_pruning_possible": false,
+      "falsification_reason": "Conservative interval lower bound wraps to 0 within 4 rounds. Because 0 <= Target, the interval bound ALWAYS contains the target and zero intervals can be pruned without full evaluation."
+    },
+    "k_16": {
+      "interval_size": 16,
+      "round3_state_width": 15,
+      "round4_sigma1_span": 975173760,
+      "round4_space_coverage_pct": 22.705033426802846,
+      "actual_hashes_min": "0x039e273100f675d09555b4ec1142c06f15388911a049b7789ad65a55b7a10949",
+      "actual_hashes_max": "0xffa4a1b084e6a0da3067051d9c7f67a2746a0dfb2ec0b90b2a192d8bbc67d7b7",
+      "conservative_interval_min": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "conservative_interval_max": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "interval_pruning_possible": false,
+      "falsification_reason": "Conservative interval lower bound wraps to 0 within 4 rounds. Because 0 <= Target, the interval bound ALWAYS contains the target and zero intervals can be pruned without full evaluation."
+    },
+    "k_64": {
+      "interval_size": 64,
+      "round3_state_width": 63,
+      "round4_sigma1_span": 4290772736,
+      "round4_space_coverage_pct": 99.90233781279585,
+      "actual_hashes_min": "0x039e273100f675d09555b4ec1142c06f15388911a049b7789ad65a55b7a10949",
+      "actual_hashes_max": "0xffa4a1b084e6a0da3067051d9c7f67a2746a0dfb2ec0b90b2a192d8bbc67d7b7",
+      "conservative_interval_min": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "conservative_interval_max": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "interval_pruning_possible": false,
+      "falsification_reason": "Conservative interval lower bound wraps to 0 within 4 rounds. Because 0 <= Target, the interval bound ALWAYS contains the target and zero intervals can be pruned without full evaluation."
+    },
+    "k_256": {
+      "interval_size": 256,
+      "round3_state_width": 255,
+      "round4_sigma1_span": 4290772736,
+      "round4_space_coverage_pct": 99.90233781279585,
+      "actual_hashes_min": "0x021f24b49e597f804dc50e441930975d8781a4f3c8872426a51b5940d12c5897",
+      "actual_hashes_max": "0xffa4a1b084e6a0da3067051d9c7f67a2746a0dfb2ec0b90b2a192d8bbc67d7b7",
+      "conservative_interval_min": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "conservative_interval_max": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "interval_pruning_possible": false,
+      "falsification_reason": "Conservative interval lower bound wraps to 0 within 4 rounds. Because 0 <= Target, the interval bound ALWAYS contains the target and zero intervals can be pruned without full evaluation."
+    },
+    "k_1024": {
+      "interval_size": 1024,
+      "round3_state_width": 1023,
+      "round4_sigma1_span": 4290772736,
+      "round4_space_coverage_pct": 99.90233781279585,
+      "actual_hashes_min": "0x000c6fcdfc42c23f7f096313dc168fb68b8999aa80dd877ef0cd22737ed35b39",
+      "actual_hashes_max": "0xffa4a1b084e6a0da3067051d9c7f67a2746a0dfb2ec0b90b2a192d8bbc67d7b7",
+      "conservative_interval_min": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "conservative_interval_max": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "interval_pruning_possible": false,
+      "falsification_reason": "Conservative interval lower bound wraps to 0 within 4 rounds. Because 0 <= Target, the interval bound ALWAYS contains the target and zero intervals can be pruned without full evaluation."
+    }
+  },
+  "mathematical_proof": "Let I = [n, n+k] be an interval of nonces. At Round 3 of Hash 1, the state variable e_3 has width k. At Round 4, the non-linear bitwise diffusion function Sigma_1(x) = ROTR6(x) ^ ROTR11(x) ^ ROTR25(x) maps adjacent integers to Hamming-separated elements spanning the entire range [0, 2^32 - 1]. Under interval arithmetic, the bounding interval of (x + y) mod 2^32 wraps whenever low + high >= 2^32, collapsing the interval to [0, 2^32 - 1] by Round 5. Consequently, the output interval bound of SHA-256d for any interval k >= 2 is identically [0, 2^256 - 1]. Because Target >= 0, the condition [min_bound > Target] NEVER holds. No interval of nonces can be proven to fail the target without evaluating individual candidates."
+}

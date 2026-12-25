@@ -1,0 +1,65 @@
+{
+  "frozen_metadata": {
+    "creation_timestamp": "2026-10-02T00:25:00Z",
+    "description": "Immutable baseline ledger preserving authoritative verified records prior to Direct Compression implementation",
+    "host_platform": "Intel Core i5-12450HX (Single 16GB Laptop, 4P + 4E cores, 12 threads)"
+  },
+  "frozen_records": {
+    "stage10_baseline": {
+      "logical_ops_per_candidate": 3472,
+      "effective_ops_per_candidate": 3088,
+      "status": "FROZEN_BASELINE"
+    },
+    "stage27_physical_reference": {
+      "hashrate_mhs": 108.0,
+      "package_watts": 25.80,
+      "joules_per_hash": 2.388e-7,
+      "package_ecf": 58.87,
+      "ccf": 1.0000,
+      "status": "FROZEN_REFERENCE"
+    },
+    "stage28_nexus": {
+      "ccf": 0.9913,
+      "scaling_alpha": 0.999842,
+      "status": "FROZEN_FALSIFICATION"
+    },
+    "stage29_predicate_compression": {
+      "average_effective_ops": 3000,
+      "worst_case_ops": 3088,
+      "ccf": 1.0293,
+      "scaling_alpha": 1.000000,
+      "exactness": {
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0
+      },
+      "status": "AUTHORITATIVE_ALGORITHMIC_RECORD"
+    },
+    "stage30_whole_package_energy": {
+      "cores": "4 E-cores (affinity 0x0F00)",
+      "hashrate_mhs": 103.76,
+      "package_watts_median": 20.44,
+      "energy_per_hash_joules": 1.964786e-7,
+      "sustained_whole_package_ecf": 71.56,
+      "peak_whole_package_ecf": 83.78,
+      "active_silicon_pp0_ecf": 103.83,
+      "status": "AUTHORITATIVE_ENERGY_RECORD"
+    },
+    "stage31_roc": {
+      "max_ccf": 1.0293,
+      "scaling_alpha": 1.000018,
+      "status": "FROZEN_FALSIFICATION"
+    },
+    "stage32_operator": {
+      "max_ccf": 1.0250,
+      "scaling_alpha": 0.999999,
+      "status": "FROZEN_STRUCTURAL_BARRIER"
+    }
+  },
+  "promotion_thresholds": {
+    "min_ccf_to_beat": 1.0293,
+    "min_sustained_ecf_to_beat": 71.56,
+    "min_peak_ecf_to_beat": 83.78,
+    "required_exactness": "100% BIT_FOR_BIT IDENTITY ON >= 1,000,000 CANDIDATES"
+  }
+}

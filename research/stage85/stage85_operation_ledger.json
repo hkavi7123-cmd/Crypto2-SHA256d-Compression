@@ -1,0 +1,12 @@
+{
+  "stage": "Stage 85",
+  "ilp_model": {
+    "serial_depth_per_round_unit_ops": 6,
+    "serial_depth_64_rounds_unit_ops": 384,
+    "total_ops_per_block_stage70": 1923,
+    "avg_available_ilp_within_single_block": 5.01,
+    "note": "Exact hardware IPC depends on out-of-order CPU latency tables (not compiled live because gcc/clang/cl are not installed)."
+  },
+  "hypothesis_status": "VERIFIED NO-GAIN",
+  "outcome": "PASS"
+}

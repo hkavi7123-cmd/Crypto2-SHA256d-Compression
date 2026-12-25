@@ -1,0 +1,66 @@
+{
+  "scaling_points": [
+    {
+      "domain_size": 256,
+      "candidates_rejected": 255,
+      "candidates_passed": 1,
+      "total_work_ops": 867728.0,
+      "baseline_work_ops": 888832,
+      "ops_per_candidate": 3389.5625,
+      "reduction_factor": 1.0243209853779065
+    },
+    {
+      "domain_size": 1024,
+      "candidates_rejected": 1023,
+      "candidates_passed": 1,
+      "total_work_ops": 3460496.0,
+      "baseline_work_ops": 3555328,
+      "ops_per_candidate": 3379.390625,
+      "reduction_factor": 1.0274041640273532
+    },
+    {
+      "domain_size": 4096,
+      "candidates_rejected": 4095,
+      "candidates_passed": 1,
+      "total_work_ops": 13831568.0,
+      "baseline_work_ops": 14221312,
+      "ops_per_candidate": 3376.84765625,
+      "reduction_factor": 1.0281778609626906
+    },
+    {
+      "domain_size": 16384,
+      "candidates_rejected": 16383,
+      "candidates_passed": 1,
+      "total_work_ops": 55315856.0,
+      "baseline_work_ops": 56885248,
+      "ops_per_candidate": 3376.2119140625,
+      "reduction_factor": 1.0283714673058661
+    },
+    {
+      "domain_size": 65536,
+      "candidates_rejected": 65535,
+      "candidates_passed": 1,
+      "total_work_ops": 221253008.0,
+      "baseline_work_ops": 227540992,
+      "ops_per_candidate": 3376.052978515625,
+      "reduction_factor": 1.0284198802847462
+    },
+    {
+      "domain_size": 1048576,
+      "candidates_rejected": 1048575,
+      "candidates_passed": 1,
+      "total_work_ops": 3539996048.0,
+      "baseline_work_ops": 3640655872,
+      "ops_per_candidate": 3376.0033111572266,
+      "reduction_factor": 1.0284350102754691
+    }
+  ],
+  "feasibility_1e9": {
+    "target_reduction": 1000000000.0,
+    "target_ops_per_candidate": 3.472e-06,
+    "max_tolerable_filter_cost_ops": 3.472e-06,
+    "max_tolerable_pass_rate": 1e-09,
+    "is_feasible_with_sublinear_filter": false,
+    "structural_barrier": "Any candidate test inspecting even 1 bit of nonce requires at least 1 boolean operation (1 op/candidate), setting a hard floor of ops/candidate >= 1.0. A 10^9x reduction requires average cost of 3.472e-6 ops/cand, which is physically impossible without evaluating an entire block of 288,000 nonces in 1 single CPU operation."
+  }
+}

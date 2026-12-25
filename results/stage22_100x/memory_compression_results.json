@@ -1,0 +1,16 @@
+{
+  "naive_stack_loads_per_candidate": 128,
+  "naive_stack_stores_per_candidate": 96,
+  "naive_total_stack_memory_ops": 224,
+  "naive_memory_traffic_bytes_per_hash": 896,
+  "optimized_stack_loads": 0,
+  "optimized_stack_stores": 0,
+  "optimized_stack_memory_ops": 0,
+  "stack_traffic_reduction_pct": 100.0,
+  "l1d_cache_constant_footprint_bytes": 256,
+  "l1d_cache_lines": 4,
+  "register_residency_pct": 100.0,
+  "stack_spill_count": 0,
+  "estimated_energy_saved_joules_per_hash": 2.688e-10,
+  "verdict": "ZERO_STACK_SPILL_PROVEN_ALREADY_IN_FROZEN_KERNEL"
+}

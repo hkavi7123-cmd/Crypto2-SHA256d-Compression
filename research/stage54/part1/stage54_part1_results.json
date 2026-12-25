@@ -1,0 +1,52 @@
+{
+  "aggregate": {
+    "CCF": 0.3957780931642183,
+    "FN": 0,
+    "FP": 0,
+    "alpha_measured": null,
+    "candidate_trace_generation_work": 2404944,
+    "candidates": 512,
+    "candidates_represented_by_reusable_classes": 0,
+    "canonical_oracle_verification_work": 3604992,
+    "differential_automaton_state_work": 66560,
+    "digest_mismatches": 0,
+    "exact": true,
+    "headers": 2,
+    "largest_reusable_class": 1,
+    "predicate_mismatches": 0,
+    "repeated_differential_transition_classes": 0,
+    "same_model_canonical_baseline_work": 2404944,
+    "sha256_operations_actually_eliminated": 0,
+    "state_mismatches": 0,
+    "total_experimental_work": 6076496,
+    "transition_points": 66560,
+    "unique_differential_states": 66560,
+    "unique_differential_transitions": 65536
+  },
+  "header_results": [
+    {
+      "candidates_count": 256,
+      "digest_mismatches": 0,
+      "largest_reusable_class": 1,
+      "repeated_differential_transition_classes": 0,
+      "reusable_candidates_count": 0,
+      "template_name": "genesis",
+      "transition_checkpoints_checked": 33280,
+      "unique_differential_states": 33280,
+      "unique_differential_transitions": 32768
+    },
+    {
+      "candidates_count": 256,
+      "digest_mismatches": 0,
+      "largest_reusable_class": 1,
+      "repeated_differential_transition_classes": 0,
+      "reusable_candidates_count": 0,
+      "template_name": "block1",
+      "transition_checkpoints_checked": 33280,
+      "unique_differential_states": 33280,
+      "unique_differential_transitions": 32768
+    }
+  ],
+  "interpretation": "Evaluated complete differential states (registers + remaining schedule) across 512 candidates and 130 round checkpoints (66,560 diff states, 65,536 diff transitions). Zero differential-transition classes repeat across candidates. Zero SHA-256 operations eliminated. CCF = 0.395778.",
+  "stage": "STAGE 54 PART 1 \u2014 DIFFERENTIAL STATE AUTOMATON TEST"
+}

@@ -1,0 +1,10 @@
+{
+  "mode": "HCC",
+  "trials": 30,
+  "median_hashrate_mhs": 103.4348,
+  "mean_hashrate_mhs": 103.7072,
+  "median_power_watts": 19.1078,
+  "mean_power_watts": 19.9511,
+  "median_joules_per_hash": 1.833111e-07,
+  "cv_percent": 1.72
+}

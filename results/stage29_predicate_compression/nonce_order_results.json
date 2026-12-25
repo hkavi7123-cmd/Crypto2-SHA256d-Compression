@@ -1,0 +1,57 @@
+[
+  {
+    "strategy": "Sequential Order",
+    "sample_candidates": 65536,
+    "generation_time_ms": 2.44,
+    "algorithmic_ops_per_candidate": 3000,
+    "ccf": 1.0293,
+    "alpha": 1.0,
+    "vector_efficiency": "OPTIMAL (contiguous SIMD strides, zero gather overhead)",
+    "cache_overhead": "MINIMAL",
+    "classification": "IMPLEMENTATION_LOCALITY (Zero Computational Compression)"
+  },
+  {
+    "strategy": "Gray-Code Order",
+    "sample_candidates": 65536,
+    "generation_time_ms": 7.28,
+    "algorithmic_ops_per_candidate": 3000,
+    "ccf": 1.0293,
+    "alpha": 1.0,
+    "vector_efficiency": "DEGRADED (scattered strides require gather/unpack overhead)",
+    "cache_overhead": "MODERATE",
+    "classification": "IMPLEMENTATION_LOCALITY (Zero Computational Compression)"
+  },
+  {
+    "strategy": "Bit-Reversal Order",
+    "sample_candidates": 65536,
+    "generation_time_ms": 67.2,
+    "algorithmic_ops_per_candidate": 3000,
+    "ccf": 1.0293,
+    "alpha": 1.0,
+    "vector_efficiency": "DEGRADED (scattered strides require gather/unpack overhead)",
+    "cache_overhead": "MODERATE",
+    "classification": "IMPLEMENTATION_LOCALITY (Zero Computational Compression)"
+  },
+  {
+    "strategy": "Carry-Aware Order",
+    "sample_candidates": 65536,
+    "generation_time_ms": 5.38,
+    "algorithmic_ops_per_candidate": 3000,
+    "ccf": 1.0293,
+    "alpha": 1.0,
+    "vector_efficiency": "DEGRADED (scattered strides require gather/unpack overhead)",
+    "cache_overhead": "MODERATE",
+    "classification": "IMPLEMENTATION_LOCALITY (Zero Computational Compression)"
+  },
+  {
+    "strategy": "Prefix-Grouped Order",
+    "sample_candidates": 65536,
+    "generation_time_ms": 7.75,
+    "algorithmic_ops_per_candidate": 3000,
+    "ccf": 1.0293,
+    "alpha": 1.0,
+    "vector_efficiency": "DEGRADED (scattered strides require gather/unpack overhead)",
+    "cache_overhead": "MODERATE",
+    "classification": "IMPLEMENTATION_LOCALITY (Zero Computational Compression)"
+  }
+]

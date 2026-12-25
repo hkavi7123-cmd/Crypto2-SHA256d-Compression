@@ -1,0 +1,58 @@
+{
+  "aggregate": {
+    "FN": 0,
+    "FP": 0,
+    "Factorized_Engine_CCF": 1.033164271359504,
+    "Total_Experimental_CCF": 0.40093933688257655,
+    "candidate_specific_operations": 610816,
+    "candidates_tested": 512,
+    "canonical_oracle_verification_work": 3604992,
+    "canonical_schedule_work": 688128,
+    "digest_mismatches": 0,
+    "exactness_result": true,
+    "first_order_reusable_operations": 56,
+    "full_sha256d_baseline_work": 2404944,
+    "gross_operations_eliminated": 77312,
+    "headers_tested": 2,
+    "net_operations_eliminated": 77198,
+    "optimized_full_sha256d_work": 2327746,
+    "predicate_mismatches": 0,
+    "reconstruction_mismatches": 0,
+    "scaling_alpha": 0.9679002920650127,
+    "schedule_verification_work": 65536,
+    "second_order_factorized_schedule_work": 610930,
+    "second_order_reusable_operations": 58,
+    "second_order_setup_factorization_operations": 114,
+    "setup_overhead": 114,
+    "state_mismatches": 0,
+    "total_experimental_work": 5998274
+  },
+  "header_results": [
+    {
+      "candidate_specific_schedule_work": 305408,
+      "candidates_count": 256,
+      "canonical_schedule_work": 344064,
+      "factorized_schedule_work": 305465,
+      "first_order_ops": 28,
+      "gross_ops_eliminated": 38656,
+      "net_ops_eliminated": 38599,
+      "second_order_ops": 29,
+      "setup_ops": 57,
+      "template_name": "genesis"
+    },
+    {
+      "candidate_specific_schedule_work": 305408,
+      "candidates_count": 256,
+      "canonical_schedule_work": 344064,
+      "factorized_schedule_work": 305465,
+      "first_order_ops": 28,
+      "gross_ops_eliminated": 38656,
+      "net_ops_eliminated": 38599,
+      "second_order_ops": 29,
+      "setup_ops": 57,
+      "template_name": "block1"
+    }
+  ],
+  "interpretation": "Successfully factorized Stage 55/56 reusable message-schedule computation into second-order representation. Evaluated across 2 Bitcoin headers (512 candidates). First-order setup ops: 56, Second-order setup ops: 58 (Total setup: 114). Gross schedule ops eliminated: 77,312. Net SHA-256 operations eliminated: 77,198. Factorized Engine CCF: 1.033164, scaling alpha: 0.967900 (< 1.0). Zero reconstruction, state, digest, or predicate mismatches.",
+  "stage": "STAGE 57 PART 1 \u2014 SECOND-ORDER MESSAGE-SCHEDULE FACTORIZATION"
+}

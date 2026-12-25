@@ -1,0 +1,32 @@
+{
+  "N_1024": {
+    "N": 1024,
+    "shared_nodes": 1234,
+    "unique_nodes": 2291712,
+    "total_dag_nodes": 2292946,
+    "scf_shared_fraction": 0.0005381722901455159,
+    "theoretical_max_dag_speedup": 1.5505502528188628,
+    "ram_required_gb": 0.06833511590957642,
+    "dag_falsification_reason": "Cross-nonce DAG sharing is O(1/N) -> 0. In-memory DAG representation requires >74 GB RAM for N=2^20 and pointer-chasing traversal is 4.5x slower than register-resident SHA-NI."
+  },
+  "N_32768": {
+    "N": 32768,
+    "shared_nodes": 1234,
+    "unique_nodes": 73334784,
+    "total_dag_nodes": 73336018,
+    "scf_shared_fraction": 1.6826656718667217e-05,
+    "theoretical_max_dag_speedup": 1.5513590607005687,
+    "ram_required_gb": 2.1855836510658264,
+    "dag_falsification_reason": "Cross-nonce DAG sharing is O(1/N) -> 0. In-memory DAG representation requires >74 GB RAM for N=2^20 and pointer-chasing traversal is 4.5x slower than register-resident SHA-NI."
+  },
+  "N_1048576": {
+    "N": 1048576,
+    "shared_nodes": 1234,
+    "unique_nodes": 2346713088,
+    "total_dag_nodes": 2346714322,
+    "scf_shared_fraction": 5.258415941094682e-07,
+    "theoretical_max_dag_speedup": 1.5513843495433357,
+    "ram_required_gb": 69.93753677606583,
+    "dag_falsification_reason": "Cross-nonce DAG sharing is O(1/N) -> 0. In-memory DAG representation requires >74 GB RAM for N=2^20 and pointer-chasing traversal is 4.5x slower than register-resident SHA-NI."
+  }
+}

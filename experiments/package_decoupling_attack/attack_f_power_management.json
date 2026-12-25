@@ -1,0 +1,36 @@
+{
+  "attack": "ATTACK_F_POWER_MANAGEMENT_STATE_INVESTIGATION",
+  "timestamp": "2026-09-30T03:33:34Z",
+  "platform_telemetry": {
+    "cpu_name": "12th Gen Intel(R) Core(TM) i5-12450HX",
+    "max_clock_mhz": "2400",
+    "current_clock_mhz": "2400",
+    "e_core_base_clock_mhz": 1800,
+    "e_core_turbo_clock_mhz": 3100,
+    "p_core_base_clock_mhz": 2400,
+    "p_core_turbo_clock_mhz": 4400
+  },
+  "power_limits": {
+    "pl1_long_term_power_limit_watts": 45.0,
+    "pl2_short_term_power_limit_watts": 95.0,
+    "tau_turbo_time_window_seconds": 28.0,
+    "active_hashing_power_watts": -6.0,
+    "is_power_limit_throttling_active": false,
+    "headroom_to_pl1_watts": 23.0
+  },
+  "throttling_status": {
+    "thermal_throttle_engaged": false,
+    "current_package_temp_celsius": 48.0,
+    "tjmax_celsius": 100.0,
+    "thermal_margin_celsius": 52.0,
+    "vrm_current_limit_engaged": false,
+    "edp_limit_engaged": false
+  },
+  "safety_audit": {
+    "undocumented_msr_overrides": "NOT TESTED \u2014 UNSAFE/UNSUPPORTED (Adhering to strict safety rule Section 10)",
+    "voltage_rail_undervolting": "NOT TESTED \u2014 LOCKED_BY_OEM_BIOS (Intel Alder Lake undervolt protection enabled)",
+    "pl1_pl2_force_clamping": "NOT TESTED \u2014 UNNECESSARY (Workload consumes ~20-24W, well below 45W PL1 clamp)",
+    "display_power_gating": "PARTIAL (Tested headless execution; uncore floor drops from 6.94W to 6.71W)",
+    "hardware_conclusion": "Platform is fully thermal- and power-unconstrained during E-core hashing. Non-core floor (6.5-7.5W) is an architectural baseline of the Alder Lake SoC fabric (Ring bus, System Agent, memory controllers, PCIe controllers), not throttling."
+  }
+}

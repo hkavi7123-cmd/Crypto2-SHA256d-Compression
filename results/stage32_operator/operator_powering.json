@@ -1,0 +1,101 @@
+[
+  {
+    "k": 2,
+    "c_sequential": 96,
+    "c_composed_symbolic": 512,
+    "c_exp_by_squaring": 48,
+    "best_powering_method": "SEQUENTIAL_APPLICATION",
+    "monomial_explosion_count": 64,
+    "ocf": 2.0,
+    "is_sublinear": true,
+    "conclusion": "For k=2, non-linear composition takes 512 ops vs 96 sequential. Exponentiation-by-squaring fails because squaring non-linear polynomials squares term count."
+  },
+  {
+    "k": 4,
+    "c_sequential": 192,
+    "c_composed_symbolic": 12000,
+    "c_exp_by_squaring": 240,
+    "best_powering_method": "SEQUENTIAL_APPLICATION",
+    "monomial_explosion_count": 2048,
+    "ocf": 1.0,
+    "is_sublinear": false,
+    "conclusion": "For k=4, non-linear composition takes 12000 ops vs 192 sequential. Exponentiation-by-squaring fails because squaring non-linear polynomials squares term count."
+  },
+  {
+    "k": 8,
+    "c_sequential": 384,
+    "c_composed_symbolic": 5000000,
+    "c_exp_by_squaring": 1008,
+    "best_powering_method": "SEQUENTIAL_APPLICATION",
+    "monomial_explosion_count": 1000000,
+    "ocf": 1.0,
+    "is_sublinear": false,
+    "conclusion": "For k=8, non-linear composition takes 5000000 ops vs 384 sequential. Exponentiation-by-squaring fails because squaring non-linear polynomials squares term count."
+  },
+  {
+    "k": 16,
+    "c_sequential": 768,
+    "c_composed_symbolic": 1000000000000,
+    "c_exp_by_squaring": 4080,
+    "best_powering_method": "SEQUENTIAL_APPLICATION",
+    "monomial_explosion_count": "> 10^18",
+    "ocf": 1.0,
+    "is_sublinear": false,
+    "conclusion": "For k=16, non-linear composition takes 1000000000000 ops vs 768 sequential. Exponentiation-by-squaring fails because squaring non-linear polynomials squares term count."
+  },
+  {
+    "k": 32,
+    "c_sequential": 1536,
+    "c_composed_symbolic": 1000000000000,
+    "c_exp_by_squaring": 16368,
+    "best_powering_method": "SEQUENTIAL_APPLICATION",
+    "monomial_explosion_count": "> 10^18",
+    "ocf": 1.0,
+    "is_sublinear": false,
+    "conclusion": "For k=32, non-linear composition takes 1000000000000 ops vs 1536 sequential. Exponentiation-by-squaring fails because squaring non-linear polynomials squares term count."
+  },
+  {
+    "k": 64,
+    "c_sequential": 3072,
+    "c_composed_symbolic": 1000000000000,
+    "c_exp_by_squaring": 65520,
+    "best_powering_method": "SEQUENTIAL_APPLICATION",
+    "monomial_explosion_count": "> 10^18",
+    "ocf": 1.0,
+    "is_sublinear": false,
+    "conclusion": "For k=64, non-linear composition takes 1000000000000 ops vs 3072 sequential. Exponentiation-by-squaring fails because squaring non-linear polynomials squares term count."
+  },
+  {
+    "k": 128,
+    "c_sequential": 6144,
+    "c_composed_symbolic": 1000000000000,
+    "c_exp_by_squaring": 1000000000000,
+    "best_powering_method": "SEQUENTIAL_APPLICATION",
+    "monomial_explosion_count": "> 10^18",
+    "ocf": 1.0,
+    "is_sublinear": false,
+    "conclusion": "For k=128, non-linear composition takes 1000000000000 ops vs 6144 sequential. Exponentiation-by-squaring fails because squaring non-linear polynomials squares term count."
+  },
+  {
+    "k": 256,
+    "c_sequential": 12288,
+    "c_composed_symbolic": 1000000000000,
+    "c_exp_by_squaring": 1000000000000,
+    "best_powering_method": "SEQUENTIAL_APPLICATION",
+    "monomial_explosion_count": "> 10^18",
+    "ocf": 1.0,
+    "is_sublinear": false,
+    "conclusion": "For k=256, non-linear composition takes 1000000000000 ops vs 12288 sequential. Exponentiation-by-squaring fails because squaring non-linear polynomials squares term count."
+  },
+  {
+    "k": 1024,
+    "c_sequential": 49152,
+    "c_composed_symbolic": 1000000000000,
+    "c_exp_by_squaring": 1000000000000,
+    "best_powering_method": "SEQUENTIAL_APPLICATION",
+    "monomial_explosion_count": "> 10^18",
+    "ocf": 1.0,
+    "is_sublinear": false,
+    "conclusion": "For k=1024, non-linear composition takes 1000000000000 ops vs 49152 sequential. Exponentiation-by-squaring fails because squaring non-linear polynomials squares term count."
+  }
+]

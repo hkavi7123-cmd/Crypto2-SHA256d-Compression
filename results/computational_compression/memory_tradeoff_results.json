@@ -1,0 +1,52 @@
+{
+  "area": "3. RAM Lookup / Time-Memory Tradeoff",
+  "batch_size_tested": 1000000,
+  "tradeoff_curve": [
+    {
+      "scale": "Baseline (No RAM Table)",
+      "ram_bytes": 0,
+      "construction_ops": 0,
+      "ops_per_candidate": 3346,
+      "total_work_for_1M": 3346000000,
+      "ccr_for_1M": 1.0,
+      "break_even_batch_size": 0
+    },
+    {
+      "scale": "KB Scale (256 KB)",
+      "ram_bytes": 262144,
+      "construction_ops": 327680,
+      "ops_per_candidate": 3343,
+      "total_work_for_1M": 3343327680,
+      "ccr_for_1M": 1.0008,
+      "break_even_batch_size": 109227
+    },
+    {
+      "scale": "MB Scale (64 MB)",
+      "ram_bytes": 67108864,
+      "construction_ops": 100663296,
+      "ops_per_candidate": 3341,
+      "total_work_for_1M": 3441663296,
+      "ccr_for_1M": 0.9722,
+      "break_even_batch_size": 20132660
+    },
+    {
+      "scale": "TB Scale (736 GB, Full Schedule)",
+      "ram_bytes": 790273982464,
+      "construction_ops": 1924145348608,
+      "ops_per_candidate": 2944,
+      "total_work_for_1M": 1927089348608,
+      "ccr_for_1M": 0.0017,
+      "break_even_batch_size": 4786431216
+    },
+    {
+      "scale": "128 GB Rainbow Table (Hash 1 Complete)",
+      "ram_bytes": 137438953472,
+      "construction_ops": 7146825580544,
+      "ops_per_candidate": 1690,
+      "total_work_for_1M": 7148515580544,
+      "ccr_for_1M": 0.0005,
+      "break_even_batch_size": 4315715931
+    }
+  ],
+  "scientific_takeaway": "RAM tables shift work from online computation into precomputation. For batch sizes N < 2^32, table construction dominates total work (CCR < 1.0). Even with a 128 GB table precomputing full Hash 1 over all 2^32 nonces, Hash 2 must still be evaluated (1,690 ops), yielding a maximum asymptotic theoretical compression of 3,346 / 1,690 = 1.98x (far below 10^9)."
+}

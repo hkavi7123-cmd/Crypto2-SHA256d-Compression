@@ -1,0 +1,40 @@
+{
+  "taxonomy": {
+    "general_sha256": [
+      "DRDP (Dual-Register Direct Pipeline)",
+      "Balanced T1 adder tree",
+      "Whole-round operator G4 algebraic scheduling"
+    ],
+    "bitcoin_double_sha256": [
+      "Block 0 midstate precomputation (eliminates 64 rounds for nonces in same block)",
+      "Hash 2 fixed padding schedule (W8=0x80000000, W9..14=0, W15=0x100)",
+      "Hash 2 message expansion zero-cancellation"
+    ],
+    "target_specific_exact": [
+      "Round-61 early exit via e_61 == 0xA41F32E7 (active when target requires H7 == 0)",
+      "Boundary target short-circuits (T=0 => False, T >= 2^256 => True)",
+      "Lexicographic word-level sequential comparison"
+    ]
+  },
+  "boundary_tests": {
+    "T_zero": {
+      "target": 0,
+      "can_short_circuit_immediately": true,
+      "cost_ops": 0,
+      "speedup_theoretical": "Infinite (0 ops)",
+      "predicate_result": false
+    },
+    "T_max": {
+      "target": 115792089237316195423570985008687907853269984665640564039457584007913129639935,
+      "requires_full_hash": false,
+      "speedup_theoretical": 1.0
+    },
+    "T_bitcoin_diff1": {
+      "target_hex": "0x00000000ffff0000000000000000000000000000000000000000000000000000",
+      "leading_zero_bits": 32,
+      "leading_zero_words": 1,
+      "round_61_early_exit_applicable": true,
+      "early_rejection_probability": 0.9999999997671694
+    }
+  }
+}

@@ -1,0 +1,200 @@
+[
+  {
+    "tier": "Tier 1",
+    "N": 2,
+    "alu": 2570.0,
+    "memory_bytes": 2096,
+    "lookup": 4.0,
+    "construction": 10.0,
+    "verification": 4.0,
+    "transfer": 0.0,
+    "total": 2588.0
+  },
+  {
+    "tier": "Tier 1",
+    "N": 4,
+    "alu": 2640.0,
+    "memory_bytes": 2144,
+    "lookup": 8.0,
+    "construction": 10.0,
+    "verification": 8.0,
+    "transfer": 0.0,
+    "total": 2666.0
+  },
+  {
+    "tier": "Tier 1",
+    "N": 16,
+    "alu": 3060.0,
+    "memory_bytes": 2432,
+    "lookup": 32.0,
+    "construction": 10.0,
+    "verification": 32.0,
+    "transfer": 0.0,
+    "total": 3134.0
+  },
+  {
+    "tier": "Tier 1",
+    "N": 256,
+    "alu": 11460.0,
+    "memory_bytes": 8192,
+    "lookup": 512.0,
+    "construction": 10.0,
+    "verification": 200.0,
+    "transfer": 0.0,
+    "total": 12182.0
+  },
+  {
+    "tier": "Tier 1",
+    "N": 4096,
+    "alu": 145860.0,
+    "memory_bytes": 100352,
+    "lookup": 8192.0,
+    "construction": 10.0,
+    "verification": 200.0,
+    "transfer": 0.0,
+    "total": 154262.0
+  },
+  {
+    "tier": "Tier 1",
+    "N": 65536,
+    "alu": 2296260.0,
+    "memory_bytes": 1574912,
+    "lookup": 131072.0,
+    "construction": 10.0,
+    "verification": 200.0,
+    "transfer": 0.0,
+    "total": 2427542.0
+  },
+  {
+    "tier": "Tier 2",
+    "N": 2,
+    "alu": 14560.0,
+    "memory_bytes": 1280,
+    "lookup": 64.0,
+    "construction": 20.0,
+    "verification": 4.0,
+    "transfer": 0.0,
+    "total": 14648.0
+  },
+  {
+    "tier": "Tier 2",
+    "N": 4,
+    "alu": 17184.0,
+    "memory_bytes": 1792,
+    "lookup": 128.0,
+    "construction": 20.0,
+    "verification": 8.0,
+    "transfer": 0.0,
+    "total": 17340.0
+  },
+  {
+    "tier": "Tier 2",
+    "N": 16,
+    "alu": 32928.0,
+    "memory_bytes": 4864,
+    "lookup": 512.0,
+    "construction": 20.0,
+    "verification": 32.0,
+    "transfer": 0.0,
+    "total": 33492.0
+  },
+  {
+    "tier": "Tier 2",
+    "N": 256,
+    "alu": 347808.0,
+    "memory_bytes": 66304,
+    "lookup": 8192.0,
+    "construction": 20.0,
+    "verification": 200.0,
+    "transfer": 0.0,
+    "total": 356220.0
+  },
+  {
+    "tier": "Tier 2",
+    "N": 4096,
+    "alu": 5385888.0,
+    "memory_bytes": 1049344,
+    "lookup": 131072.0,
+    "construction": 20.0,
+    "verification": 200.0,
+    "transfer": 0.0,
+    "total": 5517180.0
+  },
+  {
+    "tier": "Tier 2",
+    "N": 65536,
+    "alu": 85995168.0,
+    "memory_bytes": 16777984,
+    "lookup": 2097152.0,
+    "construction": 20.0,
+    "verification": 200.0,
+    "transfer": 0.0,
+    "total": 88092540.0
+  },
+  {
+    "tier": "Tier 3",
+    "N": 2,
+    "alu": 6692.0,
+    "memory_bytes": 160,
+    "lookup": 4.0,
+    "construction": 0.0,
+    "verification": 4.0,
+    "transfer": 0.0,
+    "total": 6700.0
+  },
+  {
+    "tier": "Tier 3",
+    "N": 4,
+    "alu": 13384.0,
+    "memory_bytes": 320,
+    "lookup": 8.0,
+    "construction": 0.0,
+    "verification": 8.0,
+    "transfer": 0.0,
+    "total": 13400.0
+  },
+  {
+    "tier": "Tier 3",
+    "N": 16,
+    "alu": 53536.0,
+    "memory_bytes": 1280,
+    "lookup": 32.0,
+    "construction": 0.0,
+    "verification": 32.0,
+    "transfer": 0.0,
+    "total": 53600.0
+  },
+  {
+    "tier": "Tier 3",
+    "N": 256,
+    "alu": 856576.0,
+    "memory_bytes": 20480,
+    "lookup": 512.0,
+    "construction": 0.0,
+    "verification": 200.0,
+    "transfer": 0.0,
+    "total": 857288.0
+  },
+  {
+    "tier": "Tier 3",
+    "N": 4096,
+    "alu": 13705216.0,
+    "memory_bytes": 327680,
+    "lookup": 8192.0,
+    "construction": 0.0,
+    "verification": 200.0,
+    "transfer": 0.0,
+    "total": 13713608.0
+  },
+  {
+    "tier": "Tier 3",
+    "N": 65536,
+    "alu": 219283456.0,
+    "memory_bytes": 5242880,
+    "lookup": 131072.0,
+    "construction": 0.0,
+    "verification": 200.0,
+    "transfer": 0.0,
+    "total": 219414728.0
+  }
+]

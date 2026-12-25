@@ -1,0 +1,139 @@
+{
+  "title": "Environment & Reproducibility Optimization Summary",
+  "timestamp": "2026-09-29 21:17:53",
+  "hardware": {
+    "cpu": "12th Gen Intel Core i5-12450HX",
+    "cores": "4 Golden Cove P-cores + 4 Gracemont E-cores (12 threads)",
+    "os": "Windows 11 Enterprise",
+    "rapl_sensor": "\\Energy Meter(rapl_package0_pkg)\\Energy",
+    "rapl_unit_joules": 3.6e-09,
+    "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+  },
+  "exactness_gate": {
+    "passed": true,
+    "total_tested": 271,
+    "mismatches": 0,
+    "false_positives": 0,
+    "false_negatives": 0
+  },
+  "frozen_baseline_joules": 1.405988e-05,
+  "target_100x_joules": 1.405988e-07,
+  "affinity_summary": [
+    {
+      "config": "A (4 E-cores Std)",
+      "median_j": 2.1164913185119626e-07,
+      "compression": 66.43013310295575,
+      "power_w": 19.93713907010621,
+      "cv": 20.48602954250055
+    },
+    {
+      "config": "B (1 E-core)",
+      "median_j": 7.89760398902893e-07,
+      "compression": 17.80271588640236,
+      "power_w": 18.040776199875737,
+      "cv": 25.484695795605123
+    },
+    {
+      "config": "C (2 E-cores)",
+      "median_j": 4.8944225315094e-07,
+      "compression": 28.726330653892376,
+      "power_w": 20.774378807902014,
+      "cv": 25.96829975609746
+    },
+    {
+      "config": "D (3 E-cores)",
+      "median_j": 3.1626367595672603e-07,
+      "compression": 44.456196107465075,
+      "power_w": 15.900081044580325,
+      "cv": 20.391199843109355
+    },
+    {
+      "config": "E (4 E-cores High Prio)",
+      "median_j": 1.879955292892456e-07,
+      "compression": 74.78837424036712,
+      "power_w": 17.690966252055926,
+      "cv": 17.289447109929114
+    }
+  ],
+  "window_scaling_summary": [
+    {
+      "N": 1048576,
+      "median_j": 1.7513322830200196e-07,
+      "compression": 80.28105309493276,
+      "power_w": 13.787170864998814,
+      "throughput_mops": 76.4022808214048,
+      "cv": 30.144110408163037
+    },
+    {
+      "N": 2097152,
+      "median_j": 1.5725922517776489e-07,
+      "compression": 89.40575654055776,
+      "power_w": 14.800242761468104,
+      "throughput_mops": 87.41036842394826,
+      "cv": 18.98841410735676
+    },
+    {
+      "N": 4194304,
+      "median_j": 1.9441795320510866e-07,
+      "compression": 72.31780691141724,
+      "power_w": 18.138133770235594,
+      "throughput_mops": 92.07883981226759,
+      "cv": 22.150912811491256
+    },
+    {
+      "N": 8388608,
+      "median_j": 1.9134199633598327e-07,
+      "compression": 73.48036640796737,
+      "power_w": 18.363517269500203,
+      "throughput_mops": 98.63790353330371,
+      "cv": 13.832721952430434
+    },
+    {
+      "N": 10000000,
+      "median_j": 1.7505780012e-07,
+      "compression": 80.31564426356393,
+      "power_w": 17.812255029613866,
+      "throughput_mops": 98.97479271400753,
+      "cv": 13.242224511058218
+    },
+    {
+      "N": 20000000,
+      "median_j": 1.8561079997999999e-07,
+      "compression": 75.74925597818115,
+      "power_w": 18.8058206660854,
+      "throughput_mops": 101.74927260386208,
+      "cv": 5.897602962310635
+    },
+    {
+      "N": 40000000,
+      "median_j": 1.89965437515e-07,
+      "compression": 74.01283193365008,
+      "power_w": 19.19492764999686,
+      "throughput_mops": 103.18275462664262,
+      "cv": 5.831908501534652
+    }
+  ],
+  "final_reproducibility_gate": {
+    "trials_count": 30,
+    "mean_joules_per_output": 1.831622283554077e-07,
+    "median_joules_per_output": 1.7482781352996828e-07,
+    "std_joules_per_output": 4.981490343234877e-08,
+    "cv_percent": 27.197148604071366,
+    "min_joules_per_output": 1.1503934898376465e-07,
+    "max_joules_per_output": 3.629775043487549e-07,
+    "ci95_lower_joules_per_output": 1.6456130730444684e-07,
+    "ci95_upper_joules_per_output": 2.0176314940636857e-07,
+    "outputs_per_joule_median": 5719913.667104142,
+    "mean_power_watts": 18.254451316227875,
+    "mean_throughput_mops": 99.54240267346623,
+    "mean_cycles_per_hash": 27.035097376505533,
+    "median_compression_ratio": 80.42129976984418,
+    "best_compression_ratio": 122.21800735315576,
+    "worst_compression_ratio": 38.734852247182324,
+    "energy_reduction_percent": 98.75654832381238,
+    "trials_meeting_100x_target": 3,
+    "trials_missing_100x_target": 27,
+    "classification": "100X_NOT_YET_REPRODUCIBLE",
+    "remaining_gap_factor": 1.2434516761876224
+  }
+}

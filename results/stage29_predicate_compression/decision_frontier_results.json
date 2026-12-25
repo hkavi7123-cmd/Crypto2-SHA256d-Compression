@@ -1,0 +1,36 @@
+{
+  "target_comparison_frontier": {
+    "frontier_nodes": 256,
+    "terminals": 2,
+    "memory_footprint_bytes": 4096,
+    "expected_bit_evaluations": 2.0,
+    "frontier_evaluation_ops": 2,
+    "target_hex": "0xffff0000000000000000000000000000000000000000000000000000",
+    "verdict": "COMPACT_EXECUTABLE_FRONTIER"
+  },
+  "circuit_composition_bottleneck": {
+    "target_comparator_nodes": 256,
+    "sha256_composed_bdd_nodes": "> 2^256 (infeasible)",
+    "independent_bit_extractability": "No individual digest bit y_i can be extracted without evaluating the full feed-forward sum and the preceding 60 to 64 rounds of Hash 2. Addition carry chains and rotational diffusion tie all bit trajectories together.",
+    "sha_work_eliminated_by_frontier_alone": 0,
+    "status": "FRONTIER_REQUIRES_UNDERLYING_SHA_EVALUATION"
+  },
+  "output_centric_asymmetry": {
+    "total_rounds_canonical": 128,
+    "total_internal_state_bits": 32768,
+    "mining_decision_bits": 1,
+    "information_ratio": 3.0517578125e-05,
+    "min_info_to_prove_reject": {
+      "bits_required": "1 bit of comparison (D_7 > T_7)",
+      "rounds_required": 125,
+      "operations_required": 3000,
+      "operations_saved_vs_baseline": 88
+    },
+    "min_info_to_prove_accept": {
+      "bits_required": "Full 256-bit verification (D_7..D_0 <= T_7..T_0)",
+      "rounds_required": 128,
+      "operations_required": 3088,
+      "operations_saved_vs_baseline": 0
+    }
+  }
+}

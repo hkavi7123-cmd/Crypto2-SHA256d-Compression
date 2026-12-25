@@ -1,0 +1,117 @@
+{
+  "stage": "Stage 85",
+  "title": "Compiler Assembly & Instruction-Level Parallelism Analysis",
+  "description": "Audits existing disassembly files, checks compiler availability, and computes abstract ILP critical-path depth.",
+  "outcome": "PASS",
+  "hypothesis_status": "VERIFIED NO-GAIN",
+  "c_compilers_available": {
+    "gcc": false,
+    "clang": false,
+    "cl": false
+  },
+  "existing_disassembly_audit": {
+    "disasm_4way_A.txt": {
+      "exists": true,
+      "size_bytes": 138087,
+      "total_lines": 2132,
+      "parsed_instructions": 1730,
+      "sha_ni_instructions": 448,
+      "avx_vector_instructions": 458,
+      "top_5_mnemonics": [
+        [
+          "vmovdqu",
+          734
+        ],
+        [
+          "sha256rnds2",
+          256
+        ],
+        [
+          "vpaddd",
+          224
+        ],
+        [
+          "vpshufd",
+          113
+        ],
+        [
+          "sha256msg1",
+          96
+        ]
+      ]
+    },
+    "disasm_4way_B.txt": {
+      "exists": true,
+      "size_bytes": 135153,
+      "total_lines": 2250,
+      "parsed_instructions": 1887,
+      "sha_ni_instructions": 672,
+      "avx_vector_instructions": 0,
+      "top_5_mnemonics": [
+        [
+          "movdqa",
+          419
+        ],
+        [
+          "sha256rnds2",
+          384
+        ],
+        [
+          "paddd",
+          330
+        ],
+        [
+          "pshufd",
+          177
+        ],
+        [
+          "sha256msg1",
+          144
+        ]
+      ]
+    },
+    "disasm_energy_opt.txt": {
+      "exists": true,
+      "size_bytes": 48780,
+      "total_lines": 826,
+      "parsed_instructions": 673,
+      "sha_ni_instructions": 224,
+      "avx_vector_instructions": 0,
+      "top_5_mnemonics": [
+        [
+          "movdqa",
+          153
+        ],
+        [
+          "sha256rnds2",
+          128
+        ],
+        [
+          "paddd",
+          110
+        ],
+        [
+          "pshufd",
+          59
+        ],
+        [
+          "sha256msg1",
+          48
+        ]
+      ]
+    }
+  },
+  "ilp_critical_path_model": {
+    "serial_depth_per_round_unit_ops": 6,
+    "serial_depth_64_rounds_unit_ops": 384,
+    "total_ops_per_block_stage70": 1923,
+    "avg_available_ilp_within_single_block": 5.01,
+    "note": "Exact hardware IPC depends on out-of-order CPU latency tables (not compiled live because gcc/clang/cl are not installed)."
+  },
+  "aggregate_summary": {
+    "live_c_compile_executed": false,
+    "additional_arithmetic_ops_saved": 0,
+    "exactness_verified": true
+  },
+  "interpretation": "Live C compilation not executed on this host (gcc/clang/cl all absent). Scanned 3 historical disassembly files in repo root. Abstract unit-latency ILP model yields ~384 serial ops across 64 rounds (~5.01 ops/step avg ILP within 1 block). 0 arithmetic ops eliminated (VERIFIED NO-GAIN)."
+}

@@ -1,0 +1,35 @@
+{
+  "search_work_analysis": {
+    "target_difficulty": 1.0,
+    "success_probability_per_candidate": 2.3283e-10,
+    "expected_hashes_to_solution": 4295032833,
+    "expected_energy_baseline_joules": 60387.64622804004,
+    "expected_energy_optimized_joules": 763.5739435737231,
+    "energy_saved_per_solution_joules": 59624.07228446632,
+    "early_exit_accounting_rule": "Early exit upon finding a solution yields a 2x average reduction compared to scanning the entire 2^32 space. However, per Section Track L, lucky nonces cannot be used to claim compression. The authoritative metric is energy per candidate (J/hash)."
+  },
+  "statistical_distribution": {
+    "median_pkg_j_per_hash": 2.427564e-07,
+    "mean_pkg_j_per_hash": 2.50538e-07,
+    "stddev_pkg_j_per_hash": 3.349614e-08,
+    "cv_percent": 13.37,
+    "min_pkg_j_per_hash": 1.991635e-07,
+    "max_pkg_j_per_hash": 3.976636e-07,
+    "peak_calibrated_j_per_hash": 1.777807e-07
+  },
+  "compression_factors": {
+    "ccf_computational": 79.95,
+    "ecf_whole_package_peak": 79.0855250316823,
+    "ecf_whole_package_median": 57.91764913304036,
+    "ecf_core_only_pp0": 114.82139648836261
+  },
+  "target_100x_status": {
+    "target_j_per_hash": 1.405988e-07,
+    "milestone_100x_achieved": false,
+    "classification": "RESULT_B_STILL_GREATER_THAN_78X_BUT_LESS_THAN_100X",
+    "gap_factor_peak": 1.26445389292085,
+    "gap_factor_median": 1.7265894161258846,
+    "reduction_needed_pct_peak": 20.91447496831771,
+    "reduction_needed_pct_median": 42.08235086695964
+  }
+}

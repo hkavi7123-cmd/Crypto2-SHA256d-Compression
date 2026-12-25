@@ -1,0 +1,136 @@
+{
+  "known_headers": {
+    "real_headers_verified": [
+      {
+        "block_num": 0,
+        "name": "Bitcoin Genesis Block (Block 0)",
+        "hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "expected": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "match": true,
+        "target_satisfied": true
+      },
+      {
+        "block_num": 1,
+        "name": "Bitcoin Block 1",
+        "hash": "00000000839a8e6886ab5951d76f411475428afc90947ee320161bbf18eb6048",
+        "expected": "00000000839a8e6886ab5951d76f411475428afc90947ee320161bbf18eb6048",
+        "match": true,
+        "target_satisfied": true
+      },
+      {
+        "block_num": 2,
+        "name": "Bitcoin Block 2",
+        "hash": "00000000d1145790a8694403d4063f323d499e655c83426834d4ce2f8dd4a2ee",
+        "expected": "00000000d1145790a8694403d4063f323d499e655c83426834d4ce2f8dd4a2ee",
+        "match": true,
+        "target_satisfied": true
+      },
+      {
+        "block_num": 3,
+        "name": "Bitcoin Block 3",
+        "hash": "00000000c937983704a73af28acdec37b049d214adbda81d7e2a3dd146f6ed09",
+        "expected": "00000000c937983704a73af28acdec37b049d214adbda81d7e2a3dd146f6ed09",
+        "match": true,
+        "target_satisfied": true
+      },
+      {
+        "block_num": 4,
+        "name": "Bitcoin Block 4",
+        "hash": "0000000099c744455f58e6c6e98b671e1bf7f37346bfd4cf5d0274ad8ee660cb",
+        "expected": "0000000099c744455f58e6c6e98b671e1bf7f37346bfd4cf5d0274ad8ee660cb",
+        "match": true,
+        "target_satisfied": true
+      }
+    ],
+    "total_headers": 5,
+    "mismatches": 0,
+    "status": "PASS"
+  },
+  "extranonce_variations": {
+    "extranonces_tested": 5,
+    "mismatches": 0,
+    "results": [
+      {
+        "extranonce": 0,
+        "merkle_root_hex": "74d304e64ccca26e7905606e982a4da64c40976b468747fc67352507715999e1",
+        "block_hash_hex": "1f6e05a2e56ecd92277a2a5227921b26b92897794095002a6c639e38fb7a2ee9",
+        "verified": true
+      },
+      {
+        "extranonce": 1,
+        "merkle_root_hex": "2ebbfd7f50f17571cc4c49fb3f91cf85e36681e317dc517212c8db0c99d9b3d2",
+        "block_hash_hex": "00baf121080483dd7820a1532d0f270bb95c2e7ae1e3d829620d48d4b5312391",
+        "verified": true
+      },
+      {
+        "extranonce": 2,
+        "merkle_root_hex": "86c21e5434c80cbb5a59522f15a12a741203d2ecaeac1fd947a23b95fa14a5cf",
+        "block_hash_hex": "0061db3a451244b0e23b7c443ba0fc869585495799b4a64593154fd29bb8bdb2",
+        "verified": true
+      },
+      {
+        "extranonce": 3,
+        "merkle_root_hex": "709710bb6b1c68027c8df2964119a4ec1f43769570da0191ac0723602f8f8992",
+        "block_hash_hex": "d3547b1bd33defa37c53990f575b1b998a477d16163b9f76ce3c0012bbd1a776",
+        "verified": true
+      },
+      {
+        "extranonce": 4,
+        "merkle_root_hex": "f1bffbd42cdcc158ac439abecb84f298ff3e96cdb7cc6794744d635216d9d205",
+        "block_hash_hex": "3669afc548fa35896a33fae001f1c1ccab92fbfc6def96ad20209b0ef9eadeed",
+        "verified": true
+      }
+    ],
+    "status": "PASS"
+  },
+  "small_domains": [
+    {
+      "domain_exponent_p": 4,
+      "domain_size": 16,
+      "mismatches": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "elapsed_seconds": 0.0,
+      "status": "PASS_EXACT_MATCH"
+    },
+    {
+      "domain_exponent_p": 8,
+      "domain_size": 256,
+      "mismatches": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "elapsed_seconds": 0.0007,
+      "status": "PASS_EXACT_MATCH"
+    },
+    {
+      "domain_exponent_p": 12,
+      "domain_size": 4096,
+      "mismatches": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "elapsed_seconds": 0.0098,
+      "status": "PASS_EXACT_MATCH"
+    },
+    {
+      "domain_exponent_p": 16,
+      "domain_size": 65536,
+      "mismatches": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "elapsed_seconds": 0.1655,
+      "status": "PASS_EXACT_MATCH"
+    }
+  ],
+  "large_domain": {
+    "validation_type": "Section 15 Randomized Large-Domain Validation",
+    "seed": 42,
+    "candidates_tested": 100000,
+    "mismatches": 0,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "elapsed_seconds": 0.3015,
+    "hashes_per_second": 331647.0,
+    "exactness_verified": true,
+    "status": "PASS_EXACT_MATCH"
+  }
+}

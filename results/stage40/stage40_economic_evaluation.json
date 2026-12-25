@@ -1,0 +1,48 @@
+{
+  "network_parameters": {
+    "network_hashrate_ehs": 650.0,
+    "btc_price_usd": 65000.0,
+    "block_reward_total_btc": 3.375,
+    "network_daily_btc_mined": 486.0
+  },
+  "laptop_compressed_engine": {
+    "hardware": "Intel Core i5-12450HX (4 E-cores)",
+    "measured_hashrate_mhs": 61.06,
+    "mean_package_power_watts": 17.5,
+    "energy_per_hash_joules": 2.866033409760891e-07,
+    "energy_per_terahash_joules": 286603.34097608906,
+    "effective_ops_per_hash": 2466.14,
+    "algorithmic_ccf_vs_3472": 1.4081,
+    "effective_hashes_represented_per_physical_hash": 1.4081,
+    "daily_btc_output": 4.565409230769231e-11,
+    "daily_usd_output": 2.967516e-06,
+    "daily_kwh_consumed": 0.42,
+    "daily_electricity_cost_usd": 0.05039999999999999,
+    "net_daily_operating_result_usd": -0.050397032483999994,
+    "profitability_verdict": "NOT PROFITABLE (Operating at negative net cashflow: -$0.050/day)"
+  },
+  "conventional_asic_reference_s21_pro": {
+    "model": "Bitmain Antminer S21 Pro (5nm Custom ASIC)",
+    "hashrate_ths": 234.0,
+    "power_watts": 3510.0,
+    "energy_per_hash_joules": 1.5e-11,
+    "energy_per_terahash_joules": 15.0,
+    "daily_btc_output": 0.00017496,
+    "daily_usd_output": 11.372399999999999,
+    "daily_kwh_consumed": 84.24,
+    "daily_electricity_cost_usd": 5.054399999999999,
+    "net_daily_operating_result_usd": 6.318,
+    "profitability_verdict": "PROFITABLE (+$6.33/day net at $0.06/kWh)"
+  },
+  "comparison_ratios": {
+    "hashrate_ratio_asic_vs_laptop": 3832296.1021945626,
+    "energy_efficiency_ratio_asic_vs_laptop": 19106.88939840594,
+    "target_ladder_status": {
+      "level_10x": "UNACHIEVED (CCF = 1.4081x)",
+      "level_100x": "UNACHIEVED",
+      "level_1000x": "UNACHIEVED",
+      "level_10e6x": "UNACHIEVED",
+      "level_10e9x": "UNACHIEVED (Proven mathematically impossible for exact SHA-256d)"
+    }
+  }
+}

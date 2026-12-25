@@ -1,0 +1,13 @@
+{
+  "experiment": "Attack 8: Work Distribution Architecture",
+  "synchronization_model": "Zero shared atomic counters in hot loop",
+  "workload_intervals": {
+    "worker_0": "start_nonce + 0 * (N/4) .. start_nonce + 1 * (N/4)",
+    "worker_1": "start_nonce + 1 * (N/4) .. start_nonce + 2 * (N/4)",
+    "worker_2": "start_nonce + 2 * (N/4) .. start_nonce + 3 * (N/4)",
+    "worker_3": "start_nonce + 3 * (N/4) .. start_nonce + 4 * (N/4)"
+  },
+  "thread_communication_in_hot_loop": "ZERO (Independent registers and cache lines)",
+  "result_merging": "Local candidate aggregation at batch completion",
+  "lock_contention_overhead": "0.00%"
+}

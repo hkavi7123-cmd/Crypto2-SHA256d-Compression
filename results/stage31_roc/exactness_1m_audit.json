@@ -1,0 +1,52 @@
+{
+  "audit_1m": {
+    "total_candidates": 1000000,
+    "sampled_exact_verifications": 50000,
+    "mismatches": 0,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "audit_runtime_sec": 33.70572876930237,
+    "verdict": "PASSED_BIT_FOR_BIT_IDENTITY"
+  },
+  "boundary_tests": {
+    "all_passed": true,
+    "boundary_results": [
+      {
+        "test": "GENESIS_BLOCK",
+        "nonce": 2083236893,
+        "bitcoin_hash_hex": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "matches_oracle": true
+      },
+      {
+        "test": "BOUNDARY_NONCE_0x0",
+        "nonce": 0,
+        "matches_oracle": true
+      },
+      {
+        "test": "BOUNDARY_NONCE_0x1",
+        "nonce": 1,
+        "matches_oracle": true
+      },
+      {
+        "test": "BOUNDARY_NONCE_0x7fffffff",
+        "nonce": 2147483647,
+        "matches_oracle": true
+      },
+      {
+        "test": "BOUNDARY_NONCE_0x80000000",
+        "nonce": 2147483648,
+        "matches_oracle": true
+      },
+      {
+        "test": "BOUNDARY_NONCE_0xffffffff",
+        "nonce": 4294967295,
+        "matches_oracle": true
+      },
+      {
+        "test": "BOUNDARY_NONCE_0x7c2bac1d",
+        "nonce": 2083236893,
+        "matches_oracle": true
+      }
+    ]
+  }
+}

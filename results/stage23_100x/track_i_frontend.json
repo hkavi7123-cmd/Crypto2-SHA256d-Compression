@@ -1,0 +1,13 @@
+{
+  "inner_loop_code_footprint_bytes": 2224,
+  "instructions_per_2_nonces": 252,
+  "instructions_per_candidate": 126.0,
+  "l1i_cluster_cache_bytes": 65536,
+  "l1i_occupancy_pct": 3.3935546875,
+  "l1i_cache_miss_rate": "< 0.01% (Steady state)",
+  "l1d_core_cache_bytes": 32768,
+  "constant_table_bytes": 256,
+  "l1d_occupancy_pct": 0.78125,
+  "frontend_stall_assessment": "MINIMAL (Code is 100% pinned in 64 KB L1I)",
+  "verdict": "FRONTEND_NOT_BOTTLENECK"
+}

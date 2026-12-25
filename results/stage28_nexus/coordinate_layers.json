@@ -1,0 +1,65 @@
+{
+  "layer_a_xor": {
+    "description": "XOR coordinates (z = S_i ^ S_base)",
+    "tested": 1000,
+    "exact_matches": 1000,
+    "exact_percentage": 100.0,
+    "avg_extraction_ops": 8,
+    "avg_reconstruction_ops": 8,
+    "representation_bytes_per_candidate": 32,
+    "status": "VALID_EXACT"
+  },
+  "layer_b_modular": {
+    "description": "Modular differences (z = (S_i - S_base) mod 2^32)",
+    "tested": 1000,
+    "exact_matches": 1000,
+    "exact_percentage": 100.0,
+    "avg_extraction_ops": 8,
+    "avg_reconstruction_ops": 8,
+    "representation_bytes_per_candidate": 32,
+    "status": "VALID_EXACT"
+  },
+  "layer_c_rotational": {
+    "description": "Rotational differences (z = S_i ^ ROTL(S_base, k))",
+    "tested": 1000,
+    "exact_matches": 1000,
+    "exact_percentage": 100.0,
+    "avg_extraction_ops": 16,
+    "avg_reconstruction_ops": 16,
+    "representation_bytes_per_candidate": 32,
+    "status": "VALID_EXACT"
+  },
+  "layer_d_carry_coordinates": {
+    "description": "Carry coordinates C = ((x+y) ^ x ^ y)",
+    "tested": 1000,
+    "distinct_carry_vectors": 40,
+    "carry_vector_reuse_ratio": 0.04,
+    "status": "EVALUATED"
+  },
+  "layer_f_carry_topology": {
+    "description": "Carry topology (onset, run length, termination, depth)",
+    "tested": 1000,
+    "distinct_topologies": 40,
+    "topology_reuse_ratio": 0.04,
+    "status": "EVALUATED"
+  },
+  "layer_e_transition": {
+    "description": "Transition coordinates Delta_i = S_(i+1) - S_i",
+    "tested": 1000,
+    "exact_matches": 1000,
+    "exact_percentage": 100.0,
+    "avg_extraction_ops": 8,
+    "avg_reconstruction_ops": 8,
+    "representation_bytes_per_candidate": 32,
+    "status": "VALID_EXACT"
+  },
+  "layer_g_predicate": {
+    "description": "Exact target predicate P_T(n) = [hash <= target]",
+    "tested": 1000,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "mismatches": 0,
+    "exactness_status": "PASSED",
+    "status": "VALID_EXACT"
+  }
+}

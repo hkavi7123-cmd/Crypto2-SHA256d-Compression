@@ -1,0 +1,67 @@
+{
+  "area": "10. Multi-Nonce Computational Compression",
+  "scaling_table": [
+    {
+      "candidate_count_N": 1,
+      "baseline_total_work": 3346,
+      "optimized_total_work": 3346,
+      "compression_ratio_CCR": 1.0,
+      "marginal_cost_mu": 1.0,
+      "status": "STRICT_LINEAR_SCALING"
+    },
+    {
+      "candidate_count_N": 10,
+      "baseline_total_work": 33460,
+      "optimized_total_work": 33460,
+      "compression_ratio_CCR": 1.0,
+      "marginal_cost_mu": 1.0,
+      "status": "STRICT_LINEAR_SCALING"
+    },
+    {
+      "candidate_count_N": 100,
+      "baseline_total_work": 334600,
+      "optimized_total_work": 334600,
+      "compression_ratio_CCR": 1.0,
+      "marginal_cost_mu": 1.0,
+      "status": "STRICT_LINEAR_SCALING"
+    },
+    {
+      "candidate_count_N": 1000,
+      "baseline_total_work": 3346000,
+      "optimized_total_work": 3346000,
+      "compression_ratio_CCR": 1.0,
+      "marginal_cost_mu": 1.0,
+      "status": "STRICT_LINEAR_SCALING"
+    },
+    {
+      "candidate_count_N": 10000,
+      "baseline_total_work": 33460000,
+      "optimized_total_work": 33460000,
+      "compression_ratio_CCR": 1.0,
+      "marginal_cost_mu": 1.0,
+      "status": "STRICT_LINEAR_SCALING"
+    },
+    {
+      "candidate_count_N": 100000,
+      "baseline_total_work": 334600000,
+      "optimized_total_work": 334600000,
+      "compression_ratio_CCR": 1.0,
+      "marginal_cost_mu": 1.0,
+      "status": "STRICT_LINEAR_SCALING"
+    },
+    {
+      "candidate_count_N": 1000000,
+      "baseline_total_work": 3346000000,
+      "optimized_total_work": 3346000000,
+      "compression_ratio_CCR": 1.0,
+      "marginal_cost_mu": 1.0,
+      "status": "STRICT_LINEAR_SCALING"
+    }
+  ],
+  "power_law_fit": {
+    "alpha": 1.0,
+    "coefficient_a": 3346.0,
+    "is_sublinear": false
+  },
+  "scientific_takeaway": "Total physical work scales with alpha = 1.0000 (strictly linear). The compression ratio CCR(N) remains 1.0000x across all N from 1 to 1,000,000. No sublinear scaling or 10^9 compression was observed."
+}

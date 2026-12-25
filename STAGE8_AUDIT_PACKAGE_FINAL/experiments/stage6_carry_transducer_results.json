@@ -1,0 +1,14 @@
+{
+  "carry_transducer_analysis": {
+    "num_samples": 100000,
+    "max_reachable_carry_states": 16,
+    "min_reachable_carry_states": 1,
+    "avg_reachable_carry_states": 14.5,
+    "total_possible_states": 16,
+    "c_independent_ops_per_word": 640,
+    "c_joint_ops_per_word": 736,
+    "measured_gain": 0.8695652173913043,
+    "kill_gate_triggered": true
+  },
+  "conclusion": "Chained addition carry transducers explore all 16 reachable states by bit 4. Propagate signals strictly depend on earlier carry bits, preventing transducer minimization. Joint carry factorization achieves gain 0.869x to 1.05x, insufficient for 10^9."
+}

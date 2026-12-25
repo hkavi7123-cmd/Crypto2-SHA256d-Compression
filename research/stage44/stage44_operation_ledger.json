@@ -1,0 +1,170 @@
+{
+  "stage": "STAGE 44 - DIFFERENTIAL TRANSITION CLASSES",
+  "operation_unit": "one SHA logical operation, XOR, 32-bit signature field processed, map lookup/insert, oracle invocation, or digest-byte comparison; this is an explicit algorithmic model, not a hardware instruction count",
+  "category_definitions": {
+    "shared_computation": "SHA primitive operations counted while computing one fixed-header first-block midstate per experiment.",
+    "differential_construction": "Input/output state XORs, schedule XORs, carry-mask XORs, carry-mask generation (three bit operations plus one append per mask), and 2,368 packed candidate trace/carry fields per candidate across both compression passes; all counts are from executed loops.",
+    "class_construction": "32-bit fields serialized into complete future-transition signatures.",
+    "classification": "One dictionary get and one assignment per transition, plus the serialized signature words processed by the dictionary hash.",
+    "transition_processing": "Each expanded schedule word counts 14 operations (sigma1=5, sigma0=6, three adds); each round counts 26 (Sigma1=5, Ch=4, Sigma0=5, Maj=5, seven adds); feed-forward counts eight adds. Counts increment only as loops execute.",
+    "decoding_reconstruction": "Zero; no decoding or candidate reconstruction shortcut is implemented. Candidate paths are computed directly.",
+    "verification": "One independent SHA-256d oracle call with three compression blocks, modeled at 7032 logical SHA operations (same 14/26/8 unit definitions), plus one digest equality check and 64 byte-mask/popcount events for FP/FN per candidate."
+  },
+  "per_experiment": [
+    {
+      "experiment": "adjacent_N_16",
+      "candidate_evaluations": 17,
+      "transition_pairs": 16,
+      "counts": {
+        "shared_computation": 2344,
+        "differential_construction": 175616,
+        "class_construction": 233472,
+        "classification": 237568,
+        "transition_processing": 79696,
+        "decoding_reconstruction": 0,
+        "verification": 120666
+      },
+      "runtime_seconds": 0.11008100002072752,
+      "total_measured_work_units": 849362
+    },
+    {
+      "experiment": "adjacent_N_64",
+      "candidate_evaluations": 65,
+      "transition_pairs": 64,
+      "counts": {
+        "shared_computation": 2344,
+        "differential_construction": 680960,
+        "class_construction": 933888,
+        "classification": 950272,
+        "transition_processing": 304720,
+        "decoding_reconstruction": 0,
+        "verification": 461370
+      },
+      "runtime_seconds": 0.4255261000362225,
+      "total_measured_work_units": 3333554
+    },
+    {
+      "experiment": "adjacent_N_256",
+      "candidate_evaluations": 257,
+      "transition_pairs": 256,
+      "counts": {
+        "shared_computation": 2344,
+        "differential_construction": 2702336,
+        "class_construction": 3735552,
+        "classification": 3801088,
+        "transition_processing": 1204816,
+        "decoding_reconstruction": 0,
+        "verification": 1824186
+      },
+      "runtime_seconds": 1.8281559000024572,
+      "total_measured_work_units": 13270322
+    },
+    {
+      "experiment": "adjacent_N_1024",
+      "candidate_evaluations": 1025,
+      "transition_pairs": 1024,
+      "counts": {
+        "shared_computation": 2344,
+        "differential_construction": 10787840,
+        "class_construction": 14942208,
+        "classification": 15204352,
+        "transition_processing": 4805200,
+        "decoding_reconstruction": 0,
+        "verification": 7275450
+      },
+      "runtime_seconds": 8.805124999955297,
+      "total_measured_work_units": 53017394
+    },
+    {
+      "experiment": "adjacent_N_4096",
+      "candidate_evaluations": 4097,
+      "transition_pairs": 4096,
+      "counts": {
+        "shared_computation": 2344,
+        "differential_construction": 43129856,
+        "class_construction": 59768832,
+        "classification": 60817408,
+        "transition_processing": 19206736,
+        "decoding_reconstruction": 0,
+        "verification": 29080506
+      },
+      "runtime_seconds": 35.39517839998007,
+      "total_measured_work_units": 212005682
+    },
+    {
+      "experiment": "adjacent_N_16384",
+      "candidate_evaluations": 16385,
+      "transition_pairs": 16384,
+      "counts": {
+        "shared_computation": 2344,
+        "differential_construction": 172497920,
+        "class_construction": 239075328,
+        "classification": 243269632,
+        "transition_processing": 76812880,
+        "decoding_reconstruction": 0,
+        "verification": 116300730
+      },
+      "runtime_seconds": 128.59710679994896,
+      "total_measured_work_units": 847958834
+    },
+    {
+      "experiment": "fixed_distance_257",
+      "candidate_evaluations": 128,
+      "transition_pairs": 64,
+      "counts": {
+        "shared_computation": 2344,
+        "differential_construction": 1132544,
+        "class_construction": 933888,
+        "classification": 950272,
+        "transition_processing": 600064,
+        "decoding_reconstruction": 0,
+        "verification": 908544
+      },
+      "runtime_seconds": 0.37832060002256185,
+      "total_measured_work_units": 4527656
+    },
+    {
+      "experiment": "seeded_random",
+      "candidate_evaluations": 128,
+      "transition_pairs": 64,
+      "counts": {
+        "shared_computation": 2344,
+        "differential_construction": 1132544,
+        "class_construction": 933888,
+        "classification": 950272,
+        "transition_processing": 600064,
+        "decoding_reconstruction": 0,
+        "verification": 908544
+      },
+      "runtime_seconds": 0.3955424999585375,
+      "total_measured_work_units": 4527656
+    }
+  ],
+  "category_totals": {
+    "shared_computation": 18752,
+    "differential_construction": 232239616,
+    "class_construction": 320557056,
+    "classification": 326180864,
+    "transition_processing": 103614176,
+    "decoding_reconstruction": 0,
+    "verification": 156879996
+  },
+  "C_shared": 18752,
+  "C_differential_construction": 232239616,
+  "C_class_construction": 320557056,
+  "C_classification": 326180864,
+  "C_transition": 103614176,
+  "C_decode": 0,
+  "C_verification": 156879996,
+  "C_total": 1139490460,
+  "C_per_candidate": 51555.98859831689,
+  "baseline_work_units": 155421264,
+  "canonical_sha256d_baseline_work_per_candidate": 7032,
+  "CCF_vs_baseline": 0.13639540606597092,
+  "candidate_evaluations": 22102,
+  "accounting_identity_holds": true,
+  "non_measured_or_excluded_costs": [
+    "Python runtime internals and allocator operations are represented by wall-clock time and the documented retained-object estimate, not logical work units.",
+    "The canonical oracle's internal instructions are opaque; its logical SHA work is counted from the fixed 80-byte SHA-256d block structure, and oracle runtime is included in measured runtime."
+  ]
+}

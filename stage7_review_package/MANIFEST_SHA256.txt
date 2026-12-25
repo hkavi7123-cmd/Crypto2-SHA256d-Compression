@@ -1,0 +1,138 @@
+# STAGE 7 REVIEW PACKAGE INTEGRITY MANIFEST
+# Generated: 2026-09-26T20:04:53.302638+00:00
+
+Original: D:\crypto2\docs/STAGE7_EXECUTIVE_RESEARCH_REPORT.md
+Package: docs/STAGE7_EXECUTIVE_RESEARCH_REPORT.md
+Size: 15838 bytes
+SHA256: 4502ab727a49e7c3396fa03ce72fa7fa76b1b46c93e9f983c6e4b80c2905e9f8
+
+Original: D:\crypto2\docs/STAGE7_OVERLAP_AUDIT.md
+Package: docs/STAGE7_OVERLAP_AUDIT.md
+Size: 4365 bytes
+SHA256: 2537c8c734e4eb2add3db8f10e3c45c38fe4c2de8e422561d9e2794893ca79fa
+
+Original: D:\crypto2\docs/STAGE7_ROUND_TRANSFORMATION.md
+Package: docs/STAGE7_ROUND_TRANSFORMATION.md
+Size: 1368 bytes
+SHA256: 6779bc82a82f052aa1fdb1db58c684a4548e80df43181314ad72552c832325bd
+
+Original: D:\crypto2\docs/STAGE7_EVALUATION_ALGORITHMS.md
+Package: docs/STAGE7_EVALUATION_ALGORITHMS.md
+Size: 2074 bytes
+SHA256: d3958958f5ddadc98e081a4dae43f782e767f107959693a9acba55b029b5e527
+
+Original: D:\crypto2\experiments/stage7_transition_results.json
+Package: experiments/stage7_transition_results.json
+Size: 2920 bytes
+SHA256: f0bd804b7f4d8a61df0046216cfe01e02a3c2a7e41b8373fe8f63b77c3c4c304
+
+Original: D:\crypto2\experiments/stage7_evaluation_results.json
+Package: experiments/stage7_evaluation_results.json
+Size: 1688 bytes
+SHA256: 74f6a5fae15b59cabda8964e29a1ab4cc85b63ede12614f3a918ffce881c6642
+
+Original: D:\crypto2\experiments/stage7_round_transform.json
+Package: experiments/stage7_round_transform.json
+Size: 687 bytes
+SHA256: 6c6c43581823a1734537cb803b441bdd9d9b2ea881f60b644238457da79b9826
+
+Original: D:\crypto2\experiments/stage7_combined_results.json
+Package: experiments/stage7_combined_results.json
+Size: 3208 bytes
+SHA256: 4f06a6b457bf9668524e1c7a37def14847dcbbfd7838104645d75b010cb8ce35
+
+Original: D:\crypto2\experiments/stage7_multi_input_results.json
+Package: experiments/stage7_multi_input_results.json
+Size: 1870 bytes
+SHA256: 94ff8e55c54272b2cbb02bf848d05a90b019b1cf61ad4da8acb590d8ad233fc0
+
+Original: D:\crypto2\experiments/stage7_low_rank_results.json
+Package: experiments/stage7_low_rank_results.json
+Size: 995 bytes
+SHA256: bb9392af4cb90c94403b5e7e7b02930457168c24baa1057539a580634aba5177
+
+Original: D:\crypto2\experiments/stage7_decomposition_results.json
+Package: experiments/stage7_decomposition_results.json
+Size: 1990 bytes
+SHA256: c5d62e391ddaa2a2cff0e12e1be3c69dec420aa010b05c9e3b2f5ab54fa548fc
+
+Original: D:\crypto2\experiments/stage7_semantic_refactor_results.json
+Package: experiments/stage7_semantic_refactor_results.json
+Size: 495 bytes
+SHA256: 81b4c1a29217861449fc612c35ae2d5b37d69dc13a9d78ca9112e84a1426b05c
+
+Original: D:\crypto2\experiments/stage7_basis_results.json
+Package: experiments/stage7_basis_results.json
+Size: 1010 bytes
+SHA256: b7c75778323d42dec1bcffdb04510f25a3607c89c103d80de5b56dff55a86173
+
+Original: D:\crypto2\experiments\stage7_overlap.json
+Package: experiments/stage7_overlap.json
+Size: 4959 bytes
+SHA256: b39cacabb200339be1e451ee8847cf6951bd692301dc119faae0b5f788a86e28
+
+Original: D:\crypto2\tests/test_stage7_all.py
+Package: tests/test_stage7_all.py
+Size: 8287 bytes
+SHA256: 72dd09309a0cea9db06cd68472ef4f5dc3fd73060486cd7b80bbbf189d2a0779
+
+Original: D:\crypto2\stage7\__init__.py
+Package: source/__init__.py
+Size: 89 bytes
+SHA256: fc2d186e744814f71cecc6bcd4182182ce404c2e71ed676f1e788b7c63523c8e
+
+Original: D:\crypto2\stage7\basis\basis_transform.py
+Package: source/basis/basis_transform.py
+Size: 6003 bytes
+SHA256: 4365677af276b782545aa5de754bb6da9f9a40141725cc401a65a13bb449cf41
+
+Original: D:\crypto2\stage7\benchmark\generate_stage7_combined_results.py
+Package: source/benchmark/generate_stage7_combined_results.py
+Size: 4876 bytes
+SHA256: bc2526a09314b9db7800ad32822c1f2ff381708ed65d5721ec2cc3b95fbb4430
+
+Original: D:\crypto2\stage7\decomposition\functional_decomposition.py
+Package: source/decomposition/functional_decomposition.py
+Size: 5822 bytes
+SHA256: ae52222882a39b4008150dc27fead66c30d69610d3479581164a4b90b5334d0a
+
+Original: D:\crypto2\stage7\evaluation\candidate_evaluation_algorithms.py
+Package: source/evaluation/candidate_evaluation_algorithms.py
+Size: 12503 bytes
+SHA256: 62093aca20f7dc4dce80ce011cd1c8143a9ce58f9a9d2d0b3f491958b3dd6d92
+
+Original: D:\crypto2\stage7\low_rank\low_rank_analysis.py
+Package: source/low_rank/low_rank_analysis.py
+Size: 3608 bytes
+SHA256: e9d78a6ea37a3dbafe92533f5bf6f4048c7c716a69b4db8df33e6e2dde72f778
+
+Original: D:\crypto2\stage7\multi_input\multi_input_transform.py
+Package: source/multi_input/multi_input_transform.py
+Size: 3274 bytes
+SHA256: 7a8b26bd09682a5bbc146a634643fb0ef75bf2a9c2d9683fba45df3c69a119f8
+
+Original: D:\crypto2\stage7\reduced_width\reduced_sha256.py
+Package: source/reduced_width/reduced_sha256.py
+Size: 4136 bytes
+SHA256: 26cf15f120c0842fce5a8438474f24aeb09b238397bb07d77edeba54258123fd
+
+Original: D:\crypto2\stage7\representation\overlap_audit.py
+Package: source/representation/overlap_audit.py
+Size: 6863 bytes
+SHA256: 330b1d79c1678caf23d8029ba1bce1fa01c8ea20a373d6737a75f004e847c669
+
+Original: D:\crypto2\stage7\round_transform\whole_round_transform.py
+Package: source/round_transform/whole_round_transform.py
+Size: 10963 bytes
+SHA256: 5c7ad0a7c5c2d9da3bcacb2f8ae73b34a2078f2768980910c0047eec46630128
+
+Original: D:\crypto2\stage7\semantic_refactor\semantic_refactor.py
+Package: source/semantic_refactor/semantic_refactor.py
+Size: 4746 bytes
+SHA256: 8a4d1b0eb04e7c06f0a4193b7096e8b86a9ddd039ea462f10621dfff5d252f4e
+
+Original: D:\crypto2\stage7\transition\round_transition_analysis.py
+Package: source/transition/round_transition_analysis.py
+Size: 3514 bytes
+SHA256: 3479cb77c40374f257b89ff017041addae50e9a3c19f75b38988e118a3e5ce5d
+

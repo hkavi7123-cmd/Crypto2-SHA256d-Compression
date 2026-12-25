@@ -1,0 +1,15 @@
+{
+  "samples": 10000,
+  "expansion_mismatches": 0,
+  "exactness": true,
+  "runtime_seconds": 1.9325466000009328,
+  "throughput_samples_per_sec": 5174.519465660064,
+  "standard_second_hash_ops": 1912,
+  "specialized_second_hash_ops": 1768,
+  "ops_saved_per_second_hash": 144,
+  "fundamental_gain_second_hash": 1.081447963800905,
+  "compression_only_baseline_ops": 1288,
+  "compression_only_optimized_ops": 1212,
+  "compression_only_ops_saved": 76,
+  "status": "VERIFIED & RETAINED"
+}

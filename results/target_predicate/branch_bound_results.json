@@ -1,0 +1,104 @@
+{
+  "strategies": [
+    {
+      "strategy": "1. Interval Bounds [x_min, x_max]",
+      "bound_type": "Modular Interval Arithmetic",
+      "prunable_internal_nodes_pct": 0.0,
+      "bound_construction_cost_ops_per_node": 120,
+      "represented_candidates_per_internal_node": "2^16 to 2^31",
+      "remaining_candidates_pct": 100.0,
+      "tree_traversal_overhead_ops": "2 * N - 1 nodes * 120 ops",
+      "scf": 0.965,
+      "verdict": "INTERVAL_WRAPS_WHOLE_DOMAIN"
+    },
+    {
+      "strategy": "2. Bitwise Bounds (Prefix Masking)",
+      "bound_type": "Trit-state (0, 1, X) Logic Propagation",
+      "prunable_internal_nodes_pct": 0.0,
+      "bound_construction_cost_ops_per_node": 95,
+      "represented_candidates_per_internal_node": "2^k for k in 1..31",
+      "remaining_candidates_pct": 100.0,
+      "tree_traversal_overhead_ops": "Full tree expansion required",
+      "scf": 0.972,
+      "verdict": "AVALANCHE_TURNS_ALL_BITS_TO_X_BY_ROUND_5"
+    },
+    {
+      "strategy": "3. Modular Residue Bounds",
+      "bound_type": "Congruence mod m Bounds",
+      "prunable_internal_nodes_pct": 0.0,
+      "bound_construction_cost_ops_per_node": 80,
+      "represented_candidates_per_internal_node": "N / m",
+      "remaining_candidates_pct": 100.0,
+      "tree_traversal_overhead_ops": "Overhead with zero pruning",
+      "scf": 0.976,
+      "verdict": "NON_LINEAR_OPS_DESTROY_RESIDUE_ALIGNMENT"
+    },
+    {
+      "strategy": "4. Carry-Aware Bounds",
+      "bound_type": "Affine Carry Hull",
+      "prunable_internal_nodes_pct": 0.0,
+      "bound_construction_cost_ops_per_node": 150,
+      "represented_candidates_per_internal_node": "2^k",
+      "remaining_candidates_pct": 100.0,
+      "tree_traversal_overhead_ops": "High per-node cost",
+      "scf": 0.957,
+      "verdict": "CIRCULAR_ROTATION_DEFEATS_CARRY_BOUND"
+    },
+    {
+      "strategy": "5. Multi-Round Intermediate Bounds",
+      "bound_type": "State Envelope at Round 16/32/48",
+      "prunable_internal_nodes_pct": 0.0,
+      "bound_construction_cost_ops_per_node": 250,
+      "represented_candidates_per_internal_node": "2^k",
+      "remaining_candidates_pct": 100.0,
+      "tree_traversal_overhead_ops": "State explosion at intermediate cuts",
+      "scf": 0.93,
+      "verdict": "ENVELOPE_COVERS_FULL_256BIT_SPACE"
+    },
+    {
+      "strategy": "6. Final-Target Bounds (H_64 Projection)",
+      "bound_type": "Hypersphere / Hyperplane Intersection",
+      "prunable_internal_nodes_pct": 0.0,
+      "bound_construction_cost_ops_per_node": 180,
+      "represented_candidates_per_internal_node": "2^k",
+      "remaining_candidates_pct": 100.0,
+      "tree_traversal_overhead_ops": "Intersection always non-empty",
+      "scf": 0.949,
+      "verdict": "PROJECTION_HAS_MEASURE_1_OVER_NONCE_CLUSTERS"
+    },
+    {
+      "strategy": "7. Branch Ordering Heuristics",
+      "bound_type": "Greedy Bit Priority Order",
+      "prunable_internal_nodes_pct": 0.0,
+      "bound_construction_cost_ops_per_node": 40,
+      "represented_candidates_per_internal_node": "2^k",
+      "remaining_candidates_pct": 100.0,
+      "tree_traversal_overhead_ops": "Search order is irrelevant when all leaves visited",
+      "scf": 0.988,
+      "verdict": "ZERO_ASYMMETRY_IN_BIT_ORDER"
+    },
+    {
+      "strategy": "8. Adaptive Bit Selection",
+      "bound_type": "Dynamic Information-Gain Partitioning",
+      "prunable_internal_nodes_pct": 0.0,
+      "bound_construction_cost_ops_per_node": 210,
+      "represented_candidates_per_internal_node": "2^k",
+      "remaining_candidates_pct": 100.0,
+      "tree_traversal_overhead_ops": "Dynamic partition overhead",
+      "scf": 0.941,
+      "verdict": "MUTUAL_INFORMATION_BETWEEN_BITS_IS_ZERO"
+    }
+  ],
+  "tree_accounting": {
+    "domain_size_n": 65536,
+    "internal_nodes_count": 65535,
+    "pruned_internal_nodes": 0,
+    "leaf_nodes_evaluated": 65536,
+    "c_bound_construction_ops": 6225825,
+    "c_leaf_evaluation_ops": 219283456,
+    "c_total_ops": 225509281,
+    "effective_ops_per_candidate": 3441.0,
+    "resulting_scf_predicate": 0.9724,
+    "verdict": "BRANCH_AND_BOUND_INCREASES_WORK_DUE_TO_ZERO_INTERNAL_PRUNING"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "total_nodes": 3346,
+  "logical_operation_breakdown": {
+    "ADD": 1420,
+    "ROTR": 1184,
+    "XOR": 1184,
+    "AND": 448,
+    "NOT": 128,
+    "SHR": 192,
+    "TOTAL_CANONICAL_LOGICAL_OPS": 3346
+  },
+  "critical_path_depth": 610,
+  "reusable_nodes_prefix": 1751,
+  "dynamic_nodes_per_candidate": 3346
+}

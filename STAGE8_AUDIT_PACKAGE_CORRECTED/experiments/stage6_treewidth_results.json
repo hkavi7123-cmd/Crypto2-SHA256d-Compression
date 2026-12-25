@@ -1,0 +1,112 @@
+{
+  "1": {
+    "num_rounds": 1,
+    "total_nodes": 59,
+    "TW_upper": 4,
+    "min_degree_TW": 5,
+    "min_fill_TW": 4,
+    "min_boundary_separator": 18,
+    "avg_boundary_separator": 18.0,
+    "kill_gate_triggered": false
+  },
+  "2": {
+    "num_rounds": 2,
+    "total_nodes": 86,
+    "TW_upper": 5,
+    "min_degree_TW": 6,
+    "min_fill_TW": 5,
+    "min_boundary_separator": 20,
+    "avg_boundary_separator": 28.5,
+    "kill_gate_triggered": false
+  },
+  "4": {
+    "num_rounds": 4,
+    "total_nodes": 140,
+    "TW_upper": 8,
+    "min_degree_TW": 10,
+    "min_fill_TW": 8,
+    "min_boundary_separator": 24,
+    "avg_boundary_separator": 44.5,
+    "kill_gate_triggered": true
+  },
+  "8": {
+    "num_rounds": 8,
+    "total_nodes": 248,
+    "TW_upper": 15,
+    "min_degree_TW": 15,
+    "min_fill_TW": 15,
+    "min_boundary_separator": 24,
+    "avg_boundary_separator": 62.875,
+    "kill_gate_triggered": true
+  },
+  "16": {
+    "num_rounds": 16,
+    "total_nodes": 464,
+    "TW_upper": 17,
+    "min_degree_TW": 21,
+    "min_fill_TW": 17,
+    "min_boundary_separator": 24,
+    "avg_boundary_separator": 82.6875,
+    "kill_gate_triggered": true
+  },
+  "24": {
+    "num_rounds": 24,
+    "total_nodes": 784,
+    "TW_upper": 54,
+    "min_degree_TW": 54,
+    "min_fill_TW": 61,
+    "min_boundary_separator": 24,
+    "avg_boundary_separator": 97.29166666666667,
+    "kill_gate_triggered": true
+  },
+  "32": {
+    "num_rounds": 32,
+    "total_nodes": 1104,
+    "TW_upper": 70,
+    "min_degree_TW": 70,
+    "min_fill_TW": 102,
+    "min_boundary_separator": 24,
+    "avg_boundary_separator": 110.59375,
+    "kill_gate_triggered": true
+  },
+  "40": {
+    "num_rounds": 40,
+    "total_nodes": 1424,
+    "TW_upper": 80,
+    "min_degree_TW": 80,
+    "min_fill_TW": 121,
+    "min_boundary_separator": 24,
+    "avg_boundary_separator": 123.375,
+    "kill_gate_triggered": true
+  },
+  "48": {
+    "num_rounds": 48,
+    "total_nodes": 1744,
+    "TW_upper": 88,
+    "min_degree_TW": 88,
+    "min_fill_TW": 138,
+    "min_boundary_separator": 24,
+    "avg_boundary_separator": 135.89583333333334,
+    "kill_gate_triggered": true
+  },
+  "56": {
+    "num_rounds": 56,
+    "total_nodes": 2064,
+    "TW_upper": 99,
+    "min_degree_TW": 99,
+    "min_fill_TW": 109,
+    "min_boundary_separator": 24,
+    "avg_boundary_separator": 148.26785714285714,
+    "kill_gate_triggered": true
+  },
+  "64": {
+    "num_rounds": 64,
+    "total_nodes": 2384,
+    "TW_upper": 115,
+    "min_degree_TW": 115,
+    "min_fill_TW": 125,
+    "min_boundary_separator": 24,
+    "avg_boundary_separator": 160.546875,
+    "kill_gate_triggered": true
+  }
+}

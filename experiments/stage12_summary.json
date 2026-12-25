@@ -1,0 +1,60 @@
+{
+  "stage": "Stage12",
+  "baseline_ops": 3472,
+  "target_gain": 1000000000,
+  "oracle_verification": {
+    "checked": 10256,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "pass": true
+  },
+  "timing": {
+    "track_a_s": 91.48338869999861,
+    "track_b_s": 25.90301820001332,
+    "track_c_s": 0.0035741999745368958,
+    "total_s": 117.38998109998647
+  },
+  "gain_accounting": {
+    "baseline": 3472,
+    "target_gain": 1000000000,
+    "target_ops": 3.472e-06,
+    "methods": {
+      "ANF_representation": {
+        "C_setup": "2^32 evaluations (build full truth table)",
+        "C_query": "evaluate ANF polynomial per nonce",
+        "gain_if_degree_d": "Only beneficial if ANF evaluation < 3472 ops AND setup amortized",
+        "observed_degree_at_m16_r64": 15,
+        "verdict": "NO_GAIN: Construction cost = 2^32 evals; exceeds any per-nonce savings.",
+        "classification": "ALGEBRAIC_STRUCTURE_WITHOUT_COMPUTATIONAL_GAIN"
+      },
+      "AI_annihilator_filter": {
+        "best_ai_found": 1,
+        "filter_utility": "See Track B utility analysis",
+        "verdict": "ALGEBRAIC_STRUCTURE_WITHOUT_COMPUTATIONAL_GAIN: Annihilator evaluation may cost more than direct predicate evaluation. No reduction in total computation demonstrated.",
+        "classification": "ALGEBRAIC_STRUCTURE_WITHOUT_COMPUTATIONAL_GAIN"
+      },
+      "circuit_second_hash_optimization": {
+        "gates_saved": 1344,
+        "fraction_of_hash2": 0.014747191011235955,
+        "gain_factor_if_applicable": "~1.0150x (circuit model only)",
+        "verdict": "SMALL_GAIN: Circuit-level constant propagation saves some gates in second hash. However, Stage 10 already captures most second-hash structure. This gain does not approach 10^9x.",
+        "classification": "EXPERIMENTALLY_SUPPORTED"
+      }
+    },
+    "global_verdict": "NO_CONSTRUCTIVE_REDUCTION_FOUND_IN_TESTED_FAMILIES. No ANF, algebraic immunity, or circuit factorization method produced a computational gain approaching 10^9x (target: 3.47e-06 ops/nonce). Best validated gain remains Stage 10: 3856/3472 = 1.1106x (absolute: 1.1106x, validated)."
+  },
+  "global_verdict": "NO_CONSTRUCTIVE_REDUCTION_FOUND_IN_TESTED_FAMILIES. No ANF, algebraic immunity, or circuit factorization method produced a computational gain approaching 10^9x (target: 3.47e-06 ops/nonce). Best validated gain remains Stage 10: 3856/3472 = 1.1106x (absolute: 1.1106x, validated).",
+  "q1_anf_degree_vs_rounds": "See degree_ladder in track_a results",
+  "q2_monomial_density_evolution": "See degree_ladder density column in track_a results",
+  "q3_threshold_predicate_low_degree": "NO: degree reaches maximum (m) at full rounds",
+  "q4_low_degree_annihilators": "See track_b results",
+  "q5_ai_bounds": "See track_b ai_table",
+  "q6_algebraic_structure_to_reduction": "NO: algebraic structure found but no computational gain",
+  "q7_circuit_size_depth": "See track_c circuit analysis",
+  "q8_circuit_factorization": "NO: no factorization found (full nonce diffusion)",
+  "q9_formal_lower_bound": "TRIVIAL ONLY: no strong lower bound proven",
+  "q10_formal_vs_experimental": "See classification fields throughout",
+  "q11_best_validated_gain": "1.1106x (Stage 10, validated)",
+  "q12_new_constructive_route": "NO",
+  "q13_remaining_gap": "9.00e+08x remaining gap"
+}

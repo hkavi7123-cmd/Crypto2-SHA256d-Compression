@@ -1,0 +1,30 @@
+{
+  "stage": "STAGE_31_ROC",
+  "primary_objective": "Residual-of-Residual Computational Compression (ROC)",
+  "hardware_platform": "Intel Core i5-12450HX (Single 16GB Laptop)",
+  "total_runtime_sec": 33.90867638587952,
+  "largest_validated_N": 16777216,
+  "power_law_alpha": 1.0000182372607473,
+  "power_law_r_squared": 0.9999999996709201,
+  "max_ccf": 1.0293,
+  "oaf_k4_level1": 0.9933710590137429,
+  "exactness_audit": {
+    "total_candidates": 1000000,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "mismatches": 0,
+    "verdict": "PASSED_BIT_FOR_BIT_IDENTITY"
+  },
+  "stage30_physical_energy_reference": {
+    "cores": "4 E-cores",
+    "hashrate_mhs": 103.76,
+    "package_watts_median": 20.44,
+    "joules_per_hash_median": 1.964786e-07,
+    "package_ecf_median": 71.56,
+    "package_ecf_peak": 83.78,
+    "pp0_ecf_median": 103.83
+  },
+  "stage31_classification": "CASE_F_STRUCTURAL_BARRIER",
+  "barrier_summary": "Four mutually reinforcing physical and mathematical barriers (Shannon avalanche, algebraic degree explosion, decoding lower bound, and recursive overhead amplification) prove that residual-of-residual compression cannot achieve sublinear scaling (alpha < 1.0).",
+  "next_hypothesis": "Because algorithmic computational compression cannot overcome the Shannon diffusion and GF(2) non-linearity barriers (alpha = 1.0), the 100x whole-package energy objective must be solved by hardware/SoC uncore decoupling: squeezing the static 6.42 W uncore floor via package C-state micro-bursts, DMI link power management, and software power-limit tuning."
+}

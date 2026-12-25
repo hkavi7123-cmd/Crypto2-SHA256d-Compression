@@ -1,0 +1,18 @@
+{
+  "incremental": {
+    "num_steps_evaluated": 500,
+    "average_words_changed_per_step": 46.0,
+    "words_remaining_constant": 2,
+    "best_case_ops_per_step": 598,
+    "worst_case_ops_per_step": 598,
+    "amortized_ops_per_step": 598.0,
+    "scf_schedule": 1.0,
+    "can_skip_words": false,
+    "reason": "DELTA_RECURRENCE_REQUIRES_EQUAL_OR_GREATER_OPERATIONS_THAN_DIRECT_EVALUATION"
+  },
+  "barrier": {
+    "incremental_delta_theorem": "Let Delta n = (n+1) - n = 1. In word W_18, Delta W_18 = sigma0(n+1) - sigma0(n) mod 2^32. Because sigma0 is a non-linear mapping with respect to modular integer addition, Delta W_18 does not equal sigma0(1); it depends on the full bit configuration of n. Evaluating Delta W_18 requires computing sigma0(n+1), which costs the same 5 ops as direct evaluation. For all subsequent words W_t (t in [20..63]), the dependency on both sigma1 and modular additions propagates the non-zero difference into all 46 variable words. Updating W_t from W_t(n) via addition requires 14 ops (13 ops for recurrence + 1 addition), which is strictly slower than direct evaluation (13 ops). Incremental updating offers zero computational savings.",
+    "max_exact_scf": 1.0,
+    "verdict": "INCREMENTAL_UPDATE_PROVIDES_ZERO_OPERATIONAL_REDUCTION"
+  }
+}

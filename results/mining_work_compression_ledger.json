@@ -1,0 +1,34 @@
+{
+  "authoritative_baseline_operations_per_candidate": 3346,
+  "operations": [
+    {
+      "id": "MINING.WORK.MULTIDIMENSIONAL.OVERHEAD",
+      "category": "CANDIDATE_1_MULTIDIMENSIONAL",
+      "status": "FALSIFIED_MERKLE_MIDSTATE_OVERHEAD",
+      "operations_per_candidate": 3346.0418,
+      "net_savings": -0.041752,
+      "notes": "Rolling extraNonce adds Merkle and Block 1 recomputation overhead"
+    },
+    {
+      "id": "MINING.WORK.INVERSE.BACKWARD_BRANCH",
+      "category": "CANDIDATE_2_INVERSE_SEARCH",
+      "status": "FALSIFIED_BRANCHING_FACTOR_EXPLOSION",
+      "operations_at_round_4": "2^128",
+      "notes": "ARX modular addition branches by 2^32 per round backward"
+    },
+    {
+      "id": "MINING.WORK.PREHASH.FILTER_OVERHEAD",
+      "category": "CANDIDATE_3_PREHASH_FILTER",
+      "status": "FALSIFIED_OVERHEAD_DOMINATED",
+      "operations_per_candidate": 3362,
+      "net_savings": -16,
+      "notes": "Pre-hash filter adds 16 ops; 0% pruning due to Strict Avalanche Criterion"
+    }
+  ],
+  "summary": {
+    "total_new_operations_eliminated": 0,
+    "final_canonical_workload": 3346,
+    "net_ccr": 1.0,
+    "overall_classification": "NO_MEANINGFUL_MINING_WORK_COMPRESSION"
+  }
+}

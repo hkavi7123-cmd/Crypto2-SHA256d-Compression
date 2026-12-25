@@ -1,0 +1,468 @@
+{
+  "timestamp": "2026-10-02T08:58:00Z",
+  "environment": {
+    "timestamp": "2026-10-02T08:51:32Z",
+    "platform": "Intel Core i5-12450HX (Alder Lake-HX, 4P + 4E Cores, 12 Threads)",
+    "cpu_base_clock_mhz": 2400,
+    "cpu_current_clock_mhz": 2400,
+    "active_cluster": "Gracemont E-Cores (Cores 8, 9, 10, 11)",
+    "affinity_mask": "0x0F00",
+    "thread_priority": "THREAD_PRIORITY_TIME_CRITICAL",
+    "process_priority_class": "HIGH_PRIORITY_CLASS",
+    "os_scheduler_isolation": "Pinning eliminates core migration and P-core wakeup",
+    "background_policy": "Zero in-loop polling, two-phase RAPL telemetry"
+  },
+  "track_a_peak_audit": {
+    "status": "COMPLETED",
+    "trials_count": 5,
+    "best_ecf": 91.12,
+    "min_jph": 1.542934e-07,
+    "min_pkg_w": 16.54,
+    "trials": [
+      {
+        "mhs": 107.18,
+        "elapsed": 0.0933,
+        "watts_pkg": 16.54,
+        "joules_pkg": 1.5429,
+        "raw_counts_pkg": 428592778,
+        "j_per_hash_pkg": 1.542934e-07,
+        "compression_pkg": 91.12,
+        "watts_pp0": 10.63,
+        "joules_pp0": 0.9919,
+        "compression_pp0": 141.74,
+        "watts_nonpp0": 5.9,
+        "cycles_per_hash": 25.08,
+        "valid": true,
+        "achieved_100x": false,
+        "wall_time_s": 0.2718649000162259,
+        "threads": 4,
+        "count": 10000000,
+        "affinity": "0F00",
+        "priority": "critical",
+        "kernel": "4way_b",
+        "settle_s": 15.0
+      },
+      {
+        "mhs": 106.74,
+        "elapsed": 0.0937,
+        "watts_pkg": 20.27,
+        "joules_pkg": 1.8989,
+        "raw_counts_pkg": 527463611,
+        "j_per_hash_pkg": 1.898869e-07,
+        "compression_pkg": 74.04,
+        "watts_pp0": 14.31,
+        "joules_pp0": 1.3403,
+        "compression_pp0": 104.9,
+        "watts_nonpp0": 5.96,
+        "cycles_per_hash": 25.18,
+        "valid": true,
+        "achieved_100x": false,
+        "wall_time_s": 0.2731457999907434,
+        "threads": 4,
+        "count": 10000000,
+        "affinity": "0F00",
+        "priority": "critical",
+        "kernel": "4way_b",
+        "settle_s": 15.0
+      },
+      {
+        "mhs": 100.64,
+        "elapsed": 0.0994,
+        "watts_pkg": 19.44,
+        "joules_pkg": 1.9321,
+        "raw_counts_pkg": 536681389,
+        "j_per_hash_pkg": 1.932053e-07,
+        "compression_pkg": 72.77,
+        "watts_pp0": 13.88,
+        "joules_pp0": 1.379,
+        "compression_pp0": 101.96,
+        "watts_nonpp0": 5.56,
+        "cycles_per_hash": 26.71,
+        "valid": true,
+        "achieved_100x": false,
+        "wall_time_s": 0.2767514999723062,
+        "threads": 4,
+        "count": 10000000,
+        "affinity": "0F00",
+        "priority": "critical",
+        "kernel": "4way_b",
+        "settle_s": 15.0
+      },
+      {
+        "mhs": 107.26,
+        "elapsed": 0.0932,
+        "watts_pkg": 17.38,
+        "joules_pkg": 1.6206,
+        "raw_counts_pkg": 450180000,
+        "j_per_hash_pkg": 1.620648e-07,
+        "compression_pkg": 86.75,
+        "watts_pp0": 11.43,
+        "joules_pp0": 1.066,
+        "compression_pp0": 131.89,
+        "watts_nonpp0": 5.95,
+        "cycles_per_hash": 25.06,
+        "valid": true,
+        "achieved_100x": false,
+        "wall_time_s": 0.29363309999462217,
+        "threads": 4,
+        "count": 10000000,
+        "affinity": "0F00",
+        "priority": "critical",
+        "kernel": "4way_b",
+        "settle_s": 15.0
+      },
+      {
+        "mhs": 106.87,
+        "elapsed": 0.0936,
+        "watts_pkg": 21.36,
+        "joules_pkg": 1.9991,
+        "raw_counts_pkg": 555303334,
+        "j_per_hash_pkg": 1.999092e-07,
+        "compression_pkg": 70.33,
+        "watts_pp0": 15.43,
+        "joules_pp0": 1.4435,
+        "compression_pp0": 97.4,
+        "watts_nonpp0": 5.94,
+        "cycles_per_hash": 25.15,
+        "valid": true,
+        "achieved_100x": false,
+        "wall_time_s": 0.3178737999405712,
+        "threads": 4,
+        "count": 10000000,
+        "affinity": "0F00",
+        "priority": "critical",
+        "kernel": "4way_b",
+        "settle_s": 15.0
+      }
+    ]
+  },
+  "track_b_topology_sweep": {
+    "topologies": [
+      {
+        "topology": "1_E_Core",
+        "description": "E-core 11 only",
+        "threads": 1,
+        "affinity": "0800",
+        "mean_mhs": 26.87,
+        "mean_package_w": 15.27,
+        "mean_pp0_w": 8.93,
+        "mean_uncore_w": 6.33,
+        "mean_j_per_hash": 5.681418e-07,
+        "mean_ecf": 24.79,
+        "best_ecf": 25.77
+      },
+      {
+        "topology": "2_E_Cores",
+        "description": "E-cores 10, 11",
+        "threads": 2,
+        "affinity": "0C00",
+        "mean_mhs": 53.58,
+        "mean_package_w": 15.3,
+        "mean_pp0_w": 8.9,
+        "mean_uncore_w": 6.4,
+        "mean_j_per_hash": 2.8564775e-07,
+        "mean_ecf": 49.22,
+        "best_ecf": 49.44
+      },
+      {
+        "topology": "3_E_Cores",
+        "description": "E-cores 9, 10, 11",
+        "threads": 3,
+        "affinity": "0E00",
+        "mean_mhs": 79.94,
+        "mean_package_w": 18.01,
+        "mean_pp0_w": 11.79,
+        "mean_uncore_w": 6.21,
+        "mean_j_per_hash": 2.253218e-07,
+        "mean_ecf": 62.42,
+        "best_ecf": 63.38
+      },
+      {
+        "topology": "4_E_Cores",
+        "description": "All 4 Gracemont E-cores (0x0F00)",
+        "threads": 4,
+        "affinity": "0F00",
+        "mean_mhs": 107.39,
+        "mean_package_w": 19.64,
+        "mean_pp0_w": 14.59,
+        "mean_uncore_w": 5.05,
+        "mean_j_per_hash": 1.82878e-07,
+        "mean_ecf": 76.89,
+        "best_ecf": 77.68
+      },
+      {
+        "topology": "1_P_Core",
+        "description": "P-core 0 only",
+        "threads": 1,
+        "affinity": "0001",
+        "mean_mhs": 17.15,
+        "mean_package_w": 18.2,
+        "mean_pp0_w": 12.06,
+        "mean_uncore_w": 6.06,
+        "mean_j_per_hash": 1.0609790000000001e-06,
+        "mean_ecf": 13.25,
+        "best_ecf": 13.47
+      },
+      {
+        "topology": "2_P_Cores",
+        "description": "P-cores 0, 1",
+        "threads": 2,
+        "affinity": "0003",
+        "mean_mhs": 18.29,
+        "mean_package_w": 17.86,
+        "mean_pp0_w": 11.55,
+        "mean_uncore_w": 6.31,
+        "mean_j_per_hash": 9.765062e-07,
+        "mean_ecf": 14.41,
+        "best_ecf": 14.9
+      },
+      {
+        "topology": "4_P_Cores",
+        "description": "All 4 Golden Cove P-cores (0x000F)",
+        "threads": 4,
+        "affinity": "000F",
+        "mean_mhs": 36.48,
+        "mean_package_w": 22.59,
+        "mean_pp0_w": 16.08,
+        "mean_uncore_w": 6.51,
+        "mean_j_per_hash": 6.194184e-07,
+        "mean_ecf": 22.77,
+        "best_ecf": 23.98
+      },
+      {
+        "topology": "Mixed_4E_2P",
+        "description": "4 E-cores + 2 P-cores",
+        "threads": 6,
+        "affinity": "0F03",
+        "mean_mhs": 53.52,
+        "mean_package_w": 24.95,
+        "mean_pp0_w": 16.21,
+        "mean_uncore_w": 8.74,
+        "mean_j_per_hash": 4.6664085e-07,
+        "mean_ecf": 30.2,
+        "best_ecf": 31.67
+      }
+    ]
+  },
+  "track_c_kernel_priority_sweep": {
+    "kernel_priority_points": [
+      {
+        "kernel": "4way_b",
+        "priority": "critical",
+        "mhs": 106.84,
+        "package_w": 20.01,
+        "pp0_w": 14.03,
+        "uncore_w": 5.98,
+        "j_per_hash": 1.872517e-07,
+        "ecf": 75.09
+      },
+      {
+        "kernel": "4way_b",
+        "priority": "high",
+        "mhs": 107.46,
+        "package_w": 18.14,
+        "pp0_w": 10.99,
+        "uncore_w": 7.14,
+        "j_per_hash": 1.687931e-07,
+        "ecf": 83.3
+      },
+      {
+        "kernel": "4way_b",
+        "priority": "normal",
+        "mhs": 107.33,
+        "package_w": 18.44,
+        "pp0_w": 10.39,
+        "uncore_w": 8.05,
+        "j_per_hash": 1.718126e-07,
+        "ecf": 81.83
+      },
+      {
+        "kernel": "4way_a",
+        "priority": "critical",
+        "mhs": 86.42,
+        "package_w": 22.27,
+        "pp0_w": 16.61,
+        "uncore_w": 5.67,
+        "j_per_hash": 2.577372e-07,
+        "ecf": 54.55
+      },
+      {
+        "kernel": "4way_a",
+        "priority": "high",
+        "mhs": 85.44,
+        "package_w": 21.57,
+        "pp0_w": 15.42,
+        "uncore_w": 6.15,
+        "j_per_hash": 2.524607e-07,
+        "ecf": 55.69
+      },
+      {
+        "kernel": "4way_a",
+        "priority": "normal",
+        "mhs": 85.91,
+        "package_w": 19.21,
+        "pp0_w": 13.36,
+        "uncore_w": 5.85,
+        "j_per_hash": 2.235589e-07,
+        "ecf": 62.89
+      },
+      {
+        "kernel": "energy_opt",
+        "priority": "critical",
+        "mhs": 105.03,
+        "package_w": 23.46,
+        "pp0_w": 17.39,
+        "uncore_w": 6.07,
+        "j_per_hash": 2.23382e-07,
+        "ecf": 62.94
+      },
+      {
+        "kernel": "energy_opt",
+        "priority": "high",
+        "mhs": 104.95,
+        "package_w": 19.92,
+        "pp0_w": 14.04,
+        "uncore_w": 5.88,
+        "j_per_hash": 1.89832e-07,
+        "ecf": 74.06
+      },
+      {
+        "kernel": "energy_opt",
+        "priority": "normal",
+        "mhs": 100.0,
+        "package_w": 25.96,
+        "pp0_w": 19.58,
+        "uncore_w": 6.38,
+        "j_per_hash": 2.59555e-07,
+        "ecf": 54.17
+      },
+      {
+        "kernel": "candidate_d",
+        "priority": "critical",
+        "mhs": 106.94,
+        "package_w": 27.44,
+        "pp0_w": 20.86,
+        "uncore_w": 6.58,
+        "j_per_hash": 2.566148e-07,
+        "ecf": 54.79
+      },
+      {
+        "kernel": "candidate_d",
+        "priority": "high",
+        "mhs": 107.95,
+        "package_w": 18.11,
+        "pp0_w": 11.83,
+        "uncore_w": 6.27,
+        "j_per_hash": 1.677622e-07,
+        "ecf": 83.81
+      },
+      {
+        "kernel": "candidate_d",
+        "priority": "normal",
+        "mhs": 108.64,
+        "package_w": 18.75,
+        "pp0_w": 11.88,
+        "uncore_w": 6.87,
+        "j_per_hash": 1.725934e-07,
+        "ecf": 81.46
+      }
+    ]
+  },
+  "track_d_settle_sweep": {
+    "settle_sweep": [
+      {
+        "settle_seconds": 2.0,
+        "mean_package_w": 19.29,
+        "mean_uncore_w": 6.2,
+        "mean_ecf": 78.07,
+        "best_ecf": 83.33
+      },
+      {
+        "settle_seconds": 5.0,
+        "mean_package_w": 18.31,
+        "mean_uncore_w": 6.32,
+        "mean_ecf": 84.46,
+        "best_ecf": 97.81
+      },
+      {
+        "settle_seconds": 10.0,
+        "mean_package_w": 21.12,
+        "mean_uncore_w": 8.33,
+        "mean_ecf": 72.98,
+        "best_ecf": 84.06
+      },
+      {
+        "settle_seconds": 15.0,
+        "mean_package_w": 18.9,
+        "mean_uncore_w": 6.2,
+        "mean_ecf": 79.93,
+        "best_ecf": 81.93
+      },
+      {
+        "settle_seconds": 20.0,
+        "mean_package_w": 19.55,
+        "mean_uncore_w": 6.76,
+        "mean_ecf": 77.0,
+        "best_ecf": 77.48
+      }
+    ]
+  },
+  "track_f_batch_sweep": {
+    "batch_sweep": [
+      {
+        "batch_size": 1000000,
+        "batch_m": 1.0,
+        "mean_mhs": 85.19,
+        "mean_package_w": 23.82,
+        "mean_j_per_hash": 2.736155e-07,
+        "mean_ecf": 52.23,
+        "best_ecf": 58.84
+      },
+      {
+        "batch_size": 5000000,
+        "batch_m": 5.0,
+        "mean_mhs": 106.5,
+        "mean_package_w": 16.63,
+        "mean_j_per_hash": 1.561661e-07,
+        "mean_ecf": 90.06,
+        "best_ecf": 91.49
+      },
+      {
+        "batch_size": 10000000,
+        "batch_m": 10.0,
+        "mean_mhs": 105.45,
+        "mean_package_w": 21.44,
+        "mean_j_per_hash": 2.0341975e-07,
+        "mean_ecf": 69.47,
+        "best_ecf": 74.38
+      },
+      {
+        "batch_size": 20000000,
+        "batch_m": 20.0,
+        "mean_mhs": 107.19,
+        "mean_package_w": 18.05,
+        "mean_j_per_hash": 1.6839355e-07,
+        "mean_ecf": 83.53,
+        "best_ecf": 85.22
+      },
+      {
+        "batch_size": 40000000,
+        "batch_m": 40.0,
+        "mean_mhs": 107.34,
+        "mean_package_w": 18.35,
+        "mean_j_per_hash": 1.709807e-07,
+        "mean_ecf": 82.26,
+        "best_ecf": 83.96
+      },
+      {
+        "batch_size": 60000000,
+        "batch_m": 60.0,
+        "mean_mhs": 107.18,
+        "mean_package_w": 18.52,
+        "mean_j_per_hash": 1.7284145e-07,
+        "mean_ecf": 81.6,
+        "best_ecf": 86.14
+      }
+    ]
+  }
+}

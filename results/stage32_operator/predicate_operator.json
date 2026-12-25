@@ -1,0 +1,18 @@
+{
+  "N": 16,
+  "target_hex": "0xffff0000000000000000000000000000000000000000000000000000",
+  "candidates_represented": 16,
+  "candidates_rejected_early": 16,
+  "winning_candidates_count": 0,
+  "c_construction": 144,
+  "c_total": 93968,
+  "ops_per_hash": 5873.0,
+  "ocf": 0.510812191384301,
+  "ccf": 0.510812191384301,
+  "mismatches": 0,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "exactness_passed": true,
+  "is_sublinear": false,
+  "verdict": "PREDICATE_OPERATOR_ACHIEVES_STAGE29_BASELINE: Individual evaluation is mandatory because candidate digests are mutually independent; batch rejection cannot skip candidates."
+}

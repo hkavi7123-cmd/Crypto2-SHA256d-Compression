@@ -1,0 +1,103 @@
+{
+  "diffusion": {
+    "diffusion_table": [
+      {
+        "round": 3,
+        "unknown_bits_in_E": 32,
+        "unknown_bits_in_A": 32,
+        "can_bound_interval": false
+      },
+      {
+        "round": 4,
+        "unknown_bits_in_E": 32,
+        "unknown_bits_in_A": 32,
+        "can_bound_interval": false
+      },
+      {
+        "round": 5,
+        "unknown_bits_in_E": 32,
+        "unknown_bits_in_A": 32,
+        "can_bound_interval": false
+      },
+      {
+        "round": 6,
+        "unknown_bits_in_E": 32,
+        "unknown_bits_in_A": 32,
+        "can_bound_interval": false
+      },
+      {
+        "round": 7,
+        "unknown_bits_in_E": 32,
+        "unknown_bits_in_A": 32,
+        "can_bound_interval": false
+      },
+      {
+        "round": 8,
+        "unknown_bits_in_E": 32,
+        "unknown_bits_in_A": 32,
+        "can_bound_interval": false
+      },
+      {
+        "round": 9,
+        "unknown_bits_in_E": 32,
+        "unknown_bits_in_A": 32,
+        "can_bound_interval": false
+      },
+      {
+        "round": 10,
+        "unknown_bits_in_E": 32,
+        "unknown_bits_in_A": 32,
+        "can_bound_interval": false
+      },
+      {
+        "round": 11,
+        "unknown_bits_in_E": 32,
+        "unknown_bits_in_A": 32,
+        "can_bound_interval": false
+      },
+      {
+        "round": 12,
+        "unknown_bits_in_E": 32,
+        "unknown_bits_in_A": 32,
+        "can_bound_interval": false
+      },
+      {
+        "round": 13,
+        "unknown_bits_in_E": 32,
+        "unknown_bits_in_A": 32,
+        "can_bound_interval": false
+      },
+      {
+        "round": 14,
+        "unknown_bits_in_E": 32,
+        "unknown_bits_in_A": 32,
+        "can_bound_interval": false
+      },
+      {
+        "round": 15,
+        "unknown_bits_in_E": 32,
+        "unknown_bits_in_A": 32,
+        "can_bound_interval": false
+      }
+    ],
+    "round_of_complete_diffusion": 6,
+    "verdict": "Full bitwise diffusion occurs by round 6 of Hash 1. Interval bounds on Hash 1 become [0, 2^32-1] (vacuous)."
+  },
+  "interval_rejection": {
+    "round_61_exact_filter": {
+      "soundness": "PROVEN_EXACT",
+      "false_negatives": 0,
+      "false_positives": 0,
+      "rejection_rate": 0.9999999997671694,
+      "ops_saved": 52,
+      "status": "ALREADY_INTEGRATED_IN_3346_BASELINE"
+    },
+    "round_60_interval_bound": {
+      "interval_uncertainty_bits": 32,
+      "can_provably_reject": false,
+      "rejection_rate": 0.0,
+      "reason": "Uncertainty wraps completely around modulo 2^32; interval covers full domain [0, 2^32-1]."
+    },
+    "scientific_takeaway": "No sound non-vacuous interval bound exists prior to round 61. Round 61 is the unique exact minimal boundary."
+  }
+}

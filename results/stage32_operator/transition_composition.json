@@ -1,0 +1,91 @@
+{
+  "composition_identity": {
+    "base_nonce": 100,
+    "is_linear_additive": false,
+    "composed_hamming_divergence_bits": 117,
+    "is_falsified": true,
+    "verdict": "TRANSITION_COMPOSITION_IDENTITY_FALSIFIED: T_a o T_b != T_{a+b}. Cryptographic avalanche prevents additive or homomorphic composition."
+  },
+  "powers_sweep": [
+    {
+      "k": 2,
+      "c_baseline": 6000,
+      "c_tk_eval_single_endpoint": 3000,
+      "c_tk_eval_all_k_states": 6000,
+      "c_total": 6064,
+      "ocf": 0.9894459102902374,
+      "is_sublinear": false,
+      "conclusion": "T_2* evaluation cannot skip intermediate non-linear SHA operations. OCF = 0.9894 <= 1.0."
+    },
+    {
+      "k": 4,
+      "c_baseline": 12000,
+      "c_tk_eval_single_endpoint": 3000,
+      "c_tk_eval_all_k_states": 12000,
+      "c_total": 12064,
+      "ocf": 0.9946949602122016,
+      "is_sublinear": false,
+      "conclusion": "T_4* evaluation cannot skip intermediate non-linear SHA operations. OCF = 0.9947 <= 1.0."
+    },
+    {
+      "k": 8,
+      "c_baseline": 24000,
+      "c_tk_eval_single_endpoint": 3000,
+      "c_tk_eval_all_k_states": 24000,
+      "c_total": 24064,
+      "ocf": 0.9973404255319149,
+      "is_sublinear": false,
+      "conclusion": "T_8* evaluation cannot skip intermediate non-linear SHA operations. OCF = 0.9973 <= 1.0."
+    },
+    {
+      "k": 16,
+      "c_baseline": 48000,
+      "c_tk_eval_single_endpoint": 3000,
+      "c_tk_eval_all_k_states": 48000,
+      "c_total": 48064,
+      "ocf": 0.9986684420772304,
+      "is_sublinear": false,
+      "conclusion": "T_16* evaluation cannot skip intermediate non-linear SHA operations. OCF = 0.9987 <= 1.0."
+    },
+    {
+      "k": 32,
+      "c_baseline": 96000,
+      "c_tk_eval_single_endpoint": 3000,
+      "c_tk_eval_all_k_states": 96000,
+      "c_total": 96064,
+      "ocf": 0.9993337774816788,
+      "is_sublinear": false,
+      "conclusion": "T_32* evaluation cannot skip intermediate non-linear SHA operations. OCF = 0.9993 <= 1.0."
+    },
+    {
+      "k": 64,
+      "c_baseline": 192000,
+      "c_tk_eval_single_endpoint": 3000,
+      "c_tk_eval_all_k_states": 192000,
+      "c_total": 192064,
+      "ocf": 0.9996667777407531,
+      "is_sublinear": false,
+      "conclusion": "T_64* evaluation cannot skip intermediate non-linear SHA operations. OCF = 0.9997 <= 1.0."
+    },
+    {
+      "k": 128,
+      "c_baseline": 384000,
+      "c_tk_eval_single_endpoint": 3000,
+      "c_tk_eval_all_k_states": 384000,
+      "c_total": 384064,
+      "ocf": 0.9998333611064822,
+      "is_sublinear": false,
+      "conclusion": "T_128* evaluation cannot skip intermediate non-linear SHA operations. OCF = 0.9998 <= 1.0."
+    },
+    {
+      "k": 256,
+      "c_baseline": 768000,
+      "c_tk_eval_single_endpoint": 3000,
+      "c_tk_eval_all_k_states": 768000,
+      "c_total": 768064,
+      "ocf": 0.9999166736105325,
+      "is_sublinear": false,
+      "conclusion": "T_256* evaluation cannot skip intermediate non-linear SHA operations. OCF = 0.9999 <= 1.0."
+    }
+  ]
+}

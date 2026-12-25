@@ -1,0 +1,78 @@
+{
+  "stage": "Stage 97",
+  "title": "Sustained Hashing Stability & Thermal-Sensor Assessment",
+  "description": "Runs 10 consecutive windows x 1,024 candidates measuring throughput drift and exactness; notes thermal sensors unavailable.",
+  "outcome": "INCONCLUSIVE",
+  "hypothesis_status": "HARDWARE-LIMITED",
+  "thermal_sensor_status": "NOT MEASURED ON CURRENT HARDWARE (no unprivileged CPU package temperature API)",
+  "window_results": [
+    {
+      "window": 0,
+      "candidates": 1024,
+      "elapsed_ms": 30.625,
+      "throughput_hps": 33437.3
+    },
+    {
+      "window": 1,
+      "candidates": 1024,
+      "elapsed_ms": 36.437,
+      "throughput_hps": 28103.7
+    },
+    {
+      "window": 2,
+      "candidates": 1024,
+      "elapsed_ms": 39.642,
+      "throughput_hps": 25831.0
+    },
+    {
+      "window": 3,
+      "candidates": 1024,
+      "elapsed_ms": 29.26,
+      "throughput_hps": 34996.3
+    },
+    {
+      "window": 4,
+      "candidates": 1024,
+      "elapsed_ms": 24.117,
+      "throughput_hps": 42459.0
+    },
+    {
+      "window": 5,
+      "candidates": 1024,
+      "elapsed_ms": 26.41,
+      "throughput_hps": 38773.3
+    },
+    {
+      "window": 6,
+      "candidates": 1024,
+      "elapsed_ms": 28.136,
+      "throughput_hps": 36394.9
+    },
+    {
+      "window": 7,
+      "candidates": 1024,
+      "elapsed_ms": 27.741,
+      "throughput_hps": 36913.4
+    },
+    {
+      "window": 8,
+      "candidates": 1024,
+      "elapsed_ms": 27.833,
+      "throughput_hps": 36791.0
+    },
+    {
+      "window": 9,
+      "candidates": 1024,
+      "elapsed_ms": 27.484,
+      "throughput_hps": 37258.2
+    }
+  ],
+  "throughput_drift_first_to_last_pct": 11.43,
+  "aggregate_summary": {
+    "total_candidates_hashed": 10240,
+    "total_digest_mismatches": 0,
+    "temperature_measured": false,
+    "exactness_verified": true
+  },
+  "interpretation": "Sustained run (10,240 hashes across 10 windows) achieved 0 mismatches. Window 0=33437 H/s, Window 9=37258 H/s (drift +11.43%). CPU junction temperature is NOT MEASURED ON CURRENT HARDWARE; marked INCONCLUSIVE/HARDWARE-LIMITED."
+}

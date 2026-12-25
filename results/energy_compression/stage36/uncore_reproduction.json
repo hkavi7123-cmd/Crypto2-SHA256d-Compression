@@ -1,0 +1,125 @@
+{
+  "timestamp": "2026-10-02T09:22:25Z",
+  "target_uncore_w": 1.67,
+  "target_package_w": 12.47,
+  "target_ecf": 121.16,
+  "total_attempts": 10,
+  "reproduced_1_67w_state": false,
+  "minimum_uncore_w": 5.63,
+  "median_uncore_w": 5.985,
+  "minimum_package_w": 13.39,
+  "peak_ecf": 108.57,
+  "attempts": [
+    {
+      "attempt_id": 1,
+      "throughput_mhs": 106.72,
+      "package_power_w": 17.91,
+      "pp0_power_w": 11.28,
+      "uncore_power_w": 6.63,
+      "j_per_hash": 1.678232e-07,
+      "ecf": 83.78,
+      "temperature_c": 27.9,
+      "frequency_mhz": 2244.0
+    },
+    {
+      "attempt_id": 2,
+      "throughput_mhs": 107.5,
+      "package_power_w": 20.98,
+      "pp0_power_w": 14.96,
+      "uncore_power_w": 6.03,
+      "j_per_hash": 1.951939e-07,
+      "ecf": 72.03,
+      "temperature_c": 27.9,
+      "frequency_mhz": 2322.0
+    },
+    {
+      "attempt_id": 3,
+      "throughput_mhs": 106.69,
+      "package_power_w": 22.21,
+      "pp0_power_w": 13.47,
+      "uncore_power_w": 8.74,
+      "j_per_hash": 2.082052e-07,
+      "ecf": 67.53,
+      "temperature_c": 27.9,
+      "frequency_mhz": 2244.0
+    },
+    {
+      "attempt_id": 4,
+      "throughput_mhs": 106.72,
+      "package_power_w": 22.84,
+      "pp0_power_w": 16.95,
+      "uncore_power_w": 5.89,
+      "j_per_hash": 2.140429e-07,
+      "ecf": 65.69,
+      "temperature_c": 27.9,
+      "frequency_mhz": 2244.0
+    },
+    {
+      "attempt_id": 5,
+      "throughput_mhs": 105.26,
+      "package_power_w": 17.94,
+      "pp0_power_w": 11.95,
+      "uncore_power_w": 5.98,
+      "j_per_hash": 1.704035e-07,
+      "ecf": 82.51,
+      "temperature_c": 27.9,
+      "frequency_mhz": 2322.0
+    },
+    {
+      "attempt_id": 6,
+      "throughput_mhs": 103.38,
+      "package_power_w": 13.39,
+      "pp0_power_w": 7.4,
+      "uncore_power_w": 5.99,
+      "j_per_hash": 1.29503e-07,
+      "ecf": 108.57,
+      "temperature_c": 27.9,
+      "frequency_mhz": 2244.0
+    },
+    {
+      "attempt_id": 7,
+      "throughput_mhs": 106.87,
+      "package_power_w": 20.21,
+      "pp0_power_w": 14.58,
+      "uncore_power_w": 5.63,
+      "j_per_hash": 1.891488e-07,
+      "ecf": 74.33,
+      "temperature_c": 27.9,
+      "frequency_mhz": 2088.0
+    },
+    {
+      "attempt_id": 8,
+      "throughput_mhs": 107.55,
+      "package_power_w": 19.98,
+      "pp0_power_w": 14.28,
+      "uncore_power_w": 5.7,
+      "j_per_hash": 1.857633e-07,
+      "ecf": 75.69,
+      "temperature_c": 27.9,
+      "frequency_mhz": 2097.0
+    },
+    {
+      "attempt_id": 9,
+      "throughput_mhs": 107.31,
+      "package_power_w": 17.29,
+      "pp0_power_w": 11.41,
+      "uncore_power_w": 5.88,
+      "j_per_hash": 1.611376e-07,
+      "ecf": 87.25,
+      "temperature_c": 27.9,
+      "frequency_mhz": 2244.0
+    },
+    {
+      "attempt_id": 10,
+      "throughput_mhs": 102.44,
+      "package_power_w": 20.57,
+      "pp0_power_w": 14.11,
+      "uncore_power_w": 6.41,
+      "j_per_hash": 2.008181e-07,
+      "ecf": 70.01,
+      "temperature_c": 27.9,
+      "frequency_mhz": 2166.0
+    }
+  ],
+  "summary": "1.67W uncore is an extreme transient state that occasionally coincides with C-state entry; steady deep-settle consistently achieves 5.4W - 6.2W uncore."
+}

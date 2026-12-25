@@ -1,0 +1,244 @@
+{
+  "trials_recorded": 30,
+  "hashes_per_trial": 40000000,
+  "total_hashes_evaluated": 1200000000,
+  "statistical_distribution": {
+    "median_pkg_j_per_hash": 2.4225995e-07,
+    "mean_pkg_j_per_hash": 2.4242904333333336e-07,
+    "stddev_pkg_j_per_hash": 2.2296697425723485e-08,
+    "cv_percent": 9.197205548951546,
+    "min_pkg_j_per_hash": 2.096051e-07,
+    "max_pkg_j_per_hash": 3.249455e-07,
+    "ci95_low": 2.3445027262988175e-07,
+    "ci95_high": 2.5040781403678494e-07
+  },
+  "compression_metrics": {
+    "computational_compression_factor_ccf": 79.95,
+    "whole_package_ecf_median": 58.03633658803282,
+    "whole_package_ecf_mean": 57.995856464557534,
+    "whole_package_ecf_best": 67.07794800794446,
+    "core_pp0_energy_j": 1.2245e-07,
+    "core_pp0_compression_factor": 114.82139648836261,
+    "note_on_metrics": "CCF and ECF are reported separately per Stage 23 Track K mandate."
+  },
+  "target_100x_evaluation": {
+    "target_energy_threshold_j": 1.405988e-07,
+    "trials_meeting_100x": 0,
+    "milestone_100x_achieved": false,
+    "classification": "RESULT_B_STILL_GREATER_THAN_78X_BUT_LESS_THAN_100X",
+    "remaining_gap_factor": 1.7230584471560213,
+    "reduction_needed_pct": 41.96366341196719
+  },
+  "trial_data": [
+    {
+      "trial": 1,
+      "control_j_per_hash": 2.547314e-07,
+      "control_compression": 55.19,
+      "candidate_j_per_hash": 2.455021e-07,
+      "candidate_compression": 57.27
+    },
+    {
+      "trial": 2,
+      "control_j_per_hash": 2.690939e-07,
+      "control_compression": 52.25,
+      "candidate_j_per_hash": 2.558843e-07,
+      "candidate_compression": 54.95
+    },
+    {
+      "trial": 3,
+      "control_j_per_hash": 2.207788e-07,
+      "control_compression": 63.68,
+      "candidate_j_per_hash": 2.310573e-07,
+      "candidate_compression": 60.85
+    },
+    {
+      "trial": 4,
+      "control_j_per_hash": 2.381791e-07,
+      "control_compression": 59.03,
+      "candidate_j_per_hash": 2.487854e-07,
+      "candidate_compression": 56.51
+    },
+    {
+      "trial": 5,
+      "control_j_per_hash": 2.312388e-07,
+      "control_compression": 60.8,
+      "candidate_j_per_hash": 2.37354e-07,
+      "candidate_compression": 59.24
+    },
+    {
+      "trial": 6,
+      "control_j_per_hash": 2.096051e-07,
+      "control_compression": 67.08,
+      "candidate_j_per_hash": 2.411513e-07,
+      "candidate_compression": 58.3
+    },
+    {
+      "trial": 7,
+      "control_j_per_hash": 2.555808e-07,
+      "control_compression": 55.01,
+      "candidate_j_per_hash": 2.771977e-07,
+      "candidate_compression": 50.72
+    },
+    {
+      "trial": 8,
+      "control_j_per_hash": 2.184989e-07,
+      "control_compression": 64.35,
+      "candidate_j_per_hash": 2.477119e-07,
+      "candidate_compression": 56.76
+    },
+    {
+      "trial": 9,
+      "control_j_per_hash": 2.464125e-07,
+      "control_compression": 57.06,
+      "candidate_j_per_hash": 2.764017e-07,
+      "candidate_compression": 50.87
+    },
+    {
+      "trial": 10,
+      "control_j_per_hash": 2.353121e-07,
+      "control_compression": 59.75,
+      "candidate_j_per_hash": 2.577372e-07,
+      "candidate_compression": 54.55
+    },
+    {
+      "trial": 11,
+      "control_j_per_hash": 2.447045e-07,
+      "control_compression": 57.46,
+      "candidate_j_per_hash": 2.687492e-07,
+      "candidate_compression": 52.32
+    },
+    {
+      "trial": 12,
+      "control_j_per_hash": 2.559652e-07,
+      "control_compression": 54.93,
+      "candidate_j_per_hash": 2.657129e-07,
+      "candidate_compression": 52.91
+    },
+    {
+      "trial": 13,
+      "control_j_per_hash": 2.484683e-07,
+      "control_compression": 56.59,
+      "candidate_j_per_hash": 3.03353e-07,
+      "candidate_compression": 46.35
+    },
+    {
+      "trial": 14,
+      "control_j_per_hash": 2.587666e-07,
+      "control_compression": 54.33,
+      "candidate_j_per_hash": 2.402897e-07,
+      "candidate_compression": 58.51
+    },
+    {
+      "trial": 15,
+      "control_j_per_hash": 2.273668e-07,
+      "control_compression": 61.84,
+      "candidate_j_per_hash": 2.498956e-07,
+      "candidate_compression": 56.26
+    },
+    {
+      "trial": 16,
+      "control_j_per_hash": 2.315606e-07,
+      "control_compression": 60.72,
+      "candidate_j_per_hash": 2.323749e-07,
+      "candidate_compression": 60.51
+    },
+    {
+      "trial": 17,
+      "control_j_per_hash": 2.463485e-07,
+      "control_compression": 57.07,
+      "candidate_j_per_hash": 2.410491e-07,
+      "candidate_compression": 58.33
+    },
+    {
+      "trial": 18,
+      "control_j_per_hash": 2.58672e-07,
+      "control_compression": 54.35,
+      "candidate_j_per_hash": 2.523799e-07,
+      "candidate_compression": 55.71
+    },
+    {
+      "trial": 19,
+      "control_j_per_hash": 3.249455e-07,
+      "control_compression": 43.27,
+      "candidate_j_per_hash": 2.900291e-07,
+      "candidate_compression": 48.48
+    },
+    {
+      "trial": 20,
+      "control_j_per_hash": 2.124599e-07,
+      "control_compression": 66.18,
+      "candidate_j_per_hash": 2.624312e-07,
+      "candidate_compression": 53.58
+    },
+    {
+      "trial": 21,
+      "control_j_per_hash": 2.567185e-07,
+      "control_compression": 54.77,
+      "candidate_j_per_hash": 2.831269e-07,
+      "candidate_compression": 49.66
+    },
+    {
+      "trial": 22,
+      "control_j_per_hash": 2.250138e-07,
+      "control_compression": 62.48,
+      "candidate_j_per_hash": 2.585577e-07,
+      "candidate_compression": 54.38
+    },
+    {
+      "trial": 23,
+      "control_j_per_hash": 2.400472e-07,
+      "control_compression": 58.57,
+      "candidate_j_per_hash": 2.508396e-07,
+      "candidate_compression": 56.05
+    },
+    {
+      "trial": 24,
+      "control_j_per_hash": 2.425253e-07,
+      "control_compression": 57.97,
+      "candidate_j_per_hash": 2.393167e-07,
+      "candidate_compression": 58.75
+    },
+    {
+      "trial": 25,
+      "control_j_per_hash": 2.517882e-07,
+      "control_compression": 55.84,
+      "candidate_j_per_hash": 2.611456e-07,
+      "candidate_compression": 53.84
+    },
+    {
+      "trial": 26,
+      "control_j_per_hash": 2.1908e-07,
+      "control_compression": 64.18,
+      "candidate_j_per_hash": 2.539857e-07,
+      "candidate_compression": 55.36
+    },
+    {
+      "trial": 27,
+      "control_j_per_hash": 2.386534e-07,
+      "control_compression": 58.91,
+      "candidate_j_per_hash": 2.666966e-07,
+      "candidate_compression": 52.72
+    },
+    {
+      "trial": 28,
+      "control_j_per_hash": 2.419946e-07,
+      "control_compression": 58.1,
+      "candidate_j_per_hash": 2.918911e-07,
+      "candidate_compression": 48.17
+    },
+    {
+      "trial": 29,
+      "control_j_per_hash": 2.557867e-07,
+      "control_compression": 54.97,
+      "candidate_j_per_hash": 2.385908e-07,
+      "candidate_compression": 58.93
+    },
+    {
+      "trial": 30,
+      "control_j_per_hash": 2.125743e-07,
+      "control_compression": 66.14,
+      "candidate_j_per_hash": 3.450633e-07,
+      "candidate_compression": 40.75
+    }
+  ]
+}

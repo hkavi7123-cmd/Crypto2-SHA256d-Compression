@@ -1,0 +1,23 @@
+{
+  "current_authoritative_classical_baseline": 3346,
+  "historical_stage10_baseline": 3472,
+  "stage10_integrated_ops": 384,
+  "stage13_unique_ops": 105,
+  "stage14_unique_ops": 21,
+  "experiment_a_claimed_ops": 0,
+  "experiment_a_unique_new_ops": 0,
+  "experiment_c_claimed_ops": 0,
+  "experiment_c_unique_new_ops": 0,
+  "combined_ac_union_claimed_ops": 0,
+  "combined_ac_union_new_ops": 0,
+  "authoritative_current_classical_result": 3346,
+  "final_effective_workload": 3346,
+  "speedup_vs_3346": 1.0,
+  "speedup_vs_historical_3472": 1.0376569037656904,
+  "nonce_domain_size": 4294967296,
+  "total_baseline_domain_work_ops": 14370960572416,
+  "target_1e9_domain_level_work_ops": 14370.960572416,
+  "target_1e9_note": "The 10^9x target (~14,371 ops) is a domain-level/amortized target across the full 2^32 search space, not a literal physical per-candidate operation count.",
+  "target_1e9_achieved": false,
+  "classification": "NO_ADDITIONAL_ALGORITHMIC_REDUCTION"
+}

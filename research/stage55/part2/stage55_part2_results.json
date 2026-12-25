@@ -1,0 +1,441 @@
+{
+  "aggregate": {
+    "asymptotic_alpha": 0.9940309487538059,
+    "batch_sizes_tested": [
+      16,
+      64,
+      256,
+      1024,
+      4096
+    ],
+    "cumulative_net_operations_eliminated": 915768,
+    "engine_ccf_by_batch_size": {
+      "1024": 1.0059938335735112,
+      "16": 1.0050935550935551,
+      "256": 1.0059496720653192,
+      "4096": 1.0060048947708091,
+      "64": 1.0057743480574775
+    },
+    "exact": true,
+    "headers_tested": 6,
+    "max_engine_ccf": 1.0060048947708091,
+    "scaling_alpha_by_batch_size": {
+      "1024": 0.994041878415676,
+      "16": 0.9949322577308926,
+      "256": 0.9940855171679673,
+      "4096": 0.9940309487538059,
+      "64": 0.994258803608752
+    },
+    "total_FN": 0,
+    "total_FP": 0,
+    "total_candidate_evaluations": 32736,
+    "total_digest_mismatches": 0,
+    "total_predicate_mismatches": 0,
+    "total_reconstruction_mismatches": 0,
+    "total_state_mismatches": 0
+  },
+  "batch_results": [
+    {
+      "FN": 0,
+      "FP": 0,
+      "Factorized_Engine_CCF": 1.0050935550935551,
+      "Total_Experimental_CCF": 0.4035812672176309,
+      "candidate_specific_schedule_operations": 126504,
+      "candidates_per_batch": 16,
+      "canonical_schedule_work": 129024,
+      "digest_mismatches": 0,
+      "exact": true,
+      "factorization_setup_operations": 168,
+      "factorized_schedule_work": 126672,
+      "full_sha256d_baseline_work": 464112,
+      "full_sha256d_factorized_work": 461760,
+      "gross_operations_eliminated": 2688,
+      "header_scaling_records": [
+        {
+          "batch_size": 16,
+          "canonical_schedule_work": 21504,
+          "factorized_schedule_work": 21084,
+          "gross_ops_eliminated": 448,
+          "net_ops_eliminated": 420,
+          "setup_ops": 28,
+          "template_name": "genesis"
+        },
+        {
+          "batch_size": 16,
+          "canonical_schedule_work": 21504,
+          "factorized_schedule_work": 21084,
+          "gross_ops_eliminated": 448,
+          "net_ops_eliminated": 420,
+          "setup_ops": 28,
+          "template_name": "block1"
+        },
+        {
+          "batch_size": 16,
+          "canonical_schedule_work": 21504,
+          "factorized_schedule_work": 21084,
+          "gross_ops_eliminated": 448,
+          "net_ops_eliminated": 420,
+          "setup_ops": 28,
+          "template_name": "block2"
+        },
+        {
+          "batch_size": 16,
+          "canonical_schedule_work": 21504,
+          "factorized_schedule_work": 21084,
+          "gross_ops_eliminated": 448,
+          "net_ops_eliminated": 420,
+          "setup_ops": 28,
+          "template_name": "block3"
+        },
+        {
+          "batch_size": 16,
+          "canonical_schedule_work": 21504,
+          "factorized_schedule_work": 21084,
+          "gross_ops_eliminated": 448,
+          "net_ops_eliminated": 420,
+          "setup_ops": 28,
+          "template_name": "block4"
+        },
+        {
+          "batch_size": 16,
+          "canonical_schedule_work": 21504,
+          "factorized_schedule_work": 21084,
+          "gross_ops_eliminated": 448,
+          "net_ops_eliminated": 420,
+          "setup_ops": 28,
+          "template_name": "block170"
+        }
+      ],
+      "headers_tested": 6,
+      "measured_alpha": 0.9949322577308926,
+      "net_operations_eliminated": 2520,
+      "reusable_schedule_operations": 168,
+      "schedule_reconstruction_mismatches": 0,
+      "setup_overhead": 168,
+      "state_mismatches": 0,
+      "total_candidates": 96
+    },
+    {
+      "FN": 0,
+      "FP": 0,
+      "Factorized_Engine_CCF": 1.0057743480574775,
+      "Total_Experimental_CCF": 0.39814814814814814,
+      "candidate_specific_schedule_operations": 505512,
+      "candidates_per_batch": 64,
+      "canonical_schedule_work": 516096,
+      "digest_mismatches": 0,
+      "exact": true,
+      "factorization_setup_operations": 168,
+      "factorized_schedule_work": 505680,
+      "full_sha256d_baseline_work": 1814256,
+      "full_sha256d_factorized_work": 1803840,
+      "gross_operations_eliminated": 10752,
+      "header_scaling_records": [
+        {
+          "batch_size": 64,
+          "canonical_schedule_work": 86016,
+          "factorized_schedule_work": 84252,
+          "gross_ops_eliminated": 1792,
+          "net_ops_eliminated": 1764,
+          "setup_ops": 28,
+          "template_name": "genesis"
+        },
+        {
+          "batch_size": 64,
+          "canonical_schedule_work": 86016,
+          "factorized_schedule_work": 84252,
+          "gross_ops_eliminated": 1792,
+          "net_ops_eliminated": 1764,
+          "setup_ops": 28,
+          "template_name": "block1"
+        },
+        {
+          "batch_size": 64,
+          "canonical_schedule_work": 86016,
+          "factorized_schedule_work": 84252,
+          "gross_ops_eliminated": 1792,
+          "net_ops_eliminated": 1764,
+          "setup_ops": 28,
+          "template_name": "block2"
+        },
+        {
+          "batch_size": 64,
+          "canonical_schedule_work": 86016,
+          "factorized_schedule_work": 84252,
+          "gross_ops_eliminated": 1792,
+          "net_ops_eliminated": 1764,
+          "setup_ops": 28,
+          "template_name": "block3"
+        },
+        {
+          "batch_size": 64,
+          "canonical_schedule_work": 86016,
+          "factorized_schedule_work": 84252,
+          "gross_ops_eliminated": 1792,
+          "net_ops_eliminated": 1764,
+          "setup_ops": 28,
+          "template_name": "block4"
+        },
+        {
+          "batch_size": 64,
+          "canonical_schedule_work": 86016,
+          "factorized_schedule_work": 84252,
+          "gross_ops_eliminated": 1792,
+          "net_ops_eliminated": 1764,
+          "setup_ops": 28,
+          "template_name": "block170"
+        }
+      ],
+      "headers_tested": 6,
+      "measured_alpha": 0.994258803608752,
+      "net_operations_eliminated": 10584,
+      "reusable_schedule_operations": 168,
+      "schedule_reconstruction_mismatches": 0,
+      "setup_overhead": 168,
+      "state_mismatches": 0,
+      "total_candidates": 384
+    },
+    {
+      "FN": 0,
+      "FP": 0,
+      "Factorized_Engine_CCF": 1.0059496720653192,
+      "Total_Experimental_CCF": 0.39677373372612373,
+      "candidate_specific_schedule_operations": 2021544,
+      "candidates_per_batch": 256,
+      "canonical_schedule_work": 2064384,
+      "digest_mismatches": 0,
+      "exact": true,
+      "factorization_setup_operations": 168,
+      "factorized_schedule_work": 2021712,
+      "full_sha256d_baseline_work": 7214832,
+      "full_sha256d_factorized_work": 7172160,
+      "gross_operations_eliminated": 43008,
+      "header_scaling_records": [
+        {
+          "batch_size": 256,
+          "canonical_schedule_work": 344064,
+          "factorized_schedule_work": 336924,
+          "gross_ops_eliminated": 7168,
+          "net_ops_eliminated": 7140,
+          "setup_ops": 28,
+          "template_name": "genesis"
+        },
+        {
+          "batch_size": 256,
+          "canonical_schedule_work": 344064,
+          "factorized_schedule_work": 336924,
+          "gross_ops_eliminated": 7168,
+          "net_ops_eliminated": 7140,
+          "setup_ops": 28,
+          "template_name": "block1"
+        },
+        {
+          "batch_size": 256,
+          "canonical_schedule_work": 344064,
+          "factorized_schedule_work": 336924,
+          "gross_ops_eliminated": 7168,
+          "net_ops_eliminated": 7140,
+          "setup_ops": 28,
+          "template_name": "block2"
+        },
+        {
+          "batch_size": 256,
+          "canonical_schedule_work": 344064,
+          "factorized_schedule_work": 336924,
+          "gross_ops_eliminated": 7168,
+          "net_ops_eliminated": 7140,
+          "setup_ops": 28,
+          "template_name": "block3"
+        },
+        {
+          "batch_size": 256,
+          "canonical_schedule_work": 344064,
+          "factorized_schedule_work": 336924,
+          "gross_ops_eliminated": 7168,
+          "net_ops_eliminated": 7140,
+          "setup_ops": 28,
+          "template_name": "block4"
+        },
+        {
+          "batch_size": 256,
+          "canonical_schedule_work": 344064,
+          "factorized_schedule_work": 336924,
+          "gross_ops_eliminated": 7168,
+          "net_ops_eliminated": 7140,
+          "setup_ops": 28,
+          "template_name": "block170"
+        }
+      ],
+      "headers_tested": 6,
+      "measured_alpha": 0.9940855171679673,
+      "net_operations_eliminated": 42840,
+      "reusable_schedule_operations": 168,
+      "schedule_reconstruction_mismatches": 0,
+      "setup_overhead": 168,
+      "state_mismatches": 0,
+      "total_candidates": 1536
+    },
+    {
+      "FN": 0,
+      "FP": 0,
+      "Factorized_Engine_CCF": 1.0059938335735112,
+      "Total_Experimental_CCF": 0.39642910911957907,
+      "candidate_specific_schedule_operations": 8085672,
+      "candidates_per_batch": 1024,
+      "canonical_schedule_work": 8257536,
+      "digest_mismatches": 0,
+      "exact": true,
+      "factorization_setup_operations": 168,
+      "factorized_schedule_work": 8085840,
+      "full_sha256d_baseline_work": 28817136,
+      "full_sha256d_factorized_work": 28645440,
+      "gross_operations_eliminated": 172032,
+      "header_scaling_records": [
+        {
+          "batch_size": 1024,
+          "canonical_schedule_work": 1376256,
+          "factorized_schedule_work": 1347612,
+          "gross_ops_eliminated": 28672,
+          "net_ops_eliminated": 28644,
+          "setup_ops": 28,
+          "template_name": "genesis"
+        },
+        {
+          "batch_size": 1024,
+          "canonical_schedule_work": 1376256,
+          "factorized_schedule_work": 1347612,
+          "gross_ops_eliminated": 28672,
+          "net_ops_eliminated": 28644,
+          "setup_ops": 28,
+          "template_name": "block1"
+        },
+        {
+          "batch_size": 1024,
+          "canonical_schedule_work": 1376256,
+          "factorized_schedule_work": 1347612,
+          "gross_ops_eliminated": 28672,
+          "net_ops_eliminated": 28644,
+          "setup_ops": 28,
+          "template_name": "block2"
+        },
+        {
+          "batch_size": 1024,
+          "canonical_schedule_work": 1376256,
+          "factorized_schedule_work": 1347612,
+          "gross_ops_eliminated": 28672,
+          "net_ops_eliminated": 28644,
+          "setup_ops": 28,
+          "template_name": "block3"
+        },
+        {
+          "batch_size": 1024,
+          "canonical_schedule_work": 1376256,
+          "factorized_schedule_work": 1347612,
+          "gross_ops_eliminated": 28672,
+          "net_ops_eliminated": 28644,
+          "setup_ops": 28,
+          "template_name": "block4"
+        },
+        {
+          "batch_size": 1024,
+          "canonical_schedule_work": 1376256,
+          "factorized_schedule_work": 1347612,
+          "gross_ops_eliminated": 28672,
+          "net_ops_eliminated": 28644,
+          "setup_ops": 28,
+          "template_name": "block170"
+        }
+      ],
+      "headers_tested": 6,
+      "measured_alpha": 0.994041878415676,
+      "net_operations_eliminated": 171864,
+      "reusable_schedule_operations": 168,
+      "schedule_reconstruction_mismatches": 0,
+      "setup_overhead": 168,
+      "state_mismatches": 0,
+      "total_candidates": 6144
+    },
+    {
+      "FN": 0,
+      "FP": 0,
+      "Factorized_Engine_CCF": 1.0060048947708091,
+      "Total_Experimental_CCF": 0.39634288895625175,
+      "candidate_specific_schedule_operations": 32342184,
+      "candidates_per_batch": 4096,
+      "canonical_schedule_work": 33030144,
+      "digest_mismatches": 0,
+      "exact": true,
+      "factorization_setup_operations": 168,
+      "factorized_schedule_work": 32342352,
+      "full_sha256d_baseline_work": 115226352,
+      "full_sha256d_factorized_work": 114538560,
+      "gross_operations_eliminated": 688128,
+      "header_scaling_records": [
+        {
+          "batch_size": 4096,
+          "canonical_schedule_work": 5505024,
+          "factorized_schedule_work": 5390364,
+          "gross_ops_eliminated": 114688,
+          "net_ops_eliminated": 114660,
+          "setup_ops": 28,
+          "template_name": "genesis"
+        },
+        {
+          "batch_size": 4096,
+          "canonical_schedule_work": 5505024,
+          "factorized_schedule_work": 5390364,
+          "gross_ops_eliminated": 114688,
+          "net_ops_eliminated": 114660,
+          "setup_ops": 28,
+          "template_name": "block1"
+        },
+        {
+          "batch_size": 4096,
+          "canonical_schedule_work": 5505024,
+          "factorized_schedule_work": 5390364,
+          "gross_ops_eliminated": 114688,
+          "net_ops_eliminated": 114660,
+          "setup_ops": 28,
+          "template_name": "block2"
+        },
+        {
+          "batch_size": 4096,
+          "canonical_schedule_work": 5505024,
+          "factorized_schedule_work": 5390364,
+          "gross_ops_eliminated": 114688,
+          "net_ops_eliminated": 114660,
+          "setup_ops": 28,
+          "template_name": "block3"
+        },
+        {
+          "batch_size": 4096,
+          "canonical_schedule_work": 5505024,
+          "factorized_schedule_work": 5390364,
+          "gross_ops_eliminated": 114688,
+          "net_ops_eliminated": 114660,
+          "setup_ops": 28,
+          "template_name": "block4"
+        },
+        {
+          "batch_size": 4096,
+          "canonical_schedule_work": 5505024,
+          "factorized_schedule_work": 5390364,
+          "gross_ops_eliminated": 114688,
+          "net_ops_eliminated": 114660,
+          "setup_ops": 28,
+          "template_name": "block170"
+        }
+      ],
+      "headers_tested": 6,
+      "measured_alpha": 0.9940309487538059,
+      "net_operations_eliminated": 687960,
+      "reusable_schedule_operations": 168,
+      "schedule_reconstruction_mismatches": 0,
+      "setup_overhead": 168,
+      "state_mismatches": 0,
+      "total_candidates": 24576
+    }
+  ],
+  "interpretation": "Evaluated W[16]/W[17] factorization scaling across 6 real Bitcoin headers and 5 batch sizes (16 to 4096). Total candidate evaluations: 32,736. Alpha scales from 0.994932 at N=16 down to 0.994031 at N=4096. Factorized Engine CCF scales up to 1.006005 at N=4096. Cumulative net ops eliminated: 915,768. Zero schedule reconstruction, state, digest, or predicate mismatches across all batch sizes.",
+  "stage": "STAGE 55 PART 2 \u2014 MESSAGE-SCHEDULE FACTORIZATION SCALING"
+}

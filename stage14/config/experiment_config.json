@@ -1,0 +1,34 @@
+{
+  "stage": "Stage 14 — Non-Sequential Candidate Elimination & Necessary Condition Filtering",
+  "track01_nonce_lattices": {
+    "arithmetic_progressions": [
+      {"step": 3, "name": "step_3_odd"},
+      {"step": 5, "name": "step_5"},
+      {"step": 7, "name": "step_7"},
+      {"step": 17, "name": "step_17_fermat"},
+      {"step": 257, "name": "step_257_fermat"}
+    ],
+    "powers_of_two": [2, 4, 8, 16, 32, 64, 128, 256],
+    "affine_subspaces_dim": [2, 4, 6, 8],
+    "modular_residues": [3, 5, 7, 11, 13, 17, 257]
+  },
+  "track02_multicandidate": {
+    "differential_pairs": [
+      {"delta_mask": 1, "description": "1-bit LSB difference"},
+      {"delta_mask": 128, "description": "1-bit byte boundary difference"},
+      {"delta_mask": 256, "description": "1-bit 9th bit difference"},
+      {"delta_mask": 65536, "description": "1-bit 16th bit difference"},
+      {"delta_mask": 2147483648, "description": "1-bit MSB difference"}
+    ],
+    "family_sizes": [2, 4, 8, 16]
+  },
+  "track03_sat_smt": {
+    "rounds_to_test": [1, 2, 3, 4, 5, 6, 8, 12, 16],
+    "timeout_seconds": 15,
+    "target_bit_constraints": [1, 2, 4, 8, 16, 32]
+  },
+  "track04_threshold_filters": {
+    "early_exit_rounds": [58, 59, 60, 61, 62, 63],
+    "word7_msw_bits": [8, 16, 24, 32]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "stage": "Stage 13 \u2014 Exact Cross-Nonce Computation Reduction",
+  "baseline_ops_per_candidate": 3472,
+  "target_gain": 1000000000,
+  "final_classification": "MINOR_REDUCTION",
+  "total_execution_time_s": 4.935113500047009,
+  "experiments": {
+    "experiment_1_dag": {
+      "C_setup": 82.0,
+      "C_marginal": 3390.0,
+      "asymptotic_gain": 1.024188790560472,
+      "measured_gains": {
+        "N_16": 1.0226427598394756,
+        "N_256": 1.0240920267028604,
+        "N_1024": 1.0241645978818024,
+        "N_4096": 1.0241827422836534,
+        "N_65536": 1.024188412541078
+      }
+    },
+    "experiment_2_partial_eval": {
+      "best_measured_gain": 1.0311845872320553,
+      "asymptotic_gain": 1.0311850311850312,
+      "measured_gains": {
+        "k_1": 1.0168399472836434,
+        "k_2": 1.0239622502396224,
+        "k_4": 1.0293698000630014,
+        "k_8": 1.0310713916990606,
+        "k_12": 1.0311779279832898,
+        "k_16": 1.0311845872320553
+      }
+    },
+    "experiment_3_bitslice": {
+      "tested_widths": [
+        32,
+        64,
+        128,
+        256,
+        512
+      ],
+      "algorithmic_operation_gain": "EXPANSION (Bit-level addition expands gate count relative to word-level ALUs)",
+      "vector_hardware_parallelism": "W-wide bit parallelism",
+      "finding": "Bitslicing accelerates wall-clock throughput via SIMD parallelism, but does NOT reduce algorithmic work."
+    },
+    "experiment_4_scaling": {
+      "can_reach_1e9": false,
+      "verdict": "PROVABLY_OBSTRUCTED",
+      "marginal_gap": 976382488.4792627,
+      "proof_note": "As N -> inf, Amortized cost -> C_marginal = 3390.00 ops. Asymptotic gain is strictly bounded by 3472 / 3390.00 = 1.0242x. Cannot reach 10^9x unless C_marginal <= 3.47e-06 ops."
+    }
+  },
+  "verification_audit": {
+    "total_tested": 1012,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "passed": true
+  },
+  "research_questions": {
+    "q1_does_cross_nonce_dag_sharing_exist": "YES, but strictly restricted to the static Block 1 header prefix and schedule constants (rounds 0..2, W16, W17). It eliminates ~82 ops once per batch.",
+    "q2_how_does_it_scale": "As C(N) = 82 + 3390*N. As N -> inf, amortized cost A(N) -> 3390 ops/cand. The maximum asymptotic gain is 3472 / 3390 = 1.0242x.",
+    "q3_does_exact_partial_eval_provide_compression": "YES, saving 105 ops per candidate (folding rounds 0..2, round 3 constant parts, and schedule words W16, W17, W19). Amortized cost drops to 3367 ops/cand (1.0312x gain).",
+    "q4_does_bitslicing_reduce_algorithmic_work": "NO. Bitslicing vectorizes execution across W lanes via SIMD parallelism, but bit-level ripple-carry addition expands total logic evaluations. It accelerates throughput, not algorithmic complexity.",
+    "q5_best_validated_exact_gain": "1.0312x (3367 ops/candidate via partial evaluation over 2^16 blocks)",
+    "q6_evidence_of_scaling_to_1e9": "NO. Marginal cost per candidate C_marginal = 3367 ops remains positive and far above the 3.47e-6 ops required for 10^9x. Diffusion in round 4 prevents cross-nonce reuse.",
+    "q7_stage14_recommendation": "Investigate Multi-Candidate Algebraic Syzygies and SAT/Groebner-basis pre-filtering across large nonce spaces, or examine whether non-sequential nonce lattices possess lower marginal cost.",
+    "q8_permanently_retired_approaches": "1. Pure sequential DAG subexpression sharing (asymptotically capped at 1.024x). 2. Standard software bitslicing as an algorithmic reduction (merely vector parallelism). 3. Static prefix extension beyond Round 3 (obstructed by full state diffusion)."
+  }
+}

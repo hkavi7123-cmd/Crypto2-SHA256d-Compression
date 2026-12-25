@@ -1,0 +1,47 @@
+{
+  "Highest executed N": {
+    "Tier 1 N-body/FMM": 65536,
+    "Tier 2 FDTD/PDE": 65536,
+    "Tier 3 SHA-256d": 65536
+  },
+  "Best CCR": {
+    "Tier 1 N-body/FMM": "19.01x",
+    "Tier 2 FDTD/PDE": "9.07x",
+    "Tier 3 SHA-256d": "0.9994x"
+  },
+  "Lowest mu(N)": {
+    "Tier 1 N-body/FMM": "0.0526",
+    "Tier 2 FDTD/PDE": "0.1102",
+    "Tier 3 SHA-256d": "1.0006"
+  },
+  "Sustained mu < 1?": {
+    "Tier 1 N-body/FMM": "YES",
+    "Tier 2 FDTD/PDE": "YES",
+    "Tier 3 SHA-256d": "NO (mu >= 1.0)"
+  },
+  "Algorithmic work reduction": {
+    "Tier 1 N-body/FMM": "DEMONSTRATED",
+    "Tier 2 FDTD/PDE": "DEMONSTRATED",
+    "Tier 3 SHA-256d": "NOT_DEMONSTRATED"
+  },
+  "Representation reduction": {
+    "Tier 1 N-body/FMM": "YES (Multipole cluster)",
+    "Tier 2 FDTD/PDE": "YES (Impulse response kernel)",
+    "Tier 3 SHA-256d": "YES (Prefix sharing, historical)"
+  },
+  "Exactness verified?": {
+    "Tier 1 N-body/FMM": "PASS (Rel err < 0.06%, tol 1.5%)",
+    "Tier 2 FDTD/PDE": "PASS (Rel err < 1e-15, tol 1e-6)",
+    "Tier 3 SHA-256d": "PASS (FP=0, FN=0, 0 mismatches)"
+  },
+  "Overhead dominated?": {
+    "Tier 1 N-body/FMM": "NO (Only at N=2)",
+    "Tier 2 FDTD/PDE": "NO",
+    "Tier 3 SHA-256d": "YES (Overhead > 0, savings = 0)"
+  },
+  "Physical energy measured?": {
+    "Tier 1 N-body/FMM": "NOT_MEASURED",
+    "Tier 2 FDTD/PDE": "NOT_MEASURED",
+    "Tier 3 SHA-256d": "NOT_MEASURED"
+  }
+}

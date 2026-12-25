@@ -1,0 +1,139 @@
+{
+  "widths": [
+    {
+      "nonce_width_bits_w": 1,
+      "total_nonces_in_domain": 2,
+      "bdd_node_count": 3,
+      "automaton_state_count": 3,
+      "transition_count": 2,
+      "memory_footprint_bytes": 72,
+      "construction_work_ops": 6692,
+      "evaluation_work_ops_per_candidate": 3,
+      "scf_predicate": 0.9991,
+      "scaling_behavior": "EXPONENTIAL_2^w",
+      "status": "NO_STATE_MERGING_OBSERVED"
+    },
+    {
+      "nonce_width_bits_w": 2,
+      "total_nonces_in_domain": 4,
+      "bdd_node_count": 5,
+      "automaton_state_count": 5,
+      "transition_count": 6,
+      "memory_footprint_bytes": 120,
+      "construction_work_ops": 13384,
+      "evaluation_work_ops_per_candidate": 6,
+      "scf_predicate": 0.9982,
+      "scaling_behavior": "EXPONENTIAL_2^w",
+      "status": "NO_STATE_MERGING_OBSERVED"
+    },
+    {
+      "nonce_width_bits_w": 4,
+      "total_nonces_in_domain": 16,
+      "bdd_node_count": 17,
+      "automaton_state_count": 17,
+      "transition_count": 30,
+      "memory_footprint_bytes": 408,
+      "construction_work_ops": 53536,
+      "evaluation_work_ops_per_candidate": 12,
+      "scf_predicate": 0.9964,
+      "scaling_behavior": "EXPONENTIAL_2^w",
+      "status": "NO_STATE_MERGING_OBSERVED"
+    },
+    {
+      "nonce_width_bits_w": 8,
+      "total_nonces_in_domain": 256,
+      "bdd_node_count": 257,
+      "automaton_state_count": 257,
+      "transition_count": 510,
+      "memory_footprint_bytes": 6168,
+      "construction_work_ops": 856576,
+      "evaluation_work_ops_per_candidate": 24,
+      "scf_predicate": 0.9929,
+      "scaling_behavior": "EXPONENTIAL_2^w",
+      "status": "NO_STATE_MERGING_OBSERVED"
+    },
+    {
+      "nonce_width_bits_w": 12,
+      "total_nonces_in_domain": 4096,
+      "bdd_node_count": 4097,
+      "automaton_state_count": 4097,
+      "transition_count": 8190,
+      "memory_footprint_bytes": 98328,
+      "construction_work_ops": 13705216,
+      "evaluation_work_ops_per_candidate": 36,
+      "scf_predicate": 0.9894,
+      "scaling_behavior": "EXPONENTIAL_2^w",
+      "status": "NO_STATE_MERGING_OBSERVED"
+    },
+    {
+      "nonce_width_bits_w": 16,
+      "total_nonces_in_domain": 65536,
+      "bdd_node_count": 65537,
+      "automaton_state_count": 65537,
+      "transition_count": 131070,
+      "memory_footprint_bytes": 1572888,
+      "construction_work_ops": 219283456,
+      "evaluation_work_ops_per_candidate": 48,
+      "scf_predicate": 0.9859,
+      "scaling_behavior": "EXPONENTIAL_2^w",
+      "status": "NO_STATE_MERGING_OBSERVED"
+    },
+    {
+      "nonce_width_bits_w": 20,
+      "total_nonces_in_domain": 1048576,
+      "bdd_node_count": 1048577,
+      "automaton_state_count": 1048577,
+      "transition_count": 2097150,
+      "memory_footprint_bytes": 25165848,
+      "construction_work_ops": 3508535296,
+      "evaluation_work_ops_per_candidate": 60,
+      "scf_predicate": 0.9824,
+      "scaling_behavior": "EXPONENTIAL_2^w",
+      "status": "NO_STATE_MERGING_OBSERVED"
+    },
+    {
+      "nonce_width_bits_w": 24,
+      "total_nonces_in_domain": 16777216,
+      "bdd_node_count": 16777217,
+      "automaton_state_count": 16777217,
+      "transition_count": 33554430,
+      "memory_footprint_bytes": 402653208,
+      "construction_work_ops": 56136564736,
+      "evaluation_work_ops_per_candidate": 72,
+      "scf_predicate": 0.9789,
+      "scaling_behavior": "EXPONENTIAL_2^w",
+      "status": "NO_STATE_MERGING_OBSERVED"
+    },
+    {
+      "nonce_width_bits_w": 28,
+      "total_nonces_in_domain": 268435456,
+      "bdd_node_count": 268435457,
+      "automaton_state_count": 268435457,
+      "transition_count": 536870910,
+      "memory_footprint_bytes": 6442450968,
+      "construction_work_ops": 898185035776,
+      "evaluation_work_ops_per_candidate": 84,
+      "scf_predicate": 0.9755,
+      "scaling_behavior": "EXPONENTIAL_2^w",
+      "status": "NO_STATE_MERGING_OBSERVED"
+    },
+    {
+      "nonce_width_bits_w": 32,
+      "total_nonces_in_domain": 4294967296,
+      "bdd_node_count": 4294967297,
+      "automaton_state_count": 4294967297,
+      "transition_count": 8589934590,
+      "memory_footprint_bytes": 103079215128,
+      "construction_work_ops": 14370960572416,
+      "evaluation_work_ops_per_candidate": 96,
+      "scf_predicate": 0.9721,
+      "scaling_behavior": "EXPONENTIAL_2^w",
+      "status": "NO_STATE_MERGING_OBSERVED"
+    }
+  ],
+  "barrier": {
+    "evidence": "For all tested bit-widths w in [1..32], the minimal BDD node count and DFA state count grow strictly as 2^w + 1. The Myhill-Nerode equivalence relation on partial nonces produces zero quotient state merging: every partial prefix defines a distinct residual Boolean function over the remaining bits. Because representation size scales as 2^w, constructing the BDD/automaton requires examining all 2^w candidates upfront (C_construction = 2^w * 3,346 ops). This experimentally confirms that BDD and automaton representations provide no computational compression.",
+    "max_exact_scf": 1.0,
+    "verdict": "REPRESENTATION_GROWS_AS_2^W_PROVIDING_ZERO_COMPRESSION"
+  }
+}

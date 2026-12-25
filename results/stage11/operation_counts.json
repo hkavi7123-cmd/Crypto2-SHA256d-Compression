@@ -1,0 +1,147 @@
+{
+  "stage": "STAGE 11: Operation Counts and Target Distribution Analysis",
+  "stage10_baseline_ops_per_hash": 3088,
+  "early_reject_word7_ops": 3064,
+  "early_reject_word6_ops": 3070,
+  "early_reject_word5_ops": 3076,
+  "full_evaluation_ops": 3096,
+  "theoretical_max_saving_ops": 24,
+  "theoretical_max_saving_pct": 0.7772020725388601,
+  "categories": {
+    "A_Very_Easy": {
+      "category": "A_Very_Easy",
+      "description": "High acceptance probability (~50%)",
+      "N": 10000,
+      "accepted": 4941,
+      "rejected": 5059,
+      "acceptance_rate_pct": 49.41,
+      "oracle_total_ops": 30880000,
+      "evaluator_total_ops": 30640000,
+      "logical_speedup_vs_stage10": 1.0078328981723237,
+      "cost_distribution": {
+        "mean_ops": 3064.0,
+        "median_ops": 3064.0,
+        "p95_ops": 3064.0,
+        "p99_ops": 3064.0,
+        "worst_ops": 3064,
+        "best_ops": 3064
+      },
+      "exactness": {
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "status": "PASSED"
+      },
+      "elapsed_seconds": 4.801899200072512,
+      "candidates_per_sec": 2082.509353767566
+    },
+    "B_Bitcoin_Typical": {
+      "category": "B_Bitcoin_Typical",
+      "description": "Difficulty 1 Bitcoin target",
+      "N": 10000,
+      "accepted": 0,
+      "rejected": 10000,
+      "acceptance_rate_pct": 0.0,
+      "oracle_total_ops": 30880000,
+      "evaluator_total_ops": 30640000,
+      "logical_speedup_vs_stage10": 1.0078328981723237,
+      "cost_distribution": {
+        "mean_ops": 3064.0,
+        "median_ops": 3064.0,
+        "p95_ops": 3064.0,
+        "p99_ops": 3064.0,
+        "worst_ops": 3064,
+        "best_ops": 3064
+      },
+      "exactness": {
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "status": "PASSED"
+      },
+      "elapsed_seconds": 4.958821599953808,
+      "candidates_per_sec": 2016.6081393396269
+    },
+    "C_Extremely_Difficult": {
+      "category": "C_Extremely_Difficult",
+      "description": "Difficulty ~7.2e22 (deep leading zeros)",
+      "N": 10000,
+      "accepted": 0,
+      "rejected": 10000,
+      "acceptance_rate_pct": 0.0,
+      "oracle_total_ops": 30880000,
+      "evaluator_total_ops": 30640000,
+      "logical_speedup_vs_stage10": 1.0078328981723237,
+      "cost_distribution": {
+        "mean_ops": 3064.0,
+        "median_ops": 3064.0,
+        "p95_ops": 3064.0,
+        "p99_ops": 3064.0,
+        "worst_ops": 3064,
+        "best_ops": 3064
+      },
+      "exactness": {
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "status": "PASSED"
+      },
+      "elapsed_seconds": 5.086161199957132,
+      "candidates_per_sec": 1966.1193593479268
+    },
+    "D_Boundary": {
+      "category": "D_Boundary",
+      "description": "Targets at digest - 1, digest, digest + 1",
+      "N": 10000,
+      "accepted": 6666,
+      "rejected": 3334,
+      "acceptance_rate_pct": 66.66,
+      "oracle_total_ops": 30880000,
+      "evaluator_total_ops": 30960000,
+      "logical_speedup_vs_stage10": 0.9974160206718347,
+      "cost_distribution": {
+        "mean_ops": 3096.0,
+        "median_ops": 3096.0,
+        "p95_ops": 3096.0,
+        "p99_ops": 3096.0,
+        "worst_ops": 3096,
+        "best_ops": 3096
+      },
+      "exactness": {
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "status": "PASSED"
+      },
+      "elapsed_seconds": 5.028528099996038,
+      "candidates_per_sec": 1988.6534988256064
+    },
+    "E_Random_Targets": {
+      "category": "E_Random_Targets",
+      "description": "10,000 random 256-bit targets",
+      "N": 10000,
+      "accepted": 4907,
+      "rejected": 5093,
+      "acceptance_rate_pct": 49.07,
+      "oracle_total_ops": 30880000,
+      "evaluator_total_ops": 30640000,
+      "logical_speedup_vs_stage10": 1.0078328981723237,
+      "cost_distribution": {
+        "mean_ops": 3064.0,
+        "median_ops": 3064.0,
+        "p95_ops": 3064.0,
+        "p99_ops": 3064.0,
+        "worst_ops": 3064,
+        "best_ops": 3064
+      },
+      "exactness": {
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "status": "PASSED"
+      },
+      "elapsed_seconds": 4.760036699939519,
+      "candidates_per_sec": 2100.8241386304985
+    }
+  }
+}

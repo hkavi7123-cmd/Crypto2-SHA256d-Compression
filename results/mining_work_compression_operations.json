@@ -1,0 +1,8 @@
+{
+  "baseline_canonical_operations": 3346,
+  "candidate_model_1_effective_operations": 3346.0418,
+  "candidate_model_2_backward_work": "3.40e+38",
+  "candidate_model_3_effective_operations": 3362,
+  "new_operations_eliminated": 0,
+  "final_operations_per_candidate": 3346
+}

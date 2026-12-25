@@ -1,0 +1,15 @@
+{
+  "stage": "Stage 94",
+  "roofline_metrics": {
+    "stage70_ops_per_candidate": 3987,
+    "io_bytes_with_cached_midstate": 36,
+    "io_bytes_full_header": 112,
+    "arithmetic_intensity_cached_ops_per_byte": 110.75,
+    "arithmetic_intensity_full_ops_per_byte": 35.6,
+    "estimated_serial_depth_unit_ops_p1_plus_p2": 750,
+    "regime_classification": "Compute/latency-bound (high arithmetic intensity vs DRAM bandwidth)",
+    "physical_peak_gops_measured": "NOT MEASURED ON CURRENT HARDWARE (no C/ASM roofline microbenchmark compiler)"
+  },
+  "hypothesis_status": "VERIFIED NO-GAIN",
+  "outcome": "PASS"
+}

@@ -1,0 +1,10 @@
+{
+  "stage": "Stage 92",
+  "alignment_checks": {
+    "aligned_data_ptr_mod_64": 0,
+    "misaligned_data_ptr_mod_64": 4,
+    "strided_is_c_contiguous": false
+  },
+  "hypothesis_status": "VERIFIED NO-GAIN",
+  "outcome": "PASS"
+}

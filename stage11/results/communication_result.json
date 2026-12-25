@@ -1,0 +1,160 @@
+{
+  "experiment": "CommunicationMatrix",
+  "stage": "Stage11",
+  "elapsed_s": 0.5566225000075065,
+  "results": {
+    "split_1": {
+      "width": 8,
+      "split_point": 1,
+      "a_bits": 1,
+      "b_bits": 7,
+      "matrix_size": "2x128",
+      "distinct_rows": 2,
+      "distinct_cols": 4,
+      "boolean_rank_lower_bound": 2,
+      "max_possible_rank": 2,
+      "rank_ratio": 1.0,
+      "all_zero_rows": 0,
+      "all_one_rows": 0,
+      "factorizations": {
+        "AND_factorable": false,
+        "OR_factorable": false,
+        "XOR_factorable": false,
+        "any_factorization": false
+      },
+      "verdict": "FULL_RANK"
+    },
+    "split_2": {
+      "width": 8,
+      "split_point": 2,
+      "a_bits": 2,
+      "b_bits": 6,
+      "matrix_size": "4x64",
+      "distinct_rows": 4,
+      "distinct_cols": 16,
+      "boolean_rank_lower_bound": 4,
+      "max_possible_rank": 4,
+      "rank_ratio": 1.0,
+      "all_zero_rows": 0,
+      "all_one_rows": 0,
+      "factorizations": {
+        "AND_factorable": false,
+        "OR_factorable": false,
+        "XOR_factorable": false,
+        "any_factorization": false
+      },
+      "verdict": "FULL_RANK"
+    },
+    "split_3": {
+      "width": 8,
+      "split_point": 3,
+      "a_bits": 3,
+      "b_bits": 5,
+      "matrix_size": "8x32",
+      "distinct_rows": 8,
+      "distinct_cols": 30,
+      "boolean_rank_lower_bound": 8,
+      "max_possible_rank": 8,
+      "rank_ratio": 1.0,
+      "all_zero_rows": 0,
+      "all_one_rows": 0,
+      "factorizations": {
+        "AND_factorable": false,
+        "OR_factorable": false,
+        "XOR_factorable": false,
+        "any_factorization": false
+      },
+      "verdict": "FULL_RANK"
+    },
+    "split_4": {
+      "width": 8,
+      "split_point": 4,
+      "a_bits": 4,
+      "b_bits": 4,
+      "matrix_size": "16x16",
+      "distinct_rows": 16,
+      "distinct_cols": 16,
+      "boolean_rank_lower_bound": 16,
+      "max_possible_rank": 16,
+      "rank_ratio": 1.0,
+      "all_zero_rows": 0,
+      "all_one_rows": 0,
+      "factorizations": {
+        "AND_factorable": false,
+        "OR_factorable": false,
+        "XOR_factorable": false,
+        "any_factorization": false
+      },
+      "verdict": "FULL_RANK"
+    },
+    "split_5": {
+      "width": 8,
+      "split_point": 5,
+      "a_bits": 5,
+      "b_bits": 3,
+      "matrix_size": "32x8",
+      "distinct_rows": 30,
+      "distinct_cols": 8,
+      "boolean_rank_lower_bound": 30,
+      "max_possible_rank": 8,
+      "rank_ratio": 3.75,
+      "all_zero_rows": 1,
+      "all_one_rows": 0,
+      "factorizations": {
+        "AND_factorable": false,
+        "OR_factorable": false,
+        "XOR_factorable": false,
+        "any_factorization": false
+      },
+      "verdict": "NEAR_FULL_RANK"
+    },
+    "split_6": {
+      "width": 8,
+      "split_point": 6,
+      "a_bits": 6,
+      "b_bits": 2,
+      "matrix_size": "64x4",
+      "distinct_rows": 16,
+      "distinct_cols": 4,
+      "boolean_rank_lower_bound": 16,
+      "max_possible_rank": 4,
+      "rank_ratio": 4.0,
+      "all_zero_rows": 8,
+      "all_one_rows": 2,
+      "factorizations": {
+        "AND_factorable": false,
+        "OR_factorable": false,
+        "XOR_factorable": false,
+        "any_factorization": false
+      },
+      "verdict": "NEAR_FULL_RANK"
+    },
+    "split_7": {
+      "width": 8,
+      "split_point": 7,
+      "a_bits": 7,
+      "b_bits": 1,
+      "matrix_size": "128x2",
+      "distinct_rows": 4,
+      "distinct_cols": 2,
+      "boolean_rank_lower_bound": 4,
+      "max_possible_rank": 2,
+      "rank_ratio": 2.0,
+      "all_zero_rows": 41,
+      "all_one_rows": 27,
+      "factorizations": {
+        "AND_factorable": false,
+        "OR_factorable": false,
+        "XOR_factorable": false,
+        "any_factorization": false
+      },
+      "verdict": "NEAR_FULL_RANK"
+    }
+  },
+  "key_findings": {
+    "no_split_is_AND_factorable": true,
+    "no_split_is_XOR_factorable": true,
+    "distinct_rows_near_maximum": true,
+    "verdict": "PREDICATE_IS_NOT_FACTORABLE"
+  }
+}

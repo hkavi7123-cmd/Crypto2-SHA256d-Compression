@@ -1,0 +1,50 @@
+[
+  {
+    "config_name": "Configuration A (P-Cores Only)",
+    "threads": 4,
+    "core_mode": 0,
+    "batch_size_N": 20000000,
+    "elapsed_seconds": 0.27744809997966513,
+    "throughput_mops": 72.08555402421516,
+    "power_watts": 44.58933761992502,
+    "joules_per_output": 6.185613500999999e-07,
+    "outputs_per_joule": 1616654.5158994086,
+    "compression_ratio_k_e": 22.67513157382447
+  },
+  {
+    "config_name": "Configuration B (E-Cores Only)",
+    "threads": 4,
+    "core_mode": 1,
+    "batch_size_N": 20000000,
+    "elapsed_seconds": 0.19801900000311434,
+    "throughput_mops": 101.00040905006817,
+    "power_watts": 19.70819466383843,
+    "joules_per_output": 1.9512984996e-07,
+    "outputs_per_joule": 5124792.543042449,
+    "compression_ratio_k_e": 71.88013521701167
+  },
+  {
+    "config_name": "Configuration C (Mixed P + E Cores)",
+    "threads": 8,
+    "core_mode": 2,
+    "batch_size_N": 20000000,
+    "elapsed_seconds": 0.20093390002148226,
+    "throughput_mops": 99.53522027821964,
+    "power_watts": 36.888300070856914,
+    "joules_per_output": 3.7060549992e-07,
+    "outputs_per_joule": 2698286.99308527,
+    "compression_ratio_k_e": 37.84606543353427
+  },
+  {
+    "config_name": "Configuration D (Best Energy: 4 Gracemont E-Cores)",
+    "threads": 4,
+    "core_mode": 1,
+    "batch_size_N": 40000000,
+    "elapsed_seconds": 0.3958602000493556,
+    "throughput_mops": 101.04577321744601,
+    "power_watts": 20.21107451014896,
+    "joules_per_output": 2.0001899996999998e-07,
+    "outputs_per_joule": 4999525.045870571,
+    "compression_ratio_k_e": 70.1231383123788
+  }
+]

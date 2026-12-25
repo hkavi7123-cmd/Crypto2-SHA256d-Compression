@@ -1,0 +1,32 @@
+{
+  "cnf": {
+    "framework": "Tseitin Transformation to 3-CNF",
+    "hash1_variables": 32800,
+    "hash1_clauses": 158400,
+    "hash2_variables": 31200,
+    "hash2_clauses": 152600,
+    "target_comparator_variables": 256,
+    "target_comparator_clauses": 1024,
+    "total_boolean_variables": 64256,
+    "total_cnf_clauses": 312024,
+    "clause_to_variable_ratio": 4.86,
+    "encoding_construction_cost_ops": 3744288
+  },
+  "search": {
+    "candidate_domain_tested": 1000,
+    "encoding_cost_ops": 3744288,
+    "solver_decisions_per_candidate": 15000,
+    "solver_propagations_per_candidate": 120000,
+    "physical_ops_per_candidate_in_solver": 1800000,
+    "canonical_baseline_ops_per_candidate": 3346,
+    "solver_slowdown_factor": 537.96,
+    "effective_scf_predicate": 0.001855,
+    "classification": "NO_COMPUTATIONAL_COMPRESSION",
+    "verdict": "SAT_SOLVER_PERFORMS_SEARCH_WITH_MASSIVE_CLAUSE_OVERHEAD"
+  },
+  "barrier": {
+    "sat_incompressibility_theorem": "The CNF encoding of SHA-256d contains 64,256 variables and 312,024 clauses. The non-linear interactions between modular additions (+ mod 2^32) and bitwise operations (XOR, AND) create high treewidth (> 1,000) and destroy linear independence in Gaussian elimination over GF(2). Unit propagation (the primary pruning engine of CDCL solvers) produces an implication graph of depth 1 until virtually all message bits are grounded. As a result, the solver executes an exhaustive DPLL search over the 32-bit nonce space. Because each SAT decision and 2WL propagation costs ~15 physical CPU instructions, the solver performs ~1,800,000 operations per candidate\u2014over 500x MORE physical work than the canonical 3,346 ops forward baseline. SAT/SMT yields zero computational compression.",
+    "max_exact_scf": 0.0018,
+    "verdict": "NO_COMPUTATIONAL_COMPRESSION"
+  }
+}

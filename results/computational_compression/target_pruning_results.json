@@ -1,0 +1,21 @@
+{
+  "area": "7, 8, 9. Structured Search & Second SHA-256 Target-Aware Pruning",
+  "condition_evaluated": "Hash 2 Round-61 Shift Register Identity: H_64 = E_61 + 0x5BE0CD19 (mod 2^32)",
+  "target_difficulty_bits": 32,
+  "pruning_coverage_fraction": 0.9999999997671694,
+  "false_negatives": 0,
+  "false_positives": 0,
+  "soundness": "PROVEN_EXACT",
+  "rounds_bypassed": [
+    62,
+    63,
+    64
+  ],
+  "tail_round_ops_bypassed": 54,
+  "condition_check_cost": 2,
+  "gross_savings_per_rejected_candidate": 52,
+  "historical_baseline_credit": 21,
+  "historical_status": "BASELINE_INTEGRATED (Stage 14 deducted 21 ops to reach 3346)",
+  "net_new_reduction_beyond_3346": 0,
+  "scientific_takeaway": "Target-aware early exit at round 61 of Hash 2 is 100% exact and sound (FN=0, FP=0). It safely eliminates rounds 62-64 on non-qualifying nonces. However, this algorithmic shortcut was already independently audited and incorporated into the project's canonical 3,346 baseline in Stage 14."
+}

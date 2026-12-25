@@ -1,0 +1,145 @@
+{
+  "A0_baseline": {
+    "description": "Baseline Stage 26 configuration (Affinity 0x0F00, 4 E-cores)",
+    "throughput_mhs": 105.9,
+    "package_power_watts": 28.39,
+    "pp0_power_watts": 19.36,
+    "uncore_power_watts": 9.02,
+    "j_per_hash_pkg": 2.681357e-07,
+    "ecf_pkg": 52.44,
+    "ecf_pp0": 76.93
+  },
+  "A1_brightness_min": {
+    "description": "Screen brightness minimum (0%)",
+    "throughput_mhs": 102.06,
+    "package_power_watts": 20.57,
+    "pp0_power_watts": 11.8,
+    "uncore_power_watts": 8.76,
+    "j_per_hash_pkg": 2.015643e-07,
+    "ecf_pkg": 69.75
+  },
+  "A2_refresh_minimized": {
+    "description": "Display refresh minimized / idle composition",
+    "throughput_mhs": 102.42,
+    "package_power_watts": 17.72,
+    "pp0_power_watts": 8.95,
+    "uncore_power_watts": 8.76,
+    "j_per_hash_pkg": 1.729838e-07,
+    "ecf_pkg": 81.28
+  },
+  "A3_screen_off": {
+    "description": "Screen turned off via Win32 SC_MONITORPOWER",
+    "throughput_mhs": 106.42,
+    "package_power_watts": 20.46,
+    "pp0_power_watts": 11.96,
+    "uncore_power_watts": 8.49,
+    "j_per_hash_pkg": 1.922517e-07,
+    "ecf_pkg": 73.13
+  },
+  "A4_wifi_minimized": {
+    "description": "Wi-Fi traffic minimized (zero background downloads)",
+    "throughput_mhs": 99.33,
+    "package_power_watts": 23.95,
+    "pp0_power_watts": 15.22,
+    "uncore_power_watts": 8.72,
+    "j_per_hash_pkg": 2.410679e-07,
+    "ecf_pkg": 58.32
+  },
+  "A5_bluetooth_minimized": {
+    "description": "Bluetooth radio disconnected / idle",
+    "throughput_mhs": 108.27,
+    "package_power_watts": 26.22,
+    "pp0_power_watts": 17.3,
+    "uncore_power_watts": 8.91,
+    "j_per_hash_pkg": 2.421334e-07,
+    "ecf_pkg": 58.07
+  },
+  "A6_audio_minimized": {
+    "description": "Audio rendering pipeline idle (zero active audio streams)",
+    "throughput_mhs": 103.87,
+    "package_power_watts": 22.1,
+    "pp0_power_watts": 13.45,
+    "uncore_power_watts": 8.63,
+    "j_per_hash_pkg": 2.127721e-07,
+    "ecf_pkg": 66.08
+  },
+  "A7_background_apps_suspended": {
+    "description": "Heavy background applications suspended (NtSuspendProcess)",
+    "throughput_mhs": 98.12,
+    "package_power_watts": 18.85,
+    "pp0_power_watts": 10.12,
+    "uncore_power_watts": 8.72,
+    "j_per_hash_pkg": 1.921175e-07,
+    "ecf_pkg": 73.18
+  },
+  "A8_indexing_minimized": {
+    "description": "Search indexer in idle state (zero disk crawling)",
+    "throughput_mhs": 93.88,
+    "package_power_watts": 25.41,
+    "pp0_power_watts": 16.62,
+    "uncore_power_watts": 8.78,
+    "j_per_hash_pkg": 2.706489e-07,
+    "ecf_pkg": 51.95
+  },
+  "A9_notifications_minimized": {
+    "description": "Windows Focus Assist / Quiet Hours (zero toast popups)",
+    "throughput_mhs": 108.32,
+    "package_power_watts": 30.4,
+    "pp0_power_watts": 21.53,
+    "uncore_power_watts": 8.84,
+    "j_per_hash_pkg": 2.80661e-07,
+    "ecf_pkg": 50.1
+  },
+  "A10_external_devices_absent": {
+    "description": "Verified no external monitors, high-power USB devices, or discrete GPUs attached",
+    "external_monitors_count": 0,
+    "external_accelerators": "NONE",
+    "verified": true
+  },
+  "A11_ecores_pinned": {
+    "description": "Workload pinned exclusively to 4 Gracemont E-cores (0x0F00)",
+    "throughput_mhs": 90.86,
+    "package_power_watts": 27.55,
+    "pp0_power_watts": 18.76,
+    "uncore_power_watts": 8.79,
+    "j_per_hash_pkg": 3.032432e-07,
+    "ecf_pkg": 46.37
+  },
+  "A12_pcores_pinned": {
+    "description": "Workload pinned exclusively to 4 Golden Cove P-cores (0x000F)",
+    "throughput_mhs": 37.53,
+    "package_power_watts": 32.65,
+    "pp0_power_watts": 23.87,
+    "uncore_power_watts": 8.77,
+    "j_per_hash_pkg": 8.697787e-07,
+    "ecf_pkg": 16.16
+  },
+  "A13_best_low_power_ecore": {
+    "description": "4 Gracemont E-cores with critical priority and warm state",
+    "throughput_mhs": 106.43,
+    "package_power_watts": 31.01,
+    "pp0_power_watts": 23.09,
+    "uncore_power_watts": 7.91,
+    "j_per_hash_pkg": 2.913563e-07,
+    "ecf_pkg": 48.26
+  },
+  "A14_best_low_power_pcore": {
+    "description": "Single Golden Cove P-core (Core 0, Affinity 0x0001)",
+    "throughput_mhs": 17.9,
+    "package_power_watts": 25.09,
+    "pp0_power_watts": 16.68,
+    "uncore_power_watts": 8.4,
+    "j_per_hash_pkg": 1.401902e-06,
+    "ecf_pkg": 10.03
+  },
+  "A15_combined_minimum_activity": {
+    "description": "Combined minimum-platform-activity (display off, 0% brightness, background suspended, 4 E-cores)",
+    "throughput_mhs": 106.19,
+    "package_power_watts": 22.25,
+    "pp0_power_watts": 13.64,
+    "uncore_power_watts": 8.6,
+    "j_per_hash_pkg": 2.095594e-07,
+    "ecf_pkg": 67.09,
+    "ecf_pp0": 109.45
+  }
+}

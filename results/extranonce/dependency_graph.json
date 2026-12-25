@@ -1,0 +1,47 @@
+{
+  "merkle_root_hex": "1111111111111111111111111111111111111111111111111111111111111111",
+  "block0_words_affected": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "block0_words_count": 7,
+  "block0_constant_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "block1_words_affected": [
+    0
+  ],
+  "block1_words_count": 1,
+  "block1_constant_words": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "block1_nonce_word": 3,
+  "midstate_invalidated_by_extranonce": true,
+  "merkle_straddle_proof": "The 32-byte Merkle root starts at byte offset 36 of the 80-byte header. Block 0 ends at byte offset 64. Therefore, bytes 36..63 (28 bytes, 7 words: W_9..W_15) fall into Block 0, while bytes 64..67 (4 bytes, 1 word: W_0) fall into Block 1. When the extranonce changes, the Merkle root changes completely, which alters 7 words in Block 0 and 1 word in Block 1. Crucially, altering words W_9..W_15 in Block 0 completely invalidates the Block 0 midstate, requiring a full 64-round re-evaluation of Block 0 for every distinct extranonce."
+}

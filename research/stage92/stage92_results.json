@@ -1,0 +1,44 @@
+{
+  "stage": "Stage 92",
+  "title": "Memory Alignment & Contiguous Layout Benchmark",
+  "description": "Benchmarks 64B-aligned vs 4B-misaligned vs stride-2 non-contiguous NumPy uint32 round kernels.",
+  "outcome": "PASS",
+  "hypothesis_status": "VERIFIED NO-GAIN",
+  "alignment_checks": {
+    "aligned_data_ptr_mod_64": 0,
+    "misaligned_data_ptr_mod_64": 4,
+    "strided_is_c_contiguous": false
+  },
+  "timings_sec_4096_lanes": {
+    "aligned_64B_contiguous": {
+      "mean": 0.000245649999988018,
+      "median": 0.00024444999985462346,
+      "min": 0.00023660000010750082,
+      "max": 0.00025699999991957156,
+      "std": 7.161044276094696e-06,
+      "n": 10
+    },
+    "misaligned_4B_contiguous": {
+      "mean": 0.00024761000001944923,
+      "median": 0.0002485999999635169,
+      "min": 0.00023320000013882236,
+      "max": 0.00025870000013128447,
+      "std": 7.819555264717055e-06,
+      "n": 10
+    },
+    "strided_stride2": {
+      "mean": 0.0002847299999984898,
+      "median": 0.0003154000000904489,
+      "min": 0.00016780000009930518,
+      "max": 0.0004670999999234482,
+      "std": 9.020163892337373e-05,
+      "n": 10
+    }
+  },
+  "speedup_aligned_vs_strided": 1.159,
+  "aggregate_summary": {
+    "additional_arithmetic_ops_saved": 0,
+    "exactness_verified": true
+  },
+  "interpretation": "64B-aligned contiguous=0.246 ms, 4B-misaligned=0.248 ms, stride-2 non-contiguous=0.285 ms (1.16x slower than aligned). Memory layout affects bandwidth/cache efficiency without altering per-candidate arithmetic ops (0 saved)."
+}

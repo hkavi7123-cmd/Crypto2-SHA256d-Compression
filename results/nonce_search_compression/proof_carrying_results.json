@@ -1,0 +1,19 @@
+{
+  "sample_certificate": {
+    "candidate_nonce": 305419896,
+    "target_difficulty_bits": 32,
+    "rejection_stage": "HASH2_ROUND_61_SHIFT_REGISTER",
+    "observed_intermediate_state": 287454020,
+    "required_target_invariant": 2753508071,
+    "contradiction_proof": "Hash 2 shift register recurrence dictates H_64 = E_61 + 0x5BE0CD19 (mod 2^32). Observed E_61 = 0x11223344. Resulting H_64 = 0x6d03005d != 0x00000000. Target requires H_64 == 0. Hence candidate cannot satisfy target.",
+    "certificate_hash": "c8cdefacc437270f22489e284d9ac20f1acd9f13e0d1cedf4a36157fd139680e"
+  },
+  "verification": {
+    "certificate_valid": true,
+    "hash_integrity": true,
+    "mathematical_contradiction_verified": true,
+    "calculated_h64": "0x6d03005d",
+    "false_negative_risk": 0.0,
+    "status": "SOUND_REJECTION_CERTIFIED"
+  }
+}

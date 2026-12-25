@@ -1,0 +1,37 @@
+{
+  "historical_claimed_legacy_model": {
+    "canonical_ops": 4688,
+    "stage65_claimed_ops": 4264,
+    "claimed_saved": 424,
+    "claimed_ccf_no_setup": 1.0994371,
+    "claimed_ccf_b4096_stage66": 1.0994269,
+    "claimed_ccf_b4096_stage65": 1.0996915,
+    "note": "Contains manual counting discrepancies in Stage 63/64/65 (KW_P1/P2 rounds counted 24 instead of 25; P1R6 counted 23 instead of 24; P2R1 counted 23 instead of 22; Stage 65 U[16..31] miscounted as 571/572 instead of 588)."
+  },
+  "reconciled_legacy_14_per_word_model": {
+    "canonical_ops": 4688,
+    "stage57_61_64_ops": 4297,
+    "saved": 391,
+    "compression_pct": 8.3404,
+    "ccf": 1.0909937
+  },
+  "strict_primitive_32bit_model_instrumented": {
+    "definition": "add32=xor=and=or=not=shr=rotr=1 (counted dynamically by OpCounter)",
+    "canonical_ops": 4592,
+    "stage57_61_64_ops": 4233,
+    "stage57_61_64_saved": 359,
+    "stage57_61_64_pct": 7.8179,
+    "stage57_61_64_ccf": 1.0848098,
+    "stage70_boolean_min_ops": 3987,
+    "stage70_saved_vs_canonical": 605,
+    "stage70_pct_vs_canonical": 13.1751,
+    "stage70_ccf_vs_canonical": 1.1517432,
+    "setup_ops_per_header": 136
+  },
+  "add32_only_count": {
+    "canonical_add32": 1200,
+    "optimized_add32": 1092,
+    "add32_eliminated": 108,
+    "add32_reduction_pct": 9.0
+  }
+}

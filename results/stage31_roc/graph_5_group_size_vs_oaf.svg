@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+<rect width="800" height="450" fill="#1e1e2e" rx="8"/>
+<text x="400.0" y="36" fill="#cdd6f4" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Graph 5: Residual Group Size k vs Exact Operator Amplification Factor OAF(k)</text>
+<text x="25" y="225.0" fill="#a6adc8" font-family="sans-serif" font-size="13" transform="rotate(-90 25 225.0)" text-anchor="middle">Operator Amplification Factor OAF(k)</text>
+<line x1="90" y1="370.0" x2="750" y2="370.0" stroke="#313244" stroke-dasharray="4"/>
+<text x="80" y="374.0" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">0.00</text>
+<line x1="90" y1="292.5" x2="750" y2="292.5" stroke="#313244" stroke-dasharray="4"/>
+<text x="80" y="296.5" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">0.29</text>
+<line x1="90" y1="215.0" x2="750" y2="215.0" stroke="#313244" stroke-dasharray="4"/>
+<text x="80" y="219.0" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">0.57</text>
+<line x1="90" y1="137.5" x2="750" y2="137.5" stroke="#313244" stroke-dasharray="4"/>
+<text x="80" y="141.5" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">0.86</text>
+<line x1="90" y1="60.0" x2="750" y2="60.0" stroke="#313244" stroke-dasharray="4"/>
+<text x="80" y="64.0" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">1.15</text>
+<line x1="90" y1="100.43478260869563" x2="750" y2="100.43478260869563" stroke="#f38ba8" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="740" y="92.43478260869563" fill="#f38ba8" font-family="sans-serif" font-size="11" text-anchor="end">Sublinear Threshold (OAF > 1.0)</text>
+<rect x="109.2" y="106.8" width="71.5" height="263.2" fill="#cba6f7" rx="4"/>
+<text x="145.0" y="98.75271739130432" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">0.98</text>
+<text x="145.0" y="394" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="middle">k=2</text>
+<rect x="219.2" y="106.8" width="71.5" height="263.2" fill="#cba6f7" rx="4"/>
+<text x="255.0" y="98.75271739130432" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">0.98</text>
+<text x="255.0" y="394" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="middle">k=4</text>
+<rect x="329.2" y="106.8" width="71.5" height="263.2" fill="#cba6f7" rx="4"/>
+<text x="365.0" y="98.75271739130432" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">0.98</text>
+<text x="365.0" y="394" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="middle">k=8</text>
+<rect x="439.2" y="106.8" width="71.5" height="263.2" fill="#cba6f7" rx="4"/>
+<text x="475.0" y="98.75271739130432" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">0.98</text>
+<text x="475.0" y="394" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="middle">k=16</text>
+<rect x="549.2" y="106.8" width="71.5" height="263.2" fill="#cba6f7" rx="4"/>
+<text x="585.0" y="98.75271739130432" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">0.98</text>
+<text x="585.0" y="394" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="middle">k=32</text>
+<rect x="659.2" y="106.8" width="71.5" height="263.2" fill="#cba6f7" rx="4"/>
+<text x="695.0" y="98.75271739130432" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">0.98</text>
+<text x="695.0" y="394" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="middle">k=64</text>
+</svg>

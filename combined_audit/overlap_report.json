@@ -1,0 +1,613 @@
+{
+  "baseline": 3472,
+  "total_overlap_events": 75,
+  "pairwise_overlaps": {
+    "Stage10__Stage13": 0,
+    "Stage10__Stage14": 75,
+    "Stage13__Stage14": 0
+  },
+  "triple_overlap": 0,
+  "overlapping_operations_count": 75,
+  "overlapping_operations": [
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND61.SIGMA1.ROTR6",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND61.SIGMA1.ROTR11",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND61.SIGMA1.ROTR25",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND61.SIGMA1.XOR1",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND61.SIGMA1.XOR2",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND61.CH.AND",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND61.CH.NOT_AND",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND61.CH.XOR",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND61.SIGMA0.ROTR2",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND61.SIGMA0.ROTR13",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND61.SIGMA0.ROTR22",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND61.SIGMA0.XOR1",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND61.SIGMA0.XOR2",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND61.MAJ.AND1",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND61.MAJ.AND2",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND61.MAJ.XOR",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND61.T1.ADD_K",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND61.T1.ADD_W",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND61.STATE.ADD_E",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND61.STATE.ADD_A",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND62.SIGMA1.ROTR6",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND62.SIGMA1.ROTR11",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND62.SIGMA1.ROTR25",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND62.SIGMA1.XOR1",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND62.SIGMA1.XOR2",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND62.CH.AND",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND62.CH.NOT_AND",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND62.CH.XOR",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND62.SIGMA0.ROTR2",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND62.SIGMA0.ROTR13",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND62.SIGMA0.ROTR22",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND62.SIGMA0.XOR1",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND62.SIGMA0.XOR2",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND62.MAJ.AND1",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND62.MAJ.AND2",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND62.MAJ.XOR",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND62.T1.ADD_K",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND62.T1.ADD_W",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND62.STATE.ADD_E",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND62.STATE.ADD_A",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND63.SIGMA1.ROTR6",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND63.SIGMA1.ROTR11",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND63.SIGMA1.ROTR25",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND63.SIGMA1.XOR1",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND63.SIGMA1.XOR2",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND63.CH.AND",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND63.CH.NOT_AND",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND63.CH.XOR",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND63.SIGMA0.ROTR2",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND63.SIGMA0.ROTR13",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND63.SIGMA0.ROTR22",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND63.SIGMA0.XOR1",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND63.SIGMA0.XOR2",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND63.MAJ.AND1",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND63.MAJ.AND2",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND63.MAJ.XOR",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND63.T1.ADD_K",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND63.T1.ADD_W",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND63.STATE.ADD_E",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.ROUND63.STATE.ADD_A",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.FEEDFORWARD.ADD_A",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.FEEDFORWARD.ADD_B",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.FEEDFORWARD.ADD_C",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.FEEDFORWARD.ADD_D",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.FEEDFORWARD.ADD_E",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.FEEDFORWARD.ADD_F",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.FEEDFORWARD.ADD_G",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.FEEDFORWARD.ADD_H",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.STATE_UNPACK_0",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.STATE_UNPACK_1",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.STATE_UNPACK_2",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.STATE_UNPACK_3",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.STATE_UNPACK_4",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.STATE_UNPACK_5",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    },
+    {
+      "operation_id": "SHA256D.HASH2.EARLY_EXIT.STATE_UNPACK_6",
+      "first_claimed_by": "Stage10",
+      "also_claimed_by": [
+        "Stage14"
+      ],
+      "counted_as_new_saving": false
+    }
+  ]
+}

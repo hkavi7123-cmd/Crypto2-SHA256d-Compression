@@ -1,0 +1,32 @@
+{
+  "boolean_anf": {
+    "functional_type": "EXACT_BOOLEAN_ANF_GF2",
+    "algebraic_degree": 32,
+    "dense_monomials_per_bit": 4294967296,
+    "representation_bytes": 137438953472,
+    "c_construction_ops": 12884901888000,
+    "c_eval_per_hash": 2147483648,
+    "is_computationally_viable": false,
+    "verdict": "EXACT_BOOLEAN_INTERPOLATION_PROHIBITIVE: Monomial count 2^32 makes evaluation orders of magnitude slower than sequential SHA."
+  },
+  "piecewise_decision_tree": {
+    "functional_type": "PIECEWISE_DECISION_TREE",
+    "tree_depth": 16,
+    "leaf_operators_count": 65536,
+    "representation_bytes": 2097152,
+    "c_construction_ops": 196608000,
+    "c_eval_per_hash": 3016,
+    "is_compression": false,
+    "verdict": "PIECEWISE_PARTITIONING_DEGENERATES: Cryptographic diffusion prevents state sharing across decision branches."
+  },
+  "procedural_function": {
+    "functional_type": "EXECUTABLE_PROCEDURAL_OPERATOR",
+    "N": 16,
+    "c_total": 47120,
+    "ops_per_hash": 2945.0,
+    "ocf": 1.0186757215619695,
+    "mismatches": 0,
+    "exactness_passed": true,
+    "verdict": "PROCEDURAL_OPERATOR_EXACT_CANONICAL"
+  }
+}

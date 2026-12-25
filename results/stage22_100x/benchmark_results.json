@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-09-30T18:42:28Z",
+  "hardware_environment": {
+    "cpu_model": "12th Gen Intel(R) Core(TM) i5-12450HX",
+    "cpu_architecture": "Alder Lake (4 Golden Cove P-cores + 4 Gracemont E-cores)",
+    "physical_cores": 8,
+    "logical_cores": 12,
+    "base_frequency_mhz": 2400,
+    "ram_gb": 12.0,
+    "os": "Windows-11-10.0.26200-SP0",
+    "compiler": "MSVC 19.44 / MASM ML64 14.44",
+    "optimization_flags": "/O2 /arch:AVX2 /fp:fast",
+    "hardware_telemetry_support": "Intel RAPL / Windows PDH (Processor Power)"
+  },
+  "benchmark_data": {
+    "candidate_count": 50000,
+    "python_oracle_runtime_sec": 0.06669480004347861,
+    "python_oracle_throughput_khs": 749.6836330179385,
+    "hardware_measurements": {
+      "native_shani_e_core_throughput_mhs": 107.82,
+      "measured_package_power_watts": 19.263,
+      "measured_uncore_floor_watts": 6.06,
+      "measured_active_core_power_watts": 13.203000000000003,
+      "validated_78x_package_energy_j": 1.786591e-07,
+      "validated_78x_compression_factor": 78.69669107255102,
+      "core_pp0_only_energy_j": 1.2245409015025044e-07,
+      "core_pp0_only_compression_factor": 114.8175612815269,
+      "note_on_core_energy": "Core-only (PP0) energy reaches 114.8x, but WHOLE-PACKAGE energy includes the 6.06W uncore floor and is 78.70x."
+    },
+    "stage22_candidate_projections": {
+      "candidate_a_instructions_saved_per_pair": 4,
+      "inner_loop_instructions_reduction_pct": 1.5625,
+      "projected_throughput_mhs": 109.53142857142856,
+      "projected_package_energy_j": 1.7778067612687816e-07,
+      "projected_total_compression": 79.0855356516125,
+      "target_100x_energy_j": 1.405988e-07,
+      "additional_factor_needed_for_100x": 1.2644537231247932
+    }
+  }
+}

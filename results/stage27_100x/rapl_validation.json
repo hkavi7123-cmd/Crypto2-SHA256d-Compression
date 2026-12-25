@@ -1,0 +1,23 @@
+{
+  "trial_hashes": 20000000,
+  "elapsed_seconds": 0.184893,
+  "throughput_mhs": 108.17,
+  "package_power_watts": 24.28,
+  "pp0_power_watts": 15.57,
+  "uncore_power_watts": 8.7,
+  "rapl_measured_j_per_hash": 2.244648e-07,
+  "derived_power_over_hashrate_j_per_hash": 2.2446149579365813e-07,
+  "absolute_discrepancy_j_per_hash": 3.3042063418790615e-12,
+  "discrepancy_percentage": 0.0014720376388097651,
+  "cross_check_status": "VALIDATED",
+  "energy_accounting_breakdown": {
+    "init_energy_joules": 0.023485,
+    "exec_energy_joules": 4.489295,
+    "cleanup_energy_joules": 0.127002,
+    "total_lifecycle_energy_joules": 4.639782,
+    "init_overhead_percentage": 0.5061660224553653,
+    "cleanup_overhead_percentage": 2.7372406720833005
+  },
+  "telemetry_source": "Hardware RAPL MSR via Windows PDH Energy Meter (rapl_package0_pkg)",
+  "wall_power_disclaimer": "All measurements represent RAPL package-energy measurements directly on CPU package silicon, not AC wall-socket power."
+}

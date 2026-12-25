@@ -1,0 +1,262 @@
+{
+  "round_statistics": [
+    {
+      "round": 0,
+      "total_known_bits": 256,
+      "known_percentage": 100.0,
+      "regs": {
+        "a": 32,
+        "b": 32,
+        "c": 32,
+        "d": 32,
+        "e": 32,
+        "f": 32,
+        "g": 32,
+        "h": 32
+      },
+      "can_early_certify": true
+    },
+    {
+      "round": 1,
+      "total_known_bits": 256,
+      "known_percentage": 100.0,
+      "regs": {
+        "a": 32,
+        "b": 32,
+        "c": 32,
+        "d": 32,
+        "e": 32,
+        "f": 32,
+        "g": 32,
+        "h": 32
+      },
+      "can_early_certify": true
+    },
+    {
+      "round": 2,
+      "total_known_bits": 256,
+      "known_percentage": 100.0,
+      "regs": {
+        "a": 32,
+        "b": 32,
+        "c": 32,
+        "d": 32,
+        "e": 32,
+        "f": 32,
+        "g": 32,
+        "h": 32
+      },
+      "can_early_certify": true
+    },
+    {
+      "round": 3,
+      "total_known_bits": 192,
+      "known_percentage": 75.0,
+      "regs": {
+        "a": 0,
+        "b": 32,
+        "c": 32,
+        "d": 32,
+        "e": 0,
+        "f": 32,
+        "g": 32,
+        "h": 32
+      },
+      "can_early_certify": false
+    },
+    {
+      "round": 4,
+      "total_known_bits": 128,
+      "known_percentage": 50.0,
+      "regs": {
+        "a": 0,
+        "b": 0,
+        "c": 32,
+        "d": 32,
+        "e": 0,
+        "f": 0,
+        "g": 32,
+        "h": 32
+      },
+      "can_early_certify": false
+    },
+    {
+      "round": 5,
+      "total_known_bits": 64,
+      "known_percentage": 25.0,
+      "regs": {
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "d": 32,
+        "e": 0,
+        "f": 0,
+        "g": 0,
+        "h": 32
+      },
+      "can_early_certify": false
+    },
+    {
+      "round": 6,
+      "total_known_bits": 0,
+      "known_percentage": 0.0,
+      "regs": {
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "d": 0,
+        "e": 0,
+        "f": 0,
+        "g": 0,
+        "h": 0
+      },
+      "can_early_certify": false
+    },
+    {
+      "round": 7,
+      "total_known_bits": 0,
+      "known_percentage": 0.0,
+      "regs": {
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "d": 0,
+        "e": 0,
+        "f": 0,
+        "g": 0,
+        "h": 0
+      },
+      "can_early_certify": false
+    },
+    {
+      "round": 8,
+      "total_known_bits": 0,
+      "known_percentage": 0.0,
+      "regs": {
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "d": 0,
+        "e": 0,
+        "f": 0,
+        "g": 0,
+        "h": 0
+      },
+      "can_early_certify": false
+    },
+    {
+      "round": 9,
+      "total_known_bits": 0,
+      "known_percentage": 0.0,
+      "regs": {
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "d": 0,
+        "e": 0,
+        "f": 0,
+        "g": 0,
+        "h": 0
+      },
+      "can_early_certify": false
+    },
+    {
+      "round": 10,
+      "total_known_bits": 0,
+      "known_percentage": 0.0,
+      "regs": {
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "d": 0,
+        "e": 0,
+        "f": 0,
+        "g": 0,
+        "h": 0
+      },
+      "can_early_certify": false
+    },
+    {
+      "round": 11,
+      "total_known_bits": 0,
+      "known_percentage": 0.0,
+      "regs": {
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "d": 0,
+        "e": 0,
+        "f": 0,
+        "g": 0,
+        "h": 0
+      },
+      "can_early_certify": false
+    },
+    {
+      "round": 12,
+      "total_known_bits": 0,
+      "known_percentage": 0.0,
+      "regs": {
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "d": 0,
+        "e": 0,
+        "f": 0,
+        "g": 0,
+        "h": 0
+      },
+      "can_early_certify": false
+    },
+    {
+      "round": 13,
+      "total_known_bits": 0,
+      "known_percentage": 0.0,
+      "regs": {
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "d": 0,
+        "e": 0,
+        "f": 0,
+        "g": 0,
+        "h": 0
+      },
+      "can_early_certify": false
+    },
+    {
+      "round": 14,
+      "total_known_bits": 0,
+      "known_percentage": 0.0,
+      "regs": {
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "d": 0,
+        "e": 0,
+        "f": 0,
+        "g": 0,
+        "h": 0
+      },
+      "can_early_certify": false
+    },
+    {
+      "round": 15,
+      "total_known_bits": 0,
+      "known_percentage": 0.0,
+      "regs": {
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "d": 0,
+        "e": 0,
+        "f": 0,
+        "g": 0,
+        "h": 0
+      },
+      "can_early_certify": false
+    }
+  ],
+  "diffusion_collapse_round": 6,
+  "conclusion": "Interval precision collapses to 0% known bits by round 7 due to non-distributive modular addition carry spread and cross-word rotations."
+}

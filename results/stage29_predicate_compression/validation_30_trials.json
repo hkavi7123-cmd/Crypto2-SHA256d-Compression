@@ -1,0 +1,68 @@
+{
+  "trials_executed": 30,
+  "hashes_per_trial": 25000000,
+  "total_hashes_measured": 750000000,
+  "package_ecf": {
+    "median": 71.55,
+    "mean": 70.2067,
+    "min": 41.25,
+    "max": 85.25,
+    "stddev": 9.1126,
+    "ci95_margin": 3.2609
+  },
+  "pp0_silicon_ecf": {
+    "median": 116.09,
+    "mean": 113.292,
+    "min": 57.82,
+    "max": 138.83,
+    "stddev": 17.4122,
+    "ci95_margin": 6.2309
+  },
+  "throughput_mhs": {
+    "median": 106.675,
+    "mean": 106.332,
+    "min": 102.31,
+    "max": 108.61,
+    "stddev": 1.5478,
+    "ci95_margin": 0.5539
+  },
+  "package_power_watts": {
+    "median": 20.93,
+    "mean": 21.7133,
+    "min": 17.62,
+    "max": 35.72,
+    "stddev": 3.3576,
+    "ci95_margin": 1.2015
+  },
+  "pp0_power_watts": {
+    "median": 12.93,
+    "mean": 13.5983,
+    "min": 10.79,
+    "max": 25.48,
+    "stddev": 2.7569,
+    "ci95_margin": 0.9865
+  },
+  "uncore_power_watts": {
+    "median": 8.47,
+    "mean": 8.103,
+    "min": 5.7,
+    "max": 10.15,
+    "stddev": 1.0666,
+    "ci95_margin": 0.3817
+  },
+  "j_per_hash_pkg": {
+    "median": 1.962034e-07,
+    "mean": 2.042029e-07,
+    "min": 1.622318e-07,
+    "max": 3.49135e-07,
+    "stddev": 2.5e-08,
+    "ci95_margin": 9e-09
+  },
+  "peak_ram_mb": 10.59,
+  "cpu_brand": "12th Gen Intel(R) Core(TM) i5-12450HX",
+  "logical_processors": 12,
+  "physical_cores": 8,
+  "p_cores": 4,
+  "e_cores": 4,
+  "target_100x_gate": "NOT ACHIEVED"
+}

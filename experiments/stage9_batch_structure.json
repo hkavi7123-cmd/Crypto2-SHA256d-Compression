@@ -1,0 +1,67 @@
+{
+  "route": "Route E (Exact Multi-Nonce Batch Representation)",
+  "status": "KILLED",
+  "reason": "Arithmetic progression nonce = base + k allows sharing rounds 0..2 and W19 addition, saving at most 82 operations (3540 -> 3458 ops, max theoretical asymptotic gain = 1.0237x). By round 4, the rotation terms Sigma0(a4 + k) and Sigma1(e4 + k) destroy all linear recurrences, requiring independent full evaluation for rounds 4..63 and the entire second hash. This 1.0237x gain is far below the Stage 9 milestone targets (10x, 100x, 1000x).",
+  "batch_benchmarks": [
+    {
+      "batch_size_B": 1,
+      "fundamental_ops_per_candidate": 3540.0,
+      "fundamental_gain": 1.0,
+      "operations_saved_per_candidate": 0.0,
+      "measured_throughput_cands_sec": 789755.29,
+      "runtime_sec": 0.0253
+    },
+    {
+      "batch_size_B": 2,
+      "fundamental_ops_per_candidate": 3499.0,
+      "fundamental_gain": 1.0117,
+      "operations_saved_per_candidate": 41.0,
+      "measured_throughput_cands_sec": 840926.2,
+      "runtime_sec": 0.0238
+    },
+    {
+      "batch_size_B": 4,
+      "fundamental_ops_per_candidate": 3478.5,
+      "fundamental_gain": 1.0177,
+      "operations_saved_per_candidate": 61.5,
+      "measured_throughput_cands_sec": 835470.75,
+      "runtime_sec": 0.0239
+    },
+    {
+      "batch_size_B": 8,
+      "fundamental_ops_per_candidate": 3468.25,
+      "fundamental_gain": 1.0207,
+      "operations_saved_per_candidate": 71.75,
+      "measured_throughput_cands_sec": 893683.0,
+      "runtime_sec": 0.0224
+    },
+    {
+      "batch_size_B": 16,
+      "fundamental_ops_per_candidate": 3463.12,
+      "fundamental_gain": 1.0222,
+      "operations_saved_per_candidate": 76.88,
+      "measured_throughput_cands_sec": 896302.3,
+      "runtime_sec": 0.0223
+    },
+    {
+      "batch_size_B": 32,
+      "fundamental_ops_per_candidate": 3460.56,
+      "fundamental_gain": 1.023,
+      "operations_saved_per_candidate": 79.44,
+      "measured_throughput_cands_sec": 879693.16,
+      "runtime_sec": 0.0227
+    },
+    {
+      "batch_size_B": 64,
+      "fundamental_ops_per_candidate": 3459.28,
+      "fundamental_gain": 1.0233,
+      "operations_saved_per_candidate": 80.72,
+      "measured_throughput_cands_sec": 765946.67,
+      "runtime_sec": 0.0261
+    }
+  ],
+  "max_asymptotic_gain": 1.0237,
+  "baseline_ops": 3540,
+  "best_fundamental_gain": 1.0233,
+  "exactness_verified": true
+}

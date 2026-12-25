@@ -1,0 +1,46 @@
+{
+  "certificate_results": [
+    {
+      "difficulty_bits": 8,
+      "total_candidates_tested": 256,
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "true_negatives": 256,
+      "is_sound_no_false_negatives": true,
+      "rejection_coverage_ratio": 1.0,
+      "c_cert_cost_per_candidate": 38.0,
+      "c_saved_per_rejected": 36.0,
+      "net_computational_saving_per_candidate": -2.0,
+      "economic_decision": "OVERHEAD_DOMINATED"
+    },
+    {
+      "difficulty_bits": 12,
+      "total_candidates_tested": 256,
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "true_negatives": 256,
+      "is_sound_no_false_negatives": true,
+      "rejection_coverage_ratio": 1.0,
+      "c_cert_cost_per_candidate": 38.0,
+      "c_saved_per_rejected": 36.0,
+      "net_computational_saving_per_candidate": -2.0,
+      "economic_decision": "OVERHEAD_DOMINATED"
+    },
+    {
+      "difficulty_bits": 16,
+      "total_candidates_tested": 256,
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "true_negatives": 256,
+      "is_sound_no_false_negatives": true,
+      "rejection_coverage_ratio": 1.0,
+      "c_cert_cost_per_candidate": 38.0,
+      "c_saved_per_rejected": 36.0,
+      "net_computational_saving_per_candidate": -2.0,
+      "economic_decision": "OVERHEAD_DOMINATED"
+    }
+  ]
+}

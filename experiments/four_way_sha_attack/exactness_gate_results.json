@@ -1,0 +1,11 @@
+{
+  "total_vectors_tested": 102396,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "candidate_a_mismatches": 0,
+  "candidate_b_mismatches": 0,
+  "reference_2way_mismatches": 0,
+  "status": "PASSED",
+  "timestamp": "2026-09-30T09:35:00+05:30",
+  "oracle": "hashlib.sha256(hashlib.sha256(...)) canonical equivalence"
+}

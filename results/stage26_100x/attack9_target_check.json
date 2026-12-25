@@ -1,0 +1,11 @@
+{
+  "experiment": "Attack 9: Target Check and PoW Semantics",
+  "target_comparison_logic": "In-register high 32-bit word rejection (S7 <= Target_W7) followed by full 256-bit verification",
+  "probabilistic_rejection": "NONE (Exact bitwise comparison)",
+  "approximate_arithmetic": "NONE",
+  "exactness_gate_passed": true,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "mismatches": 0,
+  "verdict": "BITCOIN_SEMANTICS_STRICTLY_PRESERVED"
+}

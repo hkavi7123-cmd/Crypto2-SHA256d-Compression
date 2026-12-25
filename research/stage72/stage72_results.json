@@ -1,0 +1,55 @@
+{
+  "stage": "Stage 72",
+  "title": "Multi-Header Transformation Reuse",
+  "description": "Tests reusing Genesis-derived header transforms on Blocks 1, 2, 3, 4, and 170; rejects any transform causing >=1 mismatch.",
+  "outcome": "PASS",
+  "hypothesis_status": "FALSIFIED",
+  "setup_ops_per_header_primitive": 136,
+  "cross_header_reuse_trials": [
+    {
+      "target_header": "Block 1",
+      "reused_from_genesis_matches": 0,
+      "reused_from_genesis_mismatches": 4,
+      "own_header_matches": 4,
+      "own_header_mismatches": 0
+    },
+    {
+      "target_header": "Block 2",
+      "reused_from_genesis_matches": 0,
+      "reused_from_genesis_mismatches": 4,
+      "own_header_matches": 4,
+      "own_header_mismatches": 0
+    },
+    {
+      "target_header": "Block 3",
+      "reused_from_genesis_matches": 0,
+      "reused_from_genesis_mismatches": 4,
+      "own_header_matches": 4,
+      "own_header_mismatches": 0
+    },
+    {
+      "target_header": "Block 4",
+      "reused_from_genesis_matches": 0,
+      "reused_from_genesis_mismatches": 4,
+      "own_header_matches": 4,
+      "own_header_mismatches": 0
+    },
+    {
+      "target_header": "Block 170",
+      "reused_from_genesis_matches": 0,
+      "reused_from_genesis_mismatches": 4,
+      "own_header_matches": 4,
+      "own_header_mismatches": 0
+    }
+  ],
+  "total_cross_header_reuse_mismatches": 20,
+  "partial_k_r3_reuse_mismatches": 5,
+  "aggregate_summary": {
+    "headers_tested": 6,
+    "rejected_header_transforms": 5,
+    "additional_ops_saved": 0,
+    "total_own_header_mismatches": 0,
+    "exactness_verified": true
+  },
+  "interpretation": "Reusing Genesis header transforms on 5 other headers caused 20/20 full mismatches and 5/5 partial (k_r3) mismatches \u2014 all rejected. Using each header's own 136-op setup gave 0/20 mismatches. Only compile-time padding constants transfer across headers (already folded). Additional ops saved: 0 (FALSIFIED)."
+}

@@ -1,0 +1,12 @@
+{
+  "stage": "STAGE 11B: Bit-Level Influence Analysis",
+  "influence_matrix": {
+    "hash2_rounds_61_to_63_on_S7": 0.0,
+    "hash2_rounds_0_to_60_on_S7": 1.0,
+    "hash1_all_rounds_on_S7": 1.0,
+    "hash1_schedule_on_S7": 1.0
+  },
+  "bit_diffusion_rounds_to_full_coverage": 8,
+  "modular_addition_carry_chain_depth": 32,
+  "authoritative_conclusion": "Due to carry-chain propagation and ROTR bit permutations, complete bit-level diffusion occurs within 8 rounds. Pruning is strictly confined to rounds 61..63 of Hash 2."
+}

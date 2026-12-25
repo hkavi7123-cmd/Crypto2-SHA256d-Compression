@@ -1,0 +1,5384 @@
+[
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_A.INVARIANT.0000",
+    "workload_id": "InvariantKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_A.INVARIANT.0001",
+    "workload_id": "InvariantKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_A.INVARIANT.0002",
+    "workload_id": "InvariantKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_A.INVARIANT.0003",
+    "workload_id": "InvariantKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_A.INVARIANT.0004",
+    "workload_id": "InvariantKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_A.INVARIANT.0005",
+    "workload_id": "InvariantKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_A.INVARIANT.0006",
+    "workload_id": "InvariantKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_A.INVARIANT.0007",
+    "workload_id": "InvariantKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_B.DELTA.0000",
+    "workload_id": "DeltaRecurrenceKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_B.DELTA.0001",
+    "workload_id": "DeltaRecurrenceKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_B.DELTA.0002",
+    "workload_id": "DeltaRecurrenceKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_B.DELTA.0003",
+    "workload_id": "DeltaRecurrenceKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0000",
+    "workload_id": "PipelinePrefixKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0001",
+    "workload_id": "PipelinePrefixKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0002",
+    "workload_id": "PipelinePrefixKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0003",
+    "workload_id": "PipelinePrefixKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0004",
+    "workload_id": "PipelinePrefixKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0005",
+    "workload_id": "PipelinePrefixKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0006",
+    "workload_id": "PipelinePrefixKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0007",
+    "workload_id": "PipelinePrefixKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0008",
+    "workload_id": "PipelinePrefixKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0009",
+    "workload_id": "PipelinePrefixKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0010",
+    "workload_id": "PipelinePrefixKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0011",
+    "workload_id": "PipelinePrefixKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0012",
+    "workload_id": "PipelinePrefixKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0013",
+    "workload_id": "PipelinePrefixKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0014",
+    "workload_id": "PipelinePrefixKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0015",
+    "workload_id": "PipelinePrefixKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0016",
+    "workload_id": "PipelinePrefixKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0017",
+    "workload_id": "PipelinePrefixKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0018",
+    "workload_id": "PipelinePrefixKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_D.COMPOSED.0000",
+    "workload_id": "ComposedAffineKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_D.COMPOSED.0001",
+    "workload_id": "ComposedAffineKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0000",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0001",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0002",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0003",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0004",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0005",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0006",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0007",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0008",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0009",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0010",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0011",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0012",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0013",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0014",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0015",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0016",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0017",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0018",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0019",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0020",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0021",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0022",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0023",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0024",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0025",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0026",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0027",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0028",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0029",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0030",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0031",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0032",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0033",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0034",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0035",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0036",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0037",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0038",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0039",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0040",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0041",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0042",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0043",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0044",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0045",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0046",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0047",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0048",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0049",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0050",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0051",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0052",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0053",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0054",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0055",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0056",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0057",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0058",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0059",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0060",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0061",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0062",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0063",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0064",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0065",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0066",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0067",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0068",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0069",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0070",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0071",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0072",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0073",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0074",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0075",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0076",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0077",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0078",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0079",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0080",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0081",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0082",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0083",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0084",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0085",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0086",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0087",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0088",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0089",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0090",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0091",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0092",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0093",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0094",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0095",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0096",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0097",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0098",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0099",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0100",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0101",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0102",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0103",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0104",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0105",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0106",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0107",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0108",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0109",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0110",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0111",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0112",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0113",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0114",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0115",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0116",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0117",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0118",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0119",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0120",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0121",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0122",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0123",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0124",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0125",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0126",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0127",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0128",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0129",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0130",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0131",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0132",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0133",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0134",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0135",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0136",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0137",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0138",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0139",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0140",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0141",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0142",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0143",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0144",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0145",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0146",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0147",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0148",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0149",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0150",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0151",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0152",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0153",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0154",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0155",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0156",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0157",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0158",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0159",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0160",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0161",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0162",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0163",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0164",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0165",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0166",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0167",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0168",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0169",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0170",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0171",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0172",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0173",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0174",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0175",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0176",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0177",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0178",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0179",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0180",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0181",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0182",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0183",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0184",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0185",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0186",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0187",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0188",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0189",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0190",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0191",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0192",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0193",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0194",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0195",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0196",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0197",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0198",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0199",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0200",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0201",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0202",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0203",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0204",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0205",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0206",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0207",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0208",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0209",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0210",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0211",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0212",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0213",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0214",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0215",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0216",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0217",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0218",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0219",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0220",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0221",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0222",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0223",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0224",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0225",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0226",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0227",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0228",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0229",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0230",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0231",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0232",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0233",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0234",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0235",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0236",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0237",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0238",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0239",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0240",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0241",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0242",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0243",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0244",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0245",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0246",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0247",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0248",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0249",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0250",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0251",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0252",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0253",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0254",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0255",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0256",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0257",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0258",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0259",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0260",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0261",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0262",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0263",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0264",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0265",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0266",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0267",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0268",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0269",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0270",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0271",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0272",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0273",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0274",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0275",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0276",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0277",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0278",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0279",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0280",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0281",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0282",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0283",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0284",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0285",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0286",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0287",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0288",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0289",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0290",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0291",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0292",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0293",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0294",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0295",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0296",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0297",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0298",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0299",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0300",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0301",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0302",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0303",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0304",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0305",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0306",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0307",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0308",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0309",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0310",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0311",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0312",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0313",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0314",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0315",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0316",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0317",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0318",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0319",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0320",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0321",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0322",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0323",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0324",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0325",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0326",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0327",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0328",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0329",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0330",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0331",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0332",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0333",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0334",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0335",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0336",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0337",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0338",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0339",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0340",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0341",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0342",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0343",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0344",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0345",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0346",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0347",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0348",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0349",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0350",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0351",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0352",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0353",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0354",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0355",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0356",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0357",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0358",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0359",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0360",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0361",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0362",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0363",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0364",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0365",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0366",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0367",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0368",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0369",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0370",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0371",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0372",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0373",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0374",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0375",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0376",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0377",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0378",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0379",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0380",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0381",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0382",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0383",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0384",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0385",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0386",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0387",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0388",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0389",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0390",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0391",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0392",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0393",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0394",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0395",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0396",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0397",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0398",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0399",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0400",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0401",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0402",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0403",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0404",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0405",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0406",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0407",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0408",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0409",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0410",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0411",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0412",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0413",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0414",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0415",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0416",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0417",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0418",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0419",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0420",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0421",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0422",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0423",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0424",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0425",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0426",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0427",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0428",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0429",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0430",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0431",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0432",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0433",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0434",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0435",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0436",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0437",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0438",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0439",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0440",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0441",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0442",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0443",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0444",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0445",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0446",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0447",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0448",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0449",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0450",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0451",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0452",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0453",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0454",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0455",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0456",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0457",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0458",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0459",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0460",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0461",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0462",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0463",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0464",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0465",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0466",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0467",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0468",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0469",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0470",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0471",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0472",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0473",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0474",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0475",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0476",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0477",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0478",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0479",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0480",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0481",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0482",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0483",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0484",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0485",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0486",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0487",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0488",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0489",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0490",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0491",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0492",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0493",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0494",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0495",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0496",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0497",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0498",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0499",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0500",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0501",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0502",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0503",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0504",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0505",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0506",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0507",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0508",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0509",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0510",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0511",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0512",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0513",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0514",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0515",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0516",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0517",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0518",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0519",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0520",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0521",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0522",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0523",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0524",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0525",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0526",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0527",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0528",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0529",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0530",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0531",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0532",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0533",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0534",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0535",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0536",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0537",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0538",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0539",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0540",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0541",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0542",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0543",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0544",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0545",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0546",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0547",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0548",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0549",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0550",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0551",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0552",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0553",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0554",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0555",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0556",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0557",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0558",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0559",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0560",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0561",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0562",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0563",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0564",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0565",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0566",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0567",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0568",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0569",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0570",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0571",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0572",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0573",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0574",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0575",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0576",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0577",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0578",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0579",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0580",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0581",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0582",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0583",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0584",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0585",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0586",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0587",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0588",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0589",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0590",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0591",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0592",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0593",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0594",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0595",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0596",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0597",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0598",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0599",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0600",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0601",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0602",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0603",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0604",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0605",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0606",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0607",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0608",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0609",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0610",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0611",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0612",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0613",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0614",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0615",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0616",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0617",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0618",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0619",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0620",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0621",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0622",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0623",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0624",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0625",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0626",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0627",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0628",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0629",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0630",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0631",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0632",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0633",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0634",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0635",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0636",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0637",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0638",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0639",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0640",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0641",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0642",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0643",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0644",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0645",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0646",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0647",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0648",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0649",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0650",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0651",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0652",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0653",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0654",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0655",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0656",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0657",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0658",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0659",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0660",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0661",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0662",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0663",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0664",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0665",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0666",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0667",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY.0668",
+    "workload_id": "Tier1_NBody_Multipole",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0000",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0001",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0002",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0003",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0004",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0005",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0006",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0007",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0008",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0009",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0010",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0011",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0012",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0013",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0014",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0015",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0016",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0017",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0018",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0019",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0020",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0021",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0022",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0023",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0024",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0025",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0026",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0027",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0028",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0029",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0030",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0031",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0032",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0033",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0034",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0035",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0036",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0037",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0038",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0039",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0040",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0041",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0042",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0043",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0044",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0045",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0046",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0047",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0048",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0049",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0050",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0051",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0052",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0053",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0054",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0055",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0056",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0057",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0058",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0059",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0060",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0061",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0062",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0063",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0064",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0065",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0066",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0067",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0068",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0069",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0070",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0071",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0072",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0073",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0074",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0075",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0076",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0077",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0078",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0079",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0080",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0081",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0082",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0083",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0084",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0085",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0086",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0087",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0088",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0089",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0090",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0091",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0092",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0093",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0094",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0095",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0096",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0097",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0098",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0099",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0100",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0101",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0102",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0103",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0104",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0105",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0106",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0107",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0108",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0109",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0110",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0111",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0112",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0113",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0114",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0115",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0116",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0117",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0118",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0119",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0120",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0121",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0122",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0123",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0124",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0125",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0126",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0127",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0128",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0129",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0130",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0131",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0132",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0133",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0134",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0135",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0136",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0137",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0138",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0139",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0140",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0141",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0142",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0143",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0144",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0145",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0146",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0147",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0148",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0149",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0150",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0151",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0152",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0153",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0154",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0155",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0156",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0157",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0158",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0159",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0160",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0161",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0162",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0163",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0164",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0165",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0166",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0167",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0168",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0169",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0170",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0171",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0172",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0173",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0174",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0175",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0176",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0177",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0178",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0179",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0180",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0181",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0182",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0183",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0184",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0185",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0186",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0187",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0188",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0189",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0190",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0191",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0192",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0193",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  },
+  {
+    "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL.0194",
+    "workload_id": "RunningStatisticsKernel",
+    "classification": "NEW",
+    "credit": 1
+  }
+]

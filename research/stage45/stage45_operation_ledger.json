@@ -1,0 +1,139 @@
+{
+  "stage": "STAGE 45 - RESIDUAL BASIS REPRESENTATION",
+  "operation_unit": "one counted SHA logical operation, 32-bit XOR/add/Boolean event, basis pivot probe/vector XOR, coefficient operation, carry scan check, signature/state word processed, or digest comparison; not a hardware instruction count",
+  "category_definitions": {
+    "C_basis_construction": "Executed GF(2) pivot probes/vector XORs for global, word-level, differential, and operation-input bases, plus sparse-support scans.",
+    "C_encoding": "Executed basis-coordinate generation, coefficient bit enumeration, and packed candidate trace/schedule/digest fields.",
+    "C_shared_transform": "SHA primitive operation units used to evaluate each tested transform on each shared basis vector.",
+    "C_candidate_correction": "Per-candidate direct transform evaluation units used to establish exact outputs for each tested operation.",
+    "C_reconstruction": "Basis-coefficient application and exact reconstruction of XOR, word, sparse, and differential residual representations and transform predictions.",
+    "C_verification": "Three SHA-256 compression blocks per canonical 80-byte SHA-256d oracle call at the same 14/26/8 operation model, plus one oracle call, digest equality, and byte-level FP/FN checks.",
+    "C_carry_analysis": "Carry-mask generation and bit-scan checks across measured SHA candidate traces and the independent round-by-round carry-pattern sweep.",
+    "C_residual_generation": "Instrumented shared midstate and candidate SHA schedule/round/feed-forward work, plus 80 header bytes and retained 32-bit trace/schedule/digest fields per candidate."
+  },
+  "per_N": [
+    {
+      "N": 16,
+      "category_work_units": {
+        "C_basis_construction": 2708,
+        "C_candidate_correction": 4688,
+        "C_carry_analysis": 438925,
+        "C_encoding": 12257,
+        "C_reconstruction": 3361,
+        "C_residual_generation": 88104,
+        "C_shared_transform": 3688,
+        "C_verification": 113568
+      },
+      "C_total": 667299,
+      "C_per_candidate": 41706.1875,
+      "canonical_baseline_work_same_model": 112512,
+      "CCF": 0.16860807524063426
+    },
+    {
+      "N": 64,
+      "category_work_units": {
+        "C_basis_construction": 30158,
+        "C_candidate_correction": 18752,
+        "C_carry_analysis": 1755862,
+        "C_encoding": 68641,
+        "C_reconstruction": 36360,
+        "C_residual_generation": 345384,
+        "C_shared_transform": 11262,
+        "C_verification": 454272
+      },
+      "C_total": 2720691,
+      "C_per_candidate": 42510.796875,
+      "canonical_baseline_work_same_model": 450048,
+      "CCF": 0.16541680036431922
+    },
+    {
+      "N": 256,
+      "category_work_units": {
+        "C_basis_construction": 274790,
+        "C_candidate_correction": 75008,
+        "C_carry_analysis": 7021281,
+        "C_encoding": 426708,
+        "C_reconstruction": 371782,
+        "C_residual_generation": 1374504,
+        "C_shared_transform": 22148,
+        "C_verification": 1817088
+      },
+      "C_total": 11383309,
+      "C_per_candidate": 44466.05078125,
+      "canonical_baseline_work_same_model": 1800192,
+      "CCF": 0.15814311989598104
+    },
+    {
+      "N": 1024,
+      "category_work_units": {
+        "C_basis_construction": 1474510,
+        "C_candidate_correction": 300032,
+        "C_carry_analysis": 28086976,
+        "C_encoding": 2078598,
+        "C_reconstruction": 2122824,
+        "C_residual_generation": 5490984,
+        "C_shared_transform": 23918,
+        "C_verification": 7268352
+      },
+      "C_total": 46846194,
+      "C_per_candidate": 45748.236328125,
+      "canonical_baseline_work_same_model": 7200768,
+      "CCF": 0.15371084361730647
+    },
+    {
+      "N": 4096,
+      "category_work_units": {
+        "C_basis_construction": 6773380,
+        "C_candidate_correction": 1200128,
+        "C_carry_analysis": 112356726,
+        "C_encoding": 9191098,
+        "C_reconstruction": 9948801,
+        "C_residual_generation": 21956904,
+        "C_shared_transform": 25416,
+        "C_verification": 29073408
+      },
+      "C_total": 190525861,
+      "C_per_candidate": 46515.102783203125,
+      "canonical_baseline_work_same_model": 28803072,
+      "CCF": 0.1511767056126832
+    },
+    {
+      "N": 16384,
+      "category_work_units": {
+        "C_basis_construction": 29388570,
+        "C_candidate_correction": 4800512,
+        "C_carry_analysis": 449425470,
+        "C_encoding": 38995870,
+        "C_reconstruction": 43372287,
+        "C_residual_generation": 87820584,
+        "C_shared_transform": 26202,
+        "C_verification": 116293632
+      },
+      "C_total": 770123127,
+      "C_per_candidate": 47004.585388183594,
+      "canonical_baseline_work_same_model": 115212288,
+      "CCF": 0.14960242584689967
+    }
+  ],
+  "category_totals": {
+    "C_basis_construction": 37944116,
+    "C_candidate_correction": 6399120,
+    "C_carry_analysis": 599085240,
+    "C_encoding": 50773172,
+    "C_reconstruction": 55855415,
+    "C_residual_generation": 117076464,
+    "C_shared_transform": 112634,
+    "C_verification": 155020320
+  },
+  "C_total": 1022266481,
+  "candidate_count": 21840,
+  "C_per_candidate": 46807.07330586081,
+  "canonical_baseline_work_same_model": 153578880,
+  "CCF": 0.15023370408248768,
+  "accounting_identity_holds": true,
+  "baseline_note": "Same-model canonical SHA-256d baseline is three fixed compression blocks at 48*14 + 64*26 + 8 units per block; Stage 13's 3,472 validated operations/hash uses a different historical accounting convention and is not mixed into this CCF ratio.",
+  "excluded_costs": [
+    "Python interpreter/allocator overhead is reflected in runtime and retained-memory estimate, not logical work units.",
+    "No storage-only reduction is counted as computational savings; every encode, basis transform, correction, reconstruction, and oracle verification is charged."
+  ]
+}

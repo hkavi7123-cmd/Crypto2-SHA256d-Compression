@@ -1,0 +1,34 @@
+{
+  "reversibility_invariants": {
+    "primitives_tested": [
+      "ch",
+      "maj",
+      "add32_cuccaro",
+      "constant_add32"
+    ],
+    "reconstruction_mismatches": 0,
+    "ancilla_leakage_detected": false,
+    "status": "PASS"
+  },
+  "classical_oracle_equivalence": {
+    "nist_known_answers": "MATCH",
+    "genesis_block_digest": "MATCH (000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f)",
+    "block1_digest": "MATCH",
+    "random_headers_tested": 1000,
+    "digest_mismatches": 0,
+    "status": "PASS"
+  },
+  "pow_threshold_predicate": {
+    "genesis_winning_nonce_tested": 2083236893,
+    "block1_winning_nonce_tested": 2573394689,
+    "boundary_targets_tested": [
+      "TARGET_EASY",
+      "TARGET_MEDIUM",
+      "TARGET_HARD",
+      "DIFF1"
+    ],
+    "false_positives": 0,
+    "false_negatives": 0,
+    "status": "PASS (0 FP / 0 FN)"
+  }
+}

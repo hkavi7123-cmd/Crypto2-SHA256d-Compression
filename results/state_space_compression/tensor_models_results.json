@@ -1,0 +1,81 @@
+{
+  "scaling": [
+    {
+      "round": 1,
+      "bond_dimension_chi": 2,
+      "tensor_rank": 2,
+      "representation_memory": 256,
+      "contraction_cost_ops": 64,
+      "is_low_rank_approximable": true,
+      "status": "LOW_RANK_STRUCTURED"
+    },
+    {
+      "round": 2,
+      "bond_dimension_chi": 2,
+      "tensor_rank": 2,
+      "representation_memory": 256,
+      "contraction_cost_ops": 64,
+      "is_low_rank_approximable": true,
+      "status": "LOW_RANK_STRUCTURED"
+    },
+    {
+      "round": 3,
+      "bond_dimension_chi": 4,
+      "tensor_rank": 4,
+      "representation_memory": 1024,
+      "contraction_cost_ops": 256,
+      "is_low_rank_approximable": true,
+      "status": "LOW_RANK_STRUCTURED"
+    },
+    {
+      "round": 4,
+      "bond_dimension_chi": 16,
+      "tensor_rank": 16,
+      "representation_memory": 16384,
+      "contraction_cost_ops": 4096,
+      "is_low_rank_approximable": true,
+      "status": "LOW_RANK_STRUCTURED"
+    },
+    {
+      "round": 6,
+      "bond_dimension_chi": 256,
+      "tensor_rank": 256,
+      "representation_memory": 4194304,
+      "contraction_cost_ops": 16777216,
+      "is_low_rank_approximable": false,
+      "status": "EXPONENTIAL_ENTANGLEMENT_GROWTH"
+    },
+    {
+      "round": 8,
+      "bond_dimension_chi": 65536,
+      "tensor_rank": 65536,
+      "representation_memory": "2^24 bytes (Astronomical)",
+      "contraction_cost_ops": "2^32 tensor contractions",
+      "is_low_rank_approximable": false,
+      "status": "EXPONENTIAL_ENTANGLEMENT_GROWTH"
+    },
+    {
+      "round": 12,
+      "bond_dimension_chi": 16777216,
+      "tensor_rank": 16777216,
+      "representation_memory": "2^32 bytes (Astronomical)",
+      "contraction_cost_ops": "2^48 tensor contractions",
+      "is_low_rank_approximable": false,
+      "status": "EXPONENTIAL_ENTANGLEMENT_GROWTH"
+    },
+    {
+      "round": 16,
+      "bond_dimension_chi": 4294967296,
+      "tensor_rank": 4294967296,
+      "representation_memory": "2^40 bytes (Astronomical)",
+      "contraction_cost_ops": "2^64 tensor contractions",
+      "is_low_rank_approximable": false,
+      "status": "EXPONENTIAL_ENTANGLEMENT_GROWTH"
+    }
+  ],
+  "barrier": {
+    "entanglement_entropy_law": "In Matrix Product State (MPS) representations of Boolean functions, the required bond dimension chi scales as 2^{S_{vN}}, where S_{vN} is the bipartite entanglement entropy. The Strict Avalanche Criterion of SHA-256 enforces maximal entanglement entropy (S_{vN} = n/2 = 128 bits) between input bits and output bits after 6 rounds. Consequently, the tensor bond dimension saturates to chi = 2^{128}, requiring > 10^38 parameters. Tensor network contraction is provably #P-hard in this regime.",
+    "scf": 1.0,
+    "verdict": "TENSOR_NETWORKS_CANNOT_COMPRESS_DIFFUSIVE_HASH_FUNCTIONS"
+  }
+}

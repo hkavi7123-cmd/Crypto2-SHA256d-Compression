@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-10-02T09:57:30Z",
+  "oracle": "hashlib.sha256(hashlib.sha256(header80).digest()).digest()",
+  "total_candidates_verified": 1000000,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "mismatches": 0,
+  "exactness_gate_status": "PASS",
+  "verdict": "PASSED_BIT_FOR_BIT_IDENTITY",
+  "tested_vectors": {
+    "genesis_block_nonces": 200000,
+    "block_100k_nonces": 200000,
+    "boundary_nonces": 200000,
+    "adversarial_header_variations": 200000,
+    "pseudorandom_nonces": 200000
+  }
+}

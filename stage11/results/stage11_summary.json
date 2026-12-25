@@ -1,0 +1,33 @@
+{
+  "stage": "Stage11",
+  "all_experiments_passed": true,
+  "total_fp": 0,
+  "total_fn": 0,
+  "experiments": {
+    "universality": {
+      "path": "D:\\crypto2\\stage11\\results\\universality_result.json",
+      "verdict": "NO_HEADER_SPECIFIC_COMPRESSION"
+    },
+    "block_variable": {
+      "path": "D:\\crypto2\\stage11\\results\\block_variable_result.json",
+      "verdict": "BLOCK_PARTITION_NOT_COMPRESSIVE"
+    },
+    "automaton": {
+      "path": "D:\\crypto2\\stage11\\results\\automaton_result.json",
+      "verdict": "AUTOMATON_ADVANTAGEOUS"
+    },
+    "information": {
+      "path": "D:\\crypto2\\stage11\\results\\information_result.json",
+      "verdict": "PREDICATE_INDISTINGUISHABLE_FROM_RANDOM_BY_R16"
+    },
+    "communication": {
+      "path": "D:\\crypto2\\stage11\\results\\communication_result.json",
+      "verdict": "PREDICATE_IS_NOT_FACTORABLE"
+    },
+    "quotient": {
+      "path": "D:\\crypto2\\stage11\\results\\quotient_result.json",
+      "verdict": "REDUCED_ROUND_NOT_EXACT_PREDICTOR"
+    }
+  },
+  "global_verdict": "No exact compact representation of the SHA-256d PoW threshold predicate was found in any of the 6 experiment categories. Full-round SHA-256d exhibits pseudorandom behavior indistinguishable from a random balanced Boolean function. N(k) is fully saturated at 2^k for k <= w/2 (confirmed at w=16). The 10^9x reduction target remains unachieved by structural predicate methods."
+}

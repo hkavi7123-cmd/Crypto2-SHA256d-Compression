@@ -1,0 +1,307 @@
+{
+  "protocol": "Stage37_RAPL_Validation",
+  "timestamp": "2026-10-02T10:07:46Z",
+  "trials_count": 30,
+  "measurements": [
+    {
+      "trial_id": 1,
+      "raw_delta_counts": 424356667,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.5277,
+      "elapsed_seconds": 0.1383,
+      "mean_watts": 11.04,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 2,
+      "raw_delta_counts": 461261667,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.6605,
+      "elapsed_seconds": 0.1399,
+      "mean_watts": 11.87,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 3,
+      "raw_delta_counts": 447079167,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.6095,
+      "elapsed_seconds": 0.1439,
+      "mean_watts": 11.18,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 4,
+      "raw_delta_counts": 418476945,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.5065,
+      "elapsed_seconds": 0.1446,
+      "mean_watts": 10.42,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 5,
+      "raw_delta_counts": 415020278,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.4941,
+      "elapsed_seconds": 0.1456,
+      "mean_watts": 10.26,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 6,
+      "raw_delta_counts": 446198056,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.6063,
+      "elapsed_seconds": 0.1475,
+      "mean_watts": 10.89,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 7,
+      "raw_delta_counts": 406005833,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.4616,
+      "elapsed_seconds": 0.138,
+      "mean_watts": 10.59,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 8,
+      "raw_delta_counts": 452060833,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.6274,
+      "elapsed_seconds": 0.1432,
+      "mean_watts": 11.36,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 9,
+      "raw_delta_counts": 556540278,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 2.0035,
+      "elapsed_seconds": 0.1579,
+      "mean_watts": 12.69,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 10,
+      "raw_delta_counts": 540866666,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.9471,
+      "elapsed_seconds": 0.2608,
+      "mean_watts": 7.47,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 11,
+      "raw_delta_counts": 551355278,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.9849,
+      "elapsed_seconds": 0.259,
+      "mean_watts": 7.66,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 12,
+      "raw_delta_counts": 581956944,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 2.095,
+      "elapsed_seconds": 0.2609,
+      "mean_watts": 8.03,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 13,
+      "raw_delta_counts": 587548612,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 2.1152,
+      "elapsed_seconds": 0.2594,
+      "mean_watts": 8.15,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 14,
+      "raw_delta_counts": 606729722,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 2.1842,
+      "elapsed_seconds": 0.2609,
+      "mean_watts": 8.37,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 15,
+      "raw_delta_counts": 585650833,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 2.1083,
+      "elapsed_seconds": 0.2599,
+      "mean_watts": 8.11,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 16,
+      "raw_delta_counts": 565334445,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 2.0352,
+      "elapsed_seconds": 0.2612,
+      "mean_watts": 7.79,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 17,
+      "raw_delta_counts": 554015555,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.9945,
+      "elapsed_seconds": 0.2604,
+      "mean_watts": 7.66,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 18,
+      "raw_delta_counts": 582092500,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 2.0955,
+      "elapsed_seconds": 0.2602,
+      "mean_watts": 8.05,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 19,
+      "raw_delta_counts": 617946944,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 2.2246,
+      "elapsed_seconds": 0.0933,
+      "mean_watts": 23.85,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 20,
+      "raw_delta_counts": 1118689166,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 4.0273,
+      "elapsed_seconds": 0.0932,
+      "mean_watts": 43.2,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 21,
+      "raw_delta_counts": 582838056,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 2.0982,
+      "elapsed_seconds": 0.0931,
+      "mean_watts": 22.54,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 22,
+      "raw_delta_counts": 527836388,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.9002,
+      "elapsed_seconds": 0.0932,
+      "mean_watts": 20.4,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 23,
+      "raw_delta_counts": 477731667,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.7198,
+      "elapsed_seconds": 0.0932,
+      "mean_watts": 18.45,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 24,
+      "raw_delta_counts": 642465556,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 2.3129,
+      "elapsed_seconds": 0.0933,
+      "mean_watts": 24.8,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 25,
+      "raw_delta_counts": 949685278,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 3.4189,
+      "elapsed_seconds": 0.1257,
+      "mean_watts": 27.2,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 26,
+      "raw_delta_counts": 824262500,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 2.9673,
+      "elapsed_seconds": 0.0956,
+      "mean_watts": 31.03,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 27,
+      "raw_delta_counts": 780698333,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 2.8105,
+      "elapsed_seconds": 0.1052,
+      "mean_watts": 26.73,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 28,
+      "raw_delta_counts": 502351944,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 1.8085,
+      "elapsed_seconds": 0.0933,
+      "mean_watts": 19.38,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 29,
+      "raw_delta_counts": 645837500,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 2.325,
+      "elapsed_seconds": 0.0934,
+      "mean_watts": 24.9,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    },
+    {
+      "trial_id": 30,
+      "raw_delta_counts": 562352223,
+      "energy_unit_joules": 3.6e-09,
+      "calculated_joules": 2.0245,
+      "elapsed_seconds": 0.0933,
+      "mean_watts": 21.7,
+      "msr_interface": "MSR_PKG_ENERGY_STATUS",
+      "wraparound_handled": true
+    }
+  ]
+}

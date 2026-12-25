@@ -1,0 +1,10 @@
+{
+  "total_candidates_audited": 1000000,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "mismatches": 0,
+  "elapsed_seconds": 77.92,
+  "audit_rate_cands_per_sec": 12833.99,
+  "exactness_verdict": "PASSED (PERFECT)",
+  "oracle": "Canonical SHA-256d (NIST FIPS 180-4 / Bitcoin Core)"
+}

@@ -1,0 +1,54 @@
+{
+  "scaling_data": [
+    {
+      "N": 16,
+      "total_ops": 24652,
+      "ops_per_nonce": 1540.75,
+      "ratio_to_single_ref": 0.9215011961722488,
+      "gain": 1.0851857861431122
+    },
+    {
+      "N": 256,
+      "total_ops": 392332,
+      "ops_per_nonce": 1532.546875,
+      "ratio_to_single_ref": 0.9165950209330144,
+      "gain": 1.0909943619179674
+    },
+    {
+      "N": 4096,
+      "total_ops": 6275212,
+      "ops_per_nonce": 1532.0341796875,
+      "ratio_to_single_ref": 0.9162883849805622,
+      "gain": 1.0913594632340708
+    },
+    {
+      "N": 65536,
+      "total_ops": 100401292,
+      "ops_per_nonce": 1532.0021362304688,
+      "ratio_to_single_ref": 0.916269220233534,
+      "gain": 1.0913822901800905
+    },
+    {
+      "N": 1048576,
+      "total_ops": 1606418572,
+      "ops_per_nonce": 1532.0001335144043,
+      "ratio_to_single_ref": 0.9162680224368447,
+      "gain": 1.0913837168959224
+    }
+  ],
+  "asymptotic_analysis": {
+    "c_single_ref": 1672,
+    "c_shared_precompute": 140,
+    "c_nonce_dependent": 1532,
+    "asymptotic_ops_per_nonce": 1532,
+    "asymptotic_gain": 1.0913838120104438,
+    "limit_ratio_to_ref": 0.916267942583732,
+    "sublinear_scaling_achieved": false
+  },
+  "algebraic_multipoint_evaluation_bound": {
+    "polynomial_degree_D": "2^32 - 1",
+    "kedlaya_umans_lower_bound": "Omega(D) = 2^32 operations",
+    "verdict": "Algebraic multipoint evaluation requires >= 2^32 ops, vastly exceeding direct evaluation (2,072 ops) for N < 2^32."
+  },
+  "conclusion": "The asymptotic cost ratio C(F_N) / (N * C_ref) approaches 0.9163, strictly bounded away from 0. Sublinear multi-input scaling is mathematically impossible because the algebraic degree D = 2^32 precludes fast multipoint evaluation, and state avalanche forces 1532 independent operations per nonce. KILLED."
+}

@@ -1,0 +1,1 @@
+"""Stage 49 Part 1: bidirectional SHA-256d compression discovery."""

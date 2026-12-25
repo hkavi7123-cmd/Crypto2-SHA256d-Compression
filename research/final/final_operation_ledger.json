@@ -1,0 +1,57 @@
+{
+  "stage": "STAGE 60 — FINAL OPERATION LEDGER CONSOLIDATION",
+  "cost_model": {
+    "add32": 1,
+    "ROTR_SHR": 1,
+    "bitwise_logic": 1,
+    "sigma0": 5,
+    "sigma1": 5,
+    "Sigma0": 5,
+    "Sigma1": 5,
+    "Ch": 4,
+    "Maj": 5,
+    "round_ops": 26,
+    "feed_forward_ops": 8,
+    "block_compression_ops": 2344,
+    "canonical_candidate_sha256d_ops": 4688
+  },
+  "stage57_second_order_factorization": {
+    "canonical_chunk2_schedule_ops": 672,
+    "factorized_chunk2_schedule_ops": 521,
+    "gross_ops_saved_per_candidate": 151,
+    "header_setup_ops": 57,
+    "factorized_candidate_total_ops": 4537,
+    "cumulative_net_ops_eliminated": 4941426,
+    "max_engine_ccf": 1.033275,
+    "scaling_alpha": 0.967797,
+    "candidates_evaluated": 32736,
+    "reconstruction_mismatches": 0,
+    "state_mismatches": 0,
+    "digest_mismatches": 0,
+    "predicate_mismatches": 0,
+    "FP": 0,
+    "FN": 0,
+    "exactness": true
+  },
+  "stage59_part1_roc_ledger": {
+    "R0_raw_residuals": "N",
+    "R1_exact_residual_classes": "N",
+    "R2_exact_transition_classes": "N",
+    "R3_exact_meta_transition_classes": "N",
+    "alpha1": 1.0,
+    "alpha2": 1.0,
+    "alpha3": 1.0,
+    "OAF": 1.0,
+    "additional_ops_eliminated_beyond_stage57": 0,
+    "falsified": true
+  },
+  "stage59_part2_roc_transition_operator_ledger": {
+    "construction_1_repeated_composition_ops": "k * 4537",
+    "construction_2_factorization_ops": "4537",
+    "construction_3_block_transition_ops": "k * 4537",
+    "construction_4_operator_reuse_ops": "4537",
+    "additional_ops_eliminated_beyond_stage57": 0,
+    "OAF": 1.0,
+    "falsified": true
+  }
+}

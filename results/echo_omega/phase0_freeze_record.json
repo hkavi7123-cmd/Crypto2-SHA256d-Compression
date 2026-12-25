@@ -1,0 +1,56 @@
+{
+  "stage": "ECHO-OMEGA / Phase 0: Freeze and Reproduce",
+  "timestamp": "2026-09-30T22:04:38+0530",
+  "hardware": {
+    "processor": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "machine": "AMD64",
+    "os": "Windows-11-10.0.26200-SP0",
+    "topology": "12th Gen Intel Core i5-12450HX (4P + 4E cores, 12 logical processors)",
+    "sha_ni_supported": true
+  },
+  "toolchain": {
+    "cl_version": "Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35726 for x64",
+    "ml64_version": "Microsoft (R) Macro Assembler (x64) Version 14.50.35726.0",
+    "python_version": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "frozen_asset_hashes": {
+    "frozen_kernel_energy_opt.asm": {
+      "path": "research/package_floor_attack/frozen_reference/kernel_energy_opt.asm",
+      "sha256": "2E444302938AEEA657259CCC23A5AFBB4F4163574F25D256C9E689A1D92C812C",
+      "size_bytes": 27812
+    },
+    "bench_100x.exe": {
+      "path": "bench_100x.exe",
+      "sha256": "EFF806BDA1352BE7716334CE8CFE6A6B09E34E44ECFC6EEDB39B9DE9FDB5428F",
+      "size_bytes": 219648
+    },
+    "test_exactness_gate.c": {
+      "path": "test_exactness_gate.c",
+      "sha256": "CA06C8C3D9AEB9FD07F68BF0B31DA2A84C7D0D2EC3496EC0B4872C03F5B5D62B",
+      "size_bytes": 17892
+    },
+    "sha256d_reference.py": {
+      "path": "stage14/core/sha256d_reference.py",
+      "sha256": "90DCD2EA2C18DDDD960CDC6AC4A849FA2462607C659A9CDC9515ED5C00486610",
+      "size_bytes": 1770
+    }
+  },
+  "baseline_constants": {
+    "C_0_logical_ops": 3472,
+    "C_10_logical_ops": 3088,
+    "E_frozen_j_per_hash": 2.050256e-07,
+    "frozen_compression_factor": 68.58,
+    "target_100x_j_per_hash": 1.405988e-07,
+    "target_echo_omega_alpha": "< 1.0",
+    "target_echo_omega_gamma": ">= 1e9"
+  },
+  "exactness_gate": {
+    "executed_binary": "test_exactness_gate.exe",
+    "return_code": 0,
+    "vectors_verified": 102396,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "mismatches": 0,
+    "status": "PASSED_BIT_EXACT"
+  }
+}

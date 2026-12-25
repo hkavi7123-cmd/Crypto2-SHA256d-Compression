@@ -1,0 +1,80 @@
+{
+  "operating_points": {
+    "low": {
+      "throttle_percent": 60,
+      "cycles_per_hash": 70.1,
+      "throughput_mhs": 38.35,
+      "package_power_watts": 16.79,
+      "pp0_power_watts": 8.33,
+      "uncore_power_watts": 8.46,
+      "j_per_hash_pkg": 4.379637e-07,
+      "j_per_hash_pp0": 2.171803e-07,
+      "ecf_pkg": 32.1,
+      "ecf_pp0": 64.74
+    },
+    "low_medium": {
+      "throttle_percent": 75,
+      "cycles_per_hash": 55.2,
+      "throughput_mhs": 48.69,
+      "package_power_watts": 18.74,
+      "pp0_power_watts": 9.92,
+      "uncore_power_watts": 8.79,
+      "j_per_hash_pkg": 3.848043e-07,
+      "j_per_hash_pp0": 2.037481e-07,
+      "ecf_pkg": 36.54,
+      "ecf_pp0": 69.01
+    },
+    "medium": {
+      "throttle_percent": 85,
+      "cycles_per_hash": 52.49,
+      "throughput_mhs": 51.21,
+      "package_power_watts": 19.78,
+      "pp0_power_watts": 11.14,
+      "uncore_power_watts": 8.59,
+      "j_per_hash_pkg": 3.8613e-07,
+      "j_per_hash_pp0": 2.175382e-07,
+      "ecf_pkg": 36.41,
+      "ecf_pp0": 64.63
+    },
+    "medium_high": {
+      "throttle_percent": 90,
+      "cycles_per_hash": 49.05,
+      "throughput_mhs": 54.8,
+      "package_power_watts": 18.72,
+      "pp0_power_watts": 10.09,
+      "uncore_power_watts": 8.61,
+      "j_per_hash_pkg": 3.416285e-07,
+      "j_per_hash_pp0": 1.841387e-07,
+      "ecf_pkg": 41.16,
+      "ecf_pp0": 76.35
+    },
+    "high": {
+      "throttle_percent": 95,
+      "cycles_per_hash": 45.37,
+      "throughput_mhs": 59.25,
+      "package_power_watts": 17.02,
+      "pp0_power_watts": 8.3,
+      "uncore_power_watts": 8.71,
+      "j_per_hash_pkg": 2.871799e-07,
+      "j_per_hash_pp0": 1.401251e-07,
+      "ecf_pkg": 48.96,
+      "ecf_pp0": 100.34
+    },
+    "maximum_available": {
+      "throttle_percent": 100,
+      "cycles_per_hash": 25.4,
+      "throughput_mhs": 105.81,
+      "package_power_watts": 22.02,
+      "pp0_power_watts": 13.4,
+      "uncore_power_watts": 8.62,
+      "j_per_hash_pkg": 2.080832e-07,
+      "j_per_hash_pp0": 1.266157e-07,
+      "ecf_pkg": 67.57,
+      "ecf_pp0": 111.04
+    }
+  },
+  "best_frequency_setting": "maximum_available",
+  "best_j_per_hash": 2.080832e-07,
+  "best_ecf": 67.57,
+  "analysis": "Maximum available (100%) minimizes whole-package Joules/hash by maximizing hashrate against the invariant static uncore power floor (~8.7 W)."
+}

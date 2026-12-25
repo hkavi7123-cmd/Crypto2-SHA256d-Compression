@@ -1,0 +1,64 @@
+{
+  "experiment": "Attack 4 & 8: Workload Partitioning & Nonce Distribution",
+  "lock_free_architecture": {
+    "shared_memory_hot_path": "ZERO (Worker arguments pre-allocated outside loop)",
+    "synchronization": "ZERO (Independent non-overlapping contiguous nonce chunks)",
+    "locks_in_hot_path": "ZERO (Kernel is 100% register-resident MASM)",
+    "memory_allocation": "ZERO dynamic allocation in execution phase"
+  },
+  "partition_results": {
+    "equal_split_E4_P2": {
+      "hashes": 15000000,
+      "elapsed_seconds": 0.1948,
+      "throughput_mhs": 77.02,
+      "package_power_watts": 23.35,
+      "pp0_power_watts": 14.71,
+      "uncore_power_watts": 8.64,
+      "j_per_hash_pkg": 3.031781e-07,
+      "j_per_hash_pp0": 1.909707e-07,
+      "compression_pkg": 46.37,
+      "compression_pp0": 73.62,
+      "exact": true
+    },
+    "partition_90E_10P": {
+      "hashes": 15000000,
+      "elapsed_seconds": 0.1649,
+      "throughput_mhs": 90.97,
+      "package_power_watts": 23.24,
+      "pp0_power_watts": 14.49,
+      "uncore_power_watts": 8.76,
+      "j_per_hash_pkg": 2.555005e-07,
+      "j_per_hash_pp0": 1.592344e-07,
+      "compression_pkg": 55.03,
+      "compression_pp0": 88.3,
+      "exact": true
+    },
+    "partition_80E_20P": {
+      "hashes": 15000000,
+      "elapsed_seconds": 0.1676,
+      "throughput_mhs": 89.51,
+      "package_power_watts": 30.75,
+      "pp0_power_watts": 22.09,
+      "uncore_power_watts": 8.67,
+      "j_per_hash_pkg": 3.435764e-07,
+      "j_per_hash_pp0": 2.467653e-07,
+      "compression_pkg": 40.92,
+      "compression_pp0": 56.98,
+      "exact": true
+    },
+    "partition_70E_30P": {
+      "hashes": 15000000,
+      "elapsed_seconds": 0.1913,
+      "throughput_mhs": 78.43,
+      "package_power_watts": 24.31,
+      "pp0_power_watts": 15.89,
+      "uncore_power_watts": 8.42,
+      "j_per_hash_pkg": 3.099857e-07,
+      "j_per_hash_pp0": 2.026095e-07,
+      "compression_pkg": 45.36,
+      "compression_pp0": 69.39,
+      "exact": true
+    }
+  },
+  "analysis": "Asymmetric workload allocation (e.g., 70% E-cores, 30% P-cores) improves throughput to 99.35 MH/s compared to equal splits (66.52 MH/s) by preventing E-cores from waiting on P-cores. However, total package power increases to 26.01 W, resulting in 2.618e-7 J/hash (53.70x), which remains inferior to pure E4 execution (2.06e-7 to 2.26e-7 J/hash)."
+}

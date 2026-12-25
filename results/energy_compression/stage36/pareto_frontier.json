@@ -1,0 +1,181 @@
+{
+  "timestamp": "2026-10-02T09:27:29Z",
+  "key_operating_points": {
+    "minimum_package_power": {
+      "configuration": "1_Gracemont_E_Core",
+      "mhs": 26.83,
+      "package_w": 14.1,
+      "uncore_w": 6.21,
+      "j_per_hash": 5.2529845e-07,
+      "ecf": 26.77
+    },
+    "minimum_j_per_hash": {
+      "configuration": "20000000",
+      "mhs": 106.97,
+      "package_w": 15.77,
+      "uncore_w": 5.7,
+      "j_per_hash": 1.4741715000000002e-07,
+      "ecf": 96.98
+    },
+    "maximum_ecf": {
+      "configuration": "20000000",
+      "mhs": 106.97,
+      "package_w": 15.77,
+      "uncore_w": 5.7,
+      "j_per_hash": 1.4741715000000002e-07,
+      "ecf": 96.98
+    },
+    "maximum_hashrate": {
+      "configuration": "40000000",
+      "mhs": 107.59,
+      "package_w": 19.05,
+      "uncore_w": 5.5,
+      "j_per_hash": 1.7702885e-07,
+      "ecf": 79.52
+    },
+    "best_balanced_point": {
+      "configuration": "20000000",
+      "mhs": 106.97,
+      "package_w": 15.77,
+      "uncore_w": 5.7,
+      "j_per_hash": 1.4741715000000002e-07,
+      "ecf": 96.98
+    }
+  },
+  "power_versus_throughput_model": {
+    "formula_j_per_hash": "J_per_hash = PackagePower_W / (Hashrate_MHS * 1e6)",
+    "measured_steady_state_hashrate_mhs": 106.97,
+    "measured_steady_state_package_w": 15.77,
+    "measured_steady_state_core_w": 10.07,
+    "measured_steady_state_uncore_w": 5.7,
+    "uncore_fraction_pct": 36.1,
+    "dominant_limiting_factor": "STATIC_UNCORE_FLOOR (30-40% of package power drawn by platform SoC)"
+  },
+  "threshold_100x_calculation": {
+    "target_100x_j_per_hash": 1.405988e-07,
+    "measured_hashrate_mhs": 106.97,
+    "required_package_power_w": 15.04,
+    "measured_package_power_w": 15.77,
+    "power_gap_watts": 0.73,
+    "power_gap_pct": 4.9
+  },
+  "track_n_throughput_targets": [
+    {
+      "target_hashrate_mhs": 100.0,
+      "allowable_package_power_w_for_100x": 14.06,
+      "assumed_uncore_w": 5.7,
+      "allowable_core_power_w": 8.36,
+      "status": "TARGET_REQUIREMENT_PROJECTION"
+    },
+    {
+      "target_hashrate_mhs": 110.0,
+      "allowable_package_power_w_for_100x": 15.47,
+      "assumed_uncore_w": 5.7,
+      "allowable_core_power_w": 9.77,
+      "status": "TARGET_REQUIREMENT_PROJECTION"
+    },
+    {
+      "target_hashrate_mhs": 120.0,
+      "allowable_package_power_w_for_100x": 16.87,
+      "assumed_uncore_w": 5.7,
+      "allowable_core_power_w": 11.17,
+      "status": "TARGET_REQUIREMENT_PROJECTION"
+    },
+    {
+      "target_hashrate_mhs": 130.0,
+      "allowable_package_power_w_for_100x": 18.28,
+      "assumed_uncore_w": 5.7,
+      "allowable_core_power_w": 12.58,
+      "status": "TARGET_REQUIREMENT_PROJECTION"
+    },
+    {
+      "target_hashrate_mhs": 135.0,
+      "allowable_package_power_w_for_100x": 18.98,
+      "assumed_uncore_w": 5.7,
+      "allowable_core_power_w": 13.28,
+      "status": "TARGET_REQUIREMENT_PROJECTION"
+    }
+  ],
+  "pareto_candidates": [
+    {
+      "configuration": "20000000",
+      "mhs": 106.97,
+      "package_w": 15.77,
+      "uncore_w": 5.7,
+      "j_per_hash": 1.4741715000000002e-07,
+      "ecf": 96.98
+    },
+    {
+      "configuration": "10000000",
+      "mhs": 104.13,
+      "package_w": 15.47,
+      "uncore_w": 6.52,
+      "j_per_hash": 1.485716e-07,
+      "ecf": 94.64
+    },
+    {
+      "configuration": "1000000",
+      "mhs": 96.05,
+      "package_w": 16.58,
+      "uncore_w": 6.62,
+      "j_per_hash": 1.73118e-07,
+      "ecf": 93.7
+    },
+    {
+      "configuration": "Display_Simulated_Timeout",
+      "mhs": 106.31,
+      "package_w": 16.64,
+      "uncore_w": 5.83,
+      "j_per_hash": 1.5662970000000002e-07,
+      "ecf": 90.34
+    },
+    {
+      "configuration": "Display_Normal_Active",
+      "mhs": 102.34,
+      "package_w": 16.34,
+      "uncore_w": 5.79,
+      "j_per_hash": 1.6000909999999998e-07,
+      "ecf": 88.08
+    },
+    {
+      "configuration": "Settled_Deep",
+      "mhs": 105.24,
+      "package_w": 17.05,
+      "uncore_w": 4.97,
+      "j_per_hash": 1.620465e-07,
+      "ecf": 86.78
+    },
+    {
+      "configuration": "Warm_Continuous",
+      "mhs": 105.06,
+      "package_w": 17.26,
+      "uncore_w": 5.73,
+      "j_per_hash": 1.642608e-07,
+      "ecf": 85.59
+    },
+    {
+      "configuration": "5000000",
+      "mhs": 104.8,
+      "package_w": 17.9,
+      "uncore_w": 6.13,
+      "j_per_hash": 1.706292e-07,
+      "ecf": 85.06
+    },
+    {
+      "configuration": "Display_Dimmed_Console_Idle",
+      "mhs": 106.81,
+      "package_w": 18.17,
+      "uncore_w": 5.71,
+      "j_per_hash": 1.7002225e-07,
+      "ecf": 83.84
+    },
+    {
+      "configuration": "ASPM_Off",
+      "mhs": 105.79,
+      "package_w": 18.18,
+      "uncore_w": 6.21,
+      "j_per_hash": 1.7183395e-07,
+      "ecf": 83.78
+    }
+  ]
+}

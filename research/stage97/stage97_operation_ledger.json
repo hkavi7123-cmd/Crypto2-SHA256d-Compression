@@ -1,0 +1,68 @@
+{
+  "stage": "Stage 97",
+  "temperature_measured": false,
+  "window_results": [
+    {
+      "window": 0,
+      "candidates": 1024,
+      "elapsed_ms": 30.625,
+      "throughput_hps": 33437.3
+    },
+    {
+      "window": 1,
+      "candidates": 1024,
+      "elapsed_ms": 36.437,
+      "throughput_hps": 28103.7
+    },
+    {
+      "window": 2,
+      "candidates": 1024,
+      "elapsed_ms": 39.642,
+      "throughput_hps": 25831.0
+    },
+    {
+      "window": 3,
+      "candidates": 1024,
+      "elapsed_ms": 29.26,
+      "throughput_hps": 34996.3
+    },
+    {
+      "window": 4,
+      "candidates": 1024,
+      "elapsed_ms": 24.117,
+      "throughput_hps": 42459.0
+    },
+    {
+      "window": 5,
+      "candidates": 1024,
+      "elapsed_ms": 26.41,
+      "throughput_hps": 38773.3
+    },
+    {
+      "window": 6,
+      "candidates": 1024,
+      "elapsed_ms": 28.136,
+      "throughput_hps": 36394.9
+    },
+    {
+      "window": 7,
+      "candidates": 1024,
+      "elapsed_ms": 27.741,
+      "throughput_hps": 36913.4
+    },
+    {
+      "window": 8,
+      "candidates": 1024,
+      "elapsed_ms": 27.833,
+      "throughput_hps": 36791.0
+    },
+    {
+      "window": 9,
+      "candidates": 1024,
+      "elapsed_ms": 27.484,
+      "throughput_hps": 37258.2
+    }
+  ],
+  "hypothesis_status": "HARDWARE-LIMITED",
+  "outcome": "INCONCLUSIVE"
+}

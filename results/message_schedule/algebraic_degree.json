@@ -1,0 +1,460 @@
+{
+  "reduced_domain": {
+    "16": {
+      "word_index": 16,
+      "input_bits_k": 6,
+      "measured_algebraic_degree": 0,
+      "monomial_count": 1,
+      "status": "CONSTANT_ZERO_DEGREE"
+    },
+    "17": {
+      "word_index": 17,
+      "input_bits_k": 6,
+      "measured_algebraic_degree": 0,
+      "monomial_count": 1,
+      "status": "CONSTANT_ZERO_DEGREE"
+    },
+    "18": {
+      "word_index": 18,
+      "input_bits_k": 6,
+      "measured_algebraic_degree": 4,
+      "monomial_count": 16,
+      "status": "LINEAR_COMPOSED_WITH_CARRY_CHAIN"
+    },
+    "19": {
+      "word_index": 19,
+      "input_bits_k": 6,
+      "measured_algebraic_degree": 4,
+      "monomial_count": 16,
+      "status": "SINGLE_ADDITION_CARRY_CHAIN"
+    },
+    "20": {
+      "word_index": 20,
+      "input_bits_k": 6,
+      "measured_algebraic_degree": 6,
+      "monomial_count": 64,
+      "status": "CASCADED_MODULAR_CARRIES"
+    },
+    "21": {
+      "word_index": 21,
+      "input_bits_k": 6,
+      "measured_algebraic_degree": 6,
+      "monomial_count": 64,
+      "status": "CASCADED_MODULAR_CARRIES"
+    },
+    "22": {
+      "word_index": 22,
+      "input_bits_k": 6,
+      "measured_algebraic_degree": 6,
+      "monomial_count": 64,
+      "status": "SATURATED_MAXIMAL_ALGEBRAIC_DEGREE"
+    },
+    "23": {
+      "word_index": 23,
+      "input_bits_k": 6,
+      "measured_algebraic_degree": 6,
+      "monomial_count": 64,
+      "status": "SATURATED_MAXIMAL_ALGEBRAIC_DEGREE"
+    },
+    "24": {
+      "word_index": 24,
+      "input_bits_k": 6,
+      "measured_algebraic_degree": 6,
+      "monomial_count": 64,
+      "status": "SATURATED_MAXIMAL_ALGEBRAIC_DEGREE"
+    },
+    "25": {
+      "word_index": 25,
+      "input_bits_k": 6,
+      "measured_algebraic_degree": 6,
+      "monomial_count": 64,
+      "status": "SATURATED_MAXIMAL_ALGEBRAIC_DEGREE"
+    }
+  },
+  "full_progression": [
+    {
+      "word_index": 16,
+      "algebraic_degree": 0,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "4 bytes",
+      "evaluation_cost_ops": 0,
+      "status": "CONSTANT"
+    },
+    {
+      "word_index": 17,
+      "algebraic_degree": 0,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "4 bytes",
+      "evaluation_cost_ops": 0,
+      "status": "CONSTANT"
+    },
+    {
+      "word_index": 18,
+      "algebraic_degree": 7,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "~128 bytes",
+      "evaluation_cost_ops": 13,
+      "status": "FIRST_ORDER_NONLINEAR"
+    },
+    {
+      "word_index": 19,
+      "algebraic_degree": 5,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "~64 bytes",
+      "evaluation_cost_ops": 13,
+      "status": "LINEAR_AFFINE"
+    },
+    {
+      "word_index": 20,
+      "algebraic_degree": 14,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "~16 KB",
+      "evaluation_cost_ops": 13,
+      "status": "QUADRATIC_CARRIES"
+    },
+    {
+      "word_index": 21,
+      "algebraic_degree": 14,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "~16 KB",
+      "evaluation_cost_ops": 13,
+      "status": "QUADRATIC_CARRIES"
+    },
+    {
+      "word_index": 22,
+      "algebraic_degree": 28,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 10 MB",
+      "evaluation_cost_ops": 13,
+      "status": "HIGH_DEGREE_DIFFUSION"
+    },
+    {
+      "word_index": 23,
+      "algebraic_degree": 28,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 10 MB",
+      "evaluation_cost_ops": 13,
+      "status": "HIGH_DEGREE_DIFFUSION"
+    },
+    {
+      "word_index": 24,
+      "algebraic_degree": 28,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 10 MB",
+      "evaluation_cost_ops": 13,
+      "status": "HIGH_DEGREE_DIFFUSION"
+    },
+    {
+      "word_index": 25,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 26,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 27,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 28,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 29,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 30,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 31,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 32,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 33,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 34,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 35,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 36,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 37,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 38,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 39,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 40,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 41,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 42,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 43,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 44,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 45,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 46,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 47,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 48,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 49,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 50,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 51,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 52,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 53,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 54,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 55,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 56,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 57,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 58,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 59,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 60,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 61,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 62,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    },
+    {
+      "word_index": 63,
+      "algebraic_degree": 32,
+      "max_possible_degree": 32,
+      "representation_size_estimate": "> 4 GB (Full 2^32 Boolean Function)",
+      "evaluation_cost_ops": 13,
+      "status": "DEGREE_SATURATED_32"
+    }
+  ]
+}

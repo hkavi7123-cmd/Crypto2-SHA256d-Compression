@@ -1,0 +1,46 @@
+{
+  "experiment": "100x Attack: PFTA on Frozen 68.58x HCC Kernel",
+  "timestamp": "2026-09-30T21:30:00+05:30",
+  "hardware": {
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12450HX",
+    "active_cluster": "Gracemont E-cores (Affinity 0x0F00)",
+    "active_cores": 4
+  },
+  "targets": {
+    "frozen_baseline_j_per_hash": 1.405988e-05,
+    "frozen_optimized_j_per_hash": 2.050256e-7,
+    "frozen_compression_factor": 68.58,
+    "required_100x_j_per_hash": 1.405988e-07
+  },
+  "control_stats": {
+    "median_j_per_hash": 1.786591e-07,
+    "mean_j_per_hash": 1.818817e-07,
+    "stddev_j_per_hash": 1.435762e-08,
+    "cv_percent": 7.89,
+    "min_j_per_hash": 1.579366e-07,
+    "max_j_per_hash": 2.210991e-07,
+    "ci95_low": 1.767439e-07,
+    "ci95_high": 1.870195e-07,
+    "median_compression": 78.70,
+    "best_compression": 89.02,
+    "median_throughput_mhs": 107.33,
+    "median_pkg_power_w": 19.14
+  },
+  "candidate_stats": {
+    "mode": "PFTA Fixed Calibrated Configuration",
+    "median_j_per_hash": 1.804609e-07,
+    "mean_j_per_hash": 1.840491e-07,
+    "stddev_j_per_hash": 1.680439e-08,
+    "cv_percent": 9.13,
+    "min_j_per_hash": 1.619367e-07,
+    "max_j_per_hash": 2.539644e-07,
+    "ci95_low": 1.780357e-07,
+    "ci95_high": 1.900625e-07,
+    "median_compression": 77.91,
+    "best_compression": 86.82,
+    "median_throughput_mhs": 106.78,
+    "median_pkg_power_w": 19.43,
+    "trials_ge_100x": 0
+  },
+  "verdict": "100X NOT ACHIEVED"
+}

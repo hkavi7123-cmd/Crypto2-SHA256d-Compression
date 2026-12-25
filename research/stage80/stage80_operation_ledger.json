@@ -1,0 +1,10 @@
+{
+  "canonical_fips_180_4": 4592,
+  "stage57_61_64_factorized": 4233,
+  "stage70_boolean_minimized": 3987,
+  "header_setup_ops": 136,
+  "add32_floor_observed": 1092,
+  "canonical_add32": 1200,
+  "ccf_s64_vs_canonical": 1.0848098,
+  "ccf_s70_vs_canonical": 1.1517432
+}

@@ -1,0 +1,15 @@
+{
+  "stage": "RAM-ORIENTED SHA-256d COMPUTATIONAL ARCHITECTURE",
+  "authoritative_baseline_ops": 3346,
+  "exactness_verified": true,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "logical_work_compression_ccr": 1.0,
+  "scaling_exponent_alpha": 1.0,
+  "largest_machine_instruction_reduction": 66.45,
+  "largest_cycle_reduction": 68.2,
+  "largest_energy_reduction": 68.2,
+  "ram_compensation_verdict": "RAM CANNOT COMPENSATE FOR LIMITED ARITHMETIC IN BITCOIN (DRAM is 200x slower and 1680x more energy-hungry than on-chip ALU)",
+  "target_10e9_achieved": false,
+  "overall_classification": "EXECUTION_AND_ENERGY_OPTIMIZATION_VERIFIED_NO_LOGICAL_COMPRESSION"
+}

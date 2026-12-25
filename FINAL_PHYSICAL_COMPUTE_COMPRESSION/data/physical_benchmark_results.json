@@ -1,0 +1,299 @@
+{
+  "comparison_table": [
+    {
+      "implementation": "Original",
+      "exact_ops_per_output": 3472,
+      "bytes_per_output": 1280,
+      "cycles_per_output": 1628.58006415,
+      "j_per_output": 1.4025961800012738e-05,
+      "outputs_per_j": 71296.35844289066,
+      "energy_compression": 1.0,
+      "throughput_mops": 1.6538174559836747,
+      "mean_seconds": 1.2093233099963983,
+      "stdev_joules": 2.1298083968650006
+    },
+    {
+      "implementation": "Stage 10",
+      "exact_ops_per_output": 3088,
+      "bytes_per_output": 768,
+      "cycles_per_output": 997.55707985,
+      "j_per_output": 8.056190705177104e-06,
+      "outputs_per_j": 124128.14400699027,
+      "energy_compression": 1.7410166061485255,
+      "throughput_mops": 2.6977523635772243,
+      "mean_seconds": 0.7413578899984714,
+      "stdev_joules": 1.0071619304422887
+    },
+    {
+      "implementation": "Stage 20",
+      "exact_ops_per_output": 3088,
+      "bytes_per_output": 640,
+      "cycles_per_output": 997.52214025,
+      "j_per_output": 8.159887654700978e-06,
+      "outputs_per_j": 122550.70686223135,
+      "energy_compression": 1.7188915330142158,
+      "throughput_mops": 2.697987058827347,
+      "mean_seconds": 0.7412934000021778,
+      "stdev_joules": 1.3112831524031663
+    },
+    {
+      "implementation": "Physical Compressor",
+      "exact_ops_per_output": 3472,
+      "bytes_per_output": 96,
+      "cycles_per_output": 256.06188555,
+      "j_per_output": 2.184995604719696e-06,
+      "outputs_per_j": 457666.82451898383,
+      "energy_compression": 6.4192173978364,
+      "throughput_mops": 10.619986304093713,
+      "mean_seconds": 0.18832416000659577,
+      "stdev_joules": 1.0286381015046964
+    },
+    {
+      "implementation": "Stage10 + Compressor",
+      "exact_ops_per_output": 3088,
+      "bytes_per_output": 96,
+      "cycles_per_output": 191.74666285,
+      "j_per_output": 1.5545941552321512e-06,
+      "outputs_per_j": 643254.7019647502,
+      "energy_compression": 9.022265877436165,
+      "throughput_mops": 14.107152997513435,
+      "mean_seconds": 0.14177204999141396,
+      "stdev_joules": 0.3425607712571032
+    }
+  ],
+  "raw_measurements": [
+    {
+      "config_name": "Original",
+      "n_outputs": 2000000,
+      "trials_executed": 10,
+      "energy_status": "PHYSICAL_INTEL_RAPL_MEASURED",
+      "can_claim_physical_energy_compression": true,
+      "idle_power_watts": 9.815626270637113,
+      "energy_statistics": {
+        "mean_joules": 28.051923600025475,
+        "median_joules": 27.877671000082046,
+        "stdev_joules": 2.1298083968650006,
+        "min_joules": 24.83743100054562,
+        "max_joules": 32.528555002762005,
+        "joules_per_output": 1.4025961800012738e-05,
+        "outputs_per_joule": 71296.35844289066,
+        "net_active_joules": 16.181657948731,
+        "net_joules_per_output": 8.0908289743655e-06,
+        "average_power_watts": 23.196380461821267
+      },
+      "timing_statistics": {
+        "mean_seconds": 1.2093233099963983,
+        "median_seconds": 1.199205949989846,
+        "stdev_seconds": 0.02662321896184665,
+        "min_seconds": 1.1805469000246376,
+        "max_seconds": 1.265167500008829,
+        "throughput_mops": 1.6538174559836747
+      },
+      "cycles_statistics": {
+        "mean_cycles": 3257160128.3,
+        "median_cycles": 3227354153.0,
+        "cycles_per_output": 1628.58006415
+      },
+      "physical_accounting": {
+        "exact_operations_per_output": 3472,
+        "total_operations": 6944000000,
+        "bytes_per_output": 1280,
+        "total_bytes": 2560000000
+      }
+    },
+    {
+      "config_name": "Stage 10",
+      "n_outputs": 2000000,
+      "trials_executed": 10,
+      "energy_status": "PHYSICAL_INTEL_RAPL_MEASURED",
+      "can_claim_physical_energy_compression": true,
+      "idle_power_watts": 9.815626270637113,
+      "energy_statistics": {
+        "mean_joules": 16.112381410354207,
+        "median_joules": 15.977638511091861,
+        "stdev_joules": 1.0071619304422887,
+        "min_joules": 14.813057011680137,
+        "max_joules": 18.09577200886553,
+        "joules_per_output": 8.056190705177104e-06,
+        "outputs_per_joule": 124128.14400699027,
+        "net_active_joules": 8.835489429341113,
+        "net_joules_per_output": 4.4177447146705565e-06,
+        "average_power_watts": 21.733607516320394
+      },
+      "timing_statistics": {
+        "mean_seconds": 0.7413578899984714,
+        "median_seconds": 0.7379422499798238,
+        "stdev_seconds": 0.008587258573150092,
+        "min_seconds": 0.7343619000166655,
+        "max_seconds": 0.7584174000076018,
+        "throughput_mops": 2.6977523635772243
+      },
+      "cycles_statistics": {
+        "mean_cycles": 1995114159.7,
+        "median_cycles": 1986383310.5,
+        "cycles_per_output": 997.55707985
+      },
+      "physical_accounting": {
+        "exact_operations_per_output": 3088,
+        "total_operations": 6176000000,
+        "bytes_per_output": 768,
+        "total_bytes": 1536000000
+      }
+    },
+    {
+      "config_name": "Stage 20",
+      "n_outputs": 2000000,
+      "trials_executed": 10,
+      "energy_status": "PHYSICAL_INTEL_RAPL_MEASURED",
+      "can_claim_physical_energy_compression": true,
+      "idle_power_watts": 9.815626270637113,
+      "energy_statistics": {
+        "mean_joules": 16.319775309401955,
+        "median_joules": 16.52978001161238,
+        "stdev_joules": 1.3112831524031663,
+        "min_joules": 14.352019008470158,
+        "max_joules": 18.31396900954416,
+        "joules_per_output": 8.159887654700978e-06,
+        "outputs_per_joule": 122550.70686223135,
+        "net_active_joules": 9.043516338090672,
+        "net_joules_per_output": 4.521758169045336e-06,
+        "average_power_watts": 22.01527129386827
+      },
+      "timing_statistics": {
+        "mean_seconds": 0.7412934000021778,
+        "median_seconds": 0.7452077499765437,
+        "stdev_seconds": 0.007487921062948319,
+        "min_seconds": 0.7294771000160836,
+        "max_seconds": 0.7496345000108704,
+        "throughput_mops": 2.697987058827347
+      },
+      "cycles_statistics": {
+        "mean_cycles": 1995044280.5,
+        "median_cycles": 2005410852.5,
+        "cycles_per_output": 997.52214025
+      },
+      "physical_accounting": {
+        "exact_operations_per_output": 3088,
+        "total_operations": 6176000000,
+        "bytes_per_output": 640,
+        "total_bytes": 1280000000
+      }
+    },
+    {
+      "config_name": "Physical Compressor",
+      "n_outputs": 2000000,
+      "trials_executed": 10,
+      "energy_status": "PHYSICAL_INTEL_RAPL_MEASURED",
+      "can_claim_physical_energy_compression": true,
+      "idle_power_watts": 9.815626270637113,
+      "energy_statistics": {
+        "mean_joules": 4.369991209439392,
+        "median_joules": 4.031032509973662,
+        "stdev_joules": 1.0286381015046964,
+        "min_joules": 3.495727010758052,
+        "max_joules": 7.17616200888289,
+        "joules_per_output": 2.184995604719696e-06,
+        "outputs_per_joule": 457666.82451898383,
+        "net_active_joules": 2.5214716370829833,
+        "net_joules_per_output": 1.2607358185414916e-06,
+        "average_power_watts": 23.20462339662813
+      },
+      "timing_statistics": {
+        "mean_seconds": 0.18832416000659577,
+        "median_seconds": 0.18794860001071356,
+        "stdev_seconds": 0.005442320364881761,
+        "min_seconds": 0.18033569998806342,
+        "max_seconds": 0.1990354000008665,
+        "throughput_mops": 10.619986304093713
+      },
+      "cycles_statistics": {
+        "mean_cycles": 512123771.1,
+        "median_cycles": 507268393.5,
+        "cycles_per_output": 256.06188555
+      },
+      "physical_accounting": {
+        "exact_operations_per_output": 3472,
+        "total_operations": 6944000000,
+        "bytes_per_output": 96,
+        "total_bytes": 192000000
+      }
+    },
+    {
+      "config_name": "Stage10 + Compressor",
+      "n_outputs": 2000000,
+      "trials_executed": 10,
+      "energy_status": "PHYSICAL_INTEL_RAPL_MEASURED",
+      "can_claim_physical_energy_compression": true,
+      "idle_power_watts": 9.815626270637113,
+      "energy_statistics": {
+        "mean_joules": 3.1091883104643023,
+        "median_joules": 3.0014440101687034,
+        "stdev_joules": 0.3425607712571032,
+        "min_joules": 2.8082570105208253,
+        "max_joules": 3.7474740098579025,
+        "joules_per_output": 1.5545941552321512e-06,
+        "outputs_per_joule": 643254.7019647502,
+        "net_active_joules": 1.7176068521265013,
+        "net_joules_per_output": 8.588034260632507e-07,
+        "average_power_watts": 21.930897596900106
+      },
+      "timing_statistics": {
+        "mean_seconds": 0.14177204999141396,
+        "median_seconds": 0.14183149999007583,
+        "stdev_seconds": 0.004929086685476941,
+        "min_seconds": 0.1345932999975048,
+        "max_seconds": 0.1488835999625735,
+        "throughput_mops": 14.107152997513435
+      },
+      "cycles_statistics": {
+        "mean_cycles": 383493325.7,
+        "median_cycles": 383744142.5,
+        "cycles_per_output": 191.74666285
+      },
+      "physical_accounting": {
+        "exact_operations_per_output": 3088,
+        "total_operations": 6176000000,
+        "bytes_per_output": 96,
+        "total_bytes": 192000000
+      }
+    }
+  ],
+  "baseline_j_per_output": 1.4025961800012738e-05,
+  "optimized_j_per_output": 1.5545941552321512e-06,
+  "measured_energy_compression": 9.022265877436165,
+  "energy_reduction_percent": 88.91630978753457,
+  "target_level": 1,
+  "bitcoin_model": {
+    "pc_device_16gb": {
+      "hashrate_mh_s": 84.6429179850806,
+      "joules_per_hash": 1.5545941552321512e-06,
+      "hashes_per_joule": 643254.7019647502,
+      "hashes_per_day": 7313148113910.964,
+      "btc_per_day": 4.761164136660784e-11,
+      "electricity_cost_usd_per_day": 0.084,
+      "revenue_usd_per_day": 4.523105929827745e-06,
+      "net_profit_usd_per_day": -0.08399547689407018
+    },
+    "conventional_server": {
+      "hashrate_mh_s": 800.0,
+      "joules_per_hash": 6.25e-07,
+      "hashes_per_joule": 1599999.9999999998,
+      "hashes_per_day": 69120000000000.0,
+      "btc_per_day": 4.5e-10,
+      "electricity_cost_usd_per_day": 1.2000000000000002,
+      "revenue_usd_per_day": 4.275e-05,
+      "net_profit_usd_per_day": -1.1999572500000002
+    },
+    "industrial_asic": {
+      "hashrate_th_s": 234.0,
+      "joules_per_hash": 1.5e-11,
+      "hashes_per_joule": 66666666666.666664,
+      "hashes_per_day": 2.02176e+19,
+      "btc_per_day": 0.00013162500000000001,
+      "electricity_cost_usd_per_day": 4.212,
+      "revenue_usd_per_day": 12.504375000000001,
+      "net_profit_usd_per_day": 8.292375000000002,
+      "efficiency_advantage_over_pc": 103639.61034881008
+    }
+  }
+}

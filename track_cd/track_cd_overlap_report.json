@@ -1,0 +1,42 @@
+{
+  "start_condition_workload": 3346,
+  "track_c_claimed_count": 0,
+  "track_d_claimed_count": 0,
+  "intersections": {
+    "S_C_cap_S_D": [],
+    "S_C_cap_S_10": [],
+    "S_C_cap_S_13": [],
+    "S_C_cap_S_14": [],
+    "S_C_cap_S_B": [],
+    "S_D_cap_S_10": [],
+    "S_D_cap_S_13": [],
+    "S_D_cap_S_14": [],
+    "S_D_cap_S_B": [],
+    "S_C_cap_S_D_cap_S_10": [],
+    "S_C_cap_S_D_cap_S_13": [],
+    "S_C_cap_S_D_cap_S_14": [],
+    "S_C_cap_S_D_cap_S_B": []
+  },
+  "intersection_counts": {
+    "|S_C_cap_S_D|": 0,
+    "|S_C_cap_S_10|": 0,
+    "|S_C_cap_S_13|": 0,
+    "|S_C_cap_S_14|": 0,
+    "|S_C_cap_S_B|": 0,
+    "|S_D_cap_S_10|": 0,
+    "|S_D_cap_S_13|": 0,
+    "|S_D_cap_S_14|": 0,
+    "|S_D_cap_S_B|": 0,
+    "|S_C_cap_S_D_cap_S_10|": 0,
+    "|S_C_cap_S_D_cap_S_13|": 0,
+    "|S_C_cap_S_D_cap_S_14|": 0,
+    "|S_C_cap_S_D_cap_S_B|": 0
+  },
+  "union_statistics": {
+    "|S_C U S_D|": 0,
+    "|(S_C U S_D) \\ S_prior|": 0,
+    "delta_C_unique": 0,
+    "delta_D_unique": 0,
+    "delta_CD_unique": 0
+  }
+}

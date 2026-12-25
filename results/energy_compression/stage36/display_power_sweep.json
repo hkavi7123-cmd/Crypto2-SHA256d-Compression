@@ -1,0 +1,31 @@
+{
+  "display_sweep": [
+    {
+      "mode": "Display_Normal_Active",
+      "description": "Screen active, standard redraw",
+      "mean_mhs": 102.34,
+      "mean_package_w": 16.34,
+      "mean_uncore_w": 5.79,
+      "mean_j_per_hash": 1.6000909999999998e-07,
+      "mean_ecf": 88.08
+    },
+    {
+      "mode": "Display_Dimmed_Console_Idle",
+      "description": "Console minimized, zero in-loop stdout redraw",
+      "mean_mhs": 106.81,
+      "mean_package_w": 18.17,
+      "mean_uncore_w": 5.71,
+      "mean_j_per_hash": 1.7002225e-07,
+      "mean_ecf": 83.84
+    },
+    {
+      "mode": "Display_Simulated_Timeout",
+      "description": "10s pre-run idle with display quiescent",
+      "mean_mhs": 106.31,
+      "mean_package_w": 16.64,
+      "mean_uncore_w": 5.83,
+      "mean_j_per_hash": 1.5662970000000002e-07,
+      "mean_ecf": 90.34
+    }
+  ]
+}

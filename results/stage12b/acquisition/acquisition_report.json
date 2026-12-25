@@ -1,0 +1,21 @@
+{
+  "board_target": "Digilent Basys 3 (AMD/Xilinx Artix-7 XC7A35T-1CPG236C)",
+  "hardware_detected": false,
+  "hardware_status": "NOT_CONNECTED",
+  "purchase_status": "NOT_PURCHASED",
+  "serial_device_id": null,
+  "com_port": null,
+  "jtag_detected": false,
+  "vivado_detected": false,
+  "vivado_version": null,
+  "vivado_path": null,
+  "fpga_detected": false,
+  "programming_successful": false,
+  "self_test_successful": false,
+  "oracle_validation": false,
+  "power_meter_available": false,
+  "physical_benchmark_ready": false,
+  "state_machine_current_state": "HARDWARE_NOT_AVAILABLE",
+  "state_machine_next_required_action": "ACQUIRE_DIGILENT_BASYS3_AND_MICRO_USB_CABLE",
+  "devices": []
+}

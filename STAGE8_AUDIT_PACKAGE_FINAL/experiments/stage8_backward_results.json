@@ -1,0 +1,54 @@
+{
+  "steps": [
+    {
+      "round": 61,
+      "target_register": "e",
+      "constraint_type": "Exact 32-bit equality",
+      "constraint_formula": "e_61 == 0xA41F32E7",
+      "num_constraints": 1,
+      "constrained_bits": 32,
+      "free_state_bits": 224,
+      "predecessor_solution_space_log2": 224,
+      "tractable": true
+    },
+    {
+      "round": 60,
+      "target_equation": "d_60 + T1(e_60, f_60, g_60, h_60, W_60) == e_61",
+      "constraint_type": "ARX Non-linear Diophantine",
+      "num_constraints": 1,
+      "constrained_bits": 32,
+      "free_state_bits": 256,
+      "predecessor_solution_space_log2": 256,
+      "branching_factor": 4294967296,
+      "tractable": false,
+      "explosion_cause": "Modular addition d + T1 is surjective; for all 2^32 choices of d_60, T1 is uniquely determined, and Ch/Sigma1 yield underdetermined non-linear preimage."
+    },
+    {
+      "round": 59,
+      "target_equation": "Full round inversion (a_59, ..., h_59) with W_59 unknown",
+      "constraint_type": "Nonlinear ARX System",
+      "num_constraints": 1,
+      "constrained_bits": 32,
+      "free_state_bits": 288,
+      "predecessor_solution_space_log2": 288,
+      "branching_factor": 18446744073709551616,
+      "tractable": false,
+      "explosion_cause": "Predecessor states expand exponentially by 2^32 per round backward."
+    },
+    {
+      "round": 58,
+      "target_equation": "Full round inversion (a_58, ..., h_58) with W_58 unknown",
+      "constraint_type": "Nonlinear ARX System",
+      "num_constraints": 1,
+      "constrained_bits": 32,
+      "free_state_bits": 320,
+      "predecessor_solution_space_log2": 320,
+      "branching_factor": 79228162514264337593543950336,
+      "tractable": false,
+      "explosion_cause": "State space cardinality 2^320 exceeds all physical memory limits."
+    }
+  ],
+  "explosion_boundary_round": 60,
+  "max_tractable_backward_depth": 1,
+  "conclusion": "Backward constraint propagation suffers exponential state-space explosion at round 60. Branching factor of 2^32 per round prevents backward search beyond round 61."
+}

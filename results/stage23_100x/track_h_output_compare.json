@@ -1,0 +1,12 @@
+{
+  "iterations": 500000,
+  "full_256bit_time_sec": 0.02658309997059405,
+  "highword_filter_time_sec": 0.061592299956828356,
+  "branchless_time_sec": 0.07649420003872365,
+  "speedup_highword_vs_full": 0.4315977807165317,
+  "speedup_branchless_vs_full": 0.3475178504662692,
+  "hardware_cycles_assessment": {
+    "mining_mode_overhead": "0.0% (In benchmark mining loop, target check is branchless test r12, r12)",
+    "production_mining_cycles": "2-3 cycles via vector ptest against target mask"
+  }
+}

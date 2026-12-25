@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-09-30T08:57:15+05:30",
+  "source_revision": "d:/crypto2 standalone snapshot (commit/manifest equivalent: STAGE20_COMPUTE_COMPRESSION_100X)",
+  "compiler_version": "Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35726 for x64",
+  "assembler_version": "Microsoft (R) Macro Assembler (x64) Version 14.50.35726.0",
+  "cpu_model": "12th Gen Intel(R) Core(TM) i5-12450HX",
+  "core_topology": "4 Golden Cove P-cores (8 threads) + 4 Gracemont E-cores (4 threads) = 8 cores / 12 logical processors",
+  "windows_build": "Microsoft Windows 11 Home Single Language (NT 10.0.26200.0, Build 26200)",
+  "sha_implementation": "Intel SHA-NI hardware instruction set (sha256rnds2, sha256msg1, sha256msg2) interleaved 2-way with constant-fused Hash2 message schedule",
+  "current_kernel": "kernel_energy_opt.asm (masm_energy_opt_batch, 2-way interleaved, zero-copy transition, zero stack spills)",
+  "current_benchmark_command": "miner.exe --benchmark --threads 4 --count 20000000",
+  "current_telemetry_implementation": "miner.exe --energy-optimal --threads 4 --count 40000000 --affinity 0F00 --priority critical (Two-phase Windows PDH RAPL reader targeting MSR_PKG_ENERGY_STATUS and MSR_PP0_ENERGY_STATUS with zero in-loop polling)",
+  "current_exactness_test_command": "miner.exe --verify && python comprehensive_exactness_adversarial.py",
+  "frozen_reference_metrics": {
+    "frozen_package_baseline_j_per_hash": 1.405988e-5,
+    "strict_100x_threshold_j_per_hash": 1.405988e-7,
+    "previous_validated_pkg_j_per_hash": 2.092071e-7,
+    "previous_validated_pkg_compression": 67.21,
+    "previous_peak_transient_pkg_compression": 96.03,
+    "previous_sustained_pp0_j_per_hash_range": "1.035e-7 to 1.197e-7",
+    "previous_peak_pp0_compression": 147.53,
+    "previous_uncore_residual_watts": "5.88 to 7.42 W active, 7.28 to 7.78 W idle"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-09-30T21:42:00+05:30",
+  "project": "QUANTUM-WORK / Strict Bitcoin Mining Work Compression",
+  "stage": "100x Package-Energy Floor Breaker",
+  "frozen_reference": {
+    "executable": "bench_100x.exe",
+    "executable_sha256": "EFF806BDA1352BE7716334CE8CFE6A6B09E34E44ECFC6EEDB39B9DE9FDB5428F",
+    "kernel_source": "kernel_energy_opt.asm",
+    "kernel_source_sha256": "2E444302938AEEA657259CCC23A5AFBB4F4163574F25D256C9E689A1D92C812C",
+    "compiler_version": "Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35726 for x64",
+    "assembler_version": "Microsoft (R) Macro Assembler (x64) Version 14.50.35726.0",
+    "compiler_flags": "/O2 /arch:AVX2 /W3 /D_CRT_SECURE_NO_WARNINGS",
+    "cpu_identification": "12th Gen Intel(R) Core(TM) i5-12450HX (Alder Lake-HX, Family 6, Model 151, Stepping 2)",
+    "os_version": "Microsoft Windows 11 Enterprise (64-bit, NT 10.0.26200.0, Build 26200)",
+    "shani_availability": "AVAILABLE (Intel SHA Extensions supported: sha256rnds2, sha256msg1, sha256msg2)",
+    "core_topology": "8 physical cores (4 Golden Cove P-cores with SMT = 8 threads, 4 Gracemont E-cores = 4 threads; total 12 logical processors)",
+    "ecore_affinity_mask": "0x0F00 (Logical Processors 8, 9, 10, 11)",
+    "batch_size_default": 40000000,
+    "chunk_size_default": 262144,
+    "thread_priority": "THREAD_PRIORITY_TIME_CRITICAL / NORMAL_PRIORITY_CLASS",
+    "thread_configuration": "4 dedicated worker threads pinned 1:1 to Gracemont E-cores",
+    "rapl_package_domain": "\\Energy Meter(rapl_package0_pkg)\\Energy (MSR 0x611, 1 count = 3.6e-9 Joules)",
+    "rapl_pp0_domain": "\\Energy Meter(rapl_package0_pp0)\\Energy (MSR 0x639)",
+    "rapl_pp1_domain": "\\Energy Meter(rapl_package0_pp1)\\Energy (MSR 0x641)",
+    "authoritative_metrics": {
+      "original_whole_package_baseline_j_per_hash": 1.405988e-5,
+      "validated_30_trial_median_j_per_hash": 1.786591e-7,
+      "validated_30_trial_compression_ratio": 78.70,
+      "best_observed_control_j_per_hash": 1.579366e-7,
+      "best_observed_control_compression": 89.02,
+      "sustained_2billion_hash_j_per_hash": 1.842483e-7,
+      "sustained_2billion_hash_compression": 76.31,
+      "target_100x_j_per_hash": 1.405988e-7,
+      "baseline_mhs": 107.33,
+      "baseline_package_watts": 19.14,
+      "baseline_pp0_watts": 13.16,
+      "baseline_uncore_watts": 6.12
+    }
+  }
+}

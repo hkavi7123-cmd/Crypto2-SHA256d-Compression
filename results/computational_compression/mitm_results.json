@@ -1,0 +1,52 @@
+{
+  "area": "5. Meet-in-the-Middle / State Reconstruction",
+  "rounds_tested": [
+    {
+      "total_rounds": 4,
+      "split_round": 2,
+      "intermediate_entropy_bits": 32,
+      "forward_work_per_cand": 36,
+      "backward_work_per_target": 36,
+      "matching_table_entries": 65536,
+      "table_memory_mb": 0.5,
+      "is_computationally_viable": true
+    },
+    {
+      "total_rounds": 8,
+      "split_round": 4,
+      "intermediate_entropy_bits": 128,
+      "forward_work_per_cand": 72,
+      "backward_work_per_target": 72,
+      "matching_table_entries": 18446744073709551616,
+      "table_memory_mb": 562949953421312.0,
+      "is_computationally_viable": false
+    },
+    {
+      "total_rounds": 16,
+      "split_round": 8,
+      "intermediate_entropy_bits": 256,
+      "forward_work_per_cand": 144,
+      "backward_work_per_target": 144,
+      "matching_table_entries": 340282366920938463463374607431768211456,
+      "table_memory_mb": "2^128 * 32 bytes (Astronomical)",
+      "is_computationally_viable": false
+    },
+    {
+      "total_rounds": 64,
+      "split_round": 32,
+      "intermediate_entropy_bits": 256,
+      "forward_work_per_cand": 1152,
+      "backward_work_per_target": 1152,
+      "matching_table_entries": 340282366920938463463374607431768211456,
+      "table_memory_mb": "2^128 * 32 bytes (> 10^30 GB)",
+      "is_computationally_viable": false
+    }
+  ],
+  "full_bitcoin_pow_comparison": {
+    "forward_exhaustive_ops": 14370960572416,
+    "mitm_work_ops": "3.92e+41",
+    "mitm_memory_bytes": "2^128 * 32 bytes",
+    "mitm_penalty_factor": "2.73e+28x slower than forward mining",
+    "verdict": "MITM is mathematically impossible for 32-bit nonce search because 256-bit state meeting space (2^128) vastly exceeds 2^32 search space."
+  }
+}

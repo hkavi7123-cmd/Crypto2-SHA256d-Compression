@@ -1,0 +1,328 @@
+{
+  "stage": "Stage 68",
+  "title": "Message-Schedule Dependency Graph Compression",
+  "description": "Builds W[0..63] and U[0..63] dependency DAGs, propagates taint classes, and searches for exact CSE savings.",
+  "outcome": "PASS",
+  "hypothesis_status": "FALSIFIED",
+  "pass1_chunk2_dag": {
+    "total_nodes": 64,
+    "expanded_nodes": 48,
+    "dependency_edges": 192,
+    "nonce_tainted_expanded": 46,
+    "header_invariant_expanded": 2,
+    "constant_expanded": 0,
+    "duplicate_sigma0_cse_hits": 0,
+    "duplicate_sigma1_cse_hits": 0,
+    "unique_nonce_sigma0_calls": 32,
+    "unique_nonce_sigma1_calls": 44,
+    "first_full_nonce_saturated_word": 34,
+    "per_word_summary": [
+      {
+        "word": 16,
+        "class": "HEADER",
+        "nonce_deps": 0,
+        "header_deps": 2,
+        "const_deps": 2
+      },
+      {
+        "word": 17,
+        "class": "HEADER",
+        "nonce_deps": 0,
+        "header_deps": 2,
+        "const_deps": 2
+      },
+      {
+        "word": 18,
+        "class": "NONCE",
+        "nonce_deps": 1,
+        "header_deps": 2,
+        "const_deps": 1
+      },
+      {
+        "word": 19,
+        "class": "NONCE",
+        "nonce_deps": 1,
+        "header_deps": 1,
+        "const_deps": 2
+      },
+      {
+        "word": 20,
+        "class": "NONCE",
+        "nonce_deps": 1,
+        "header_deps": 0,
+        "const_deps": 3
+      },
+      {
+        "word": 21,
+        "class": "NONCE",
+        "nonce_deps": 1,
+        "header_deps": 0,
+        "const_deps": 3
+      },
+      {
+        "word": 22,
+        "class": "NONCE",
+        "nonce_deps": 1,
+        "header_deps": 0,
+        "const_deps": 3
+      },
+      {
+        "word": 23,
+        "class": "NONCE",
+        "nonce_deps": 1,
+        "header_deps": 1,
+        "const_deps": 2
+      },
+      {
+        "word": 24,
+        "class": "NONCE",
+        "nonce_deps": 1,
+        "header_deps": 1,
+        "const_deps": 2
+      },
+      {
+        "word": 25,
+        "class": "NONCE",
+        "nonce_deps": 2,
+        "header_deps": 0,
+        "const_deps": 2
+      },
+      {
+        "word": 26,
+        "class": "NONCE",
+        "nonce_deps": 2,
+        "header_deps": 0,
+        "const_deps": 2
+      },
+      {
+        "word": 27,
+        "class": "NONCE",
+        "nonce_deps": 2,
+        "header_deps": 0,
+        "const_deps": 2
+      },
+      {
+        "word": 28,
+        "class": "NONCE",
+        "nonce_deps": 2,
+        "header_deps": 0,
+        "const_deps": 2
+      },
+      {
+        "word": 29,
+        "class": "NONCE",
+        "nonce_deps": 2,
+        "header_deps": 0,
+        "const_deps": 2
+      },
+      {
+        "word": 30,
+        "class": "NONCE",
+        "nonce_deps": 2,
+        "header_deps": 0,
+        "const_deps": 2
+      },
+      {
+        "word": 31,
+        "class": "NONCE",
+        "nonce_deps": 2,
+        "header_deps": 1,
+        "const_deps": 1
+      },
+      {
+        "word": 32,
+        "class": "NONCE",
+        "nonce_deps": 2,
+        "header_deps": 2,
+        "const_deps": 0
+      },
+      {
+        "word": 33,
+        "class": "NONCE",
+        "nonce_deps": 3,
+        "header_deps": 1,
+        "const_deps": 0
+      },
+      {
+        "word": 34,
+        "class": "NONCE",
+        "nonce_deps": 4,
+        "header_deps": 0,
+        "const_deps": 0
+      },
+      {
+        "word": 35,
+        "class": "NONCE",
+        "nonce_deps": 4,
+        "header_deps": 0,
+        "const_deps": 0
+      }
+    ]
+  },
+  "pass2_chunk1_dag": {
+    "total_nodes": 64,
+    "expanded_nodes": 48,
+    "dependency_edges": 192,
+    "nonce_tainted_expanded": 48,
+    "header_invariant_expanded": 0,
+    "constant_expanded": 0,
+    "duplicate_sigma0_cse_hits": 0,
+    "duplicate_sigma1_cse_hits": 0,
+    "unique_nonce_sigma0_calls": 40,
+    "unique_nonce_sigma1_calls": 46,
+    "first_full_nonce_saturated_word": 32,
+    "per_word_summary": [
+      {
+        "word": 16,
+        "class": "NONCE",
+        "nonce_deps": 2,
+        "header_deps": 0,
+        "const_deps": 2
+      },
+      {
+        "word": 17,
+        "class": "NONCE",
+        "nonce_deps": 2,
+        "header_deps": 0,
+        "const_deps": 2
+      },
+      {
+        "word": 18,
+        "class": "NONCE",
+        "nonce_deps": 3,
+        "header_deps": 0,
+        "const_deps": 1
+      },
+      {
+        "word": 19,
+        "class": "NONCE",
+        "nonce_deps": 3,
+        "header_deps": 0,
+        "const_deps": 1
+      },
+      {
+        "word": 20,
+        "class": "NONCE",
+        "nonce_deps": 3,
+        "header_deps": 0,
+        "const_deps": 1
+      },
+      {
+        "word": 21,
+        "class": "NONCE",
+        "nonce_deps": 3,
+        "header_deps": 0,
+        "const_deps": 1
+      },
+      {
+        "word": 22,
+        "class": "NONCE",
+        "nonce_deps": 3,
+        "header_deps": 0,
+        "const_deps": 1
+      },
+      {
+        "word": 23,
+        "class": "NONCE",
+        "nonce_deps": 3,
+        "header_deps": 0,
+        "const_deps": 1
+      },
+      {
+        "word": 24,
+        "class": "NONCE",
+        "nonce_deps": 2,
+        "header_deps": 0,
+        "const_deps": 2
+      },
+      {
+        "word": 25,
+        "class": "NONCE",
+        "nonce_deps": 2,
+        "header_deps": 0,
+        "const_deps": 2
+      },
+      {
+        "word": 26,
+        "class": "NONCE",
+        "nonce_deps": 2,
+        "header_deps": 0,
+        "const_deps": 2
+      },
+      {
+        "word": 27,
+        "class": "NONCE",
+        "nonce_deps": 2,
+        "header_deps": 0,
+        "const_deps": 2
+      },
+      {
+        "word": 28,
+        "class": "NONCE",
+        "nonce_deps": 2,
+        "header_deps": 0,
+        "const_deps": 2
+      },
+      {
+        "word": 29,
+        "class": "NONCE",
+        "nonce_deps": 2,
+        "header_deps": 0,
+        "const_deps": 2
+      },
+      {
+        "word": 30,
+        "class": "NONCE",
+        "nonce_deps": 2,
+        "header_deps": 0,
+        "const_deps": 2
+      },
+      {
+        "word": 31,
+        "class": "NONCE",
+        "nonce_deps": 3,
+        "header_deps": 0,
+        "const_deps": 1
+      },
+      {
+        "word": 32,
+        "class": "NONCE",
+        "nonce_deps": 4,
+        "header_deps": 0,
+        "const_deps": 0
+      },
+      {
+        "word": 33,
+        "class": "NONCE",
+        "nonce_deps": 4,
+        "header_deps": 0,
+        "const_deps": 0
+      },
+      {
+        "word": 34,
+        "class": "NONCE",
+        "nonce_deps": 4,
+        "header_deps": 0,
+        "const_deps": 0
+      },
+      {
+        "word": 35,
+        "class": "NONCE",
+        "nonce_deps": 4,
+        "header_deps": 0,
+        "const_deps": 0
+      }
+    ]
+  },
+  "aggregate_summary": {
+    "headers_tested": 6,
+    "total_candidate_evaluations": 48,
+    "canonical_baseline_candidate_ops_primitive": 4592,
+    "stage57_61_64_candidate_ops_primitive": 4233,
+    "duplicate_sigma_cse_ops_saved": 0,
+    "total_reconstruction_mismatches": 0,
+    "total_digest_mismatches": 0,
+    "exactness_verified": true
+  },
+  "interpretation": "DAG taint analysis shows W[0..63] has 46 nonce-tainted and 2 header-invariant expanded words (saturated with 4/4 nonce deps at W[34]). Pass 2 U[0..63] has 48/48 nonce-tainted words (saturated at U[32]). Because sigma0(W[i-15]) and sigma1(W[i-2]) map each index bijectively at distinct offsets, duplicate CSE hits = 0 (additional ops eliminated: 0, FALSIFIED)."
+}

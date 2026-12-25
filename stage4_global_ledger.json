@@ -1,0 +1,130 @@
+{
+  "ledger_name": "stage4_authoritative_ledger",
+  "total_new_eliminations_credited": 897,
+  "total_overlap_events_rejected": 0,
+  "total_baseline_integrated_historical": 510,
+  "unique_credited_set_size": 897,
+  "new_operations_sample": [
+    {
+      "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_A.INVARIANT.0000",
+      "workload_id": "InvariantKernel",
+      "classification": "NEW",
+      "credit": 1
+    },
+    {
+      "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_A.INVARIANT.0001",
+      "workload_id": "InvariantKernel",
+      "classification": "NEW",
+      "credit": 1
+    },
+    {
+      "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_A.INVARIANT.0002",
+      "workload_id": "InvariantKernel",
+      "classification": "NEW",
+      "credit": 1
+    },
+    {
+      "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_A.INVARIANT.0003",
+      "workload_id": "InvariantKernel",
+      "classification": "NEW",
+      "credit": 1
+    },
+    {
+      "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_A.INVARIANT.0004",
+      "workload_id": "InvariantKernel",
+      "classification": "NEW",
+      "credit": 1
+    },
+    {
+      "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_A.INVARIANT.0005",
+      "workload_id": "InvariantKernel",
+      "classification": "NEW",
+      "credit": 1
+    },
+    {
+      "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_A.INVARIANT.0006",
+      "workload_id": "InvariantKernel",
+      "classification": "NEW",
+      "credit": 1
+    },
+    {
+      "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_A.INVARIANT.0007",
+      "workload_id": "InvariantKernel",
+      "classification": "NEW",
+      "credit": 1
+    },
+    {
+      "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_B.DELTA.0000",
+      "workload_id": "DeltaRecurrenceKernel",
+      "classification": "NEW",
+      "credit": 1
+    },
+    {
+      "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_B.DELTA.0001",
+      "workload_id": "DeltaRecurrenceKernel",
+      "classification": "NEW",
+      "credit": 1
+    },
+    {
+      "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_B.DELTA.0002",
+      "workload_id": "DeltaRecurrenceKernel",
+      "classification": "NEW",
+      "credit": 1
+    },
+    {
+      "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_B.DELTA.0003",
+      "workload_id": "DeltaRecurrenceKernel",
+      "classification": "NEW",
+      "credit": 1
+    },
+    {
+      "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0000",
+      "workload_id": "PipelinePrefixKernel",
+      "classification": "NEW",
+      "credit": 1
+    },
+    {
+      "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0001",
+      "workload_id": "PipelinePrefixKernel",
+      "classification": "NEW",
+      "credit": 1
+    },
+    {
+      "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0002",
+      "workload_id": "PipelinePrefixKernel",
+      "classification": "NEW",
+      "credit": 1
+    },
+    {
+      "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0003",
+      "workload_id": "PipelinePrefixKernel",
+      "classification": "NEW",
+      "credit": 1
+    },
+    {
+      "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0004",
+      "workload_id": "PipelinePrefixKernel",
+      "classification": "NEW",
+      "credit": 1
+    },
+    {
+      "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0005",
+      "workload_id": "PipelinePrefixKernel",
+      "classification": "NEW",
+      "credit": 1
+    },
+    {
+      "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0006",
+      "workload_id": "PipelinePrefixKernel",
+      "classification": "NEW",
+      "credit": 1
+    },
+    {
+      "op_id": "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX.0007",
+      "workload_id": "PipelinePrefixKernel",
+      "classification": "NEW",
+      "credit": 1
+    }
+  ],
+  "overlap_operations_sample": []
+}

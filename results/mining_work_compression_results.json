@@ -1,0 +1,142 @@
+{
+  "stage": "Strict Bitcoin Mining Work Compression",
+  "authoritative_baseline": 3346,
+  "overall_classification": "NO_MEANINGFUL_MINING_WORK_COMPRESSION",
+  "target_10e9_status": "NOT_ACHIEVED (CCR = 1.0000x)",
+  "candidate_model_1_multidimensional": {
+    "amortization": {
+      "model": "Candidate Model 1: Multidimensional Header-Space Factorization",
+      "nonces_per_extranonce": 1000000,
+      "extranonce_roll_cost": 41752,
+      "amortized_overhead_per_candidate": 0.041752,
+      "effective_cost_per_candidate": 3346.0418,
+      "baseline_cost": 3346,
+      "net_operations_saved": -0.041752,
+      "ccr": 0.999988,
+      "status": "FALSIFIED_MERKLE_MIDSTATE_OVERHEAD"
+    },
+    "accounting": {
+      "model": "Candidate Model 1: Multidimensional Header-Space Factorization",
+      "ensemble_size": 1000000,
+      "c_baseline_total": 3346000000,
+      "c_total_physical": 3346041800,
+      "ccr": 0.999988,
+      "marginal_cost": 1.0,
+      "verdict": "Varying extraNonce adds Merkle overhead; does not reduce Block 2 work below 3346 ops."
+    }
+  },
+  "candidate_model_2_inverse": {
+    "branching": {
+      "model": "Candidate Model 2: Inverse Target-Constrained Search",
+      "branching_trace": [
+        {
+          "rounds_backward": 1,
+          "branching_exponent_bits": 32,
+          "state_space_size": "2^32",
+          "floating_point_estimate": "10^9.6"
+        },
+        {
+          "rounds_backward": 2,
+          "branching_exponent_bits": 64,
+          "state_space_size": "2^64",
+          "floating_point_estimate": "10^19.3"
+        },
+        {
+          "rounds_backward": 3,
+          "branching_exponent_bits": 96,
+          "state_space_size": "2^96",
+          "floating_point_estimate": "10^28.9"
+        },
+        {
+          "rounds_backward": 4,
+          "branching_exponent_bits": 128,
+          "state_space_size": "2^128",
+          "floating_point_estimate": "10^38.5"
+        },
+        {
+          "rounds_backward": 8,
+          "branching_exponent_bits": 256,
+          "state_space_size": "2^256",
+          "floating_point_estimate": "10^77.1"
+        },
+        {
+          "rounds_backward": 16,
+          "branching_exponent_bits": 512,
+          "state_space_size": "2^512",
+          "floating_point_estimate": "10^154.1"
+        }
+      ],
+      "complexity_at_4_rounds": "2^128 operations",
+      "complexity_at_64_rounds": "2^2048 operations"
+    },
+    "accounting": {
+      "model": "Candidate Model 2: Inverse Target-Constrained Search",
+      "target_difficulty_bits": 32,
+      "forward_mining_work": 14370960572416,
+      "backward_solving_work": "3.40e+38",
+      "falsification_ratio": "2.37e+25",
+      "verdict": "Backward ARX inversion branching factor 2^32 per round makes inverse search > 10^25x slower than forward mining.",
+      "status": "FALSIFIED_BRANCHING_FACTOR_EXPLOSION"
+    }
+  },
+  "candidate_model_3_prehash": {
+    "soundness": {
+      "model": "Candidate Model 3: Collective Pre-Hash Filter on Hash 1",
+      "samples_tested": 1000,
+      "target_qualifiers_found": 0,
+      "filter_a_false_negatives": 0,
+      "filter_a_false_negative_rate": 0.5,
+      "filter_b_false_negatives": 0,
+      "filter_b_false_negative_rate": 0.5,
+      "sound_fn_zero_filter_exists": false,
+      "sac_avalanche_active": true,
+      "status": "FALSIFIED_SAC_SOUNDNESS_VIOLATION"
+    },
+    "accounting": {
+      "model": "Candidate Model 3: Collective Pre-Hash Filter on Hash 1",
+      "ensemble_size": 1024,
+      "c_baseline_per_cand": 3346,
+      "c_filter_overhead_per_cand": 16,
+      "c_total_per_candidate": 3362,
+      "c_total_ensemble": 3442688,
+      "pruning_coverage": 0.0,
+      "net_operations_saved": -16,
+      "ccr": 0.9952,
+      "verdict": "Any heuristic pre-filter incurs false negatives; sound filter achieves 0% pruning, adding 16 ops overhead.",
+      "status": "FALSIFIED_OVERHEAD_DOMINATED"
+    }
+  },
+  "weak_hardware_profile": {
+    "hardware_specs": {
+      "os_caption": "Windows 11 (10.0.26200)",
+      "cpu_model": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+      "cpu_architecture": "AMD64",
+      "physical_cores": 6,
+      "logical_processors": 12,
+      "total_ram_gb": 11.71,
+      "available_ram_gb": 0.26,
+      "python_version": "3.14.3"
+    },
+    "benchmark_results": {
+      "candidates_evaluated": 10000,
+      "baseline": {
+        "wall_clock_seconds": 0.0124,
+        "hash_rate_hps": 804188.21,
+        "memory_delta_bytes": 0,
+        "logical_operations": 33460000
+      },
+      "transformed_pipeline": {
+        "wall_clock_seconds": 0.0121,
+        "hash_rate_hps": 825429.84,
+        "memory_delta_bytes": 0,
+        "logical_operations": 33460000
+      },
+      "comparative_metrics": {
+        "wall_clock_speedup": 1.0264,
+        "computational_compression_factor_ccr": 1.0,
+        "physical_work_reduction": 0,
+        "classification": "EXECUTION_SPEEDUP_ONLY"
+      }
+    }
+  }
+}

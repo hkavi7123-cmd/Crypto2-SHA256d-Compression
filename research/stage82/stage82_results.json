@@ -1,0 +1,43 @@
+{
+  "stage": "Stage 82",
+  "title": "Loop Unrolling & Instruction Scheduling Benchmark",
+  "description": "Benchmarks rolled vs 4x unrolled vs 8x inlined SHA-256d compression across 128 candidates x 5 trials.",
+  "outcome": "PASS",
+  "hypothesis_status": "VERIFIED NO-GAIN",
+  "candidates_per_trial": 128,
+  "timings_sec": {
+    "rolled": {
+      "mean": 0.0724359600000298,
+      "median": 0.07205890000000181,
+      "min": 0.07116620000010698,
+      "max": 0.07396940000012364,
+      "std": 0.0011381765649421313,
+      "n": 5
+    },
+    "unrolled_4x": {
+      "mean": 0.07510802000001604,
+      "median": 0.07505429999991975,
+      "min": 0.07048600000007355,
+      "max": 0.07857009999997899,
+      "std": 0.003347225968901085,
+      "n": 5
+    },
+    "unrolled_8x_inlined": {
+      "mean": 0.07156524000006356,
+      "median": 0.07172960000002604,
+      "min": 0.07084970000005342,
+      "max": 0.0718351000000439,
+      "std": 0.00040452403265838155,
+      "n": 5
+    }
+  },
+  "speedup_8x_inlined_vs_rolled": 1.0122,
+  "aggregate_summary": {
+    "mismatches_rolled": 0,
+    "mismatches_4x": 0,
+    "mismatches_8x": 0,
+    "additional_arithmetic_ops_saved": 0,
+    "exactness_verified": true
+  },
+  "interpretation": "Mean runtime for 128 SHA-256d candidates: rolled=72.44 ms, 4x unrolled=75.11 ms, 8x inlined=71.57 ms (1.01x Python dispatch speedup from removing function-call overhead). Arithmetic operations per candidate remain unchanged (0 ops saved, VERIFIED NO-GAIN)."
+}

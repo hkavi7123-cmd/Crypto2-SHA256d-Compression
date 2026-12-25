@@ -1,0 +1,81 @@
+{
+  "scaling": [
+    {
+      "extranonce_family_size_m": 2,
+      "tree_depth_d": 12,
+      "constant_sibling_setup_ops": 27436500,
+      "total_merkle_stream_ops": 160800,
+      "work_per_extranonce_ops": 80400.0,
+      "shared_intermediate_nodes": 0,
+      "independent_nodes_evaluated": 24,
+      "memory_footprint_bytes": 384,
+      "scf_merkle": 1.0,
+      "scaling_regime": "STRICT_LINEAR_O(M)"
+    },
+    {
+      "extranonce_family_size_m": 4,
+      "tree_depth_d": 12,
+      "constant_sibling_setup_ops": 27436500,
+      "total_merkle_stream_ops": 321600,
+      "work_per_extranonce_ops": 80400.0,
+      "shared_intermediate_nodes": 0,
+      "independent_nodes_evaluated": 48,
+      "memory_footprint_bytes": 384,
+      "scf_merkle": 1.0,
+      "scaling_regime": "STRICT_LINEAR_O(M)"
+    },
+    {
+      "extranonce_family_size_m": 16,
+      "tree_depth_d": 12,
+      "constant_sibling_setup_ops": 27436500,
+      "total_merkle_stream_ops": 1286400,
+      "work_per_extranonce_ops": 80400.0,
+      "shared_intermediate_nodes": 0,
+      "independent_nodes_evaluated": 192,
+      "memory_footprint_bytes": 384,
+      "scf_merkle": 1.0,
+      "scaling_regime": "STRICT_LINEAR_O(M)"
+    },
+    {
+      "extranonce_family_size_m": 256,
+      "tree_depth_d": 12,
+      "constant_sibling_setup_ops": 27436500,
+      "total_merkle_stream_ops": 20582400,
+      "work_per_extranonce_ops": 80400.0,
+      "shared_intermediate_nodes": 0,
+      "independent_nodes_evaluated": 3072,
+      "memory_footprint_bytes": 384,
+      "scf_merkle": 1.0,
+      "scaling_regime": "STRICT_LINEAR_O(M)"
+    },
+    {
+      "extranonce_family_size_m": 4096,
+      "tree_depth_d": 12,
+      "constant_sibling_setup_ops": 27436500,
+      "total_merkle_stream_ops": 329318400,
+      "work_per_extranonce_ops": 80400.0,
+      "shared_intermediate_nodes": 0,
+      "independent_nodes_evaluated": 49152,
+      "memory_footprint_bytes": 384,
+      "scf_merkle": 1.0,
+      "scaling_regime": "STRICT_LINEAR_O(M)"
+    },
+    {
+      "extranonce_family_size_m": 65536,
+      "tree_depth_d": 12,
+      "constant_sibling_setup_ops": 27436500,
+      "total_merkle_stream_ops": 5269094400,
+      "work_per_extranonce_ops": 80400.0,
+      "shared_intermediate_nodes": 0,
+      "independent_nodes_evaluated": 786432,
+      "memory_footprint_bytes": 384,
+      "scf_merkle": 1.0,
+      "scaling_regime": "STRICT_LINEAR_O(M)"
+    }
+  ],
+  "barrier": {
+    "merkle_independence_theorem": "Let E_1, E_2 be two distinct extranonces producing coinbase txids h_0(E_1) != h_0(E_2). In a Merkle tree with static sibling path s_1, ..., s_D, the node at level k is given by: node_k(E) = SHA256d(node_{k-1}(E) || s_k). Because SHA-256d is a collision-resistant pseudorandom function, Pr[node_k(E_1) = node_k(E_2)] <= 2^-256 for all k in [1..D]. Therefore, no two distinct extranonces can ever collide or merge at any intermediate level prior to the root. Every extranonce must compute all D pairs independently. Across M extranonces, the required physical work is strictly M * D * Cost(SHA256d), yielding SCF = 1.0000x with zero node sharing.",
+    "max_exact_scf": 1.0,
+    "verdict": "MERKLE_TREE_MULTI_STREAM_SHARING_YIELDS_ZERO_COMPRESSION"
+  }
+}

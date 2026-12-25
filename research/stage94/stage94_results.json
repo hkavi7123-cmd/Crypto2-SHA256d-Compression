@@ -1,0 +1,23 @@
+{
+  "stage": "Stage 94",
+  "title": "Critical-Path Pipeline Depth & Analytical Roofline Model",
+  "description": "Computes arithmetic intensity (ops/byte) and serial critical-path depth for SHA-256d.",
+  "outcome": "PASS",
+  "hypothesis_status": "VERIFIED NO-GAIN",
+  "roofline_metrics": {
+    "stage70_ops_per_candidate": 3987,
+    "io_bytes_with_cached_midstate": 36,
+    "io_bytes_full_header": 112,
+    "arithmetic_intensity_cached_ops_per_byte": 110.75,
+    "arithmetic_intensity_full_ops_per_byte": 35.6,
+    "estimated_serial_depth_unit_ops_p1_plus_p2": 750,
+    "regime_classification": "Compute/latency-bound (high arithmetic intensity vs DRAM bandwidth)",
+    "physical_peak_gops_measured": "NOT MEASURED ON CURRENT HARDWARE (no C/ASM roofline microbenchmark compiler)"
+  },
+  "aggregate_summary": {
+    "arithmetic_intensity_ops_per_byte": 110.75,
+    "additional_arithmetic_ops_saved": 0,
+    "exactness_verified": true
+  },
+  "interpretation": "Stage 70 arithmetic intensity is 110.8 ops/byte (cached midstate, 36 B I/O) or 35.6 ops/byte (full header, 112 B I/O), placing SHA-256d deeply in the compute/latency-bound regime (serial depth ~750 unit ops across 125 active rounds)."
+}

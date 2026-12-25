@@ -1,0 +1,13 @@
+{
+  "area": "2. Shared Intermediate-State DAG",
+  "num_candidates": 100,
+  "shared_prefix_nodes": 1751,
+  "suffix_shared_nodes": 0,
+  "divergent_nodes_per_candidate": 3346,
+  "total_dag_nodes": 336351,
+  "dag_memory_mb": 20.5292,
+  "total_physical_work": 336351,
+  "canonical_baseline_work": 334600,
+  "ccr": 1.0,
+  "verdict": "Strict Avalanche Criterion prevents suffix or cross-round DAG node sharing. Prefix sharing is already baseline integrated."
+}

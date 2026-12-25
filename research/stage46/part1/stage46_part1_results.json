@@ -1,0 +1,2107 @@
+{
+  "N_values": [
+    16,
+    64,
+    256,
+    1024
+  ],
+  "aggregate_exactness": {
+    "FN": 0,
+    "FP": 0,
+    "digest_mismatches": 0,
+    "exact": true,
+    "reconstruction_mismatches": 0,
+    "tested_candidates": 1360
+  },
+  "aggregate_operation_ledger": {
+    "CCF": 0.40646224097569433,
+    "C_candidate_specific": 2121600,
+    "C_carry_dependent": 571200,
+    "C_common_transformation": 6240,
+    "C_factorization_overhead": 166080,
+    "C_final_correction": 10966827,
+    "C_oracle": 9563520,
+    "C_per_candidate": 17300.5,
+    "C_reusable_intermediates": 2653,
+    "C_total": 23528680,
+    "C_verification": 130560,
+    "same_model_baseline_work": 9563520
+  },
+  "benchmark_cases": [
+    {
+      "CCF": 0.40331941282956646,
+      "C_per_candidate": 17435.3125,
+      "N": 16,
+      "candidate_count": 16,
+      "candidate_specific_operation_count": 24960,
+      "carry_dependent_operation_count": 6720,
+      "common_operation_count": 1560,
+      "exactness": {
+        "FN": 0,
+        "FP": 0,
+        "digest_mismatches": 0,
+        "exact": true,
+        "reconstruction_mismatches": 0
+      },
+      "factorization_overhead": 2640,
+      "final_correction_operation_count": 129014,
+      "operation_ledger": {
+        "C_candidate_specific": 24960,
+        "C_carry_dependent": 6720,
+        "C_common_transformation": 1560,
+        "C_factorization_overhead": 2640,
+        "C_final_correction": 129014,
+        "C_oracle": 112512,
+        "C_reusable_intermediates": 23,
+        "C_total": 278965,
+        "C_verification": 1536
+      },
+      "reusable_operation_count": 23,
+      "rounds": [
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 23,
+          "round": 4
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 5
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 6
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 7
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 8
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 9
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 10
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 11
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 12
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 13
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 14
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 15
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 16
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 17
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 18
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 19
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 20
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 21
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 22
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 23
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 24
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 25
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 26
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 27
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 28
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 29
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 30
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 31
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 32
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 33
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 34
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 35
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 36
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 37
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 38
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 39
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 40
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 41
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 42
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 43
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 44
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 45
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 46
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 47
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 48
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 49
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 50
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 51
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 52
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 53
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 54
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 55
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 56
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 57
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 58
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 59
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 60
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 61
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 62
+        },
+        {
+          "candidate_specific_ops": 416,
+          "carry_dependent_ops": 112,
+          "carry_site_count": 112,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 63
+        }
+      ],
+      "same_model_baseline_work": 112512,
+      "total_experimental_work": 278965,
+      "verification_operation_count": 1536
+    },
+    {
+      "CCF": 0.40576851121379465,
+      "C_per_candidate": 17330.078125,
+      "N": 64,
+      "candidate_count": 64,
+      "candidate_specific_operation_count": 99840,
+      "carry_dependent_operation_count": 26880,
+      "common_operation_count": 1560,
+      "exactness": {
+        "FN": 0,
+        "FP": 0,
+        "digest_mismatches": 0,
+        "exact": true,
+        "reconstruction_mismatches": 0
+      },
+      "factorization_overhead": 8400,
+      "final_correction_operation_count": 516149,
+      "operation_ledger": {
+        "C_candidate_specific": 99840,
+        "C_carry_dependent": 26880,
+        "C_common_transformation": 1560,
+        "C_factorization_overhead": 8400,
+        "C_final_correction": 516149,
+        "C_oracle": 450048,
+        "C_reusable_intermediates": 104,
+        "C_total": 1109125,
+        "C_verification": 6144
+      },
+      "reusable_operation_count": 104,
+      "rounds": [
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 104,
+          "round": 4
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 5
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 6
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 7
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 8
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 9
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 10
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 11
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 12
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 13
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 14
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 15
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 16
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 17
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 18
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 19
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 20
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 21
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 22
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 23
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 24
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 25
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 26
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 27
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 28
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 29
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 30
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 31
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 32
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 33
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 34
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 35
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 36
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 37
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 38
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 39
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 40
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 41
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 42
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 43
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 44
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 45
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 46
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 47
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 48
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 49
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 50
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 51
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 52
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 53
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 54
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 55
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 56
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 57
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 58
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 59
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 60
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 61
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 62
+        },
+        {
+          "candidate_specific_ops": 1664,
+          "carry_dependent_ops": 448,
+          "carry_site_count": 448,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 63
+        }
+      ],
+      "same_model_baseline_work": 450048,
+      "total_experimental_work": 1109125,
+      "verification_operation_count": 6144
+    },
+    {
+      "CCF": 0.4064591206698093,
+      "C_per_candidate": 17300.6328125,
+      "N": 256,
+      "candidate_count": 256,
+      "candidate_specific_operation_count": 399360,
+      "carry_dependent_operation_count": 107520,
+      "common_operation_count": 1560,
+      "exactness": {
+        "FN": 0,
+        "FP": 0,
+        "digest_mismatches": 0,
+        "exact": true,
+        "reconstruction_mismatches": 0
+      },
+      "factorization_overhead": 31440,
+      "final_correction_operation_count": 2063849,
+      "operation_ledger": {
+        "C_candidate_specific": 399360,
+        "C_carry_dependent": 107520,
+        "C_common_transformation": 1560,
+        "C_factorization_overhead": 31440,
+        "C_final_correction": 2063849,
+        "C_oracle": 1800192,
+        "C_reusable_intermediates": 465,
+        "C_total": 4428962,
+        "C_verification": 24576
+      },
+      "reusable_operation_count": 465,
+      "rounds": [
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 464,
+          "round": 4
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 1,
+          "round": 5
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 6
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 7
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 8
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 9
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 10
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 11
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 12
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 13
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 14
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 15
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 16
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 17
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 18
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 19
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 20
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 21
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 22
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 23
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 24
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 25
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 26
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 27
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 28
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 29
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 30
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 31
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 32
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 33
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 34
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 35
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 36
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 37
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 38
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 39
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 40
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 41
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 42
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 43
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 44
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 45
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 46
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 47
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 48
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 49
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 50
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 51
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 52
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 53
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 54
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 55
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 56
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 57
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 58
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 59
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 60
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 61
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 62
+        },
+        {
+          "candidate_specific_ops": 6656,
+          "carry_dependent_ops": 1792,
+          "carry_site_count": 1792,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 63
+        }
+      ],
+      "same_model_baseline_work": 1800192,
+      "total_experimental_work": 4428962,
+      "verification_operation_count": 24576
+    },
+    {
+      "CCF": 0.4065559642512817,
+      "C_per_candidate": 17296.51171875,
+      "N": 1024,
+      "candidate_count": 1024,
+      "candidate_specific_operation_count": 1597440,
+      "carry_dependent_operation_count": 430080,
+      "common_operation_count": 1560,
+      "exactness": {
+        "FN": 0,
+        "FP": 0,
+        "digest_mismatches": 0,
+        "exact": true,
+        "reconstruction_mismatches": 0
+      },
+      "factorization_overhead": 123600,
+      "final_correction_operation_count": 8257815,
+      "operation_ledger": {
+        "C_candidate_specific": 1597440,
+        "C_carry_dependent": 430080,
+        "C_common_transformation": 1560,
+        "C_factorization_overhead": 123600,
+        "C_final_correction": 8257815,
+        "C_oracle": 7200768,
+        "C_reusable_intermediates": 2061,
+        "C_total": 17711628,
+        "C_verification": 98304
+      },
+      "reusable_operation_count": 2061,
+      "rounds": [
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 1976,
+          "round": 4
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 83,
+          "round": 5
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 2,
+          "round": 6
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 7
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 8
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 9
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 10
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 11
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 12
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 13
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 14
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 15
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 16
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 17
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 18
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 19
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 20
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 21
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 22
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 23
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 24
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 25
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 26
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 27
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 28
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 29
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 30
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 31
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 32
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 33
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 34
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 35
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 36
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 37
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 38
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 39
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 40
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 41
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 42
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 43
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 44
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 45
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 46
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 47
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 48
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 49
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 50
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 51
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 52
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 53
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 54
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 55
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 56
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 57
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 58
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 59
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 60
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 61
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 62
+        },
+        {
+          "candidate_specific_ops": 26624,
+          "carry_dependent_ops": 7168,
+          "carry_site_count": 7168,
+          "common_ops": 26,
+          "reusable_operator_count": 0,
+          "round": 63
+        }
+      ],
+      "same_model_baseline_work": 7200768,
+      "total_experimental_work": 17711628,
+      "verification_operation_count": 98304
+    }
+  ],
+  "conclusion": "Measured only. No operation is assumed reusable or compressive without explicit accounting.",
+  "header76_hex": "0100000000000000000000000000000000000000000000000000000000000000000000003ba3edfd7a7b12b27ac72c3e67768f617fc81bc3888a51323a9fb8aa4b1e5e4a29ab5f49ffff001d",
+  "scaling": {
+    "alpha": 1.0001,
+    "alpha_95_percent_interval": [
+      1.0000304699260902,
+      1.0001695300739097
+    ],
+    "alpha_standard_error": 3.547452750497829e-05,
+    "classification": "linear",
+    "model": "C_total(N) = a*N^alpha",
+    "r_squared": 0.9999999997076376,
+    "rmse": 119.75916287750991
+  },
+  "stage": "STAGE 46 PART 1 - SHA-256 TRANSFORMATION FACTORIZATION DISCOVERY"
+}

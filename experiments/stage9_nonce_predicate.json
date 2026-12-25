@@ -1,0 +1,41 @@
+{
+  "route": "Route A (Exact Nonce-Predicate Algebra)",
+  "status": "KILLED",
+  "reason": "OBDD representation size explodes exponentially when the nonce variable diffuses into ARX operations. In rounds 1-3 (where inputs are constants), node count is minimal (34). Once the 32-bit nonce vector enters at round 4 (W3), node count explodes by > 100x into round 5. Memory exhaustion and exponential traversal cost make symbolic decision diagrams far more expensive than direct 3540-op execution.",
+  "average_node_growth_factor": 55.49,
+  "rounds_data": [
+    {
+      "round": 1,
+      "obdd_nodes": 34,
+      "unique_table_entries": 32,
+      "construction_time_sec": 0.0002,
+      "exact_bit_match": true
+    },
+    {
+      "round": 2,
+      "obdd_nodes": 34,
+      "unique_table_entries": 32,
+      "construction_time_sec": 0.0002,
+      "exact_bit_match": true
+    },
+    {
+      "round": 3,
+      "obdd_nodes": 34,
+      "unique_table_entries": 32,
+      "construction_time_sec": 0.0002,
+      "exact_bit_match": true
+    },
+    {
+      "round": 4,
+      "obdd_nodes": 5592,
+      "unique_table_entries": 5590,
+      "construction_time_sec": 0.0074,
+      "exact_bit_match": true
+    }
+  ],
+  "exploded_at_round": 5,
+  "baseline_ops": 3540,
+  "evaluated_ops": null,
+  "fundamental_gain": 0.0,
+  "exactness_verified": true
+}

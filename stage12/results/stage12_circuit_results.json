@@ -1,0 +1,713 @@
+{
+  "track": "C",
+  "name": "Circuit_Complexity",
+  "one_round_analysis": {
+    "and_from_Ch": 32,
+    "and_from_Maj": 64,
+    "and_from_adds": 224,
+    "total_and": 320,
+    "xor_from_Sigma1": 64,
+    "xor_from_Ch": 64,
+    "xor_from_Sigma0": 64,
+    "xor_from_Maj": 64,
+    "xor_from_adds": 448,
+    "total_xor": 704,
+    "total_gates_per_round": 1024
+  },
+  "schedule_round_analysis": {
+    "sigma0_xor": 64,
+    "sigma1_xor": 64,
+    "add_gates": 384,
+    "total_xor": 320,
+    "total_and": 192,
+    "total_gates": 512
+  },
+  "full_block_64_analysis": {
+    "num_rounds": 64,
+    "message_schedule": {
+      "schedule_rounds": 48,
+      "gates_per_schedule_round": 512,
+      "total": 24576
+    },
+    "compression": {
+      "rounds": 64,
+      "gates_per_round": 1024,
+      "and_per_round": 320,
+      "xor_per_round": 704,
+      "total": 65536,
+      "total_and": 20480,
+      "total_xor": 45056
+    },
+    "feedforward": {
+      "and_count": 512,
+      "xor_count": 512,
+      "total_gates": 1024
+    },
+    "total_gates": 91136,
+    "total_and": 30208,
+    "total_xor": 60928,
+    "model": "ripple_carry_3gate_Ch_4gate_Maj"
+  },
+  "full_sha256d_circuit": {
+    "block1": {
+      "num_rounds": 64,
+      "message_schedule": {
+        "schedule_rounds": 48,
+        "gates_per_schedule_round": 512,
+        "total": 24576
+      },
+      "compression": {
+        "rounds": 64,
+        "gates_per_round": 1024,
+        "and_per_round": 320,
+        "xor_per_round": 704,
+        "total": 65536,
+        "total_and": 20480,
+        "total_xor": 45056
+      },
+      "feedforward": {
+        "and_count": 512,
+        "xor_count": 512,
+        "total_gates": 1024
+      },
+      "total_gates": 91136,
+      "total_and": 30208,
+      "total_xor": 60928,
+      "model": "ripple_carry_3gate_Ch_4gate_Maj"
+    },
+    "hash2": {
+      "num_rounds": 64,
+      "message_schedule": {
+        "schedule_rounds": 48,
+        "gates_per_schedule_round": 512,
+        "total": 24576
+      },
+      "compression": {
+        "rounds": 64,
+        "gates_per_round": 1024,
+        "and_per_round": 320,
+        "xor_per_round": 704,
+        "total": 65536,
+        "total_and": 20480,
+        "total_xor": 45056
+      },
+      "feedforward": {
+        "and_count": 512,
+        "xor_count": 512,
+        "total_gates": 1024
+      },
+      "total_gates": 91136,
+      "total_and": 30208,
+      "total_xor": 60928,
+      "model": "ripple_carry_3gate_Ch_4gate_Maj"
+    },
+    "threshold_comparison_gates": 768,
+    "total_boolean_gates": 183040,
+    "circuit_depth_approx": 2560,
+    "total_and_gates": 60416,
+    "total_xor_gates": 121856,
+    "model": "ripple_carry_3gate_Ch_4gate_Maj_full_double_sha256",
+    "note": "Gate count is exact for the stated model. Actual silicon implementations differ. Comparison with Stage 10 ops model requires careful mapping."
+  },
+  "round_profile": [
+    {
+      "round": 1,
+      "gates_this_round": 1024,
+      "cumulative_gates": 1024,
+      "cumulative_and": 320,
+      "cumulative_xor": 704,
+      "nonlinear_fraction": 0.3125
+    },
+    {
+      "round": 2,
+      "gates_this_round": 1024,
+      "cumulative_gates": 2048,
+      "cumulative_and": 640,
+      "cumulative_xor": 1408,
+      "nonlinear_fraction": 0.3125
+    },
+    {
+      "round": 3,
+      "gates_this_round": 1024,
+      "cumulative_gates": 3072,
+      "cumulative_and": 960,
+      "cumulative_xor": 2112,
+      "nonlinear_fraction": 0.3125
+    },
+    {
+      "round": 4,
+      "gates_this_round": 1024,
+      "cumulative_gates": 4096,
+      "cumulative_and": 1280,
+      "cumulative_xor": 2816,
+      "nonlinear_fraction": 0.3125
+    },
+    {
+      "round": 5,
+      "gates_this_round": 1024,
+      "cumulative_gates": 5120,
+      "cumulative_and": 1600,
+      "cumulative_xor": 3520,
+      "nonlinear_fraction": 0.3125
+    },
+    {
+      "round": 6,
+      "gates_this_round": 1024,
+      "cumulative_gates": 6144,
+      "cumulative_and": 1920,
+      "cumulative_xor": 4224,
+      "nonlinear_fraction": 0.3125
+    },
+    {
+      "round": 7,
+      "gates_this_round": 1024,
+      "cumulative_gates": 7168,
+      "cumulative_and": 2240,
+      "cumulative_xor": 4928,
+      "nonlinear_fraction": 0.3125
+    },
+    {
+      "round": 8,
+      "gates_this_round": 1024,
+      "cumulative_gates": 8192,
+      "cumulative_and": 2560,
+      "cumulative_xor": 5632,
+      "nonlinear_fraction": 0.3125
+    },
+    {
+      "round": 9,
+      "gates_this_round": 1024,
+      "cumulative_gates": 9216,
+      "cumulative_and": 2880,
+      "cumulative_xor": 6336,
+      "nonlinear_fraction": 0.3125
+    },
+    {
+      "round": 10,
+      "gates_this_round": 1024,
+      "cumulative_gates": 10240,
+      "cumulative_and": 3200,
+      "cumulative_xor": 7040,
+      "nonlinear_fraction": 0.3125
+    },
+    {
+      "round": 11,
+      "gates_this_round": 1024,
+      "cumulative_gates": 11264,
+      "cumulative_and": 3520,
+      "cumulative_xor": 7744,
+      "nonlinear_fraction": 0.3125
+    },
+    {
+      "round": 12,
+      "gates_this_round": 1024,
+      "cumulative_gates": 12288,
+      "cumulative_and": 3840,
+      "cumulative_xor": 8448,
+      "nonlinear_fraction": 0.3125
+    },
+    {
+      "round": 13,
+      "gates_this_round": 1024,
+      "cumulative_gates": 13312,
+      "cumulative_and": 4160,
+      "cumulative_xor": 9152,
+      "nonlinear_fraction": 0.3125
+    },
+    {
+      "round": 14,
+      "gates_this_round": 1024,
+      "cumulative_gates": 14336,
+      "cumulative_and": 4480,
+      "cumulative_xor": 9856,
+      "nonlinear_fraction": 0.3125
+    },
+    {
+      "round": 15,
+      "gates_this_round": 1024,
+      "cumulative_gates": 15360,
+      "cumulative_and": 4800,
+      "cumulative_xor": 10560,
+      "nonlinear_fraction": 0.3125
+    },
+    {
+      "round": 16,
+      "gates_this_round": 1024,
+      "cumulative_gates": 16384,
+      "cumulative_and": 5120,
+      "cumulative_xor": 11264,
+      "nonlinear_fraction": 0.3125
+    },
+    {
+      "round": 17,
+      "gates_this_round": 1536,
+      "cumulative_gates": 17920,
+      "cumulative_and": 5632,
+      "cumulative_xor": 12288,
+      "nonlinear_fraction": 0.3142857142857143
+    },
+    {
+      "round": 18,
+      "gates_this_round": 1536,
+      "cumulative_gates": 19456,
+      "cumulative_and": 6144,
+      "cumulative_xor": 13312,
+      "nonlinear_fraction": 0.3157894736842105
+    },
+    {
+      "round": 19,
+      "gates_this_round": 1536,
+      "cumulative_gates": 20992,
+      "cumulative_and": 6656,
+      "cumulative_xor": 14336,
+      "nonlinear_fraction": 0.3170731707317073
+    },
+    {
+      "round": 20,
+      "gates_this_round": 1536,
+      "cumulative_gates": 22528,
+      "cumulative_and": 7168,
+      "cumulative_xor": 15360,
+      "nonlinear_fraction": 0.3181818181818182
+    },
+    {
+      "round": 21,
+      "gates_this_round": 1536,
+      "cumulative_gates": 24064,
+      "cumulative_and": 7680,
+      "cumulative_xor": 16384,
+      "nonlinear_fraction": 0.3191489361702128
+    },
+    {
+      "round": 22,
+      "gates_this_round": 1536,
+      "cumulative_gates": 25600,
+      "cumulative_and": 8192,
+      "cumulative_xor": 17408,
+      "nonlinear_fraction": 0.32
+    },
+    {
+      "round": 23,
+      "gates_this_round": 1536,
+      "cumulative_gates": 27136,
+      "cumulative_and": 8704,
+      "cumulative_xor": 18432,
+      "nonlinear_fraction": 0.32075471698113206
+    },
+    {
+      "round": 24,
+      "gates_this_round": 1536,
+      "cumulative_gates": 28672,
+      "cumulative_and": 9216,
+      "cumulative_xor": 19456,
+      "nonlinear_fraction": 0.32142857142857145
+    },
+    {
+      "round": 25,
+      "gates_this_round": 1536,
+      "cumulative_gates": 30208,
+      "cumulative_and": 9728,
+      "cumulative_xor": 20480,
+      "nonlinear_fraction": 0.3220338983050847
+    },
+    {
+      "round": 26,
+      "gates_this_round": 1536,
+      "cumulative_gates": 31744,
+      "cumulative_and": 10240,
+      "cumulative_xor": 21504,
+      "nonlinear_fraction": 0.3225806451612903
+    },
+    {
+      "round": 27,
+      "gates_this_round": 1536,
+      "cumulative_gates": 33280,
+      "cumulative_and": 10752,
+      "cumulative_xor": 22528,
+      "nonlinear_fraction": 0.3230769230769231
+    },
+    {
+      "round": 28,
+      "gates_this_round": 1536,
+      "cumulative_gates": 34816,
+      "cumulative_and": 11264,
+      "cumulative_xor": 23552,
+      "nonlinear_fraction": 0.3235294117647059
+    },
+    {
+      "round": 29,
+      "gates_this_round": 1536,
+      "cumulative_gates": 36352,
+      "cumulative_and": 11776,
+      "cumulative_xor": 24576,
+      "nonlinear_fraction": 0.323943661971831
+    },
+    {
+      "round": 30,
+      "gates_this_round": 1536,
+      "cumulative_gates": 37888,
+      "cumulative_and": 12288,
+      "cumulative_xor": 25600,
+      "nonlinear_fraction": 0.32432432432432434
+    },
+    {
+      "round": 31,
+      "gates_this_round": 1536,
+      "cumulative_gates": 39424,
+      "cumulative_and": 12800,
+      "cumulative_xor": 26624,
+      "nonlinear_fraction": 0.3246753246753247
+    },
+    {
+      "round": 32,
+      "gates_this_round": 1536,
+      "cumulative_gates": 40960,
+      "cumulative_and": 13312,
+      "cumulative_xor": 27648,
+      "nonlinear_fraction": 0.325
+    },
+    {
+      "round": 33,
+      "gates_this_round": 1536,
+      "cumulative_gates": 42496,
+      "cumulative_and": 13824,
+      "cumulative_xor": 28672,
+      "nonlinear_fraction": 0.3253012048192771
+    },
+    {
+      "round": 34,
+      "gates_this_round": 1536,
+      "cumulative_gates": 44032,
+      "cumulative_and": 14336,
+      "cumulative_xor": 29696,
+      "nonlinear_fraction": 0.32558139534883723
+    },
+    {
+      "round": 35,
+      "gates_this_round": 1536,
+      "cumulative_gates": 45568,
+      "cumulative_and": 14848,
+      "cumulative_xor": 30720,
+      "nonlinear_fraction": 0.3258426966292135
+    },
+    {
+      "round": 36,
+      "gates_this_round": 1536,
+      "cumulative_gates": 47104,
+      "cumulative_and": 15360,
+      "cumulative_xor": 31744,
+      "nonlinear_fraction": 0.32608695652173914
+    },
+    {
+      "round": 37,
+      "gates_this_round": 1536,
+      "cumulative_gates": 48640,
+      "cumulative_and": 15872,
+      "cumulative_xor": 32768,
+      "nonlinear_fraction": 0.3263157894736842
+    },
+    {
+      "round": 38,
+      "gates_this_round": 1536,
+      "cumulative_gates": 50176,
+      "cumulative_and": 16384,
+      "cumulative_xor": 33792,
+      "nonlinear_fraction": 0.32653061224489793
+    },
+    {
+      "round": 39,
+      "gates_this_round": 1536,
+      "cumulative_gates": 51712,
+      "cumulative_and": 16896,
+      "cumulative_xor": 34816,
+      "nonlinear_fraction": 0.32673267326732675
+    },
+    {
+      "round": 40,
+      "gates_this_round": 1536,
+      "cumulative_gates": 53248,
+      "cumulative_and": 17408,
+      "cumulative_xor": 35840,
+      "nonlinear_fraction": 0.3269230769230769
+    },
+    {
+      "round": 41,
+      "gates_this_round": 1536,
+      "cumulative_gates": 54784,
+      "cumulative_and": 17920,
+      "cumulative_xor": 36864,
+      "nonlinear_fraction": 0.32710280373831774
+    },
+    {
+      "round": 42,
+      "gates_this_round": 1536,
+      "cumulative_gates": 56320,
+      "cumulative_and": 18432,
+      "cumulative_xor": 37888,
+      "nonlinear_fraction": 0.32727272727272727
+    },
+    {
+      "round": 43,
+      "gates_this_round": 1536,
+      "cumulative_gates": 57856,
+      "cumulative_and": 18944,
+      "cumulative_xor": 38912,
+      "nonlinear_fraction": 0.3274336283185841
+    },
+    {
+      "round": 44,
+      "gates_this_round": 1536,
+      "cumulative_gates": 59392,
+      "cumulative_and": 19456,
+      "cumulative_xor": 39936,
+      "nonlinear_fraction": 0.3275862068965517
+    },
+    {
+      "round": 45,
+      "gates_this_round": 1536,
+      "cumulative_gates": 60928,
+      "cumulative_and": 19968,
+      "cumulative_xor": 40960,
+      "nonlinear_fraction": 0.3277310924369748
+    },
+    {
+      "round": 46,
+      "gates_this_round": 1536,
+      "cumulative_gates": 62464,
+      "cumulative_and": 20480,
+      "cumulative_xor": 41984,
+      "nonlinear_fraction": 0.32786885245901637
+    },
+    {
+      "round": 47,
+      "gates_this_round": 1536,
+      "cumulative_gates": 64000,
+      "cumulative_and": 20992,
+      "cumulative_xor": 43008,
+      "nonlinear_fraction": 0.328
+    },
+    {
+      "round": 48,
+      "gates_this_round": 1536,
+      "cumulative_gates": 65536,
+      "cumulative_and": 21504,
+      "cumulative_xor": 44032,
+      "nonlinear_fraction": 0.328125
+    },
+    {
+      "round": 49,
+      "gates_this_round": 1536,
+      "cumulative_gates": 67072,
+      "cumulative_and": 22016,
+      "cumulative_xor": 45056,
+      "nonlinear_fraction": 0.3282442748091603
+    },
+    {
+      "round": 50,
+      "gates_this_round": 1536,
+      "cumulative_gates": 68608,
+      "cumulative_and": 22528,
+      "cumulative_xor": 46080,
+      "nonlinear_fraction": 0.3283582089552239
+    },
+    {
+      "round": 51,
+      "gates_this_round": 1536,
+      "cumulative_gates": 70144,
+      "cumulative_and": 23040,
+      "cumulative_xor": 47104,
+      "nonlinear_fraction": 0.3284671532846715
+    },
+    {
+      "round": 52,
+      "gates_this_round": 1536,
+      "cumulative_gates": 71680,
+      "cumulative_and": 23552,
+      "cumulative_xor": 48128,
+      "nonlinear_fraction": 0.32857142857142857
+    },
+    {
+      "round": 53,
+      "gates_this_round": 1536,
+      "cumulative_gates": 73216,
+      "cumulative_and": 24064,
+      "cumulative_xor": 49152,
+      "nonlinear_fraction": 0.32867132867132864
+    },
+    {
+      "round": 54,
+      "gates_this_round": 1536,
+      "cumulative_gates": 74752,
+      "cumulative_and": 24576,
+      "cumulative_xor": 50176,
+      "nonlinear_fraction": 0.3287671232876712
+    },
+    {
+      "round": 55,
+      "gates_this_round": 1536,
+      "cumulative_gates": 76288,
+      "cumulative_and": 25088,
+      "cumulative_xor": 51200,
+      "nonlinear_fraction": 0.3288590604026846
+    },
+    {
+      "round": 56,
+      "gates_this_round": 1536,
+      "cumulative_gates": 77824,
+      "cumulative_and": 25600,
+      "cumulative_xor": 52224,
+      "nonlinear_fraction": 0.32894736842105265
+    },
+    {
+      "round": 57,
+      "gates_this_round": 1536,
+      "cumulative_gates": 79360,
+      "cumulative_and": 26112,
+      "cumulative_xor": 53248,
+      "nonlinear_fraction": 0.32903225806451614
+    },
+    {
+      "round": 58,
+      "gates_this_round": 1536,
+      "cumulative_gates": 80896,
+      "cumulative_and": 26624,
+      "cumulative_xor": 54272,
+      "nonlinear_fraction": 0.3291139240506329
+    },
+    {
+      "round": 59,
+      "gates_this_round": 1536,
+      "cumulative_gates": 82432,
+      "cumulative_and": 27136,
+      "cumulative_xor": 55296,
+      "nonlinear_fraction": 0.32919254658385094
+    },
+    {
+      "round": 60,
+      "gates_this_round": 1536,
+      "cumulative_gates": 83968,
+      "cumulative_and": 27648,
+      "cumulative_xor": 56320,
+      "nonlinear_fraction": 0.32926829268292684
+    },
+    {
+      "round": 61,
+      "gates_this_round": 1536,
+      "cumulative_gates": 85504,
+      "cumulative_and": 28160,
+      "cumulative_xor": 57344,
+      "nonlinear_fraction": 0.32934131736526945
+    },
+    {
+      "round": 62,
+      "gates_this_round": 1536,
+      "cumulative_gates": 87040,
+      "cumulative_and": 28672,
+      "cumulative_xor": 58368,
+      "nonlinear_fraction": 0.32941176470588235
+    },
+    {
+      "round": 63,
+      "gates_this_round": 1536,
+      "cumulative_gates": 88576,
+      "cumulative_and": 29184,
+      "cumulative_xor": 59392,
+      "nonlinear_fraction": 0.32947976878612717
+    },
+    {
+      "round": 64,
+      "gates_this_round": 1536,
+      "cumulative_gates": 90112,
+      "cumulative_and": 29696,
+      "cumulative_xor": 60416,
+      "nonlinear_fraction": 0.32954545454545453
+    }
+  ],
+  "second_hash_analysis": {
+    "full_hash2_gates": 91136,
+    "constant_propagation": {
+      "fixed_input_words": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "zero_input_words": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "constant_sigma1_rounds": 2,
+      "constant_sigma0_rounds": 7,
+      "saved_sigma0_xor": 448,
+      "saved_sigma1_xor": 128,
+      "saved_add_zero": 768,
+      "total_saved_gates": 1344
+    },
+    "optimized_hash2_gates": 89792,
+    "savings_fraction": 0.014747191011235955,
+    "classification": "EXPERIMENTALLY_SUPPORTED",
+    "note": "Constant propagation savings are structural: any gate with a constant input (0 or 1) can be simplified. These are EXACT for the stated circuit model. The actual savings depend on full circuit optimization (CSE, dead-code elimination)."
+  },
+  "circuit_factorization": {
+    "nonce_input_wire": "Block1_W3",
+    "nonce_dependent_at_r64": "all_256_output_bits",
+    "factorization_possible": false,
+    "reason": "Stage 11 confirmed N(k)=2^k at w=16 (full saturation). All output bits are nonce-variable at r=64. No sub-circuit interface with fewer than 256 bits exists that carries full nonce-predicate information.",
+    "classification": "EXHAUSTIVELY_VERIFIED"
+  },
+  "cross_round_interface": {
+    "bits_per_round_interface": 256,
+    "interface_at_each_round": "256 bits (8 \u00d7 32-bit words a,b,c,d,e,f,g,h)",
+    "nonce_dependent_rounds": {
+      "r1": "only a[31:0], e[31:0] partially (W[3] enters at r=3)",
+      "r4": "all state words carry nonce influence",
+      "r64": "all 256 bits fully nonce-dependent"
+    },
+    "minimum_interface_width": 256,
+    "note": "No compression of the round interface is possible without information loss."
+  },
+  "lower_bounds": {
+    "degree_lower_bound": {
+      "claim": "The ANF degree of the full-round predicate is at least 1.",
+      "proof": "Nonce enters at bit 0; any nonce bit flip changes the output for some target.",
+      "classification": "EXHAUSTIVELY_VERIFIED (at tested m)"
+    },
+    "sensitivity_lower_bound": {
+      "claim": "s(f) >= 1 for any non-constant predicate.",
+      "proof": "Trivial: nonce variation changes some output.",
+      "classification": "FORMALLY_PROVEN"
+    },
+    "circuit_size_lower_bound": {
+      "claim": "Any Boolean circuit computing SHA-256d requires at least 256 gates.",
+      "proof": "The output has 256 bits; each gate can contribute at most 1 output bit.",
+      "limitation": "This is a trivial lower bound, not meaningful for 10^9x analysis.",
+      "classification": "FORMALLY_PROVEN (trivial)"
+    },
+    "exponential_lower_bound": {
+      "claim": "SHA-256d requires exponential circuit size.",
+      "proof": "NOT PROVEN. No known unconditional circuit lower bound of this strength exists for any specific function. This would resolve major open problems in complexity theory.",
+      "classification": "NOT_PROVEN"
+    },
+    "annihilator_lower_bound": {
+      "claim": "AI(f) >= ceil(m/2) for a cryptographically strong predicate.",
+      "proof": "NOT PROVEN for full-round SHA-256d predicate. Theoretical maximum useful AI is ceil(m/2). Measured at small m/r: see Track B results.",
+      "classification": "CONJECTURE (not proven for full 32-bit predicate)"
+    }
+  },
+  "gain_from_second_hash_optimization": {
+    "baseline_ops": 3472,
+    "savings_fraction": 0.014747191011235955,
+    "equivalent_ops_saved": 51.20224719101123,
+    "gain_factor": 1.014967925873129,
+    "classification": "EXPERIMENTALLY_SUPPORTED"
+  }
+}

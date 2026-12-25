@@ -1,0 +1,13 @@
+{
+  "N": 16,
+  "c_operator_construction": 144,
+  "c_operator_application": 46592,
+  "c_total": 47120,
+  "ops_per_hash": 2945.0,
+  "ocf": 1.0186757215619695,
+  "ccf": 1.0186757215619695,
+  "mismatches": 0,
+  "exactness_passed": true,
+  "register_spill_saving_bytes": 32,
+  "verdict": "DOUBLE_SHA_FUSION_BOUNDED: Register pinning eliminates memory writes, but arithmetic operation count remains strictly 128 rounds (linear in N)."
+}

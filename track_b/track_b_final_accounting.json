@@ -1,0 +1,20 @@
+{
+  "baseline_midstate_reference": 3856,
+  "canonical_baseline": 3472,
+  "stage10_integrated_ops": 384,
+  "stage13_unique_ops": 105,
+  "stage14_unique_ops": 21,
+  "stage14_overlap_with_stage10": 75,
+  "track_b_claimed_ops": 0,
+  "track_b_unique_new_ops": 0,
+  "track_b_overlap_ops": 0,
+  "total_unique_post_baseline_eliminated": 126,
+  "authoritative_classical_workload": 3346,
+  "track_b_effective_workload": 3346,
+  "track_b_speedup_vs_3346": 1.0,
+  "track_b_speedup_vs_3472": 1.0376569037656904,
+  "track_b_speedup_vs_3856": 1.152420800956366,
+  "target_1e9_cost_ops_per_cand": 3.472e-06,
+  "target_1e9_achieved": false,
+  "final_classification": "NO_ADDITIONAL_REDUCTION"
+}

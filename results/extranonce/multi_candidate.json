@@ -1,0 +1,83 @@
+{
+  "batches": [
+    {
+      "batch_size_m": 2,
+      "total_logical_operations": 6692,
+      "logical_ops_per_candidate": 3346,
+      "scf_logical": 1.0,
+      "simd_throughput_multiplier": 2,
+      "is_algorithmic_compression": false,
+      "classification": "SIMD_PARALLELISM_PRESERVED (SCF_logical = 1.0000x)"
+    },
+    {
+      "batch_size_m": 4,
+      "total_logical_operations": 13384,
+      "logical_ops_per_candidate": 3346,
+      "scf_logical": 1.0,
+      "simd_throughput_multiplier": 4,
+      "is_algorithmic_compression": false,
+      "classification": "SIMD_PARALLELISM_PRESERVED (SCF_logical = 1.0000x)"
+    },
+    {
+      "batch_size_m": 8,
+      "total_logical_operations": 26768,
+      "logical_ops_per_candidate": 3346,
+      "scf_logical": 1.0,
+      "simd_throughput_multiplier": 8,
+      "is_algorithmic_compression": false,
+      "classification": "SIMD_PARALLELISM_PRESERVED (SCF_logical = 1.0000x)"
+    },
+    {
+      "batch_size_m": 16,
+      "total_logical_operations": 53536,
+      "logical_ops_per_candidate": 3346,
+      "scf_logical": 1.0,
+      "simd_throughput_multiplier": 16.0,
+      "is_algorithmic_compression": false,
+      "classification": "SIMD_PARALLELISM_PRESERVED (SCF_logical = 1.0000x)"
+    },
+    {
+      "batch_size_m": 32,
+      "total_logical_operations": 107072,
+      "logical_ops_per_candidate": 3346,
+      "scf_logical": 1.0,
+      "simd_throughput_multiplier": 16.0,
+      "is_algorithmic_compression": false,
+      "classification": "SIMD_PARALLELISM_PRESERVED (SCF_logical = 1.0000x)"
+    },
+    {
+      "batch_size_m": 64,
+      "total_logical_operations": 214144,
+      "logical_ops_per_candidate": 3346,
+      "scf_logical": 1.0,
+      "simd_throughput_multiplier": 68.31,
+      "is_algorithmic_compression": false,
+      "classification": "SIMD_PARALLELISM_PRESERVED (SCF_logical = 1.0000x)"
+    },
+    {
+      "batch_size_m": 256,
+      "total_logical_operations": 856576,
+      "logical_ops_per_candidate": 3346,
+      "scf_logical": 1.0,
+      "simd_throughput_multiplier": 68.31,
+      "is_algorithmic_compression": false,
+      "classification": "SIMD_PARALLELISM_PRESERVED (SCF_logical = 1.0000x)"
+    },
+    {
+      "batch_size_m": 4096,
+      "total_logical_operations": 13705216,
+      "logical_ops_per_candidate": 3346,
+      "scf_logical": 1.0,
+      "simd_throughput_multiplier": 68.31,
+      "is_algorithmic_compression": false,
+      "classification": "SIMD_PARALLELISM_PRESERVED (SCF_logical = 1.0000x)"
+    }
+  ],
+  "fit": {
+    "model": "C_logical(M) = a * M^alpha",
+    "fitted_alpha": 1.0,
+    "scaling_regime": "LINEAR_SCALING (alpha = 1.0000)",
+    "algorithmic_compression_achieved": false,
+    "verdict": "MULTI_CANDIDATE_BATCHING_YIELDS_STRICT_LINEAR_LOGICAL_WORK"
+  }
+}

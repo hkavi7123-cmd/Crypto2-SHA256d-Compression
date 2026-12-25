@@ -1,0 +1,7 @@
+{
+  "total_vectors_tested": 101110,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "mismatches": 0,
+  "exactness_passed": true
+}

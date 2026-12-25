@@ -1,0 +1,26 @@
+{
+  "stage": "Stage 96",
+  "title": "Dynamic Frequency Scaling (DVFS) Assessment",
+  "description": "Probes DVFS frequency control/telemetry and measures wall-clock timing variance across 8 trials.",
+  "outcome": "INCONCLUSIVE",
+  "hypothesis_status": "HARDWARE-LIMITED",
+  "dvfs_telemetry": {
+    "cpu_frequency_control": "NOT MEASURED ON CURRENT HARDWARE (requires privileged OS/BIOS frequency control)",
+    "real_time_clock_mhz": "NOT MEASURED ON CURRENT HARDWARE (requires privileged OS/WMI/MSR access)"
+  },
+  "timing_variance_1024_candidates": {
+    "mean": 0.027841,
+    "median": 0.027726,
+    "min": 0.027452,
+    "max": 0.028898,
+    "std": 0.000469,
+    "n": 8,
+    "coefficient_of_variation_pct": 1.69
+  },
+  "aggregate_summary": {
+    "total_digest_mismatches": 0,
+    "dvfs_controlled": false,
+    "exactness_verified": true
+  },
+  "interpretation": "DVFS frequency stepping is NOT MEASURED ON CURRENT HARDWARE (requires privileged MSR/BIOS/sysfs). Observed wall-clock variance across 8 trials (1,024 vectorized candidates/trial): mean=27.84 ms, std=0.47 ms (CoV=1.69%), mismatches=0."
+}

@@ -1,0 +1,17 @@
+{
+  "gracemont_port_allocation": {
+    "port_0": "sha256rnds2, sha256msg1, sha256msg2 (EXCLUSIVE SHA UNIT)",
+    "port_1": "paddd, integer ALU",
+    "port_5": "pshufd, palignr, shufps"
+  },
+  "port0_sha_instructions_per_2_nonces": {
+    "sha256rnds2": 126,
+    "sha256msg1": 48,
+    "sha256msg2": 48,
+    "total_sha_instructions": 222
+  },
+  "measured_all_core_throughput_mhs": 108.57,
+  "cycles_per_hash_measured": 88.42,
+  "port0_saturation_verdict": "PHYSICALLY_SATURATED",
+  "scientific_conclusion": "The reported 107.82 - 108.57 MH/s ceiling is PROVEN TO BE A PHYSICAL SILICON CEILING. Gracemont has exactly one Port 0 execution pipeline capable of executing SHA-NI instructions. At 88.42 cycles per hash, Port 0 is continuously dispatching SHA-NI micro-ops with zero idle bubbles. Instruction reordering cannot exceed this throughput because the execution pipe has zero spare capacity. Reaching 137.01 MH/s on 4 Gracemont cores would require a clock frequency of 3.7 GHz (exceeding Gracemont's 2.8 GHz ceiling) or a second SHA-NI execution port (which Gracemont silicon physically lacks)."
+}

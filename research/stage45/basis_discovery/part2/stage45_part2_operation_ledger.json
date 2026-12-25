@@ -1,0 +1,89 @@
+{
+  "stage": "STAGE 45 PART 2 - BASIS TRANSFORMATION AND CARRY DIVERGENCE",
+  "category_totals": {
+    "C_basis_transform": 249480,
+    "C_shared_rounds": 9360,
+    "C_candidate_correction": 225686704,
+    "C_carry_handling": 110780065,
+    "C_reconstruction": 154967520,
+    "C_verification": 11203920,
+    "C_oracle": 153578880,
+    "C_total": 656475929
+  },
+  "per_N": {
+    "16": {
+      "C_basis_transform": 20160,
+      "C_shared_rounds": 1560,
+      "C_candidate_correction": 164540,
+      "C_carry_handling": 80928,
+      "C_reconstruction": 57312,
+      "C_verification": 8208,
+      "C_oracle": 112512,
+      "C_total": 445220
+    },
+    "64": {
+      "C_basis_transform": 30240,
+      "C_shared_rounds": 1560,
+      "C_candidate_correction": 660460,
+      "C_carry_handling": 324313,
+      "C_reconstruction": 281088,
+      "C_verification": 32832,
+      "C_oracle": 450048,
+      "C_total": 1780541
+    },
+    "256": {
+      "C_basis_transform": 35280,
+      "C_shared_rounds": 1560,
+      "C_candidate_correction": 2644232,
+      "C_carry_handling": 1296314,
+      "C_reconstruction": 1262592,
+      "C_verification": 131328,
+      "C_oracle": 1800192,
+      "C_total": 7171498
+    },
+    "1024": {
+      "C_basis_transform": 42840,
+      "C_shared_rounds": 1560,
+      "C_candidate_correction": 10580476,
+      "C_carry_handling": 5191040,
+      "C_reconstruction": 5541888,
+      "C_verification": 525312,
+      "C_oracle": 7200768,
+      "C_total": 29083884
+    },
+    "4096": {
+      "C_basis_transform": 55440,
+      "C_shared_rounds": 1560,
+      "C_candidate_correction": 42326404,
+      "C_carry_handling": 20777460,
+      "C_reconstruction": 25485312,
+      "C_verification": 2101248,
+      "C_oracle": 28803072,
+      "C_total": 119550496
+    },
+    "16384": {
+      "C_basis_transform": 65520,
+      "C_shared_rounds": 1560,
+      "C_candidate_correction": 169310592,
+      "C_carry_handling": 83110010,
+      "C_reconstruction": 122339328,
+      "C_verification": 8404992,
+      "C_oracle": 115212288,
+      "C_total": 498444290
+    }
+  },
+  "C_total": 656475929,
+  "C_per_candidate": 30058.421657509156,
+  "same_model_canonical_baseline": 153578880,
+  "CCF": 0.2339444193086324,
+  "accounting_identity_holds": true,
+  "operation_definitions": {
+    "C_basis_transform": "one 26-unit SHA round evaluation per current GF(2) basis vector, plus eight input and eight output XORs",
+    "C_shared_rounds": "one 26-unit SHA round evaluation for the shared base at each remaining round",
+    "C_candidate_correction": "Part 1 direct candidate trace work plus per-candidate exact XOR correction construction/application",
+    "C_carry_handling": "seven addition-site carry-mask calculations and measured carry-run bit checks per candidate per round",
+    "C_reconstruction": "basis coefficient applications, corrected-state assembly, feed-forward, and second SHA compression",
+    "C_verification": "round-state comparison checks, final digest byte comparisons, and FP/FN bit comparisons",
+    "C_oracle": "same-model canonical SHA-256d work: three compression blocks per candidate, 2,344 units each"
+  }
+}

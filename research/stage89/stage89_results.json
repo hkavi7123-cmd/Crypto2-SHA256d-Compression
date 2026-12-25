@@ -1,0 +1,87 @@
+{
+  "stage": "Stage 89",
+  "title": "Vector vs Scalar Execution Crossover Analysis",
+  "description": "Empirically benchmarks pure-Python scalar vs NumPy vectorized SHA-256d to locate crossover batch size.",
+  "outcome": "PASS",
+  "hypothesis_status": "VERIFIED NO-GAIN",
+  "measured_crossover_batch_size": 8,
+  "crossover_table": [
+    {
+      "batch_size": 1,
+      "scalar_mean_ms": 1.611,
+      "vector_mean_ms": 9.222,
+      "vector_speedup_vs_scalar": 0.17,
+      "winner": "SCALAR"
+    },
+    {
+      "batch_size": 2,
+      "scalar_mean_ms": 2.602,
+      "vector_mean_ms": 8.728,
+      "vector_speedup_vs_scalar": 0.3,
+      "winner": "SCALAR"
+    },
+    {
+      "batch_size": 4,
+      "scalar_mean_ms": 4.939,
+      "vector_mean_ms": 9.355,
+      "vector_speedup_vs_scalar": 0.53,
+      "winner": "SCALAR"
+    },
+    {
+      "batch_size": 8,
+      "scalar_mean_ms": 10.228,
+      "vector_mean_ms": 9.475,
+      "vector_speedup_vs_scalar": 1.08,
+      "winner": "VECTOR"
+    },
+    {
+      "batch_size": 16,
+      "scalar_mean_ms": 22.277,
+      "vector_mean_ms": 9.093,
+      "vector_speedup_vs_scalar": 2.45,
+      "winner": "VECTOR"
+    },
+    {
+      "batch_size": 32,
+      "scalar_mean_ms": 69.047,
+      "vector_mean_ms": 15.883,
+      "vector_speedup_vs_scalar": 4.35,
+      "winner": "VECTOR"
+    },
+    {
+      "batch_size": 64,
+      "scalar_mean_ms": 136.969,
+      "vector_mean_ms": 15.915,
+      "vector_speedup_vs_scalar": 8.61,
+      "winner": "VECTOR"
+    },
+    {
+      "batch_size": 128,
+      "scalar_mean_ms": 278.631,
+      "vector_mean_ms": 16.591,
+      "vector_speedup_vs_scalar": 16.79,
+      "winner": "VECTOR"
+    },
+    {
+      "batch_size": 256,
+      "scalar_mean_ms": 518.274,
+      "vector_mean_ms": 18.969,
+      "vector_speedup_vs_scalar": 27.32,
+      "winner": "VECTOR"
+    },
+    {
+      "batch_size": 512,
+      "scalar_mean_ms": 1084.569,
+      "vector_mean_ms": 23.121,
+      "vector_speedup_vs_scalar": 46.91,
+      "winner": "VECTOR"
+    }
+  ],
+  "aggregate_summary": {
+    "crossover_batch_size": 8,
+    "total_digest_mismatches": 0,
+    "additional_per_candidate_ops_saved": 0,
+    "exactness_verified": true
+  },
+  "interpretation": "Measured scalar-to-vector crossover at batch size B=8 on this host. At B=512, vectorized achieved 46.91x wall-clock speedup over instrumented scalar Python (1084.569 ms vs 23.121 ms). Exactness verified (0 mismatches); per-candidate arithmetic ops unchanged (VERIFIED NO-GAIN)."
+}

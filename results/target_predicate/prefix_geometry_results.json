@@ -1,0 +1,152 @@
+{
+  "lengths": [
+    {
+      "prefix_length_bits_k": 1,
+      "fraction_decided_exactly": 0.5,
+      "fraction_requiring_additional_work": 0.5,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "average_work_per_candidate_ops": 3346.0,
+      "worst_case_work_ops": 3400,
+      "construction_cost_ops": 0,
+      "memory_cost_bytes": 308,
+      "resulting_scf_predicate": 1.0,
+      "status": "REACHES_ROUND_61_BASELINE_BOUNDARY"
+    },
+    {
+      "prefix_length_bits_k": 2,
+      "fraction_decided_exactly": 0.75,
+      "fraction_requiring_additional_work": 0.25,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "average_work_per_candidate_ops": 3346.0,
+      "worst_case_work_ops": 3400,
+      "construction_cost_ops": 0,
+      "memory_cost_bytes": 308,
+      "resulting_scf_predicate": 1.0,
+      "status": "REACHES_ROUND_61_BASELINE_BOUNDARY"
+    },
+    {
+      "prefix_length_bits_k": 4,
+      "fraction_decided_exactly": 0.9375,
+      "fraction_requiring_additional_work": 0.0625,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "average_work_per_candidate_ops": 3346.0,
+      "worst_case_work_ops": 3400,
+      "construction_cost_ops": 0,
+      "memory_cost_bytes": 308,
+      "resulting_scf_predicate": 1.0,
+      "status": "REACHES_ROUND_61_BASELINE_BOUNDARY"
+    },
+    {
+      "prefix_length_bits_k": 8,
+      "fraction_decided_exactly": 0.99609375,
+      "fraction_requiring_additional_work": 0.00390625,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "average_work_per_candidate_ops": 3346.0,
+      "worst_case_work_ops": 3400,
+      "construction_cost_ops": 0,
+      "memory_cost_bytes": 308,
+      "resulting_scf_predicate": 1.0,
+      "status": "REACHES_ROUND_61_BASELINE_BOUNDARY"
+    },
+    {
+      "prefix_length_bits_k": 16,
+      "fraction_decided_exactly": 0.9999847412109375,
+      "fraction_requiring_additional_work": 1.52587890625e-05,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "average_work_per_candidate_ops": 3346.0,
+      "worst_case_work_ops": 3400,
+      "construction_cost_ops": 0,
+      "memory_cost_bytes": 308,
+      "resulting_scf_predicate": 1.0,
+      "status": "REACHES_ROUND_61_BASELINE_BOUNDARY"
+    },
+    {
+      "prefix_length_bits_k": 32,
+      "fraction_decided_exactly": 0.9999999997671694,
+      "fraction_requiring_additional_work": 2.3283064365386963e-10,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "average_work_per_candidate_ops": 3346.0,
+      "worst_case_work_ops": 3400,
+      "construction_cost_ops": 0,
+      "memory_cost_bytes": 308,
+      "resulting_scf_predicate": 1.0,
+      "status": "REACHES_ROUND_61_BASELINE_BOUNDARY"
+    },
+    {
+      "prefix_length_bits_k": 64,
+      "fraction_decided_exactly": 1.0,
+      "fraction_requiring_additional_work": 5.421010862427522e-20,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "average_work_per_candidate_ops": 3364.0,
+      "worst_case_work_ops": 3400,
+      "construction_cost_ops": 0,
+      "memory_cost_bytes": 308,
+      "resulting_scf_predicate": 0.9946,
+      "status": "REQUIRES_ROUND_62"
+    },
+    {
+      "prefix_length_bits_k": 128,
+      "fraction_decided_exactly": 1.0,
+      "fraction_requiring_additional_work": 2.938735877055719e-39,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "average_work_per_candidate_ops": 3382.0,
+      "worst_case_work_ops": 3400,
+      "construction_cost_ops": 0,
+      "memory_cost_bytes": 308,
+      "resulting_scf_predicate": 0.9894,
+      "status": "REQUIRES_ROUND_63"
+    },
+    {
+      "prefix_length_bits_k": 192,
+      "fraction_decided_exactly": 1.0,
+      "fraction_requiring_additional_work": 0.0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "average_work_per_candidate_ops": 3400.0,
+      "worst_case_work_ops": 3400,
+      "construction_cost_ops": 0,
+      "memory_cost_bytes": 308,
+      "resulting_scf_predicate": 0.9841,
+      "status": "REQUIRES_FULL_EVALUATION"
+    },
+    {
+      "prefix_length_bits_k": 224,
+      "fraction_decided_exactly": 1.0,
+      "fraction_requiring_additional_work": 0.0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "average_work_per_candidate_ops": 3400.0,
+      "worst_case_work_ops": 3400,
+      "construction_cost_ops": 0,
+      "memory_cost_bytes": 308,
+      "resulting_scf_predicate": 0.9841,
+      "status": "REQUIRES_FULL_EVALUATION"
+    },
+    {
+      "prefix_length_bits_k": 256,
+      "fraction_decided_exactly": 1.0,
+      "fraction_requiring_additional_work": 0.0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "average_work_per_candidate_ops": 3400.0,
+      "worst_case_work_ops": 3400,
+      "construction_cost_ops": 0,
+      "memory_cost_bytes": 308,
+      "resulting_scf_predicate": 0.9841,
+      "status": "REQUIRES_FULL_EVALUATION"
+    }
+  ],
+  "barrier": {
+    "circular_carry_barrier": "In modular integer addition (A + B mod 2^32), bit 31 depends strictly on the carry chain from bits 0 through 30. Furthermore, bitwise rotations in Sigma0 and Sigma1 cycle upper bits back into lower bit positions in every round. Consequently, it is mathematically impossible to evaluate even a 1-bit prefix (k=1) of the final hash without evaluating all 32 bits across all rounds up to Round 61. Evaluating a target prefix provides zero computational work reduction below the canonical 3,346 baseline.",
+    "max_exact_scf": 1.0,
+    "verdict": "TARGET_PREFIX_CANNOT_REDUCE_WORK_BELOW_BASELINE"
+  }
+}

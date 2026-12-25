@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-10-02T09:52:30Z",
+  "target_criterion": "J_per_hash <= 1.405988e-7 J/hash (>=100x ECF)",
+  "measured_parameters": {
+    "steady_hashrate_mhs": 106.87,
+    "measured_uncore_floor_w": 5.85,
+    "total_allowable_package_power_w": 15.03,
+    "maximum_allowable_pp0_w": 9.18
+  },
+  "operating_bounds": {
+    "target_hashrate_range_mhs": [
+      105.0,
+      108.5
+    ],
+    "required_package_power_ceiling_w": 15.03,
+    "required_pp0_power_ceiling_w": 9.18,
+    "expected_uncore_power_w": [
+      5.4,
+      6.2
+    ],
+    "optimal_batch_size": 10000000,
+    "optimal_settle_s": 15.0
+  },
+  "conclusion": "To achieve sustained >=100x at 106.87 MH/s, package power must remain <= 15.03W, requiring core silicon PP0 power to stay <= 9.18W."
+}

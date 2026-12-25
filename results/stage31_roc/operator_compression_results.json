@@ -1,0 +1,103 @@
+{
+  "group_composition_identity": {
+    "is_commutative": false,
+    "is_additive_homomorphic": false,
+    "commutative_hamming_difference": 57,
+    "additive_hamming_difference": 131,
+    "conclusion": "OPERATOR_GROUP_PROPERTY_FALSIFIED: T_a o T_b != T_{a+b}"
+  },
+  "multiround_composition": {
+    "num_rounds": 8,
+    "sequential_operations": 384,
+    "composed_symbolic_ops_uncached": 11972,
+    "composed_symbolic_ops_with_cse": 384,
+    "compression_ratio": 1.0,
+    "conclusion": "OPTIMAL_COMPOSED_OPERATOR_COLLAPSES_TO_SEQUENTIAL_ROUND_SCHEDULE"
+  },
+  "oaf_group_size_sweep": [
+    {
+      "group_size_k": 2,
+      "logical_work_represented": 6000,
+      "c_grouping": 32,
+      "c_compression": 64,
+      "c_transform": 6000,
+      "c_decoding": 32,
+      "c_verification": 16,
+      "c_total_physical_ops": 6144,
+      "oaf_exact": 0.9765625,
+      "is_compression": false,
+      "simd_hardware_speedup_ratio": 1.9083969465648856,
+      "simd_is_not_compression_note": "Vectorized execution executes k operations in parallel hardware lanes; it does not reduce the logical operation count."
+    },
+    {
+      "group_size_k": 4,
+      "logical_work_represented": 12000,
+      "c_grouping": 64,
+      "c_compression": 128,
+      "c_transform": 12000,
+      "c_decoding": 64,
+      "c_verification": 32,
+      "c_total_physical_ops": 12288,
+      "oaf_exact": 0.9765625,
+      "is_compression": false,
+      "simd_hardware_speedup_ratio": 3.6496350364963503,
+      "simd_is_not_compression_note": "Vectorized execution executes k operations in parallel hardware lanes; it does not reduce the logical operation count."
+    },
+    {
+      "group_size_k": 8,
+      "logical_work_represented": 24000,
+      "c_grouping": 128,
+      "c_compression": 256,
+      "c_transform": 24000,
+      "c_decoding": 128,
+      "c_verification": 64,
+      "c_total_physical_ops": 24576,
+      "oaf_exact": 0.9765625,
+      "is_compression": false,
+      "simd_hardware_speedup_ratio": 6.7114093959731544,
+      "simd_is_not_compression_note": "Vectorized execution executes k operations in parallel hardware lanes; it does not reduce the logical operation count."
+    },
+    {
+      "group_size_k": 16,
+      "logical_work_represented": 48000,
+      "c_grouping": 256,
+      "c_compression": 512,
+      "c_transform": 48000,
+      "c_decoding": 256,
+      "c_verification": 128,
+      "c_total_physical_ops": 49152,
+      "oaf_exact": 0.9765625,
+      "is_compression": false,
+      "simd_hardware_speedup_ratio": 11.560693641618498,
+      "simd_is_not_compression_note": "Vectorized execution executes k operations in parallel hardware lanes; it does not reduce the logical operation count."
+    },
+    {
+      "group_size_k": 32,
+      "logical_work_represented": 96000,
+      "c_grouping": 512,
+      "c_compression": 1024,
+      "c_transform": 96000,
+      "c_decoding": 512,
+      "c_verification": 256,
+      "c_total_physical_ops": 98304,
+      "oaf_exact": 0.9765625,
+      "is_compression": false,
+      "simd_hardware_speedup_ratio": 18.099547511312217,
+      "simd_is_not_compression_note": "Vectorized execution executes k operations in parallel hardware lanes; it does not reduce the logical operation count."
+    },
+    {
+      "group_size_k": 64,
+      "logical_work_represented": 192000,
+      "c_grouping": 1024,
+      "c_compression": 2048,
+      "c_transform": 192000,
+      "c_decoding": 1024,
+      "c_verification": 512,
+      "c_total_physical_ops": 196608,
+      "oaf_exact": 0.9765625,
+      "is_compression": false,
+      "simd_hardware_speedup_ratio": 25.236593059936908,
+      "simd_is_not_compression_note": "Vectorized execution executes k operations in parallel hardware lanes; it does not reduce the logical operation count."
+    }
+  ]
+}

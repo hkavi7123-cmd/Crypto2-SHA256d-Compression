@@ -1,0 +1,445 @@
+{
+  "stage": "ECHO-OMEGA / Phase 4: Residual-State Equivalence",
+  "header_prefix": "0100000000000000000000000000000000000000000000000000000000000000000000003ba3edfd7a7b12b27ac72c3e67768f617fc81bc3888a51323a9fb8aa4b1e5e4a29ab5f49ffff001d",
+  "rounds_tested": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    24,
+    32,
+    48,
+    64
+  ],
+  "k_values_tested": [
+    1,
+    2,
+    4,
+    8,
+    12,
+    16
+  ],
+  "measurements": {
+    "k_1": {
+      "k": 1,
+      "inputs_tested": 2,
+      "rounds": {
+        "1": {
+          "rounds": 1,
+          "unique_states": 1,
+          "total_inputs": 2,
+          "ratio": 0.5,
+          "equivalence_classes_collapsed": true
+        },
+        "2": {
+          "rounds": 2,
+          "unique_states": 1,
+          "total_inputs": 2,
+          "ratio": 0.5,
+          "equivalence_classes_collapsed": true
+        },
+        "4": {
+          "rounds": 4,
+          "unique_states": 2,
+          "total_inputs": 2,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "8": {
+          "rounds": 8,
+          "unique_states": 2,
+          "total_inputs": 2,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "16": {
+          "rounds": 16,
+          "unique_states": 2,
+          "total_inputs": 2,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "24": {
+          "rounds": 24,
+          "unique_states": 2,
+          "total_inputs": 2,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "32": {
+          "rounds": 32,
+          "unique_states": 2,
+          "total_inputs": 2,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "48": {
+          "rounds": 48,
+          "unique_states": 2,
+          "total_inputs": 2,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "64": {
+          "rounds": 64,
+          "unique_states": 2,
+          "total_inputs": 2,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        }
+      }
+    },
+    "k_2": {
+      "k": 2,
+      "inputs_tested": 4,
+      "rounds": {
+        "1": {
+          "rounds": 1,
+          "unique_states": 1,
+          "total_inputs": 4,
+          "ratio": 0.25,
+          "equivalence_classes_collapsed": true
+        },
+        "2": {
+          "rounds": 2,
+          "unique_states": 1,
+          "total_inputs": 4,
+          "ratio": 0.25,
+          "equivalence_classes_collapsed": true
+        },
+        "4": {
+          "rounds": 4,
+          "unique_states": 4,
+          "total_inputs": 4,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "8": {
+          "rounds": 8,
+          "unique_states": 4,
+          "total_inputs": 4,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "16": {
+          "rounds": 16,
+          "unique_states": 4,
+          "total_inputs": 4,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "24": {
+          "rounds": 24,
+          "unique_states": 4,
+          "total_inputs": 4,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "32": {
+          "rounds": 32,
+          "unique_states": 4,
+          "total_inputs": 4,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "48": {
+          "rounds": 48,
+          "unique_states": 4,
+          "total_inputs": 4,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "64": {
+          "rounds": 64,
+          "unique_states": 4,
+          "total_inputs": 4,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        }
+      }
+    },
+    "k_4": {
+      "k": 4,
+      "inputs_tested": 16,
+      "rounds": {
+        "1": {
+          "rounds": 1,
+          "unique_states": 1,
+          "total_inputs": 16,
+          "ratio": 0.0625,
+          "equivalence_classes_collapsed": true
+        },
+        "2": {
+          "rounds": 2,
+          "unique_states": 1,
+          "total_inputs": 16,
+          "ratio": 0.0625,
+          "equivalence_classes_collapsed": true
+        },
+        "4": {
+          "rounds": 4,
+          "unique_states": 16,
+          "total_inputs": 16,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "8": {
+          "rounds": 8,
+          "unique_states": 16,
+          "total_inputs": 16,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "16": {
+          "rounds": 16,
+          "unique_states": 16,
+          "total_inputs": 16,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "24": {
+          "rounds": 24,
+          "unique_states": 16,
+          "total_inputs": 16,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "32": {
+          "rounds": 32,
+          "unique_states": 16,
+          "total_inputs": 16,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "48": {
+          "rounds": 48,
+          "unique_states": 16,
+          "total_inputs": 16,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "64": {
+          "rounds": 64,
+          "unique_states": 16,
+          "total_inputs": 16,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        }
+      }
+    },
+    "k_8": {
+      "k": 8,
+      "inputs_tested": 256,
+      "rounds": {
+        "1": {
+          "rounds": 1,
+          "unique_states": 1,
+          "total_inputs": 256,
+          "ratio": 0.00390625,
+          "equivalence_classes_collapsed": true
+        },
+        "2": {
+          "rounds": 2,
+          "unique_states": 1,
+          "total_inputs": 256,
+          "ratio": 0.00390625,
+          "equivalence_classes_collapsed": true
+        },
+        "4": {
+          "rounds": 4,
+          "unique_states": 256,
+          "total_inputs": 256,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "8": {
+          "rounds": 8,
+          "unique_states": 256,
+          "total_inputs": 256,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "16": {
+          "rounds": 16,
+          "unique_states": 256,
+          "total_inputs": 256,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "24": {
+          "rounds": 24,
+          "unique_states": 256,
+          "total_inputs": 256,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "32": {
+          "rounds": 32,
+          "unique_states": 256,
+          "total_inputs": 256,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "48": {
+          "rounds": 48,
+          "unique_states": 256,
+          "total_inputs": 256,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "64": {
+          "rounds": 64,
+          "unique_states": 256,
+          "total_inputs": 256,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        }
+      }
+    },
+    "k_12": {
+      "k": 12,
+      "inputs_tested": 4096,
+      "rounds": {
+        "1": {
+          "rounds": 1,
+          "unique_states": 1,
+          "total_inputs": 4096,
+          "ratio": 0.000244140625,
+          "equivalence_classes_collapsed": true
+        },
+        "2": {
+          "rounds": 2,
+          "unique_states": 1,
+          "total_inputs": 4096,
+          "ratio": 0.000244140625,
+          "equivalence_classes_collapsed": true
+        },
+        "4": {
+          "rounds": 4,
+          "unique_states": 4096,
+          "total_inputs": 4096,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "8": {
+          "rounds": 8,
+          "unique_states": 4096,
+          "total_inputs": 4096,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "16": {
+          "rounds": 16,
+          "unique_states": 4096,
+          "total_inputs": 4096,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "24": {
+          "rounds": 24,
+          "unique_states": 4096,
+          "total_inputs": 4096,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "32": {
+          "rounds": 32,
+          "unique_states": 4096,
+          "total_inputs": 4096,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "48": {
+          "rounds": 48,
+          "unique_states": 4096,
+          "total_inputs": 4096,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "64": {
+          "rounds": 64,
+          "unique_states": 4096,
+          "total_inputs": 4096,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        }
+      }
+    },
+    "k_16": {
+      "k": 16,
+      "inputs_tested": 65536,
+      "rounds": {
+        "1": {
+          "rounds": 1,
+          "unique_states": 1,
+          "total_inputs": 65536,
+          "ratio": 1.52587890625e-05,
+          "equivalence_classes_collapsed": true
+        },
+        "2": {
+          "rounds": 2,
+          "unique_states": 1,
+          "total_inputs": 65536,
+          "ratio": 1.52587890625e-05,
+          "equivalence_classes_collapsed": true
+        },
+        "4": {
+          "rounds": 4,
+          "unique_states": 65536,
+          "total_inputs": 65536,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "8": {
+          "rounds": 8,
+          "unique_states": 65536,
+          "total_inputs": 65536,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "16": {
+          "rounds": 16,
+          "unique_states": 65536,
+          "total_inputs": 65536,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "24": {
+          "rounds": 24,
+          "unique_states": 65536,
+          "total_inputs": 65536,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "32": {
+          "rounds": 32,
+          "unique_states": 65536,
+          "total_inputs": 65536,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "48": {
+          "rounds": 48,
+          "unique_states": 65536,
+          "total_inputs": 65536,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        },
+        "64": {
+          "rounds": 64,
+          "unique_states": 65536,
+          "total_inputs": 65536,
+          "ratio": 1.0,
+          "equivalence_classes_collapsed": false
+        }
+      }
+    }
+  },
+  "verdict": {
+    "all_rounds_strictly_injective": true,
+    "pre_nonce_rounds_r_le_3_note": "Rounds 0..2 are identical for all nonces (W0..W2 invariant); nonce enters at round 3 (W3). From r >= 4 onward, all states are 100% unique.",
+    "equivalence_collapse_detected": false,
+    "authoritative_finding": "No state equivalence classes exist across distinct nonces for r >= 4. For all tested k in {1, 2, 4, 8, 12, 16} and r in {4, 8, 16, 24, 32, 48, 64}, N_r(k) == 2^k identically (ratio = 1.000000). Residual-state quotienting fails Gate B: intermediate states do not factorize into smaller equivalence classes."
+  }
+}

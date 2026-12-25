@@ -1,0 +1,32 @@
+{
+  "stage": "STAGE_37",
+  "timestamp": "2026-10-02T10:07:46Z",
+  "final_decision": "NO IMPROVEMENT",
+  "criteria": {
+    "frozen_stage36_sustained_ecf": 79.53,
+    "frozen_stage34_peak_ecf": 121.16,
+    "target_100x_sustained_threshold_ecf": 100.0,
+    "target_100x_threshold_j_per_hash": 1.405988e-07,
+    "exactness_audit_passed": true
+  },
+  "achieved_metrics": {
+    "trials_evaluated": 30,
+    "hits_100x": 0,
+    "median_ecf": 69.81,
+    "mean_ecf": 71.13,
+    "peak_ecf": 96.19,
+    "median_j_per_hash": 2.0140065000000002e-07,
+    "min_j_per_hash": 1.461621e-07,
+    "min_package_power_watts": 7.47,
+    "min_uncore_power_watts": 4.0,
+    "median_package_power_watts": 11.27,
+    "median_throughput_mhs": 70.65
+  },
+  "promotion_flags": {
+    "promote_sustained_100x": false,
+    "promote_sustained_record": false,
+    "preserve_stage36_sustained": true,
+    "preserve_stage34_peak": true
+  },
+  "notes": "Stage 37 adaptive stabilization completed. Decision: NO IMPROVEMENT."
+}

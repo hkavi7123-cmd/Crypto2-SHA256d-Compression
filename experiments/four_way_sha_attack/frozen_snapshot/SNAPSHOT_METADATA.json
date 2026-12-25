@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-09-30T09:18:00+05:30",
+  "source_revision": "D:\\crypto2 standalone snapshot (Stage 22 Package-Decoupling complete)",
+  "compiler_version": "Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35726 for x64",
+  "assembler_version": "Microsoft (R) Macro Assembler (x64) Version 14.50.35726.0",
+  "cpu_model": "12th Gen Intel(R) Core(TM) i5-12450HX",
+  "core_topology": "4 Golden Cove P-cores (HT: 8 thr) + 4 Gracemont E-cores = 8 cores / 12 logical processors",
+  "windows_build": "Microsoft Windows 11 Home Single Language (NT 10.0.26200.0, Build 26200)",
+  "current_kernel": "kernel_energy_opt.asm (masm_energy_opt_batch, 2-way interleaved SHA-NI, constant-fused tables, zero stack spills)",
+  "current_production_executable": "miner.exe (statically linked with kernel_energy_opt.obj, kernel_candidate_D.obj, kernel_shani_2way.obj)",
+  "current_benchmark_command": "miner.exe --energy-optimal --threads 4 --count 20000000 --affinity 0F00 --priority critical",
+  "current_exactness_suite": "FINAL_PHYSICAL_COMPUTE_COMPRESSION_100X/tests/comprehensive_exactness_adversarial.py (100,245 vectors)",
+  "current_telemetry_implementation": "Two-phase Windows PDH RAPL reader targeting MSR_PKG_ENERGY_STATUS (0x611), MSR_PP0_ENERGY_STATUS (0x639), and MSR_PP1_ENERGY_STATUS (0x641) with zero in-loop polling",
+  "authoritative_frozen_metrics": {
+    "frozen_package_baseline_j_per_hash": 1.405988e-5,
+    "strict_100x_whole_package_threshold_j_per_hash": 1.405988e-7,
+    "validated_30_trial_optimized_package_median_j_per_hash": 2.210480e-7,
+    "validated_30_trial_package_compression_median": 63.61,
+    "validated_30_trial_best_package_j_per_hash": 1.751706e-7,
+    "validated_30_trial_best_package_compression": 80.26,
+    "best_transient_package_compression": 96.03,
+    "validated_30_trial_pp0_median_j_per_hash": 1.401063e-7,
+    "validated_30_trial_pp0_compression_median": 100.35,
+    "validated_30_trial_best_pp0_j_per_hash": 9.683140e-8,
+    "validated_30_trial_best_pp0_compression": 145.20,
+    "best_sustained_throughput_mhs": 108.13,
+    "non_pp0_power_floor_watts_range": "6.4 to 9.5 W active, 6.7 to 7.8 W idle"
+  }
+}

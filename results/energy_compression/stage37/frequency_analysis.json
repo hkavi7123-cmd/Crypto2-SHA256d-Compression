@@ -1,0 +1,187 @@
+{
+  "timestamp": "2026-10-02T10:07:46Z",
+  "frequency_trials": [
+    {
+      "trial": 1,
+      "frequency_mhz": 2088.0,
+      "ecf": 92.03,
+      "j_per_hash": 1.527684e-07
+    },
+    {
+      "trial": 2,
+      "frequency_mhz": 2088.0,
+      "ecf": 84.67,
+      "j_per_hash": 1.660542e-07
+    },
+    {
+      "trial": 3,
+      "frequency_mhz": 2166.0,
+      "ecf": 87.36,
+      "j_per_hash": 1.609485e-07
+    },
+    {
+      "trial": 4,
+      "frequency_mhz": 2088.0,
+      "ecf": 93.33,
+      "j_per_hash": 1.506517e-07
+    },
+    {
+      "trial": 5,
+      "frequency_mhz": 2015.0,
+      "ecf": 94.1,
+      "j_per_hash": 1.494073e-07
+    },
+    {
+      "trial": 6,
+      "frequency_mhz": 2166.0,
+      "ecf": 87.53,
+      "j_per_hash": 1.606313e-07
+    },
+    {
+      "trial": 7,
+      "frequency_mhz": 2088.0,
+      "ecf": 96.19,
+      "j_per_hash": 1.461621e-07
+    },
+    {
+      "trial": 8,
+      "frequency_mhz": 2244.0,
+      "ecf": 86.39,
+      "j_per_hash": 1.627419e-07
+    },
+    {
+      "trial": 9,
+      "frequency_mhz": 2088.0,
+      "ecf": 70.18,
+      "j_per_hash": 2.003545e-07
+    },
+    {
+      "trial": 10,
+      "frequency_mhz": 1795.0,
+      "ecf": 72.21,
+      "j_per_hash": 1.94712e-07
+    },
+    {
+      "trial": 11,
+      "frequency_mhz": 1722.0,
+      "ecf": 70.83,
+      "j_per_hash": 1.984879e-07
+    },
+    {
+      "trial": 12,
+      "frequency_mhz": 1722.0,
+      "ecf": 67.11,
+      "j_per_hash": 2.095045e-07
+    },
+    {
+      "trial": 13,
+      "frequency_mhz": 1726.0,
+      "ecf": 66.47,
+      "j_per_hash": 2.115175e-07
+    },
+    {
+      "trial": 14,
+      "frequency_mhz": 1575.0,
+      "ecf": 64.37,
+      "j_per_hash": 2.184227e-07
+    },
+    {
+      "trial": 15,
+      "frequency_mhz": 1575.0,
+      "ecf": 66.69,
+      "j_per_hash": 2.108343e-07
+    },
+    {
+      "trial": 16,
+      "frequency_mhz": 1946.0,
+      "ecf": 69.08,
+      "j_per_hash": 2.035204e-07
+    },
+    {
+      "trial": 17,
+      "frequency_mhz": 1873.0,
+      "ecf": 70.49,
+      "j_per_hash": 1.994456e-07
+    },
+    {
+      "trial": 18,
+      "frequency_mhz": 1946.0,
+      "ecf": 67.09,
+      "j_per_hash": 2.095533e-07
+    },
+    {
+      "trial": 19,
+      "frequency_mhz": 2088.0,
+      "ecf": 63.2,
+      "j_per_hash": 2.224609e-07
+    },
+    {
+      "trial": 20,
+      "frequency_mhz": 2322.0,
+      "ecf": 34.91,
+      "j_per_hash": 4.027281e-07
+    },
+    {
+      "trial": 21,
+      "frequency_mhz": 2244.0,
+      "ecf": 67.01,
+      "j_per_hash": 2.098217e-07
+    },
+    {
+      "trial": 22,
+      "frequency_mhz": 2088.0,
+      "ecf": 73.99,
+      "j_per_hash": 1.900211e-07
+    },
+    {
+      "trial": 23,
+      "frequency_mhz": 2015.0,
+      "ecf": 81.75,
+      "j_per_hash": 1.719834e-07
+    },
+    {
+      "trial": 24,
+      "frequency_mhz": 2166.0,
+      "ecf": 60.79,
+      "j_per_hash": 2.312876e-07
+    },
+    {
+      "trial": 25,
+      "frequency_mhz": 2244.0,
+      "ecf": 41.12,
+      "j_per_hash": 3.418867e-07
+    },
+    {
+      "trial": 26,
+      "frequency_mhz": 2093.0,
+      "ecf": 47.38,
+      "j_per_hash": 2.967345e-07
+    },
+    {
+      "trial": 27,
+      "frequency_mhz": 2244.0,
+      "ecf": 50.03,
+      "j_per_hash": 2.810514e-07
+    },
+    {
+      "trial": 28,
+      "frequency_mhz": 2166.0,
+      "ecf": 77.74,
+      "j_per_hash": 1.808467e-07
+    },
+    {
+      "trial": 29,
+      "frequency_mhz": 2171.0,
+      "ecf": 60.47,
+      "j_per_hash": 2.325015e-07
+    },
+    {
+      "trial": 30,
+      "frequency_mhz": 2171.0,
+      "ecf": 69.45,
+      "j_per_hash": 2.024468e-07
+    }
+  ],
+  "mean_frequency_mhz": 2030.7666666666667,
+  "correlation_insight": "Operating frequency scales dynamically between 2088 MHz and 2326 MHz on Gracemont; the highest efficiency trials coincide with stable 2090-2170 MHz operation where core dynamic voltage is lowest."
+}

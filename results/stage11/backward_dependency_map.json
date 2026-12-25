@@ -1,0 +1,5163 @@
+{
+  "stage": "STAGE 11B: Exact Backward Dependency Map",
+  "timestamp": "2026-09-30T22:35:40+0530",
+  "scenarios": {
+    "full_256bit": {
+      "scenario": "full_256bit",
+      "description": "All 8 digest words S0..S7",
+      "hash2_rounds_pruned": 0,
+      "hash2_ops_saved": 0,
+      "hash1_output_words_needed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "all_hash1_words_needed": true,
+      "hash1_rounds_pruned": 0,
+      "total_logical_ops_saved": 0,
+      "theoretical_effective_ops": 3088,
+      "theoretical_reduction_pct": 0.0,
+      "hash2_rounds": {
+        "63": {
+          "round": 63,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 63,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "62": {
+          "round": 62,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 62,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "61": {
+          "round": 61,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 61,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "60": {
+          "round": 60,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 60,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "59": {
+          "round": 59,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 59,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "58": {
+          "round": 58,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 58,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "57": {
+          "round": 57,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 57,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "56": {
+          "round": 56,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 56,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "55": {
+          "round": 55,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 55,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "54": {
+          "round": 54,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 54,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "53": {
+          "round": 53,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 53,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "52": {
+          "round": 52,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 52,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "51": {
+          "round": 51,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 51,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "50": {
+          "round": 50,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 50,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "49": {
+          "round": 49,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 49,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "48": {
+          "round": 48,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 48,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "47": {
+          "round": 47,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 47,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "46": {
+          "round": 46,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 46,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "45": {
+          "round": 45,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 45,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "44": {
+          "round": 44,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 44,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "43": {
+          "round": 43,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 43,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "42": {
+          "round": 42,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 42,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "41": {
+          "round": 41,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 41,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "40": {
+          "round": 40,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 40,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "39": {
+          "round": 39,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 39,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "38": {
+          "round": 38,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 38,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "37": {
+          "round": 37,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 37,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "36": {
+          "round": 36,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 36,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "35": {
+          "round": 35,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 35,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "34": {
+          "round": 34,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 34,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "33": {
+          "round": 33,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 33,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "32": {
+          "round": 32,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 32,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "31": {
+          "round": 31,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 31,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "30": {
+          "round": 30,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 30,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "29": {
+          "round": 29,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 29,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "28": {
+          "round": 28,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 28,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "27": {
+          "round": 27,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 27,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "26": {
+          "round": 26,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 26,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "25": {
+          "round": 25,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 25,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "24": {
+          "round": 24,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 24,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "23": {
+          "round": 23,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 23,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "22": {
+          "round": 22,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 22,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "21": {
+          "round": 21,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 21,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "20": {
+          "round": 20,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 20,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "19": {
+          "round": 19,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 19,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "18": {
+          "round": 18,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 18,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "17": {
+          "round": 17,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 17,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "16": {
+          "round": 16,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 16,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "15": {
+          "round": 15,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 15,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "14": {
+          "round": 14,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 14,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "13": {
+          "round": 13,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 13,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "12": {
+          "round": 12,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 12,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "11": {
+          "round": 11,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 11,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "10": {
+          "round": 10,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 10,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "9": {
+          "round": 9,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 9,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "8": {
+          "round": 8,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 8,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "7": {
+          "round": 7,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 7,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "6": {
+          "round": 6,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 6,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "5": {
+          "round": 5,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 5,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "4": {
+          "round": 4,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 4,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "3": {
+          "round": 3,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 3,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "2": {
+          "round": 2,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 2,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "1": {
+          "round": 1,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 1,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "0": {
+          "round": 0,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 0,
+          "ops_executed": 7,
+          "ops_saved": 0
+        }
+      }
+    },
+    "word7_only": {
+      "scenario": "word7_only",
+      "description": "Top word S7 (MSB of Bitcoin integer)",
+      "hash2_rounds_pruned": 3,
+      "hash2_ops_saved": 26,
+      "hash1_output_words_needed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "all_hash1_words_needed": true,
+      "hash1_rounds_pruned": 0,
+      "total_logical_ops_saved": 26,
+      "theoretical_effective_ops": 3062,
+      "theoretical_reduction_pct": 0.8419689119170984,
+      "hash2_rounds": {
+        "63": {
+          "round": 63,
+          "is_needed": false,
+          "need_T1": false,
+          "need_T2": false,
+          "required_state_words": [
+            "g"
+          ],
+          "required_state_bits": 32,
+          "required_schedule_word": null,
+          "ops_executed": 0,
+          "ops_saved": 6
+        },
+        "62": {
+          "round": 62,
+          "is_needed": false,
+          "need_T1": false,
+          "need_T2": false,
+          "required_state_words": [
+            "f"
+          ],
+          "required_state_bits": 32,
+          "required_schedule_word": null,
+          "ops_executed": 0,
+          "ops_saved": 6
+        },
+        "61": {
+          "round": 61,
+          "is_needed": false,
+          "need_T1": false,
+          "need_T2": false,
+          "required_state_words": [
+            "e"
+          ],
+          "required_state_bits": 32,
+          "required_schedule_word": null,
+          "ops_executed": 0,
+          "ops_saved": 6
+        },
+        "60": {
+          "round": 60,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": false,
+          "required_state_words": [
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 160,
+          "required_schedule_word": 60,
+          "ops_executed": 4,
+          "ops_saved": 2
+        },
+        "59": {
+          "round": 59,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": false,
+          "required_state_words": [
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 192,
+          "required_schedule_word": 59,
+          "ops_executed": 4,
+          "ops_saved": 2
+        },
+        "58": {
+          "round": 58,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": false,
+          "required_state_words": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 224,
+          "required_schedule_word": 58,
+          "ops_executed": 4,
+          "ops_saved": 2
+        },
+        "57": {
+          "round": 57,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": false,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 57,
+          "ops_executed": 4,
+          "ops_saved": 2
+        },
+        "56": {
+          "round": 56,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 56,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "55": {
+          "round": 55,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 55,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "54": {
+          "round": 54,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 54,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "53": {
+          "round": 53,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 53,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "52": {
+          "round": 52,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 52,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "51": {
+          "round": 51,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 51,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "50": {
+          "round": 50,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 50,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "49": {
+          "round": 49,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 49,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "48": {
+          "round": 48,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 48,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "47": {
+          "round": 47,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 47,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "46": {
+          "round": 46,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 46,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "45": {
+          "round": 45,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 45,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "44": {
+          "round": 44,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 44,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "43": {
+          "round": 43,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 43,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "42": {
+          "round": 42,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 42,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "41": {
+          "round": 41,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 41,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "40": {
+          "round": 40,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 40,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "39": {
+          "round": 39,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 39,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "38": {
+          "round": 38,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 38,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "37": {
+          "round": 37,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 37,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "36": {
+          "round": 36,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 36,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "35": {
+          "round": 35,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 35,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "34": {
+          "round": 34,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 34,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "33": {
+          "round": 33,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 33,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "32": {
+          "round": 32,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 32,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "31": {
+          "round": 31,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 31,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "30": {
+          "round": 30,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 30,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "29": {
+          "round": 29,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 29,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "28": {
+          "round": 28,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 28,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "27": {
+          "round": 27,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 27,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "26": {
+          "round": 26,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 26,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "25": {
+          "round": 25,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 25,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "24": {
+          "round": 24,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 24,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "23": {
+          "round": 23,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 23,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "22": {
+          "round": 22,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 22,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "21": {
+          "round": 21,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 21,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "20": {
+          "round": 20,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 20,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "19": {
+          "round": 19,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 19,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "18": {
+          "round": 18,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 18,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "17": {
+          "round": 17,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 17,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "16": {
+          "round": 16,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 16,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "15": {
+          "round": 15,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 15,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "14": {
+          "round": 14,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 14,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "13": {
+          "round": 13,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 13,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "12": {
+          "round": 12,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 12,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "11": {
+          "round": 11,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 11,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "10": {
+          "round": 10,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 10,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "9": {
+          "round": 9,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 9,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "8": {
+          "round": 8,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 8,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "7": {
+          "round": 7,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 7,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "6": {
+          "round": 6,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 6,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "5": {
+          "round": 5,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 5,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "4": {
+          "round": 4,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 4,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "3": {
+          "round": 3,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 3,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "2": {
+          "round": 2,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 2,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "1": {
+          "round": 1,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 1,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "0": {
+          "round": 0,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 0,
+          "ops_executed": 7,
+          "ops_saved": 0
+        }
+      }
+    },
+    "words7_6": {
+      "scenario": "words7_6",
+      "description": "Top 64 bits (S7, S6)",
+      "hash2_rounds_pruned": 2,
+      "hash2_ops_saved": 20,
+      "hash1_output_words_needed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "all_hash1_words_needed": true,
+      "hash1_rounds_pruned": 0,
+      "total_logical_ops_saved": 20,
+      "theoretical_effective_ops": 3068,
+      "theoretical_reduction_pct": 0.6476683937823834,
+      "hash2_rounds": {
+        "63": {
+          "round": 63,
+          "is_needed": false,
+          "need_T1": false,
+          "need_T2": false,
+          "required_state_words": [
+            "f",
+            "g"
+          ],
+          "required_state_bits": 64,
+          "required_schedule_word": null,
+          "ops_executed": 0,
+          "ops_saved": 6
+        },
+        "62": {
+          "round": 62,
+          "is_needed": false,
+          "need_T1": false,
+          "need_T2": false,
+          "required_state_words": [
+            "e",
+            "f"
+          ],
+          "required_state_bits": 64,
+          "required_schedule_word": null,
+          "ops_executed": 0,
+          "ops_saved": 6
+        },
+        "61": {
+          "round": 61,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": false,
+          "required_state_words": [
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 160,
+          "required_schedule_word": 61,
+          "ops_executed": 4,
+          "ops_saved": 2
+        },
+        "60": {
+          "round": 60,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": false,
+          "required_state_words": [
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 192,
+          "required_schedule_word": 60,
+          "ops_executed": 4,
+          "ops_saved": 2
+        },
+        "59": {
+          "round": 59,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": false,
+          "required_state_words": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 224,
+          "required_schedule_word": 59,
+          "ops_executed": 4,
+          "ops_saved": 2
+        },
+        "58": {
+          "round": 58,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": false,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 58,
+          "ops_executed": 4,
+          "ops_saved": 2
+        },
+        "57": {
+          "round": 57,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 57,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "56": {
+          "round": 56,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 56,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "55": {
+          "round": 55,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 55,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "54": {
+          "round": 54,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 54,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "53": {
+          "round": 53,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 53,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "52": {
+          "round": 52,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 52,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "51": {
+          "round": 51,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 51,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "50": {
+          "round": 50,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 50,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "49": {
+          "round": 49,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 49,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "48": {
+          "round": 48,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 48,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "47": {
+          "round": 47,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 47,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "46": {
+          "round": 46,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 46,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "45": {
+          "round": 45,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 45,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "44": {
+          "round": 44,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 44,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "43": {
+          "round": 43,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 43,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "42": {
+          "round": 42,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 42,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "41": {
+          "round": 41,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 41,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "40": {
+          "round": 40,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 40,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "39": {
+          "round": 39,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 39,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "38": {
+          "round": 38,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 38,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "37": {
+          "round": 37,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 37,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "36": {
+          "round": 36,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 36,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "35": {
+          "round": 35,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 35,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "34": {
+          "round": 34,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 34,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "33": {
+          "round": 33,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 33,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "32": {
+          "round": 32,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 32,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "31": {
+          "round": 31,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 31,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "30": {
+          "round": 30,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 30,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "29": {
+          "round": 29,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 29,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "28": {
+          "round": 28,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 28,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "27": {
+          "round": 27,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 27,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "26": {
+          "round": 26,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 26,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "25": {
+          "round": 25,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 25,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "24": {
+          "round": 24,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 24,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "23": {
+          "round": 23,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 23,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "22": {
+          "round": 22,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 22,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "21": {
+          "round": 21,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 21,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "20": {
+          "round": 20,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 20,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "19": {
+          "round": 19,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 19,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "18": {
+          "round": 18,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 18,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "17": {
+          "round": 17,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 17,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "16": {
+          "round": 16,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 16,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "15": {
+          "round": 15,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 15,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "14": {
+          "round": 14,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 14,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "13": {
+          "round": 13,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 13,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "12": {
+          "round": 12,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 12,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "11": {
+          "round": 11,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 11,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "10": {
+          "round": 10,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 10,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "9": {
+          "round": 9,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 9,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "8": {
+          "round": 8,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 8,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "7": {
+          "round": 7,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 7,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "6": {
+          "round": 6,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 6,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "5": {
+          "round": 5,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 5,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "4": {
+          "round": 4,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 4,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "3": {
+          "round": 3,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 3,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "2": {
+          "round": 2,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 2,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "1": {
+          "round": 1,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 1,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "0": {
+          "round": 0,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 0,
+          "ops_executed": 7,
+          "ops_saved": 0
+        }
+      }
+    },
+    "words7_6_5": {
+      "scenario": "words7_6_5",
+      "description": "Top 96 bits (S7, S6, S5)",
+      "hash2_rounds_pruned": 1,
+      "hash2_ops_saved": 14,
+      "hash1_output_words_needed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "all_hash1_words_needed": true,
+      "hash1_rounds_pruned": 0,
+      "total_logical_ops_saved": 14,
+      "theoretical_effective_ops": 3074,
+      "theoretical_reduction_pct": 0.45336787564766834,
+      "hash2_rounds": {
+        "63": {
+          "round": 63,
+          "is_needed": false,
+          "need_T1": false,
+          "need_T2": false,
+          "required_state_words": [
+            "e",
+            "f",
+            "g"
+          ],
+          "required_state_bits": 96,
+          "required_schedule_word": null,
+          "ops_executed": 0,
+          "ops_saved": 6
+        },
+        "62": {
+          "round": 62,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": false,
+          "required_state_words": [
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 160,
+          "required_schedule_word": 62,
+          "ops_executed": 4,
+          "ops_saved": 2
+        },
+        "61": {
+          "round": 61,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": false,
+          "required_state_words": [
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 192,
+          "required_schedule_word": 61,
+          "ops_executed": 4,
+          "ops_saved": 2
+        },
+        "60": {
+          "round": 60,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": false,
+          "required_state_words": [
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 224,
+          "required_schedule_word": 60,
+          "ops_executed": 4,
+          "ops_saved": 2
+        },
+        "59": {
+          "round": 59,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": false,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 59,
+          "ops_executed": 4,
+          "ops_saved": 2
+        },
+        "58": {
+          "round": 58,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 58,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "57": {
+          "round": 57,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 57,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "56": {
+          "round": 56,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 56,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "55": {
+          "round": 55,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 55,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "54": {
+          "round": 54,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 54,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "53": {
+          "round": 53,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 53,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "52": {
+          "round": 52,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 52,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "51": {
+          "round": 51,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 51,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "50": {
+          "round": 50,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 50,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "49": {
+          "round": 49,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 49,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "48": {
+          "round": 48,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 48,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "47": {
+          "round": 47,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 47,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "46": {
+          "round": 46,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 46,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "45": {
+          "round": 45,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 45,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "44": {
+          "round": 44,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 44,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "43": {
+          "round": 43,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 43,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "42": {
+          "round": 42,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 42,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "41": {
+          "round": 41,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 41,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "40": {
+          "round": 40,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 40,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "39": {
+          "round": 39,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 39,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "38": {
+          "round": 38,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 38,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "37": {
+          "round": 37,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 37,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "36": {
+          "round": 36,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 36,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "35": {
+          "round": 35,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 35,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "34": {
+          "round": 34,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 34,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "33": {
+          "round": 33,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 33,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "32": {
+          "round": 32,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 32,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "31": {
+          "round": 31,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 31,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "30": {
+          "round": 30,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 30,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "29": {
+          "round": 29,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 29,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "28": {
+          "round": 28,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 28,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "27": {
+          "round": 27,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 27,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "26": {
+          "round": 26,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 26,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "25": {
+          "round": 25,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 25,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "24": {
+          "round": 24,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 24,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "23": {
+          "round": 23,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 23,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "22": {
+          "round": 22,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 22,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "21": {
+          "round": 21,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 21,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "20": {
+          "round": 20,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 20,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "19": {
+          "round": 19,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 19,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "18": {
+          "round": 18,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 18,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "17": {
+          "round": 17,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 17,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "16": {
+          "round": 16,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 16,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "15": {
+          "round": 15,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 15,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "14": {
+          "round": 14,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 14,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "13": {
+          "round": 13,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 13,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "12": {
+          "round": 12,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 12,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "11": {
+          "round": 11,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 11,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "10": {
+          "round": 10,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 10,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "9": {
+          "round": 9,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 9,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "8": {
+          "round": 8,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 8,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "7": {
+          "round": 7,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 7,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "6": {
+          "round": 6,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 6,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "5": {
+          "round": 5,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 5,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "4": {
+          "round": 4,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 4,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "3": {
+          "round": 3,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 3,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "2": {
+          "round": 2,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 2,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "1": {
+          "round": 1,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 1,
+          "ops_executed": 7,
+          "ops_saved": 0
+        },
+        "0": {
+          "round": 0,
+          "is_needed": true,
+          "need_T1": true,
+          "need_T2": true,
+          "required_state_words": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "required_state_bits": 256,
+          "required_schedule_word": 0,
+          "ops_executed": 7,
+          "ops_saved": 0
+        }
+      }
+    }
+  },
+  "authoritative_finding": "Exact backward slicing demonstrates that if ONLY Word 7 (S7) is evaluated for early rejection, rounds 61, 62, and 63 of Hash 2 can be pruned (3 rounds saved, plus T2(60) omitted). However, because Hash 2 message expansion requires all 8 words of Hash 1 output, Hash 1 CANNOT be sliced (0 rounds pruned in Hash 1). Maximum theoretical logical operation saving is 28 operations out of 3088 (0.91% reduction). Full physical execution accounting must now determine if dispatch/branch overhead consumes this 0.91% saving."
+}

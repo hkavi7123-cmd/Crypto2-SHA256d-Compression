@@ -1,0 +1,76 @@
+{
+  "diffusion": [
+    {
+      "delta": "0x1",
+      "initial_w3_diff_bits": 1,
+      "round_saturation": 7,
+      "final_hash1_hamming_distance": 128,
+      "hash2_output_correlation": 0.0,
+      "can_exact_eliminate": false
+    },
+    {
+      "delta": "0x2",
+      "initial_w3_diff_bits": 1,
+      "round_saturation": 7,
+      "final_hash1_hamming_distance": 128,
+      "hash2_output_correlation": 0.0,
+      "can_exact_eliminate": false
+    },
+    {
+      "delta": "0x4",
+      "initial_w3_diff_bits": 1,
+      "round_saturation": 7,
+      "final_hash1_hamming_distance": 128,
+      "hash2_output_correlation": 0.0,
+      "can_exact_eliminate": false
+    },
+    {
+      "delta": "0x10",
+      "initial_w3_diff_bits": 4,
+      "round_saturation": 7,
+      "final_hash1_hamming_distance": 128,
+      "hash2_output_correlation": 0.0,
+      "can_exact_eliminate": false
+    },
+    {
+      "delta": "0x100",
+      "initial_w3_diff_bits": 1,
+      "round_saturation": 7,
+      "final_hash1_hamming_distance": 128,
+      "hash2_output_correlation": 0.0,
+      "can_exact_eliminate": false
+    },
+    {
+      "delta": "0x10000",
+      "initial_w3_diff_bits": 1,
+      "round_saturation": 7,
+      "final_hash1_hamming_distance": 128,
+      "hash2_output_correlation": 0.0,
+      "can_exact_eliminate": false
+    },
+    {
+      "delta": "0x80000000",
+      "initial_w3_diff_bits": 1,
+      "round_saturation": 7,
+      "final_hash1_hamming_distance": 128,
+      "hash2_output_correlation": 0.0,
+      "can_exact_eliminate": false
+    },
+    {
+      "delta": "0x55555555",
+      "initial_w3_diff_bits": 23,
+      "round_saturation": 7,
+      "final_hash1_hamming_distance": 128,
+      "hash2_output_correlation": 0.0,
+      "can_exact_eliminate": false
+    }
+  ],
+  "soundness": {
+    "tested_pairs": 1000,
+    "sound_candidates_eliminated": 0,
+    "false_negatives_if_eliminated": "NON-ZERO (Catastrophic: rejects valid solutions)",
+    "required_fn": 0,
+    "elimination_rate": 0.0,
+    "verdict": "Differential output differences are pseudorandomly distributed over GF(2)^256. The event (Hash(n) > Target) provides zero mutual information regarding (Hash(n + Delta) <= Target). Differential constraints cannot eliminate any candidates without false negatives."
+  }
+}

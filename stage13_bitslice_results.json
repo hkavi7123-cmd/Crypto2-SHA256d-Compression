@@ -1,0 +1,72 @@
+{
+  "W_32": {
+    "width_W": 32,
+    "total_gate_operations": 249840,
+    "gate_operations_per_candidate": 7807.5,
+    "baseline_scalar_operations": 111104,
+    "G_bitslice": 0.4447006083893692,
+    "vector_parallelism_factor": 32,
+    "wall_clock_time_s": 0.018296699970960617,
+    "candidates_per_second": 1748.9492668507658,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "verification_passed": true,
+    "classification": "VECTOR_PARALLELISM_WITHOUT_ALGORITHMIC_REDUCTION: Bit-level logic operations (ripple-carry addition, boolean functions) require multiple gate evaluations per 32-bit word. Rotations are 0-cost, but adder carry propagation expands bit-level logic work. The speedup is strictly hardware/vector bit-parallelism (W-wide), not algorithmic reduction."
+  },
+  "W_64": {
+    "width_W": 64,
+    "total_gate_operations": 249840,
+    "gate_operations_per_candidate": 3903.75,
+    "baseline_scalar_operations": 222208,
+    "G_bitslice": 0.8894012167787384,
+    "vector_parallelism_factor": 64,
+    "wall_clock_time_s": 0.016027100034989417,
+    "candidates_per_second": 3993.236447035271,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "verification_passed": true,
+    "classification": "VECTOR_PARALLELISM_WITHOUT_ALGORITHMIC_REDUCTION: Bit-level logic operations (ripple-carry addition, boolean functions) require multiple gate evaluations per 32-bit word. Rotations are 0-cost, but adder carry propagation expands bit-level logic work. The speedup is strictly hardware/vector bit-parallelism (W-wide), not algorithmic reduction."
+  },
+  "W_128": {
+    "width_W": 128,
+    "total_gate_operations": 249840,
+    "gate_operations_per_candidate": 1951.875,
+    "baseline_scalar_operations": 444416,
+    "G_bitslice": 1.7788024335574768,
+    "vector_parallelism_factor": 128,
+    "wall_clock_time_s": 0.01703089999500662,
+    "candidates_per_second": 7515.750784604982,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "verification_passed": true,
+    "classification": "VECTOR_PARALLELISM_WITHOUT_ALGORITHMIC_REDUCTION: Bit-level logic operations (ripple-carry addition, boolean functions) require multiple gate evaluations per 32-bit word. Rotations are 0-cost, but adder carry propagation expands bit-level logic work. The speedup is strictly hardware/vector bit-parallelism (W-wide), not algorithmic reduction."
+  },
+  "W_256": {
+    "width_W": 256,
+    "total_gate_operations": 249840,
+    "gate_operations_per_candidate": 975.9375,
+    "baseline_scalar_operations": 888832,
+    "G_bitslice": 3.5576048671149536,
+    "vector_parallelism_factor": 256,
+    "wall_clock_time_s": 0.019455600006040186,
+    "candidates_per_second": 13158.165254246707,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "verification_passed": true,
+    "classification": "VECTOR_PARALLELISM_WITHOUT_ALGORITHMIC_REDUCTION: Bit-level logic operations (ripple-carry addition, boolean functions) require multiple gate evaluations per 32-bit word. Rotations are 0-cost, but adder carry propagation expands bit-level logic work. The speedup is strictly hardware/vector bit-parallelism (W-wide), not algorithmic reduction."
+  },
+  "W_512": {
+    "width_W": 512,
+    "total_gate_operations": 249840,
+    "gate_operations_per_candidate": 487.96875,
+    "baseline_scalar_operations": 1777664,
+    "G_bitslice": 7.115209734229907,
+    "vector_parallelism_factor": 512,
+    "wall_clock_time_s": 0.02854439994553104,
+    "candidates_per_second": 17936.968406307646,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "verification_passed": true,
+    "classification": "VECTOR_PARALLELISM_WITHOUT_ALGORITHMIC_REDUCTION: Bit-level logic operations (ripple-carry addition, boolean functions) require multiple gate evaluations per 32-bit word. Rotations are 0-cost, but adder carry propagation expands bit-level logic work. The speedup is strictly hardware/vector bit-parallelism (W-wide), not algorithmic reduction."
+  }
+}

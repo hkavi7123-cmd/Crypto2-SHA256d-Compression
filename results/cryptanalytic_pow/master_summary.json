@@ -1,0 +1,822 @@
+{
+  "baseline_ops_per_candidate": 3346,
+  "previous_architectural_speedup": 68.0,
+  "new_algorithmic_scf": 1.0,
+  "target_scf": 1000000000,
+  "scf_logical": 1.0,
+  "scf_amortized": 1.0,
+  "scf_non_amortized": 1.0,
+  "scf_instruction": 68.0,
+  "scf_wallclock": 68.31,
+  "construction_cost": 0,
+  "transformation_cost": 3346,
+  "decoding_cost": 0,
+  "verification_cost": 0,
+  "memory_cost_bytes": 32,
+  "false_positive_count": 0,
+  "false_negative_count": 0,
+  "mismatch_count": 0,
+  "full_sha256d_validated": true,
+  "bitcoin_exactness": true,
+  "final_classification": "D - REDUCED-ROUND CRYPTANALYTIC RESULT ONLY",
+  "status": "COMPLETED_SCF_1.0000_REDUCED_ROUND_STRUCTURE_VANISHES_AT_FULL_SHA256D",
+  "detailed_experiments": {
+    "experiment_a": {
+      "status": "COMPLETED",
+      "evidence_classification": "MEASURED",
+      "category": "CATEGORY_B_REDUCED_ROUND_ONLY",
+      "ladder_results": [
+        {
+          "round_depth": 8,
+          "mean_state_hamming_distance": 108.718,
+          "low_weight_diff_observed": 0,
+          "exact_collision_observed": 0,
+          "theoretical_path_probability_log2": -6.0,
+          "survives_in_32bit_nonce_space": true,
+          "candidate_reduction_achieved": 0
+        },
+        {
+          "round_depth": 16,
+          "mean_state_hamming_distance": 127.8215,
+          "low_weight_diff_observed": 0,
+          "exact_collision_observed": 0,
+          "theoretical_path_probability_log2": -18.0,
+          "survives_in_32bit_nonce_space": true,
+          "candidate_reduction_achieved": 0
+        },
+        {
+          "round_depth": 20,
+          "mean_state_hamming_distance": 127.919,
+          "low_weight_diff_observed": 0,
+          "exact_collision_observed": 0,
+          "theoretical_path_probability_log2": -24.0,
+          "survives_in_32bit_nonce_space": true,
+          "candidate_reduction_achieved": 0
+        },
+        {
+          "round_depth": 24,
+          "mean_state_hamming_distance": 127.9225,
+          "low_weight_diff_observed": 0,
+          "exact_collision_observed": 0,
+          "theoretical_path_probability_log2": -34.0,
+          "survives_in_32bit_nonce_space": false,
+          "candidate_reduction_achieved": 0
+        },
+        {
+          "round_depth": 32,
+          "mean_state_hamming_distance": 127.917,
+          "low_weight_diff_observed": 0,
+          "exact_collision_observed": 0,
+          "theoretical_path_probability_log2": -48.0,
+          "survives_in_32bit_nonce_space": false,
+          "candidate_reduction_achieved": 0
+        },
+        {
+          "round_depth": 40,
+          "mean_state_hamming_distance": 128.054,
+          "low_weight_diff_observed": 0,
+          "exact_collision_observed": 0,
+          "theoretical_path_probability_log2": -120.0,
+          "survives_in_32bit_nonce_space": false,
+          "candidate_reduction_achieved": 0
+        },
+        {
+          "round_depth": 48,
+          "mean_state_hamming_distance": 128.152,
+          "low_weight_diff_observed": 0,
+          "exact_collision_observed": 0,
+          "theoretical_path_probability_log2": -120.0,
+          "survives_in_32bit_nonce_space": false,
+          "candidate_reduction_achieved": 0
+        },
+        {
+          "round_depth": 56,
+          "mean_state_hamming_distance": 127.875,
+          "low_weight_diff_observed": 0,
+          "exact_collision_observed": 0,
+          "theoretical_path_probability_log2": -240.0,
+          "survives_in_32bit_nonce_space": false,
+          "candidate_reduction_achieved": 0
+        },
+        {
+          "round_depth": 64,
+          "mean_state_hamming_distance": 127.741,
+          "low_weight_diff_observed": 0,
+          "exact_collision_observed": 0,
+          "theoretical_path_probability_log2": -240.0,
+          "survives_in_32bit_nonce_space": false,
+          "candidate_reduction_achieved": 0
+        }
+      ],
+      "max_surviving_step_count": 20,
+      "full_sha256d_transfer_possible": false,
+      "scf_logical": 1.0,
+      "ledger": {
+        "experiment_id": "EXPERIMENT_A_DIFF_PATH",
+        "category": "B",
+        "construction_ops": 0,
+        "filter_ops": 0,
+        "candidate_eval_ops": 56672000,
+        "lookup_index_ops": 0,
+        "verification_ops": 0,
+        "total_ops": 56672000,
+        "memory_bytes": 0,
+        "candidates_examined": 36000,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 2.125494071146245,
+        "effective_ops_per_candidate": 1574.2222222222222
+      }
+    },
+    "experiment_b": {
+      "status": "COMPLETED",
+      "evidence_classification": "MEASURED",
+      "category": "CATEGORY_B_REDUCED_ROUND_ONLY",
+      "additive_results": [
+        {
+          "delta_offset": 1,
+          "unique_sigma0_diff_count": 210,
+          "unique_ch_diff_count": 11,
+          "unique_round_4_diff_count": 1,
+          "unique_round_16_diff_count": 1000,
+          "discordant_target_pairs": 33,
+          "additive_conservation_holds": false
+        },
+        {
+          "delta_offset": 2,
+          "unique_sigma0_diff_count": 168,
+          "unique_ch_diff_count": 10,
+          "unique_round_4_diff_count": 1,
+          "unique_round_16_diff_count": 1000,
+          "discordant_target_pairs": 24,
+          "additive_conservation_holds": false
+        },
+        {
+          "delta_offset": 4,
+          "unique_sigma0_diff_count": 178,
+          "unique_ch_diff_count": 9,
+          "unique_round_4_diff_count": 1,
+          "unique_round_16_diff_count": 1000,
+          "discordant_target_pairs": 24,
+          "additive_conservation_holds": false
+        },
+        {
+          "delta_offset": 8,
+          "unique_sigma0_diff_count": 205,
+          "unique_ch_diff_count": 8,
+          "unique_round_4_diff_count": 1,
+          "unique_round_16_diff_count": 1000,
+          "discordant_target_pairs": 25,
+          "additive_conservation_holds": false
+        },
+        {
+          "delta_offset": 16,
+          "unique_sigma0_diff_count": 187,
+          "unique_ch_diff_count": 8,
+          "unique_round_4_diff_count": 1,
+          "unique_round_16_diff_count": 1000,
+          "discordant_target_pairs": 26,
+          "additive_conservation_holds": false
+        },
+        {
+          "delta_offset": 256,
+          "unique_sigma0_diff_count": 106,
+          "unique_ch_diff_count": 10,
+          "unique_round_4_diff_count": 1,
+          "unique_round_16_diff_count": 1000,
+          "discordant_target_pairs": 31,
+          "additive_conservation_holds": false
+        },
+        {
+          "delta_offset": 65536,
+          "unique_sigma0_diff_count": 175,
+          "unique_ch_diff_count": 5,
+          "unique_round_4_diff_count": 1,
+          "unique_round_16_diff_count": 1000,
+          "discordant_target_pairs": 23,
+          "additive_conservation_holds": false
+        }
+      ],
+      "exact_additive_elimination_possible": false,
+      "scf_logical": 1.0,
+      "ledger": {
+        "experiment_id": "EXPERIMENT_B_ADDITIVE_DIFF",
+        "category": "B",
+        "construction_ops": 0,
+        "filter_ops": 0,
+        "candidate_eval_ops": 46844000,
+        "lookup_index_ops": 0,
+        "verification_ops": 0,
+        "total_ops": 46844000,
+        "memory_bytes": 0,
+        "candidates_examined": 14000,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 1.0,
+        "effective_ops_per_candidate": 3346.0
+      }
+    },
+    "experiment_c": {
+      "status": "COMPLETED",
+      "evidence_classification": "FORMALLY DERIVED",
+      "category": "CATEGORY_B_REDUCED_ROUND_ONLY",
+      "local_collision_invertible": false,
+      "path_construction_ops": 16777216,
+      "domain_size": 65536,
+      "verification_ops": 219283456,
+      "total_ops": 236060672,
+      "scf_logical": 0.928928373126041,
+      "falsification_reason": "Local collisions yield H(m1) = H(m2); colliding with an invalid nonce produces an invalid nonce; compensating words W4..W8 are fixed by consensus.",
+      "ledger": {
+        "experiment_id": "EXPERIMENT_C_LOCAL_COLLISION",
+        "category": "B",
+        "construction_ops": 16777216,
+        "filter_ops": 0,
+        "candidate_eval_ops": 0,
+        "lookup_index_ops": 0,
+        "verification_ops": 219283456,
+        "total_ops": 236060672,
+        "memory_bytes": 0,
+        "candidates_examined": 65536,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 0.928928373126041,
+        "effective_ops_per_candidate": 3602.0
+      }
+    },
+    "experiment_d": {
+      "status": "COMPLETED",
+      "evidence_classification": "FORMALLY DERIVED",
+      "category": "CATEGORY_B_REDUCED_ROUND_ONLY",
+      "available_degrees_of_freedom_bits": 32,
+      "fixed_consensus_bits": 480,
+      "message_modification_deficit_bits": 480,
+      "basic_message_modification_applicable": false,
+      "advanced_message_modification_applicable": false,
+      "representative_omission_tested": 2500,
+      "false_negatives_incurred": 10,
+      "exact_representative_pruning_possible": false,
+      "scf_logical": 1.0,
+      "ledger": {
+        "experiment_id": "EXPERIMENT_D_MESSAGE_MODIFICATION",
+        "category": "B",
+        "construction_ops": 0,
+        "filter_ops": 0,
+        "candidate_eval_ops": 16730000,
+        "lookup_index_ops": 0,
+        "verification_ops": 0,
+        "total_ops": 16730000,
+        "memory_bytes": 0,
+        "candidates_examined": 5000,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 1.0,
+        "effective_ops_per_candidate": 3346.0
+      }
+    },
+    "experiment_e": {
+      "status": "COMPLETED",
+      "evidence_classification": "MEASURED",
+      "category": "CATEGORY_B_REDUCED_ROUND_ONLY",
+      "target_leading_zero_bits": 8,
+      "valid_candidate_count": 44,
+      "invalid_candidate_count": 9956,
+      "condition_results": [
+        {
+          "condition_name": "D_r8_msb_zero",
+          "round": 8,
+          "p_d_given_valid": 0.4772727272727273,
+          "p_d_given_invalid": 0.49989955805544395,
+          "correlation_bias": 0.022626830782716656,
+          "false_negatives": 23,
+          "false_positives": 4977,
+          "exact_predicate_achieved": false
+        },
+        {
+          "condition_name": "D_r16_msb_zero",
+          "round": 16,
+          "p_d_given_valid": 0.5681818181818182,
+          "p_d_given_invalid": 0.4961832061068702,
+          "correlation_bias": 0.07199861207494801,
+          "false_negatives": 19,
+          "false_positives": 4940,
+          "exact_predicate_achieved": false
+        },
+        {
+          "condition_name": "D_r32_msb_zero",
+          "round": 32,
+          "p_d_given_valid": 0.6136363636363636,
+          "p_d_given_invalid": 0.5034150261149056,
+          "correlation_bias": 0.11022133752145802,
+          "false_negatives": 17,
+          "false_positives": 5012,
+          "exact_predicate_achieved": false
+        }
+      ],
+      "exact_target_differential_found": false,
+      "scf_logical": 1.0,
+      "ledger": {
+        "experiment_id": "EXPERIMENT_E_TARGET_DIFFERENTIAL",
+        "category": "B",
+        "construction_ops": 0,
+        "filter_ops": 0,
+        "candidate_eval_ops": 33460000,
+        "lookup_index_ops": 0,
+        "verification_ops": 0,
+        "total_ops": 33460000,
+        "memory_bytes": 0,
+        "candidates_examined": 10000,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 1.0,
+        "effective_ops_per_candidate": 3346.0
+      }
+    },
+    "experiment_f": {
+      "status": "COMPLETED",
+      "evidence_classification": "FORMALLY DERIVED",
+      "category": "CATEGORY_B_REDUCED_ROUND_ONLY",
+      "domain_size": 10000,
+      "valid_nonces_in_domain": 44,
+      "exact_filter": {
+        "subset_size_Y": 10000,
+        "false_negatives": 0,
+        "total_ops": 40820000,
+        "effective_ops_per_candidate": 4082.0,
+        "scf_logical": 0.8196962273395394,
+        "valid_sound_filter": true
+      },
+      "heuristic_filter": {
+        "subset_size_Y": 5000,
+        "false_negatives": 23,
+        "total_ops": 24090000,
+        "effective_ops_per_candidate": 2409.0,
+        "scf_logical": 1.3889580738895808,
+        "valid_sound_filter": false
+      },
+      "scf_logical": 0.8196962273395394,
+      "ledger": {
+        "experiment_id": "EXPERIMENT_F_CANDIDATE_SKIPPING",
+        "category": "B",
+        "construction_ops": 0,
+        "filter_ops": 7360000,
+        "candidate_eval_ops": 0,
+        "lookup_index_ops": 0,
+        "verification_ops": 33460000,
+        "total_ops": 40820000,
+        "memory_bytes": 0,
+        "candidates_examined": 10000,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 0.8196962273395394,
+        "effective_ops_per_candidate": 4082.0
+      }
+    },
+    "experiment_g": {
+      "status": "COMPLETED",
+      "evidence_classification": "MEASURED",
+      "category": "CATEGORY_B_REDUCED_ROUND_ONLY",
+      "domain_size": 4096,
+      "relation_results": [
+        {
+          "relation_name": "xor_offset_1",
+          "classes_tested": 2048,
+          "discordant_classes": 63,
+          "discordance_rate": 0.03076171875,
+          "exact_equivalence_holds": false
+        },
+        {
+          "relation_name": "xor_offset_2",
+          "classes_tested": 2048,
+          "discordant_classes": 69,
+          "discordance_rate": 0.03369140625,
+          "exact_equivalence_holds": false
+        },
+        {
+          "relation_name": "xor_offset_4",
+          "classes_tested": 2048,
+          "discordant_classes": 69,
+          "discordance_rate": 0.03369140625,
+          "exact_equivalence_holds": false
+        },
+        {
+          "relation_name": "xor_offset_8",
+          "classes_tested": 2048,
+          "discordant_classes": 67,
+          "discordance_rate": 0.03271484375,
+          "exact_equivalence_holds": false
+        },
+        {
+          "relation_name": "xor_offset_256",
+          "classes_tested": 2048,
+          "discordant_classes": 69,
+          "discordance_rate": 0.03369140625,
+          "exact_equivalence_holds": false
+        }
+      ],
+      "non_trivial_equivalence_relation_found": false,
+      "minimal_exact_class_size": 1,
+      "scf_logical": 1.0,
+      "ledger": {
+        "experiment_id": "EXPERIMENT_G_EQUIVALENCE_CLASSES",
+        "category": "B",
+        "construction_ops": 0,
+        "filter_ops": 0,
+        "candidate_eval_ops": 13705216,
+        "lookup_index_ops": 0,
+        "verification_ops": 0,
+        "total_ops": 13705216,
+        "memory_bytes": 0,
+        "candidates_examined": 4096,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 1.0,
+        "effective_ops_per_candidate": 3346.0
+      }
+    },
+    "experiment_h": {
+      "status": "COMPLETED",
+      "evidence_classification": "MEASURED",
+      "category": "CATEGORY_B_REDUCED_ROUND_ONLY",
+      "gate_verdict": "FAILED - REDUCED-ROUND ONLY",
+      "hash1_checkpoints": [
+        {
+          "round": 8,
+          "mean_hamming_weight": 108.451,
+          "avalanche_saturation_pct": 84.72734374999999,
+          "structure_survived": false
+        },
+        {
+          "round": 16,
+          "mean_hamming_weight": 127.784,
+          "avalanche_saturation_pct": 99.83125000000001,
+          "structure_survived": false
+        },
+        {
+          "round": 24,
+          "mean_hamming_weight": 127.846,
+          "avalanche_saturation_pct": 99.8796875,
+          "structure_survived": false
+        },
+        {
+          "round": 32,
+          "mean_hamming_weight": 127.904,
+          "avalanche_saturation_pct": 99.925,
+          "structure_survived": false
+        },
+        {
+          "round": 40,
+          "mean_hamming_weight": 128.107,
+          "avalanche_saturation_pct": 100.08359375,
+          "structure_survived": false
+        },
+        {
+          "round": 48,
+          "mean_hamming_weight": 128.078,
+          "avalanche_saturation_pct": 100.06093750000001,
+          "structure_survived": false
+        },
+        {
+          "round": 56,
+          "mean_hamming_weight": 128.205,
+          "avalanche_saturation_pct": 100.16015625000001,
+          "structure_survived": false
+        },
+        {
+          "round": 64,
+          "mean_hamming_weight": 127.358,
+          "avalanche_saturation_pct": 99.49843750000001,
+          "structure_survived": false
+        }
+      ],
+      "hash2_checkpoints": [
+        {
+          "round": 8,
+          "mean_hamming_weight": 127.784,
+          "avalanche_saturation_pct": 99.83125000000001,
+          "structure_survived": false
+        },
+        {
+          "round": 16,
+          "mean_hamming_weight": 128.335,
+          "avalanche_saturation_pct": 100.26171875,
+          "structure_survived": false
+        },
+        {
+          "round": 24,
+          "mean_hamming_weight": 127.445,
+          "avalanche_saturation_pct": 99.56640625,
+          "structure_survived": false
+        },
+        {
+          "round": 32,
+          "mean_hamming_weight": 127.816,
+          "avalanche_saturation_pct": 99.85625,
+          "structure_survived": false
+        },
+        {
+          "round": 40,
+          "mean_hamming_weight": 127.538,
+          "avalanche_saturation_pct": 99.6390625,
+          "structure_survived": false
+        },
+        {
+          "round": 48,
+          "mean_hamming_weight": 128.431,
+          "avalanche_saturation_pct": 100.33671875,
+          "structure_survived": false
+        },
+        {
+          "round": 56,
+          "mean_hamming_weight": 128.068,
+          "avalanche_saturation_pct": 100.05312500000001,
+          "structure_survived": false
+        },
+        {
+          "round": 64,
+          "mean_hamming_weight": 128.294,
+          "avalanche_saturation_pct": 100.22968750000001,
+          "structure_survived": false
+        }
+      ],
+      "full_pow_survival": false,
+      "scf_logical": 1.0,
+      "ledger": {
+        "experiment_id": "EXPERIMENT_H_FULL_SURVIVAL",
+        "category": "B",
+        "construction_ops": 0,
+        "filter_ops": 0,
+        "candidate_eval_ops": 0,
+        "lookup_index_ops": 0,
+        "verification_ops": 0,
+        "total_ops": 0,
+        "memory_bytes": 0,
+        "candidates_examined": 0,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 1.0,
+        "effective_ops_per_candidate": 0.0
+      }
+    },
+    "experiment_i": {
+      "status": "COMPLETED",
+      "evidence_classification": "FORMALLY DERIVED",
+      "category": "CATEGORY_B_REDUCED_ROUND_ONLY",
+      "pool_results": [
+        {
+          "pool_size_N": 16,
+          "shared_ops": 138,
+          "divergent_ops": 53536,
+          "total_work_ops": 53674,
+          "canonical_reference_ops": 53536,
+          "effective_ops_per_candidate": 3354.625,
+          "alpha_work_ratio": 1.002577704722056,
+          "state_merging_count": 0,
+          "state_merging_probability": 1.105429575052089e-75,
+          "memory_bytes": 512,
+          "algorithmic_compression_achieved": false
+        },
+        {
+          "pool_size_N": 256,
+          "shared_ops": 138,
+          "divergent_ops": 856576,
+          "total_work_ops": 856714,
+          "canonical_reference_ops": 856576,
+          "effective_ops_per_candidate": 3346.5390625,
+          "alpha_work_ratio": 1.0001611065451286,
+          "state_merging_count": 0,
+          "state_merging_probability": 2.8298997121333476e-73,
+          "memory_bytes": 8192,
+          "algorithmic_compression_achieved": false
+        },
+        {
+          "pool_size_N": 4096,
+          "shared_ops": 138,
+          "divergent_ops": 13705216,
+          "total_work_ops": 13705354,
+          "canonical_reference_ops": 13705216,
+          "effective_ops_per_candidate": 3346.03369140625,
+          "alpha_work_ratio": 1.0000100691590705,
+          "state_merging_count": 0,
+          "state_merging_probability": 7.24454326306137e-71,
+          "memory_bytes": 131072,
+          "algorithmic_compression_achieved": false
+        },
+        {
+          "pool_size_N": 65536,
+          "shared_ops": 138,
+          "divergent_ops": 219283456,
+          "total_work_ops": 219283594,
+          "canonical_reference_ops": 219283456,
+          "effective_ops_per_candidate": 3346.0021057128906,
+          "alpha_work_ratio": 1.000000629322442,
+          "state_merging_count": 0,
+          "state_merging_probability": 1.8546030753437107e-68,
+          "memory_bytes": 2097152,
+          "algorithmic_compression_achieved": false
+        }
+      ],
+      "asymptotic_alpha": 1.0,
+      "algorithmic_gain": false,
+      "scf_logical": 1.0,
+      "ledger": {
+        "experiment_id": "EXPERIMENT_I_POOL_SEARCH",
+        "category": "B",
+        "construction_ops": 138,
+        "filter_ops": 0,
+        "candidate_eval_ops": 219283456,
+        "lookup_index_ops": 0,
+        "verification_ops": 0,
+        "total_ops": 219283594,
+        "memory_bytes": 2097152,
+        "candidates_examined": 65536,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 0.9999993706779542,
+        "effective_ops_per_candidate": 3346.0021057128906
+      }
+    },
+    "experiment_j": {
+      "status": "COMPLETED",
+      "evidence_classification": "MEASURED",
+      "category": "CATEGORY_B_REDUCED_ROUND_ONLY",
+      "pairs_tested": 1000,
+      "mismatches": 0,
+      "direct_schedule_ops": 598,
+      "differential_schedule_ops": 690,
+      "differential_overhead_ratio": 1.1538461538461537,
+      "schedule_compression_achieved": false,
+      "scf_logical": 1.0,
+      "ledger": {
+        "experiment_id": "EXPERIMENT_J_DIFF_SCHEDULE",
+        "category": "B",
+        "construction_ops": 0,
+        "filter_ops": 0,
+        "candidate_eval_ops": 0,
+        "lookup_index_ops": 0,
+        "verification_ops": 0,
+        "total_ops": 0,
+        "memory_bytes": 0,
+        "candidates_examined": 0,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 1.0,
+        "effective_ops_per_candidate": 0.0
+      }
+    },
+    "experiment_k": {
+      "status": "COMPLETED",
+      "evidence_classification": "MEASURED",
+      "category": "CATEGORY_B_REDUCED_ROUND_ONLY",
+      "hash2_round_ladder": [
+        {
+          "hash2_round": 1,
+          "mean_state_hamming_distance": 31.959,
+          "avalanche_saturation_pct": 24.96796875,
+          "differential_bias_remaining": 96.041
+        },
+        {
+          "hash2_round": 2,
+          "mean_state_hamming_distance": 63.939,
+          "avalanche_saturation_pct": 49.95234375,
+          "differential_bias_remaining": 64.061
+        },
+        {
+          "hash2_round": 4,
+          "mean_state_hamming_distance": 128.063,
+          "avalanche_saturation_pct": 100.04921875,
+          "differential_bias_remaining": 0.06299999999998818
+        },
+        {
+          "hash2_round": 8,
+          "mean_state_hamming_distance": 127.615,
+          "avalanche_saturation_pct": 99.69921875,
+          "differential_bias_remaining": 0.3850000000000051
+        },
+        {
+          "hash2_round": 12,
+          "mean_state_hamming_distance": 127.867,
+          "avalanche_saturation_pct": 99.89609375,
+          "differential_bias_remaining": 0.13299999999999557
+        },
+        {
+          "hash2_round": 16,
+          "mean_state_hamming_distance": 128.066,
+          "avalanche_saturation_pct": 100.0515625,
+          "differential_bias_remaining": 0.0660000000000025
+        },
+        {
+          "hash2_round": 24,
+          "mean_state_hamming_distance": 128.203,
+          "avalanche_saturation_pct": 100.15859375000001,
+          "differential_bias_remaining": 0.20300000000000296
+        },
+        {
+          "hash2_round": 32,
+          "mean_state_hamming_distance": 127.837,
+          "avalanche_saturation_pct": 99.87265625,
+          "differential_bias_remaining": 0.1629999999999967
+        },
+        {
+          "hash2_round": 48,
+          "mean_state_hamming_distance": 127.811,
+          "avalanche_saturation_pct": 99.85234375,
+          "differential_bias_remaining": 0.18899999999999295
+        },
+        {
+          "hash2_round": 64,
+          "mean_state_hamming_distance": 127.724,
+          "avalanche_saturation_pct": 99.784375,
+          "differential_bias_remaining": 0.27599999999999625
+        }
+      ],
+      "second_hash_barrier_confirmed": true,
+      "exact_destruction_checkpoint": "Hash2 Round 12",
+      "scf_logical": 1.0,
+      "ledger": {
+        "experiment_id": "EXPERIMENT_K_SECOND_HASH",
+        "category": "B",
+        "construction_ops": 0,
+        "filter_ops": 0,
+        "candidate_eval_ops": 0,
+        "lookup_index_ops": 0,
+        "verification_ops": 0,
+        "total_ops": 0,
+        "memory_bytes": 0,
+        "candidates_examined": 0,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 1.0,
+        "effective_ops_per_candidate": 0.0
+      }
+    },
+    "experiment_l": {
+      "status": "COMPLETED",
+      "evidence_classification": "MEASURED",
+      "category": "CATEGORY_B_REDUCED_ROUND_ONLY",
+      "num_pairs_tested": 5000,
+      "sha256d": {
+        "mean_hamming_distance": 127.9244,
+        "target_agreement_rate": 0.9684,
+        "discordant_pairs": 158
+      },
+      "random_oracle_control": {
+        "mean_hamming_distance": 127.95,
+        "target_agreement_rate": 0.9688,
+        "discordant_pairs": 156
+      },
+      "mean_hd_difference": 0.02559999999999718,
+      "agreement_difference": 0.00039999999999995595,
+      "statistically_indistinguishable_from_random_oracle": true,
+      "scf_logical": 1.0,
+      "ledger": {
+        "experiment_id": "EXPERIMENT_L_NULL_CONTROL",
+        "category": "B",
+        "construction_ops": 0,
+        "filter_ops": 0,
+        "candidate_eval_ops": 33460000,
+        "lookup_index_ops": 0,
+        "verification_ops": 0,
+        "total_ops": 33460000,
+        "memory_bytes": 0,
+        "candidates_examined": 10000,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 1.0,
+        "effective_ops_per_candidate": 3346.0
+      }
+    },
+    "consensus_validation": {
+      "real_headers_validated": 5,
+      "random_nonces_tested": 100000,
+      "mismatches": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "validation_passed": true
+    }
+  }
+}

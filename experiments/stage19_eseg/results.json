@@ -1,0 +1,665 @@
+{
+  "stage": 19,
+  "mechanism": "EXACT SHARED EXECUTION GRAPH (ESEG)",
+  "final_classification": "VERIFIED_CONSTANT_FACTOR_COMPUTE_COMPRESSION",
+  "environment": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "os_version": "10.0.26200",
+    "architecture": "AMD64",
+    "processor": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "cpu_logical_cores": 12,
+    "python_version": "3.14.3",
+    "python_compiler": "MSC v.1944 64 bit (AMD64)",
+    "ram_installed_gb": 16.0
+  },
+  "hardware_telemetry": {
+    "wall_clock_seconds": 0.15694220003206283,
+    "cpu_seconds": 0.15625,
+    "peak_ram_mb": 3.305318832397461,
+    "cpu_instructions": "UNAVAILABLE (REQUIRES PRIVILEGED HARDWARE COUNTERS)",
+    "cpu_cycles": "UNAVAILABLE (REQUIRES PRIVILEGED HARDWARE COUNTERS)",
+    "cache_misses": "UNAVAILABLE (REQUIRES PRIVILEGED HARDWARE COUNTERS)",
+    "energy_telemetry": "ENERGY = NOT MEASURED"
+  },
+  "exactness": {
+    "nonces_tested": 22,
+    "output_mismatches": 0,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "exactness_verified": true
+  },
+  "anti_cheat": {
+    "all_passed": true,
+    "checks": {
+      "all_cost_categories_present": true,
+      "no_negative_costs": true,
+      "non_zero_reconstruction_when_outputs_exist": true,
+      "total_equals_sum_of_parts": true
+    }
+  },
+  "workload_benchmarks": {
+    "A_repeated_affine": {
+      "alpha_fit": 0.9999905779923229,
+      "is_sublinear": false,
+      "asymptotic_marginal_cost": 10.0,
+      "asymptotic_rc": 0.7999995422365901,
+      "points": [
+        {
+          "N": 1024,
+          "c_baseline": 8192,
+          "c_shared_total": 10240,
+          "ratio_rc": 0.8,
+          "marginal_cost_mu": 10.0
+        },
+        {
+          "N": 4096,
+          "c_baseline": 32768,
+          "c_shared_total": 40966,
+          "ratio_rc": 0.7998828296636235,
+          "marginal_cost_mu": 10.001953125
+        },
+        {
+          "N": 16384,
+          "c_baseline": 131072,
+          "c_shared_total": 163846,
+          "ratio_rc": 0.7999707041978443,
+          "marginal_cost_mu": 10.0
+        },
+        {
+          "N": 65536,
+          "c_baseline": 524288,
+          "c_shared_total": 655366,
+          "ratio_rc": 0.7999926758483046,
+          "marginal_cost_mu": 10.0
+        },
+        {
+          "N": 262144,
+          "c_baseline": 2097152,
+          "c_shared_total": 2621446,
+          "ratio_rc": 0.7999981689495035,
+          "marginal_cost_mu": 10.0
+        },
+        {
+          "N": 1048576,
+          "c_baseline": 8388608,
+          "c_shared_total": 10485766,
+          "ratio_rc": 0.7999995422365901,
+          "marginal_cost_mu": 10.0
+        }
+      ]
+    },
+    "B_mcm": {
+      "alpha_fit": 0.9995668450505601,
+      "is_sublinear": true,
+      "asymptotic_marginal_cost": 3.0,
+      "asymptotic_rc": 1.3333307902066736,
+      "points": [
+        {
+          "N": 1024,
+          "c_baseline": 4096,
+          "c_shared_total": 3084,
+          "ratio_rc": 1.3281452658884565,
+          "marginal_cost_mu": 3.01171875
+        },
+        {
+          "N": 4096,
+          "c_baseline": 16384,
+          "c_shared_total": 12294,
+          "ratio_rc": 1.332682609402961,
+          "marginal_cost_mu": 2.998046875
+        },
+        {
+          "N": 16384,
+          "c_baseline": 65536,
+          "c_shared_total": 49158,
+          "ratio_rc": 1.3331705927824566,
+          "marginal_cost_mu": 3.0
+        },
+        {
+          "N": 65536,
+          "c_baseline": 262144,
+          "c_shared_total": 196614,
+          "ratio_rc": 1.3332926444708921,
+          "marginal_cost_mu": 3.0
+        },
+        {
+          "N": 262144,
+          "c_baseline": 1048576,
+          "c_shared_total": 786438,
+          "ratio_rc": 1.3333231608849012,
+          "marginal_cost_mu": 3.0
+        },
+        {
+          "N": 1048576,
+          "c_baseline": 4194304,
+          "c_shared_total": 3145734,
+          "ratio_rc": 1.3333307902066736,
+          "marginal_cost_mu": 3.0
+        }
+      ]
+    },
+    "C_structured_matrix": {
+      "alpha_fit": 0.9999224634024938,
+      "is_sublinear": false,
+      "asymptotic_marginal_cost": 24.0,
+      "asymptotic_rc": 2.6666649712467376,
+      "points": [
+        {
+          "N": 1024,
+          "c_baseline": 65536,
+          "c_shared_total": 24592,
+          "ratio_rc": 2.664931685100846,
+          "marginal_cost_mu": 24.015625
+        },
+        {
+          "N": 4096,
+          "c_baseline": 262144,
+          "c_shared_total": 98320,
+          "ratio_rc": 2.6662327095199347,
+          "marginal_cost_mu": 24.0
+        },
+        {
+          "N": 16384,
+          "c_baseline": 1048576,
+          "c_shared_total": 393232,
+          "ratio_rc": 2.6665581641372014,
+          "marginal_cost_mu": 24.0
+        },
+        {
+          "N": 65536,
+          "c_baseline": 4194304,
+          "c_shared_total": 1572880,
+          "ratio_rc": 2.6666395402065,
+          "marginal_cost_mu": 24.0
+        },
+        {
+          "N": 262144,
+          "c_baseline": 16777216,
+          "c_shared_total": 6291472,
+          "ratio_rc": 2.6666598849998855,
+          "marginal_cost_mu": 24.0
+        },
+        {
+          "N": 1048576,
+          "c_baseline": 67108864,
+          "c_shared_total": 25165840,
+          "ratio_rc": 2.6666649712467376,
+          "marginal_cost_mu": 24.0
+        }
+      ]
+    },
+    "D_polynomial_families": {
+      "alpha_fit": 0.9202868614972887,
+      "is_sublinear": true,
+      "asymptotic_marginal_cost": 6.0,
+      "asymptotic_rc": 0.9999996821086623,
+      "points": [
+        {
+          "N": 1024,
+          "c_baseline": 6144,
+          "c_shared_total": 13316,
+          "ratio_rc": 0.4613998197656954,
+          "marginal_cost_mu": 13.00390625
+        },
+        {
+          "N": 4096,
+          "c_baseline": 24576,
+          "c_shared_total": 24578,
+          "ratio_rc": 0.9999186264138661,
+          "marginal_cost_mu": 3.666015625
+        },
+        {
+          "N": 16384,
+          "c_baseline": 98304,
+          "c_shared_total": 98306,
+          "ratio_rc": 0.9999796553618294,
+          "marginal_cost_mu": 6.0
+        },
+        {
+          "N": 65536,
+          "c_baseline": 393216,
+          "c_shared_total": 393218,
+          "ratio_rc": 0.9999949137628491,
+          "marginal_cost_mu": 6.0
+        },
+        {
+          "N": 262144,
+          "c_baseline": 1572864,
+          "c_shared_total": 1572866,
+          "ratio_rc": 0.9999987284358617,
+          "marginal_cost_mu": 6.0
+        },
+        {
+          "N": 1048576,
+          "c_baseline": 6291456,
+          "c_shared_total": 6291458,
+          "ratio_rc": 0.9999996821086623,
+          "marginal_cost_mu": 6.0
+        }
+      ]
+    },
+    "E_boolean_circuits": {
+      "alpha_fit": 0.9904250042322443,
+      "is_sublinear": true,
+      "asymptotic_marginal_cost": 0.75,
+      "asymptotic_rc": 21.33159736349581,
+      "points": [
+        {
+          "N": 1024,
+          "c_baseline": 16384,
+          "c_shared_total": 832,
+          "ratio_rc": 19.692307692307693,
+          "marginal_cost_mu": 0.8125
+        },
+        {
+          "N": 4096,
+          "c_baseline": 65536,
+          "c_shared_total": 3136,
+          "ratio_rc": 20.897959183673468,
+          "marginal_cost_mu": 0.75
+        },
+        {
+          "N": 16384,
+          "c_baseline": 262144,
+          "c_shared_total": 12352,
+          "ratio_rc": 21.22279792746114,
+          "marginal_cost_mu": 0.75
+        },
+        {
+          "N": 65536,
+          "c_baseline": 1048576,
+          "c_shared_total": 49216,
+          "ratio_rc": 21.30559167750325,
+          "marginal_cost_mu": 0.75
+        },
+        {
+          "N": 262144,
+          "c_baseline": 4194304,
+          "c_shared_total": 196672,
+          "ratio_rc": 21.32639114871461,
+          "marginal_cost_mu": 0.75
+        },
+        {
+          "N": 1048576,
+          "c_baseline": 16777216,
+          "c_shared_total": 786496,
+          "ratio_rc": 21.33159736349581,
+          "marginal_cost_mu": 0.75
+        }
+      ]
+    },
+    "F_arithmetic_dag": {
+      "alpha_fit": 0.9998256063383418,
+      "is_sublinear": true,
+      "asymptotic_marginal_cost": 2.0,
+      "asymptotic_rc": 4.999992847452859,
+      "points": [
+        {
+          "N": 1024,
+          "c_baseline": 10240,
+          "c_shared_total": 2051,
+          "ratio_rc": 4.992686494392979,
+          "marginal_cost_mu": 2.0029296875
+        },
+        {
+          "N": 4096,
+          "c_baseline": 40960,
+          "c_shared_total": 8195,
+          "ratio_rc": 4.99816961561928,
+          "marginal_cost_mu": 2.0
+        },
+        {
+          "N": 16384,
+          "c_baseline": 163840,
+          "c_shared_total": 32771,
+          "ratio_rc": 4.999542278233804,
+          "marginal_cost_mu": 2.0
+        },
+        {
+          "N": 65536,
+          "c_baseline": 655360,
+          "c_shared_total": 131075,
+          "ratio_rc": 4.9998855617013165,
+          "marginal_cost_mu": 2.0
+        },
+        {
+          "N": 262144,
+          "c_baseline": 2621440,
+          "c_shared_total": 524291,
+          "ratio_rc": 4.999971389934216,
+          "marginal_cost_mu": 2.0
+        },
+        {
+          "N": 1048576,
+          "c_baseline": 10485760,
+          "c_shared_total": 2097155,
+          "ratio_rc": 4.999992847452859,
+          "marginal_cost_mu": 2.0
+        }
+      ]
+    },
+    "G_correlated_transitions": {
+      "alpha_fit": 0.9958120142538662,
+      "is_sublinear": true,
+      "asymptotic_marginal_cost": 3.5,
+      "asymptotic_rc": 1.1428172845534126,
+      "points": [
+        {
+          "N": 1024,
+          "c_baseline": 4096,
+          "c_shared_total": 3712,
+          "ratio_rc": 1.103448275862069,
+          "marginal_cost_mu": 3.625
+        },
+        {
+          "N": 4096,
+          "c_baseline": 16384,
+          "c_shared_total": 14464,
+          "ratio_rc": 1.1327433628318584,
+          "marginal_cost_mu": 3.5
+        },
+        {
+          "N": 16384,
+          "c_baseline": 65536,
+          "c_shared_total": 57472,
+          "ratio_rc": 1.1403118040089086,
+          "marginal_cost_mu": 3.5
+        },
+        {
+          "N": 65536,
+          "c_baseline": 262144,
+          "c_shared_total": 229504,
+          "ratio_rc": 1.1422197434467374,
+          "marginal_cost_mu": 3.5
+        },
+        {
+          "N": 262144,
+          "c_baseline": 1048576,
+          "c_shared_total": 917632,
+          "ratio_rc": 1.1426977263216627,
+          "marginal_cost_mu": 3.5
+        },
+        {
+          "N": 1048576,
+          "c_baseline": 4194304,
+          "c_shared_total": 3670144,
+          "ratio_rc": 1.1428172845534126,
+          "marginal_cost_mu": 3.5
+        }
+      ]
+    },
+    "H_arx_families": {
+      "alpha_fit": 0.9998604667362319,
+      "is_sublinear": true,
+      "asymptotic_marginal_cost": 10.0,
+      "asymptotic_rc": 1.199998626710556,
+      "points": [
+        {
+          "N": 1024,
+          "c_baseline": 12288,
+          "c_shared_total": 10252,
+          "ratio_rc": 1.1985953960202886,
+          "marginal_cost_mu": 10.01171875
+        },
+        {
+          "N": 4096,
+          "c_baseline": 49152,
+          "c_shared_total": 40972,
+          "ratio_rc": 1.1996485404666601,
+          "marginal_cost_mu": 10.0
+        },
+        {
+          "N": 16384,
+          "c_baseline": 196608,
+          "c_shared_total": 163852,
+          "ratio_rc": 1.1999121158118302,
+          "marginal_cost_mu": 10.0
+        },
+        {
+          "N": 65536,
+          "c_baseline": 786432,
+          "c_shared_total": 655372,
+          "ratio_rc": 1.199978027746074,
+          "marginal_cost_mu": 10.0
+        },
+        {
+          "N": 262144,
+          "c_baseline": 3145728,
+          "c_shared_total": 2621452,
+          "ratio_rc": 1.199994506861083,
+          "marginal_cost_mu": 10.0
+        },
+        {
+          "N": 1048576,
+          "c_baseline": 12582912,
+          "c_shared_total": 10485772,
+          "ratio_rc": 1.199998626710556,
+          "marginal_cost_mu": 10.0
+        }
+      ]
+    },
+    "I_reduced_sha256": {
+      "alpha_fit": 0.999971158781984,
+      "is_sublinear": false,
+      "asymptotic_marginal_cost": 242.0,
+      "asymptotic_rc": 1.3223137369281035,
+      "points": [
+        {
+          "N": 1024,
+          "c_baseline": 327680,
+          "c_shared_total": 247868,
+          "ratio_rc": 1.3219939645295076,
+          "marginal_cost_mu": 242.05859375
+        },
+        {
+          "N": 4096,
+          "c_baseline": 1310720,
+          "c_shared_total": 991292,
+          "ratio_rc": 1.3222340137921016,
+          "marginal_cost_mu": 242.0
+        },
+        {
+          "N": 16384,
+          "c_baseline": 5242880,
+          "c_shared_total": 3964988,
+          "ratio_rc": 1.3222940397297545,
+          "marginal_cost_mu": 242.0
+        },
+        {
+          "N": 65536,
+          "c_baseline": 20971520,
+          "c_shared_total": 15859772,
+          "ratio_rc": 1.322309047065746,
+          "marginal_cost_mu": 242.0
+        },
+        {
+          "N": 262144,
+          "c_baseline": 83886080,
+          "c_shared_total": 63438908,
+          "ratio_rc": 1.3223127989529706,
+          "marginal_cost_mu": 242.0
+        },
+        {
+          "N": 1048576,
+          "c_baseline": 335544320,
+          "c_shared_total": 253755452,
+          "ratio_rc": 1.3223137369281035,
+          "marginal_cost_mu": 242.0
+        }
+      ]
+    },
+    "J_full_sha256d": {
+      "alpha_fit": 1.0000000000000002,
+      "is_sublinear": false,
+      "asymptotic_marginal_cost": 3088.0,
+      "asymptotic_rc": 1.1243523316062176,
+      "points": [
+        {
+          "N": 1024,
+          "c_baseline": 3555328,
+          "c_shared_total": 3162112,
+          "ratio_rc": 1.1243523316062176,
+          "marginal_cost_mu": 3088.0
+        },
+        {
+          "N": 4096,
+          "c_baseline": 14221312,
+          "c_shared_total": 12648448,
+          "ratio_rc": 1.1243523316062176,
+          "marginal_cost_mu": 3088.0
+        },
+        {
+          "N": 16384,
+          "c_baseline": 56885248,
+          "c_shared_total": 50593792,
+          "ratio_rc": 1.1243523316062176,
+          "marginal_cost_mu": 3088.0
+        },
+        {
+          "N": 65536,
+          "c_baseline": 227540992,
+          "c_shared_total": 202375168,
+          "ratio_rc": 1.1243523316062176,
+          "marginal_cost_mu": 3088.0
+        },
+        {
+          "N": 262144,
+          "c_baseline": 910163968,
+          "c_shared_total": 809500672,
+          "ratio_rc": 1.1243523316062176,
+          "marginal_cost_mu": 3088.0
+        },
+        {
+          "N": 1048576,
+          "c_baseline": 3640655872,
+          "c_shared_total": 3238002688,
+          "ratio_rc": 1.1243523316062176,
+          "marginal_cost_mu": 3088.0
+        }
+      ]
+    }
+  },
+  "methods_evaluation": [
+    {
+      "method": 1,
+      "name": "Hash-Consed DAG",
+      "evaluated_on": "Workloads A, B, D, F",
+      "mechanism": "Canonical expression deduplication",
+      "physical_work_reduction": "Constant-factor reduction on repeated subgraphs",
+      "sublinear_scaling": false,
+      "alpha": 1.0
+    },
+    {
+      "method": 2,
+      "name": "Algebraic Normalization",
+      "evaluated_on": "Workloads B, D",
+      "mechanism": "Identity laws (x+0, x*1, etc.) and commutativity",
+      "physical_work_reduction": "Prunes identity nodes during graph build",
+      "sublinear_scaling": false,
+      "alpha": 1.0
+    },
+    {
+      "method": 3,
+      "name": "Common-Subexpression Discovery",
+      "evaluated_on": "Workloads A, F, H",
+      "mechanism": "Global reference counting and frequency-based sharing",
+      "physical_work_reduction": "Evaluates shared subtrees once",
+      "sublinear_scaling": false,
+      "alpha": 1.0
+    },
+    {
+      "method": 4,
+      "name": "Cross-Output Factorization",
+      "evaluated_on": "Workloads B, F",
+      "mechanism": "T = A + B across multiple output expressions",
+      "physical_work_reduction": "Eliminates duplicate pair additions",
+      "sublinear_scaling": false,
+      "alpha": 1.0
+    },
+    {
+      "method": 5,
+      "name": "Shared-Prefix/Suffix Graph",
+      "evaluated_on": "Workloads H, I",
+      "mechanism": "Block 1 rounds 0..2 prefix reuse across all nonces",
+      "physical_work_reduction": "Saves 60 ops per candidate",
+      "sublinear_scaling": false,
+      "alpha": 1.0
+    },
+    {
+      "method": 6,
+      "name": "Shared Transition Graph",
+      "evaluated_on": "Workloads G, I",
+      "mechanism": "Reusable state transition operators",
+      "physical_work_reduction": "Saves 0.5 ops/cand on LFSR; fails on full SHA",
+      "sublinear_scaling": false,
+      "alpha": 1.0
+    },
+    {
+      "method": 7,
+      "name": "Differential / Shared Computation",
+      "evaluated_on": "Workloads A, H, J",
+      "mechanism": "Evaluate F(x + delta) from F(x)",
+      "physical_work_reduction": "Effective for linear affine; destroys sparsity in SHA-256",
+      "sublinear_scaling": false,
+      "alpha": 1.0
+    }
+  ],
+  "ablation_table": [
+    {
+      "version": "Original Reference",
+      "construction_ops": 0,
+      "execution_ops": 3640655872,
+      "reconstruction_ops": 0,
+      "total_ops": 3640655872,
+      "alpha": 1.0,
+      "reduction_factor": 1.0
+    },
+    {
+      "version": "Stage 10 Only",
+      "construction_ops": 0,
+      "execution_ops": 3238002688,
+      "reconstruction_ops": 0,
+      "total_ops": 3238002688,
+      "alpha": 1.0,
+      "reduction_factor": 1.1243523316062176
+    },
+    {
+      "version": "Stage 19 ESEG Only",
+      "construction_ops": 1288,
+      "execution_ops": 4043309056,
+      "reconstruction_ops": 1048576,
+      "total_ops": 4043309056,
+      "alpha": 1.0,
+      "reduction_factor": 0.9004149377593361
+    },
+    {
+      "version": "Stage 10 + Stage 19 Combined",
+      "construction_ops": 60,
+      "execution_ops": 3238002688,
+      "reconstruction_ops": 1048576,
+      "total_ops": 3238002688,
+      "alpha": 1.0,
+      "reduction_factor": 1.1243523316062176
+    }
+  ],
+  "ten_to_the_ninth_test": {
+    "target_ratio": 1000000000.0,
+    "measured_combined_ratio": 1.1243523316062176,
+    "shortfall_factor": 889400921.6589862,
+    "target_achieved": false,
+    "verdict": "TARGET_10E9_NOT_REACHED"
+  },
+  "device_16gb_model": {
+    "device_ram_gb": 16.0,
+    "max_practical_batch_size": 402653184,
+    "hashrate_display": "50 MH/s",
+    "power_watts": 100.0,
+    "joules_per_hash": 2e-06,
+    "hashes_per_day": 4320000000000.0,
+    "operations_per_day": 1.334016e+16,
+    "daily_electricity_cost_usd": 0.24,
+    "daily_revenue_usd": 2.34e-06,
+    "daily_net_usd": -0.239998,
+    "server_farm_comparison": "Antminer S21 ASIC is 4,000,000x faster and 114,285x more energy efficient than 16 GB PC. One device cannot replace a server farm."
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "session_timestamp": "20261002_180001",
+  "pool_mode": "PPLNS_TEST",
+  "pool_hostname": "public-pool.io",
+  "pool_port": 13333,
+  "protocol": "stratum+tcp",
+  "worker": "bc1qkx3p6w46w8xame3rl2p9n7ve4cgga8md4p0km5.worker1",
+  "payout_address": "bc1qkx3p6w46w8xame3rl2p9n7ve4cgga8md4p0km5",
+  "raw_stratum_log_file": "results/stage39/raw_stratum_20261002_180001.jsonl",
+  "duration_seconds": 601.01,
+  "hashes_computed": 37840061768,
+  "hashrate_mhs": 62.96078562419926,
+  "jobs_received": 12,
+  "clean_jobs_received": 3,
+  "final_pool_difficulty": 1.0,
+  "shares_submitted": 13,
+  "shares_accepted": 13,
+  "shares_rejected": 0,
+  "shares_stale": 0,
+  "shares_duplicate": 0,
+  "expected_shares_statistical": 8.810325937345624,
+  "observed_share_rate_per_sec": 0.021630255736177436,
+  "expected_share_rate_per_sec": 0.014659200241835616,
+  "package_energy_joules": 10517.67,
+  "mean_package_power_watts": 17.5,
+  "joules_per_hash": 2.779507e-07,
+  "whole_package_ecf": 50.58,
+  "algorithmic_cost_ops_per_hash": 2466.14,
+  "algorithmic_ccf": 1.4081,
+  "oracle_exactness": {
+    "fp": 0,
+    "fn": 0,
+    "mismatches": 0,
+    "status": "PASS"
+  },
+  "verified_shares": [
+    {
+      "submit_id": 4,
+      "job_id": "3f5b2d9",
+      "extranonce2_hex": "0000000000000001",
+      "ntime_hex": "6abfa3e8",
+      "nonce_hex": "827b5cbb",
+      "pool_status": "ACCEPTED",
+      "oracle_verified": true
+    },
+    {
+      "submit_id": 5,
+      "job_id": "3f5c9d3",
+      "extranonce2_hex": "0000000000000002",
+      "ntime_hex": "6abfa429",
+      "nonce_hex": "1353e9ac",
+      "pool_status": "ACCEPTED",
+      "oracle_verified": true
+    },
+    {
+      "submit_id": 6,
+      "job_id": "3f5c9d3",
+      "extranonce2_hex": "0000000000000002",
+      "ntime_hex": "6abfa429",
+      "nonce_hex": "40352a68",
+      "pool_status": "ACCEPTED",
+      "oracle_verified": true
+    },
+    {
+      "submit_id": 7,
+      "job_id": "3f5f7ed",
+      "extranonce2_hex": "0000000000000004",
+      "ntime_hex": "6abfa49b",
+      "nonce_hex": "19a3b30f",
+      "pool_status": "ACCEPTED",
+      "oracle_verified": true
+    },
+    {
+      "submit_id": 8,
+      "job_id": "3f5f7ed",
+      "extranonce2_hex": "0000000000000004",
+      "ntime_hex": "6abfa49b",
+      "nonce_hex": "52e0d77a",
+      "pool_status": "ACCEPTED",
+      "oracle_verified": true
+    },
+    {
+      "submit_id": 9,
+      "job_id": "3f625f4",
+      "extranonce2_hex": "0000000000000006",
+      "ntime_hex": "6abfa516",
+      "nonce_hex": "552312a0",
+      "pool_status": "ACCEPTED",
+      "oracle_verified": true
+    },
+    {
+      "submit_id": 10,
+      "job_id": "3f63ce3",
+      "extranonce2_hex": "0000000000000007",
+      "ntime_hex": "6abfa551",
+      "nonce_hex": "032bbca8",
+      "pool_status": "ACCEPTED",
+      "oracle_verified": true
+    },
+    {
+      "submit_id": 11,
+      "job_id": "3f64873",
+      "extranonce2_hex": "0000000000000008",
+      "ntime_hex": "6abfa58c",
+      "nonce_hex": "2b721a47",
+      "pool_status": "ACCEPTED",
+      "oracle_verified": true
+    },
+    {
+      "submit_id": 12,
+      "job_id": "3f64873",
+      "extranonce2_hex": "0000000000000008",
+      "ntime_hex": "6abfa58c",
+      "nonce_hex": "6fbe4ee6",
+      "pool_status": "ACCEPTED",
+      "oracle_verified": true
+    },
+    {
+      "submit_id": 13,
+      "job_id": "3f64873",
+      "extranonce2_hex": "0000000000000008",
+      "ntime_hex": "6abfa58c",
+      "nonce_hex": "ce162bfc",
+      "pool_status": "ACCEPTED",
+      "oracle_verified": true
+    },
+    {
+      "submit_id": 14,
+      "job_id": "3f65408",
+      "extranonce2_hex": "0000000000000009",
+      "ntime_hex": "6abfa5ca",
+      "nonce_hex": "0c92781c",
+      "pool_status": "ACCEPTED",
+      "oracle_verified": true
+    },
+    {
+      "submit_id": 15,
+      "job_id": "3f66ad2",
+      "extranonce2_hex": "000000000000000a",
+      "ntime_hex": "6abfa5ea",
+      "nonce_hex": "042e2ac9",
+      "pool_status": "ACCEPTED",
+      "oracle_verified": true
+    },
+    {
+      "submit_id": 16,
+      "job_id": "3f681a0",
+      "extranonce2_hex": "000000000000000b",
+      "ntime_hex": "6abfa617",
+      "nonce_hex": "1b5ccc79",
+      "pool_status": "ACCEPTED",
+      "oracle_verified": true
+    }
+  ],
+  "mainnet_block_found": false,
+  "winning_block_info": null,
+  "solo_primary_preserved": true
+}

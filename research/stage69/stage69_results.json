@@ -1,0 +1,53 @@
+{
+  "stage": "Stage 69",
+  "title": "Carry-Chain Algebra",
+  "description": "Exhaustively tests carry-mask equivalence classes across 256 consecutive nonces on Rounds 3..7.",
+  "outcome": "PASS",
+  "hypothesis_status": "FALSIFIED",
+  "per_round_carry_analysis": {
+    "round_3": {
+      "unique_carry_vectors_in_256": 34,
+      "mean_carry_bits_set": 9.637,
+      "coarse_carry_classes": 14,
+      "false_grouping_classes_with_divergent_states": 14
+    },
+    "round_4": {
+      "unique_carry_vectors_in_256": 174,
+      "mean_carry_bits_set": 20.715,
+      "coarse_carry_classes": 30,
+      "false_grouping_classes_with_divergent_states": 21
+    },
+    "round_5": {
+      "unique_carry_vectors_in_256": 254,
+      "mean_carry_bits_set": 17.414,
+      "coarse_carry_classes": 49,
+      "false_grouping_classes_with_divergent_states": 34
+    },
+    "round_6": {
+      "unique_carry_vectors_in_256": 250,
+      "mean_carry_bits_set": 11.098,
+      "coarse_carry_classes": 50,
+      "false_grouping_classes_with_divergent_states": 35
+    },
+    "round_7": {
+      "unique_carry_vectors_in_256": 250,
+      "mean_carry_bits_set": 8.902,
+      "coarse_carry_classes": 41,
+      "false_grouping_classes_with_divergent_states": 32
+    }
+  },
+  "exact_r3_carry_divergent_r5_states": 28,
+  "total_coarse_classes": 184,
+  "total_false_grouping_classes": 136,
+  "aggregate_summary": {
+    "headers_tested": 1,
+    "total_candidate_evaluations": 256,
+    "canonical_baseline_candidate_ops_primitive": 4592,
+    "stage57_61_64_candidate_ops_primitive": 4233,
+    "additional_ops_saved": 0,
+    "total_false_grouping_classes": 136,
+    "total_digest_mismatches": 0,
+    "exactness_verified": true
+  },
+  "interpretation": "Across 256 nonces, Rounds 3..7 produced 184 coarse carry classes of which 136 falsely grouped divergent future round states. Even identical exact carry masks at Round 3 produced 28 divergent Round 5 states. Mean carry bits set per 32-bit addition: [9.64, 20.71, 17.41, 11.1, 8.9]. Carry-class reuse eliminates 0 exact arithmetic operations (FALSIFIED)."
+}

@@ -1,0 +1,117 @@
+{
+  "stage": 11,
+  "step": 2,
+  "title": "GRAY-CODE DYNAMIC EVALUATION & DEPENDENCY ANALYSIS",
+  "date": "2026-09-27",
+  "deterministic_seed": 11022022,
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "python_version": "3.14.3"
+  },
+  "baselines": {
+    "C_baseline_midstate": 3856,
+    "C_stage10_single": 3472,
+    "C_stage10_batch": 3390
+  },
+  "experiments": {
+    "2A_gray_code_invariants": {
+      "tested_transitions": 69900,
+      "all_hamming_distance_1": true,
+      "status": "PASS"
+    },
+    "2B_2C_dependency_maps": {
+      "avg_block1_full_diffusion_round": 7.0,
+      "avg_hash2_full_diffusion_round": 4.0,
+      "avg_d1_bit_diff": 126.90625,
+      "avg_d2_bit_diff": 131.0625,
+      "avg_reusable_ops": 109.0,
+      "avg_c_delta": 3747.0,
+      "avg_rho": 0.971732,
+      "max_possible_speedup": 1.0291
+    },
+    "2D_exact_incremental": {
+      "tested_transitions": 10000,
+      "mismatches": 0,
+      "c_delta": 3753.0,
+      "rho": 0.973288,
+      "speedup": 1.0274,
+      "status": "PASS (0 FP, 0 FN)"
+    },
+    "2G_second_hash_breakdown": {
+      "block1": {
+        "c_full": 1912,
+        "c_delta": 1803,
+        "reusable_ops": 109,
+        "rho": 0.942992
+      },
+      "hash2": {
+        "c_full": 1912,
+        "c_delta": 1912,
+        "reusable_ops": 0,
+        "rho": 1.0
+      },
+      "total": {
+        "c_full": 3856,
+        "c_delta": 3747,
+        "reusable_ops": 109,
+        "rho": 0.971732
+      }
+    },
+    "2I_multi_bit_transitions": {
+      "popcount_1": {
+        "popcount": 1,
+        "avg_c_delta": 3747.0,
+        "rho": 0.971732,
+        "speedup": 1.0291
+      },
+      "popcount_2": {
+        "popcount": 2,
+        "avg_c_delta": 3747.0,
+        "rho": 0.971732,
+        "speedup": 1.0291
+      },
+      "popcount_3": {
+        "popcount": 3,
+        "avg_c_delta": 3747.0,
+        "rho": 0.971732,
+        "speedup": 1.0291
+      },
+      "popcount_4": {
+        "popcount": 4,
+        "avg_c_delta": 3747.0,
+        "rho": 0.971732,
+        "speedup": 1.0291
+      },
+      "popcount_8": {
+        "popcount": 8,
+        "avg_c_delta": 3747.0,
+        "rho": 0.971732,
+        "speedup": 1.0291
+      },
+      "popcount_16": {
+        "popcount": 16,
+        "avg_c_delta": 3747.0,
+        "rho": 0.971732,
+        "speedup": 1.0291
+      }
+    },
+    "2J_traversal_overhead": {
+      "c_total_standard_stage10_batch": 3390.0,
+      "c_total_gray_incremental": 3750.0,
+      "s_gray_vs_midstate": 1.0283,
+      "s_gray_vs_stage10": 0.904,
+      "verdict": "NEGATIVE: Gray-code traversal is slower than Stage 10 arithmetic batching"
+    }
+  },
+  "scientific_conclusion": {
+    "classification": "NEGATIVE STRUCTURAL EVIDENCE",
+    "rho_value": 0.973288,
+    "target_gap_to_10e9": "UNBRIDGED: rho is 0.9717 (expected << 1; measured savings only 2.8%)",
+    "root_cause": "ARX diffusion becomes global by round 7 of Block 1. Intermediate digest D1 exhibits full 128-bit cryptographic avalanche (avg 126.9 bits changed), requiring complete, 100% recomputation of the entire second SHA-256 hash. Furthermore, Gray traversal prevents multi-nonce arithmetic recurrence across W19, making it 9.5% slower than the validated Stage 10 sequential batch scanner."
+  },
+  "performance": {
+    "total_runtime_sec": 47.52,
+    "peak_memory_mb": 0.26
+  }
+}

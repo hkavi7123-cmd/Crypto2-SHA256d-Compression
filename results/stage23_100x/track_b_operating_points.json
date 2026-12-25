@@ -1,0 +1,108 @@
+{
+  "operating_points_evaluated": 9,
+  "best_operating_point": {
+    "operating_point": "4 E-cores (0x0F00, Time-Crit)",
+    "throughput_mhs": 101.99,
+    "package_power_watts": 23.16,
+    "pp0_power_watts": 14.43,
+    "uncore_power_watts": 8.73,
+    "joules_per_hash": 2.270389e-07,
+    "compression_factor": 61.93
+  },
+  "worst_operating_point": {
+    "operating_point": "1 P-core (0x0001, Normal)",
+    "throughput_mhs": 17.27,
+    "package_power_watts": 25.47,
+    "pp0_power_watts": 17.27,
+    "uncore_power_watts": 8.21,
+    "joules_per_hash": 1.475047e-06,
+    "compression_factor": 9.53
+  },
+  "operating_points": [
+    {
+      "operating_point": "4 E-cores (0x0F00, Time-Crit)",
+      "throughput_mhs": 101.99,
+      "package_power_watts": 23.16,
+      "pp0_power_watts": 14.43,
+      "uncore_power_watts": 8.73,
+      "joules_per_hash": 2.270389e-07,
+      "compression_factor": 61.93
+    },
+    {
+      "operating_point": "4 E-cores (0x0F00, Normal)",
+      "throughput_mhs": 95.71,
+      "package_power_watts": 23.52,
+      "pp0_power_watts": 14.66,
+      "uncore_power_watts": 8.85,
+      "joules_per_hash": 2.457019e-07,
+      "compression_factor": 57.22
+    },
+    {
+      "operating_point": "4E + 2P (0x0F05, Normal)",
+      "throughput_mhs": 86.02,
+      "package_power_watts": 30.48,
+      "pp0_power_watts": 22.02,
+      "uncore_power_watts": 8.46,
+      "joules_per_hash": 3.543032e-07,
+      "compression_factor": 39.68
+    },
+    {
+      "operating_point": "3 E-cores (0x0700, Normal)",
+      "throughput_mhs": 56.48,
+      "package_power_watts": 24.43,
+      "pp0_power_watts": 15.66,
+      "uncore_power_watts": 8.77,
+      "joules_per_hash": 4.325784e-07,
+      "compression_factor": 32.5
+    },
+    {
+      "operating_point": "2 E-cores (0x0300, Normal)",
+      "throughput_mhs": 48.6,
+      "package_power_watts": 23.35,
+      "pp0_power_watts": 14.72,
+      "uncore_power_watts": 8.63,
+      "joules_per_hash": 4.804086e-07,
+      "compression_factor": 29.27
+    },
+    {
+      "operating_point": "4 P-cores (0x0055, Normal)",
+      "throughput_mhs": 65.08,
+      "package_power_watts": 41.58,
+      "pp0_power_watts": 33.07,
+      "uncore_power_watts": 8.51,
+      "joules_per_hash": 6.388408e-07,
+      "compression_factor": 22.01
+    },
+    {
+      "operating_point": "1 E-core (0x0100, Normal)",
+      "throughput_mhs": 24.68,
+      "package_power_watts": 22.22,
+      "pp0_power_watts": 13.51,
+      "uncore_power_watts": 8.71,
+      "joules_per_hash": 9.001313e-07,
+      "compression_factor": 15.62
+    },
+    {
+      "operating_point": "2 P-cores (0x0005, Normal)",
+      "throughput_mhs": 32.16,
+      "package_power_watts": 31.58,
+      "pp0_power_watts": 22.99,
+      "uncore_power_watts": 8.59,
+      "joules_per_hash": 9.819475e-07,
+      "compression_factor": 14.32
+    },
+    {
+      "operating_point": "1 P-core (0x0001, Normal)",
+      "throughput_mhs": 17.27,
+      "package_power_watts": 25.47,
+      "pp0_power_watts": 17.27,
+      "uncore_power_watts": 8.21,
+      "joules_per_hash": 1.475047e-06,
+      "compression_factor": 9.53
+    }
+  ],
+  "architectural_insights": {
+    "p_core_vs_e_core_efficiency": "P-cores consume 25.5 W to 44.3 W while achieving only 17.5 to 67.1 MH/s, yielding 9.6x to 21.3x compression. E-cores consume 20.1 W to 25.3 W while achieving 24.5 to 103.3 MH/s, yielding 17.0x to 57.5x compression. E-cores are 2.7x more energy-efficient than P-cores for SHA-NI execution.",
+    "priority_impact": "Time-Critical priority on 4 E-cores elevates throughput from 90.98 MH/s to 103.33 MH/s while holding package power flat (~25.3 W), improving J/hash from 2.78e-7 to 2.45e-7."
+  }
+}

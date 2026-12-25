@@ -1,0 +1,43 @@
+{
+  "comparison": [
+    {
+      "kernel_name": "2-Way Reference (kernel_energy_opt)",
+      "hashes_per_loop_iteration": 2,
+      "stack_frame_bytes": 168,
+      "stack_spill_instructions": 20,
+      "stack_reload_instructions": 10,
+      "total_memory_loads": 90,
+      "total_memory_stores": 14,
+      "loads_per_hash": 45.0,
+      "stores_per_hash": 7.0,
+      "total_kernel_instructions": 673,
+      "loop_branches": 4
+    },
+    {
+      "kernel_name": "Candidate A: Pure 4-Way (kernel_sha_4way_A)",
+      "hashes_per_loop_iteration": 4,
+      "stack_frame_bytes": 640,
+      "stack_spill_instructions": 554,
+      "stack_reload_instructions": 281,
+      "total_memory_loads": 533,
+      "total_memory_stores": 285,
+      "loads_per_hash": 133.25,
+      "stores_per_hash": 71.25,
+      "total_kernel_instructions": 1730,
+      "loop_branches": 5
+    },
+    {
+      "kernel_name": "Candidate B: Unrolled 4-Way Zero-Spill (kernel_sha_4way_B)",
+      "hashes_per_loop_iteration": 4,
+      "stack_frame_bytes": 168,
+      "stack_spill_instructions": 20,
+      "stack_reload_instructions": 10,
+      "total_memory_loads": 228,
+      "total_memory_stores": 22,
+      "loads_per_hash": 57.0,
+      "stores_per_hash": 5.5,
+      "total_kernel_instructions": 1887,
+      "loop_branches": 7
+    }
+  ]
+}

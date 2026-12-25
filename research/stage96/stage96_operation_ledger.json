@@ -1,0 +1,15 @@
+{
+  "stage": "Stage 96",
+  "dvfs_controlled": false,
+  "timing_variance": {
+    "mean": 0.027841,
+    "median": 0.027726,
+    "min": 0.027452,
+    "max": 0.028898,
+    "std": 0.000469,
+    "n": 8,
+    "coefficient_of_variation_pct": 1.69
+  },
+  "hypothesis_status": "HARDWARE-LIMITED",
+  "outcome": "INCONCLUSIVE"
+}

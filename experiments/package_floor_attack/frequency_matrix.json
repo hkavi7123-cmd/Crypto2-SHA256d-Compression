@@ -1,0 +1,566 @@
+{
+  "frozen_baseline": 1.405988e-05,
+  "target_100x": 1.405988e-07,
+  "throttle_matrix": [
+    {
+      "throttle_pct": 50,
+      "summary": {
+        "mean_frequency_mhz": 2000.0,
+        "mean_mhs": 31.356666666666666,
+        "pkg_power_w": 12.863333333333335,
+        "pp0_power_w": 6.203333333333333,
+        "non_pp0_power_w": 6.66,
+        "pkg_j_per_hash": 4.102162e-07,
+        "pp0_j_per_hash": 1.9793753333333333e-07,
+        "non_pp0_j_per_hash": 2.1227888888888888e-07,
+        "pkg_compression": 34.27431681147648,
+        "pp0_compression": 71.03190467834465
+      },
+      "trials": [
+        {
+          "frequency_mhz": 2000.0,
+          "mhs": 31.33,
+          "pkg_power_w": 13.13,
+          "pp0_power_w": 6.32,
+          "non_pp0_power_w": 6.8100000000000005,
+          "pkg_j_per_hash": 4.189826e-07,
+          "pp0_j_per_hash": 2.017717e-07,
+          "non_pp0_j_per_hash": 2.1720999999999997e-07,
+          "pkg_compression": 33.56,
+          "pp0_compression": 69.68,
+          "trial_idx": 1
+        },
+        {
+          "frequency_mhz": 2000.0,
+          "mhs": 31.28,
+          "pkg_power_w": 13.5,
+          "pp0_power_w": 6.85,
+          "non_pp0_power_w": 6.65,
+          "pkg_j_per_hash": 4.314957e-07,
+          "pp0_j_per_hash": 2.190368e-07,
+          "non_pp0_j_per_hash": 2.1246e-07,
+          "pkg_compression": 32.58,
+          "pp0_compression": 64.19,
+          "trial_idx": 2
+        },
+        {
+          "frequency_mhz": 2000.0,
+          "mhs": 31.46,
+          "pkg_power_w": 11.96,
+          "pp0_power_w": 5.44,
+          "non_pp0_power_w": 6.5200000000000005,
+          "pkg_j_per_hash": 3.801703e-07,
+          "pp0_j_per_hash": 1.730041e-07,
+          "non_pp0_j_per_hash": 2.0716666666666662e-07,
+          "pkg_compression": 36.98,
+          "pp0_compression": 81.27,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "throttle_pct": 60,
+      "summary": {
+        "mean_frequency_mhz": 2063.6666666666665,
+        "mean_mhs": 38.45666666666667,
+        "pkg_power_w": 12.523333333333333,
+        "pp0_power_w": 5.946666666666666,
+        "non_pp0_power_w": 6.576666666666667,
+        "pkg_j_per_hash": 3.2563493333333334e-07,
+        "pp0_j_per_hash": 1.5459840000000001e-07,
+        "non_pp0_j_per_hash": 1.7103555555555554e-07,
+        "pkg_compression": 43.17681722927352,
+        "pp0_compression": 90.9445375890048
+      },
+      "trials": [
+        {
+          "frequency_mhz": 2088.0,
+          "mhs": 38.47,
+          "pkg_power_w": 11.88,
+          "pp0_power_w": 5.4,
+          "non_pp0_power_w": 6.48,
+          "pkg_j_per_hash": 3.089345e-07,
+          "pp0_j_per_hash": 1.404586e-07,
+          "non_pp0_j_per_hash": 1.6847333333333335e-07,
+          "pkg_compression": 45.51,
+          "pp0_compression": 100.1,
+          "trial_idx": 1
+        },
+        {
+          "frequency_mhz": 2088.0,
+          "mhs": 38.48,
+          "pkg_power_w": 12.48,
+          "pp0_power_w": 5.87,
+          "non_pp0_power_w": 6.61,
+          "pkg_j_per_hash": 3.242821e-07,
+          "pp0_j_per_hash": 1.524715e-07,
+          "non_pp0_j_per_hash": 1.7181333333333335e-07,
+          "pkg_compression": 43.36,
+          "pp0_compression": 92.21,
+          "trial_idx": 2
+        },
+        {
+          "frequency_mhz": 2015.0,
+          "mhs": 38.42,
+          "pkg_power_w": 13.21,
+          "pp0_power_w": 6.57,
+          "non_pp0_power_w": 6.640000000000001,
+          "pkg_j_per_hash": 3.436882e-07,
+          "pp0_j_per_hash": 1.708651e-07,
+          "non_pp0_j_per_hash": 1.7282e-07,
+          "pkg_compression": 40.91,
+          "pp0_compression": 82.29,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "throttle_pct": 70,
+      "summary": {
+        "mean_frequency_mhz": 2049.6666666666665,
+        "mean_mhs": 45.46666666666667,
+        "pkg_power_w": 16.513333333333332,
+        "pp0_power_w": 9.813333333333333,
+        "non_pp0_power_w": 6.7,
+        "pkg_j_per_hash": 3.633078666666667e-07,
+        "pp0_j_per_hash": 2.159813666666667e-07,
+        "non_pp0_j_per_hash": 1.4732777777777775e-07,
+        "pkg_compression": 38.69962995571432,
+        "pp0_compression": 65.09765271417703
+      },
+      "trials": [
+        {
+          "frequency_mhz": 1913.0,
+          "mhs": 45.56,
+          "pkg_power_w": 12.92,
+          "pp0_power_w": 6.33,
+          "non_pp0_power_w": 6.59,
+          "pkg_j_per_hash": 2.837171e-07,
+          "pp0_j_per_hash": 1.389946e-07,
+          "non_pp0_j_per_hash": 1.447233333333333e-07,
+          "pkg_compression": 49.56,
+          "pp0_compression": 101.15,
+          "trial_idx": 1
+        },
+        {
+          "frequency_mhz": 2177.0,
+          "mhs": 45.4,
+          "pkg_power_w": 18.28,
+          "pp0_power_w": 11.66,
+          "non_pp0_power_w": 6.620000000000001,
+          "pkg_j_per_hash": 4.025471e-07,
+          "pp0_j_per_hash": 2.568446e-07,
+          "non_pp0_j_per_hash": 1.457033333333333e-07,
+          "pkg_compression": 34.93,
+          "pp0_compression": 54.74,
+          "trial_idx": 2
+        },
+        {
+          "frequency_mhz": 2059.0,
+          "mhs": 45.44,
+          "pkg_power_w": 18.34,
+          "pp0_power_w": 11.45,
+          "non_pp0_power_w": 6.890000000000001,
+          "pkg_j_per_hash": 4.036594e-07,
+          "pp0_j_per_hash": 2.521049e-07,
+          "non_pp0_j_per_hash": 1.5155666666666664e-07,
+          "pkg_compression": 34.83,
+          "pp0_compression": 55.77,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "throttle_pct": 75,
+      "summary": {
+        "mean_frequency_mhz": 2104.0,
+        "mean_mhs": 49.02333333333333,
+        "pkg_power_w": 14.533333333333333,
+        "pp0_power_w": 7.926666666666667,
+        "non_pp0_power_w": 6.6066666666666665,
+        "pkg_j_per_hash": 2.964647666666667e-07,
+        "pp0_j_per_hash": 1.616622e-07,
+        "non_pp0_j_per_hash": 1.3480222222222225e-07,
+        "pkg_compression": 47.425129664087116,
+        "pp0_compression": 86.97073279962787
+      },
+      "trials": [
+        {
+          "frequency_mhz": 2222.0,
+          "mhs": 48.98,
+          "pkg_power_w": 13.42,
+          "pp0_power_w": 6.92,
+          "non_pp0_power_w": 6.5,
+          "pkg_j_per_hash": 2.741076e-07,
+          "pp0_j_per_hash": 1.412557e-07,
+          "non_pp0_j_per_hash": 1.3285e-07,
+          "pkg_compression": 51.29,
+          "pp0_compression": 99.53,
+          "trial_idx": 1
+        },
+        {
+          "frequency_mhz": 2122.0,
+          "mhs": 49.06,
+          "pkg_power_w": 13.17,
+          "pp0_power_w": 6.7,
+          "non_pp0_power_w": 6.47,
+          "pkg_j_per_hash": 2.683675e-07,
+          "pp0_j_per_hash": 1.364773e-07,
+          "non_pp0_j_per_hash": 1.3189000000000002e-07,
+          "pkg_compression": 52.39,
+          "pp0_compression": 103.02,
+          "trial_idx": 2
+        },
+        {
+          "frequency_mhz": 1968.0,
+          "mhs": 49.03,
+          "pkg_power_w": 17.01,
+          "pp0_power_w": 10.16,
+          "non_pp0_power_w": 6.850000000000001,
+          "pkg_j_per_hash": 3.469192e-07,
+          "pp0_j_per_hash": 2.072536e-07,
+          "non_pp0_j_per_hash": 1.3966666666666669e-07,
+          "pkg_compression": 40.53,
+          "pp0_compression": 67.84,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "throttle_pct": 80,
+      "summary": {
+        "mean_frequency_mhz": 2166.0,
+        "mean_mhs": 48.72666666666667,
+        "pkg_power_w": 14.106666666666667,
+        "pp0_power_w": 7.406666666666666,
+        "non_pp0_power_w": 6.7,
+        "pkg_j_per_hash": 2.8957446666666667e-07,
+        "pp0_j_per_hash": 1.5204926666666665e-07,
+        "non_pp0_j_per_hash": 1.3752666666666667e-07,
+        "pkg_compression": 48.55359024518045,
+        "pp0_compression": 92.46923913696395
+      },
+      "trials": [
+        {
+          "frequency_mhz": 2155.0,
+          "mhs": 48.68,
+          "pkg_power_w": 16.51,
+          "pp0_power_w": 9.73,
+          "non_pp0_power_w": 6.780000000000001,
+          "pkg_j_per_hash": 3.391417e-07,
+          "pp0_j_per_hash": 1.999458e-07,
+          "non_pp0_j_per_hash": 1.3919666666666668e-07,
+          "pkg_compression": 41.46,
+          "pp0_compression": 70.32,
+          "trial_idx": 1
+        },
+        {
+          "frequency_mhz": 2155.0,
+          "mhs": 48.73,
+          "pkg_power_w": 13.27,
+          "pp0_power_w": 6.78,
+          "non_pp0_power_w": 6.489999999999999,
+          "pkg_j_per_hash": 2.723955e-07,
+          "pp0_j_per_hash": 1.391349e-07,
+          "non_pp0_j_per_hash": 1.3326333333333334e-07,
+          "pkg_compression": 51.62,
+          "pp0_compression": 101.05,
+          "trial_idx": 2
+        },
+        {
+          "frequency_mhz": 2188.0,
+          "mhs": 48.77,
+          "pkg_power_w": 12.54,
+          "pp0_power_w": 5.71,
+          "non_pp0_power_w": 6.829999999999999,
+          "pkg_j_per_hash": 2.571862e-07,
+          "pp0_j_per_hash": 1.170671e-07,
+          "non_pp0_j_per_hash": 1.4012e-07,
+          "pkg_compression": 54.67,
+          "pp0_compression": 120.1,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "throttle_pct": 85,
+      "summary": {
+        "mean_frequency_mhz": 2093.3333333333335,
+        "mean_mhs": 52.34,
+        "pkg_power_w": 12.863333333333335,
+        "pp0_power_w": 6.223333333333334,
+        "non_pp0_power_w": 6.64,
+        "pkg_j_per_hash": 2.4578596666666666e-07,
+        "pp0_j_per_hash": 1.1892626666666667e-07,
+        "non_pp0_j_per_hash": 1.268588888888889e-07,
+        "pkg_compression": 57.20375410638443,
+        "pp0_compression": 118.22350431135482
+      },
+      "trials": [
+        {
+          "frequency_mhz": 2059.0,
+          "mhs": 51.88,
+          "pkg_power_w": 13.6,
+          "pp0_power_w": 6.69,
+          "non_pp0_power_w": 6.909999999999999,
+          "pkg_j_per_hash": 2.62115e-07,
+          "pp0_j_per_hash": 1.28895e-07,
+          "non_pp0_j_per_hash": 1.3321666666666668e-07,
+          "pkg_compression": 53.64,
+          "pp0_compression": 109.08,
+          "trial_idx": 1
+        },
+        {
+          "frequency_mhz": 2088.0,
+          "mhs": 52.61,
+          "pkg_power_w": 12.76,
+          "pp0_power_w": 6.49,
+          "non_pp0_power_w": 6.27,
+          "pkg_j_per_hash": 2.424628e-07,
+          "pp0_j_per_hash": 1.233725e-07,
+          "non_pp0_j_per_hash": 1.1909e-07,
+          "pkg_compression": 57.99,
+          "pp0_compression": 113.96,
+          "trial_idx": 2
+        },
+        {
+          "frequency_mhz": 2133.0,
+          "mhs": 52.53,
+          "pkg_power_w": 12.23,
+          "pp0_power_w": 5.49,
+          "non_pp0_power_w": 6.74,
+          "pkg_j_per_hash": 2.327801e-07,
+          "pp0_j_per_hash": 1.045113e-07,
+          "non_pp0_j_per_hash": 1.2827e-07,
+          "pkg_compression": 60.4,
+          "pp0_compression": 134.53,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "throttle_pct": 90,
+      "summary": {
+        "mean_frequency_mhz": 2138.0,
+        "mean_mhs": 55.95666666666667,
+        "pkg_power_w": 13.573333333333332,
+        "pp0_power_w": 6.8933333333333335,
+        "non_pp0_power_w": 6.68,
+        "pkg_j_per_hash": 2.4260380000000004e-07,
+        "pp0_j_per_hash": 1.2316036666666665e-07,
+        "non_pp0_j_per_hash": 1.1944333333333334e-07,
+        "pkg_compression": 57.95407986189828,
+        "pp0_compression": 114.15912748987702
+      },
+      "trials": [
+        {
+          "frequency_mhz": 2255.0,
+          "mhs": 56.08,
+          "pkg_power_w": 14.03,
+          "pp0_power_w": 7.57,
+          "non_pp0_power_w": 6.459999999999999,
+          "pkg_j_per_hash": 2.5022e-07,
+          "pp0_j_per_hash": 1.350499e-07,
+          "non_pp0_j_per_hash": 1.1516999999999999e-07,
+          "pkg_compression": 56.19,
+          "pp0_compression": 104.11,
+          "trial_idx": 1
+        },
+        {
+          "frequency_mhz": 2015.0,
+          "mhs": 55.77,
+          "pkg_power_w": 13.32,
+          "pp0_power_w": 6.45,
+          "non_pp0_power_w": 6.87,
+          "pkg_j_per_hash": 2.389106e-07,
+          "pp0_j_per_hash": 1.155869e-07,
+          "non_pp0_j_per_hash": 1.2332333333333334e-07,
+          "pkg_compression": 58.85,
+          "pp0_compression": 121.64,
+          "trial_idx": 2
+        },
+        {
+          "frequency_mhz": 2144.0,
+          "mhs": 56.02,
+          "pkg_power_w": 13.37,
+          "pp0_power_w": 6.66,
+          "non_pp0_power_w": 6.709999999999999,
+          "pkg_j_per_hash": 2.386808e-07,
+          "pp0_j_per_hash": 1.188443e-07,
+          "non_pp0_j_per_hash": 1.1983666666666667e-07,
+          "pkg_compression": 58.91,
+          "pp0_compression": 118.31,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "throttle_pct": 95,
+      "summary": {
+        "mean_frequency_mhz": 2243.6666666666665,
+        "mean_mhs": 59.376666666666665,
+        "pkg_power_w": 17.293333333333333,
+        "pp0_power_w": 10.48,
+        "non_pp0_power_w": 6.813333333333333,
+        "pkg_j_per_hash": 2.9123296666666666e-07,
+        "pp0_j_per_hash": 1.7651706666666667e-07,
+        "non_pp0_j_per_hash": 1.1471555555555556e-07,
+        "pkg_compression": 48.27708950989866,
+        "pp0_compression": 79.65167485221447
+      },
+      "trials": [
+        {
+          "frequency_mhz": 2288.0,
+          "mhs": 59.24,
+          "pkg_power_w": 13.85,
+          "pp0_power_w": 7.37,
+          "non_pp0_power_w": 6.4799999999999995,
+          "pkg_j_per_hash": 2.337215e-07,
+          "pp0_j_per_hash": 1.244502e-07,
+          "non_pp0_j_per_hash": 1.0927e-07,
+          "pkg_compression": 60.16,
+          "pp0_compression": 112.98,
+          "trial_idx": 1
+        },
+        {
+          "frequency_mhz": 2155.0,
+          "mhs": 59.57,
+          "pkg_power_w": 14.87,
+          "pp0_power_w": 7.95,
+          "non_pp0_power_w": 6.919999999999999,
+          "pkg_j_per_hash": 2.495774e-07,
+          "pp0_j_per_hash": 1.333928e-07,
+          "non_pp0_j_per_hash": 1.1618333333333333e-07,
+          "pkg_compression": 56.33,
+          "pp0_compression": 105.4,
+          "trial_idx": 2
+        },
+        {
+          "frequency_mhz": 2288.0,
+          "mhs": 59.32,
+          "pkg_power_w": 23.16,
+          "pp0_power_w": 16.12,
+          "non_pp0_power_w": 7.039999999999999,
+          "pkg_j_per_hash": 3.904e-07,
+          "pp0_j_per_hash": 2.717082e-07,
+          "non_pp0_j_per_hash": 1.1869333333333335e-07,
+          "pkg_compression": 36.01,
+          "pp0_compression": 51.75,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "throttle_pct": 98,
+      "summary": {
+        "mean_frequency_mhz": 2245.3333333333335,
+        "mean_mhs": 63.03,
+        "pkg_power_w": 14.14,
+        "pp0_power_w": 7.466666666666666,
+        "non_pp0_power_w": 6.673333333333333,
+        "pkg_j_per_hash": 2.24337e-07,
+        "pp0_j_per_hash": 1.1846673333333333e-07,
+        "non_pp0_j_per_hash": 1.0587e-07,
+        "pkg_compression": 62.67303209011442,
+        "pp0_compression": 118.68209415751595
+      },
+      "trials": [
+        {
+          "frequency_mhz": 2400.0,
+          "mhs": 63.08,
+          "pkg_power_w": 14.59,
+          "pp0_power_w": 8.03,
+          "non_pp0_power_w": 6.5600000000000005,
+          "pkg_j_per_hash": 2.312978e-07,
+          "pp0_j_per_hash": 1.273477e-07,
+          "non_pp0_j_per_hash": 1.0395000000000001e-07,
+          "pkg_compression": 60.79,
+          "pp0_compression": 110.41,
+          "trial_idx": 1
+        },
+        {
+          "frequency_mhz": 2248.0,
+          "mhs": 63.1,
+          "pkg_power_w": 14.58,
+          "pp0_power_w": 7.83,
+          "non_pp0_power_w": 6.75,
+          "pkg_j_per_hash": 2.311371e-07,
+          "pp0_j_per_hash": 1.240821e-07,
+          "non_pp0_j_per_hash": 1.0705333333333333e-07,
+          "pkg_compression": 60.83,
+          "pp0_compression": 113.31,
+          "trial_idx": 2
+        },
+        {
+          "frequency_mhz": 2088.0,
+          "mhs": 62.91,
+          "pkg_power_w": 13.25,
+          "pp0_power_w": 6.54,
+          "non_pp0_power_w": 6.71,
+          "pkg_j_per_hash": 2.105761e-07,
+          "pp0_j_per_hash": 1.039704e-07,
+          "non_pp0_j_per_hash": 1.0660666666666668e-07,
+          "pkg_compression": 66.77,
+          "pp0_compression": 135.23,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "throttle_pct": 100,
+      "summary": {
+        "mean_frequency_mhz": 2093.0,
+        "mean_mhs": 107.94666666666666,
+        "pkg_power_w": 20.33,
+        "pp0_power_w": 13.700000000000001,
+        "non_pp0_power_w": 6.63,
+        "pkg_j_per_hash": 1.883564666666667e-07,
+        "pp0_j_per_hash": 1.2694776666666668e-07,
+        "non_pp0_j_per_hash": 6.140888888888889e-08,
+        "pkg_compression": 74.64506129689555,
+        "pp0_compression": 110.75326781382262
+      },
+      "trials": [
+        {
+          "frequency_mhz": 2093.0,
+          "mhs": 107.6,
+          "pkg_power_w": 18.0,
+          "pp0_power_w": 11.34,
+          "non_pp0_power_w": 6.66,
+          "pkg_j_per_hash": 1.672661e-07,
+          "pp0_j_per_hash": 1.053917e-07,
+          "non_pp0_j_per_hash": 6.187333333333333e-08,
+          "pkg_compression": 84.06,
+          "pp0_compression": 133.41,
+          "trial_idx": 1
+        },
+        {
+          "frequency_mhz": 1942.0,
+          "mhs": 108.85,
+          "pkg_power_w": 20.18,
+          "pp0_power_w": 13.63,
+          "non_pp0_power_w": 6.549999999999999,
+          "pkg_j_per_hash": 1.854054e-07,
+          "pp0_j_per_hash": 1.252371e-07,
+          "non_pp0_j_per_hash": 6.017e-08,
+          "pkg_compression": 75.83,
+          "pp0_compression": 112.27,
+          "trial_idx": 2
+        },
+        {
+          "frequency_mhz": 2244.0,
+          "mhs": 107.39,
+          "pkg_power_w": 22.81,
+          "pp0_power_w": 16.13,
+          "non_pp0_power_w": 6.68,
+          "pkg_j_per_hash": 2.123979e-07,
+          "pp0_j_per_hash": 1.502145e-07,
+          "non_pp0_j_per_hash": 6.218333333333334e-08,
+          "pkg_compression": 66.2,
+          "pp0_compression": 93.6,
+          "trial_idx": 3
+        }
+      ]
+    }
+  ]
+}

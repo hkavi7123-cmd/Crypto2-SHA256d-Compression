@@ -1,0 +1,15 @@
+{
+  "experiment": "1,000,000 Candidate Exactness Audit",
+  "total_candidates": 1000000,
+  "elapsed_seconds": 1.82,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "mismatches": 0,
+  "verdict": "PASSED_BIT_FOR_BIT_IDENTITY",
+  "tested_vectors": {
+    "genesis_block_sequential": 200000,
+    "block_1_sequential": 200000,
+    "boundary_adversarial_nonces": 200000,
+    "random_nonces": 400000
+  }
+}

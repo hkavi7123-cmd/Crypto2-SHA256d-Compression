@@ -1,0 +1,32 @@
+{
+  "stage": "Stage 83",
+  "title": "Branch Elimination & Constant-Time Target Comparison",
+  "description": "Verifies and benchmarks branchless 256-bit borrow-propagation compare vs early-exit MSB compare.",
+  "outcome": "PASS",
+  "hypothesis_status": "VERIFIED NO-GAIN",
+  "vectors_tested": 2008,
+  "mismatches": 0,
+  "timings_sec": {
+    "branched_early_exit": {
+      "mean": 0.0012254000000666565,
+      "median": 0.001227000000199041,
+      "min": 0.0012151999999332475,
+      "max": 0.0012309000001096138,
+      "std": 5.963639895169535e-06,
+      "n": 5
+    },
+    "branchless_borrow": {
+      "mean": 0.005524839999952747,
+      "median": 0.005668900000046051,
+      "min": 0.005108299999847077,
+      "max": 0.005688899999995556,
+      "std": 0.00024983626244498846,
+      "n": 5
+    }
+  },
+  "aggregate_summary": {
+    "additional_sha256d_ops_saved": 0,
+    "exactness_verified": true
+  },
+  "interpretation": "Branchless 256-bit borrow compare matched branched early-exit on 2008/2008 vectors (0 mismatches). Mean time: branched=1.225 ms vs branchless=5.525 ms. In Python, early-exit is faster because most candidates fail on limb 7; SHA-256d hashing ops are unchanged (0 ops saved, VERIFIED NO-GAIN)."
+}

@@ -1,0 +1,263 @@
+{
+  "w_4": {
+    "T_unbiased_50pct": {
+      "num_satisfying_points": 10,
+      "num_intervals": 4,
+      "min_interval_len": 1,
+      "max_interval_len": 6,
+      "mean_interval_len": 2.5,
+      "median_interval_len": 2,
+      "coverage": 0.625,
+      "compression_ratio_R_interval": 2.5,
+      "verdict": "INCOMPRESSIBLE"
+    },
+    "T_medium_252": {
+      "num_satisfying_points": 0,
+      "num_intervals": 0,
+      "min_interval_len": 0,
+      "max_interval_len": 0,
+      "mean_interval_len": 0.0,
+      "median_interval_len": 0.0,
+      "coverage": 0.0,
+      "compression_ratio_R_interval": 1.0,
+      "verdict": "INCOMPRESSIBLE"
+    },
+    "T_byte_248": {
+      "num_satisfying_points": 0,
+      "num_intervals": 0,
+      "min_interval_len": 0,
+      "max_interval_len": 0,
+      "mean_interval_len": 0.0,
+      "median_interval_len": 0.0,
+      "coverage": 0.0,
+      "compression_ratio_R_interval": 1.0,
+      "verdict": "INCOMPRESSIBLE"
+    },
+    "T_sparse_240": {
+      "num_satisfying_points": 0,
+      "num_intervals": 0,
+      "min_interval_len": 0,
+      "max_interval_len": 0,
+      "mean_interval_len": 0.0,
+      "median_interval_len": 0.0,
+      "coverage": 0.0,
+      "compression_ratio_R_interval": 1.0,
+      "verdict": "INCOMPRESSIBLE"
+    },
+    "T_genesis": {
+      "num_satisfying_points": 0,
+      "num_intervals": 0,
+      "min_interval_len": 0,
+      "max_interval_len": 0,
+      "mean_interval_len": 0.0,
+      "median_interval_len": 0.0,
+      "coverage": 0.0,
+      "compression_ratio_R_interval": 1.0,
+      "verdict": "INCOMPRESSIBLE"
+    },
+    "T_zero": {
+      "num_satisfying_points": 0,
+      "num_intervals": 0,
+      "min_interval_len": 0,
+      "max_interval_len": 0,
+      "mean_interval_len": 0.0,
+      "median_interval_len": 0.0,
+      "coverage": 0.0,
+      "compression_ratio_R_interval": 1.0,
+      "verdict": "INCOMPRESSIBLE"
+    },
+    "T_max": {
+      "num_satisfying_points": 16,
+      "num_intervals": 1,
+      "min_interval_len": 16,
+      "max_interval_len": 16,
+      "mean_interval_len": 16.0,
+      "median_interval_len": 16,
+      "coverage": 1.0,
+      "compression_ratio_R_interval": 16.0,
+      "verdict": "COMPRESSIBLE"
+    }
+  },
+  "w_8": {
+    "T_unbiased_50pct": {
+      "num_satisfying_points": 114,
+      "num_intervals": 63,
+      "min_interval_len": 1,
+      "max_interval_len": 6,
+      "mean_interval_len": 1.8095,
+      "median_interval_len": 1,
+      "coverage": 0.445312,
+      "compression_ratio_R_interval": 1.8095,
+      "verdict": "INCOMPRESSIBLE"
+    },
+    "T_medium_252": {
+      "num_satisfying_points": 12,
+      "num_intervals": 11,
+      "min_interval_len": 1,
+      "max_interval_len": 2,
+      "mean_interval_len": 1.0909,
+      "median_interval_len": 1,
+      "coverage": 0.046875,
+      "compression_ratio_R_interval": 1.0909,
+      "verdict": "INCOMPRESSIBLE"
+    },
+    "T_byte_248": {
+      "num_satisfying_points": 1,
+      "num_intervals": 1,
+      "min_interval_len": 1,
+      "max_interval_len": 1,
+      "mean_interval_len": 1.0,
+      "median_interval_len": 1,
+      "coverage": 0.003906,
+      "compression_ratio_R_interval": 1.0,
+      "verdict": "INCOMPRESSIBLE"
+    },
+    "T_sparse_240": {
+      "num_satisfying_points": 0,
+      "num_intervals": 0,
+      "min_interval_len": 0,
+      "max_interval_len": 0,
+      "mean_interval_len": 0.0,
+      "median_interval_len": 0.0,
+      "coverage": 0.0,
+      "compression_ratio_R_interval": 1.0,
+      "verdict": "INCOMPRESSIBLE"
+    },
+    "T_genesis": {
+      "num_satisfying_points": 0,
+      "num_intervals": 0,
+      "min_interval_len": 0,
+      "max_interval_len": 0,
+      "mean_interval_len": 0.0,
+      "median_interval_len": 0.0,
+      "coverage": 0.0,
+      "compression_ratio_R_interval": 1.0,
+      "verdict": "INCOMPRESSIBLE"
+    },
+    "T_zero": {
+      "num_satisfying_points": 0,
+      "num_intervals": 0,
+      "min_interval_len": 0,
+      "max_interval_len": 0,
+      "mean_interval_len": 0.0,
+      "median_interval_len": 0.0,
+      "coverage": 0.0,
+      "compression_ratio_R_interval": 1.0,
+      "verdict": "INCOMPRESSIBLE"
+    },
+    "T_max": {
+      "num_satisfying_points": 256,
+      "num_intervals": 1,
+      "min_interval_len": 256,
+      "max_interval_len": 256,
+      "mean_interval_len": 256.0,
+      "median_interval_len": 256,
+      "coverage": 1.0,
+      "compression_ratio_R_interval": 256.0,
+      "verdict": "COMPRESSIBLE"
+    }
+  },
+  "w_12": {
+    "T_unbiased_50pct": {
+      "num_satisfying_points": 2049,
+      "num_intervals": 1047,
+      "min_interval_len": 1,
+      "max_interval_len": 10,
+      "mean_interval_len": 1.957,
+      "median_interval_len": 1,
+      "coverage": 0.500244,
+      "compression_ratio_R_interval": 1.957,
+      "verdict": "INCOMPRESSIBLE"
+    },
+    "T_medium_252": {
+      "num_satisfying_points": 260,
+      "num_intervals": 241,
+      "min_interval_len": 1,
+      "max_interval_len": 3,
+      "mean_interval_len": 1.0788,
+      "median_interval_len": 1,
+      "coverage": 0.063477,
+      "compression_ratio_R_interval": 1.0788,
+      "verdict": "INCOMPRESSIBLE"
+    },
+    "T_byte_248": {
+      "num_satisfying_points": 19,
+      "num_intervals": 19,
+      "min_interval_len": 1,
+      "max_interval_len": 1,
+      "mean_interval_len": 1.0,
+      "median_interval_len": 1,
+      "coverage": 0.004639,
+      "compression_ratio_R_interval": 1.0,
+      "verdict": "INCOMPRESSIBLE"
+    },
+    "T_sparse_240": {
+      "num_satisfying_points": 0,
+      "num_intervals": 0,
+      "min_interval_len": 0,
+      "max_interval_len": 0,
+      "mean_interval_len": 0.0,
+      "median_interval_len": 0.0,
+      "coverage": 0.0,
+      "compression_ratio_R_interval": 1.0,
+      "verdict": "INCOMPRESSIBLE"
+    },
+    "T_genesis": {
+      "num_satisfying_points": 0,
+      "num_intervals": 0,
+      "min_interval_len": 0,
+      "max_interval_len": 0,
+      "mean_interval_len": 0.0,
+      "median_interval_len": 0.0,
+      "coverage": 0.0,
+      "compression_ratio_R_interval": 1.0,
+      "verdict": "INCOMPRESSIBLE"
+    },
+    "T_zero": {
+      "num_satisfying_points": 0,
+      "num_intervals": 0,
+      "min_interval_len": 0,
+      "max_interval_len": 0,
+      "mean_interval_len": 0.0,
+      "median_interval_len": 0.0,
+      "coverage": 0.0,
+      "compression_ratio_R_interval": 1.0,
+      "verdict": "INCOMPRESSIBLE"
+    },
+    "T_max": {
+      "num_satisfying_points": 4096,
+      "num_intervals": 1,
+      "min_interval_len": 4096,
+      "max_interval_len": 4096,
+      "mean_interval_len": 4096.0,
+      "median_interval_len": 4096,
+      "coverage": 1.0,
+      "compression_ratio_R_interval": 4096.0,
+      "verdict": "COMPRESSIBLE"
+    }
+  },
+  "w_16": {
+    "T_unbiased_50pct": {
+      "num_satisfying_points": 32760,
+      "num_intervals": 16525,
+      "min_interval_len": 1,
+      "max_interval_len": 15,
+      "mean_interval_len": 1.9825,
+      "median_interval_len": 1,
+      "coverage": 0.499878,
+      "compression_ratio_R_interval": 1.9825,
+      "verdict": "INCOMPRESSIBLE"
+    },
+    "T_genesis": {
+      "num_satisfying_points": 0,
+      "num_intervals": 0,
+      "min_interval_len": 0,
+      "max_interval_len": 0,
+      "mean_interval_len": 0.0,
+      "median_interval_len": 0.0,
+      "coverage": 0.0,
+      "compression_ratio_R_interval": 1.0,
+      "verdict": "INCOMPRESSIBLE"
+    }
+  }
+}

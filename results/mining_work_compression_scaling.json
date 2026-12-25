@@ -1,0 +1,57 @@
+{
+  "scaling_data": [
+    {
+      "ensemble_size": 2,
+      "c_independent": 6692,
+      "c_total_physical": 6692,
+      "ccr": 1.0,
+      "marginal_cost_mu": 1.0,
+      "status": "NO_MEANINGFUL_MINING_WORK_COMPRESSION"
+    },
+    {
+      "ensemble_size": 4,
+      "c_independent": 13384,
+      "c_total_physical": 13384,
+      "ccr": 1.0,
+      "marginal_cost_mu": 1.0,
+      "status": "NO_MEANINGFUL_MINING_WORK_COMPRESSION"
+    },
+    {
+      "ensemble_size": 16,
+      "c_independent": 53536,
+      "c_total_physical": 53536,
+      "ccr": 1.0,
+      "marginal_cost_mu": 1.0,
+      "status": "NO_MEANINGFUL_MINING_WORK_COMPRESSION"
+    },
+    {
+      "ensemble_size": 256,
+      "c_independent": 856576,
+      "c_total_physical": 856576,
+      "ccr": 1.0,
+      "marginal_cost_mu": 1.0,
+      "status": "NO_MEANINGFUL_MINING_WORK_COMPRESSION"
+    },
+    {
+      "ensemble_size": 4096,
+      "c_independent": 13705216,
+      "c_total_physical": 13705216,
+      "ccr": 1.0,
+      "marginal_cost_mu": 1.0,
+      "status": "NO_MEANINGFUL_MINING_WORK_COMPRESSION"
+    },
+    {
+      "ensemble_size": 65536,
+      "c_independent": 219283456,
+      "c_total_physical": 219283456,
+      "ccr": 1.0,
+      "marginal_cost_mu": 1.0,
+      "status": "NO_MEANINGFUL_MINING_WORK_COMPRESSION"
+    }
+  ],
+  "power_law_fit": {
+    "alpha": 1.0,
+    "coefficient_a": 3346.0,
+    "is_sublinear": false
+  }
+}

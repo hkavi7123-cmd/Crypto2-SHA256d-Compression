@@ -1,0 +1,42 @@
+{
+  "authoritative_baseline_operations_per_candidate": 3346,
+  "operations": [
+    {
+      "id": "NEXT.HOMOMORPHISM.PROJECTION.MASK",
+      "category": "HOMOMORPHISM",
+      "status": "OVERHEAD_DOMINATED",
+      "operations_per_candidate": 2,
+      "net_savings": -2,
+      "notes": "Projection mask operation; fails exactness for k < 32"
+    },
+    {
+      "id": "NEXT.INTERVAL.ENVELOPE.PROPAGATE",
+      "category": "INTERVAL_CERTIFICATE",
+      "status": "OVERHEAD_DOMINATED",
+      "operations_per_interval": 48,
+      "net_savings": -48,
+      "notes": "Interval bounds collapse to full domain at round 4; 0% pruning"
+    },
+    {
+      "id": "NEXT.MANY_INPUT.SHARED.EXPANSION",
+      "category": "WORK_QUANTUM",
+      "status": "BASELINE_INTEGRATED",
+      "operations_shared": 146,
+      "new_credit": 0,
+      "notes": "Shared expansion words W0..W2, W16..W17, and rounds 0..2 already credited in Stage 10/13"
+    },
+    {
+      "id": "NEXT.MANY_INPUT.RESIDUAL.CORE",
+      "category": "WORK_QUANTUM",
+      "status": "BASELINE_INTEGRATED",
+      "operations_per_candidate": 3346,
+      "notes": "Irreducible per-candidate work"
+    }
+  ],
+  "summary": {
+    "total_new_operations_eliminated": 0,
+    "final_canonical_workload": 3346,
+    "net_ccr": 1.0,
+    "overall_classification": "NO_MEANINGFUL_COMPRESSION"
+  }
+}

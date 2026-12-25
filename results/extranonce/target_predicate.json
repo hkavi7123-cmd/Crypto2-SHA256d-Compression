@@ -1,0 +1,18 @@
+{
+  "sharing": {
+    "joint_evaluation_mode": "Exact Boolean Target Inequality",
+    "cross_extranonce_predicate_correlation": 0.0,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "exact_jointly_classified_candidates": 0,
+    "independent_evaluations_required_pct": 100.0,
+    "physical_operations_per_candidate": 3346,
+    "scf_predicate": 1.0,
+    "verdict": "ZERO_EXACT_TARGET_PREDICATE_SHARING_ACROSS_EXTRANONCES"
+  },
+  "barrier": {
+    "predicate_independence_theorem": "For any two distinct candidate configurations (E_1, N_1) != (E_2, N_2), the consensus hashes H_1 = SHA256d(Header(E_1, N_1)) and H_2 = SHA256d(Header(E_2, N_2)) are independent pseudo-random variables distributed uniformly over {0,1}^256. Under exact consensus rules (FP = 0, FN = 0), a candidate can only be rejected if it is mathematically impossible for its hash to be <= Target. Since Pr[H_2 <= Target | H_1 > Target] = Pr[H_2 <= Target] = Target / 2^256, observing the predicate value of one candidate provides zero sound constraint on any other candidate. Every candidate must be verified individually down to Round 61 (3,346 ops).",
+    "max_exact_scf": 1.0,
+    "verdict": "EXACT_TARGET_PREDICATE_SHARING_IS_IMPOSSIBLE"
+  }
+}

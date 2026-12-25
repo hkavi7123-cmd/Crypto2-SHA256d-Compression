@@ -1,0 +1,8 @@
+{
+  "stage": "Stage 72",
+  "additional_ops_eliminated": 0,
+  "cross_header_reuse_mismatches_rejected": 20,
+  "own_header_mismatches": 0,
+  "hypothesis_status": "FALSIFIED",
+  "outcome": "PASS"
+}

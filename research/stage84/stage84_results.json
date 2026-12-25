@@ -1,0 +1,39 @@
+{
+  "stage": "Stage 84",
+  "title": "Bitwise Rotation & Sub-Operation Bytecode Packing",
+  "description": "Measures CPython bytecode instruction counts (dis) and runtime for helper vs inline bitwise primitives.",
+  "outcome": "PASS",
+  "hypothesis_status": "VERIFIED NO-GAIN",
+  "cpython_bytecode_counts": {
+    "sigma0_helper_bytecodes": 15,
+    "sigma0_inline_bytecodes": 23,
+    "ch_std_bytecodes": 12,
+    "ch_min_bytecodes": 9,
+    "maj_std_bytecodes": 13,
+    "maj_min_bytecodes": 11
+  },
+  "sigma0_timings_4096_sec": {
+    "helper": {
+      "mean": 0.005370640000046478,
+      "median": 0.005405999999993583,
+      "min": 0.005216600000039762,
+      "max": 0.005426700000043638,
+      "std": 8.685207539579589e-05,
+      "n": 5
+    },
+    "inline": {
+      "mean": 0.003962640000008832,
+      "median": 0.004206900000099267,
+      "min": 0.0031496000001425273,
+      "max": 0.004216199999973469,
+      "std": 0.00046090199928024405,
+      "n": 5
+    }
+  },
+  "inline_speedup": 1.3553,
+  "aggregate_summary": {
+    "additional_sha256d_ops_saved": 0,
+    "exactness_verified": true
+  },
+  "interpretation": "CPython bytecodes: ch_std=12 vs ch_min=9, maj_std=13 vs maj_min=11, sigma0_helper=15 vs sigma0_inline=23 (inline speedup 1.36x by avoiding Python call frames). Demonstrates bytecode/ISA counts differ from abstract Boolean op counts (0 extra SHA ops beyond Stage 70)."
+}

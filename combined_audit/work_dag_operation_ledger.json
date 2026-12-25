@@ -1,0 +1,38 @@
+{
+  "current_authoritative_classical_baseline": 3346,
+  "historical_stage10_baseline": 3472,
+  "historical_provenance_ops": {
+    "stage10_integrated_ops": 384,
+    "stage13_unique_ops": 105,
+    "stage14_unique_ops": 21,
+    "total_prior_credited_ops": 510
+  },
+  "work_dag_claims_summary": {
+    "total_proposed_claims": 1,
+    "unique_canonical_ops_claimed": 0,
+    "already_credited_overlap_count": 0,
+    "newly_eliminated_count": 0,
+    "unknown_rejected_count": 1
+  },
+  "already_credited_details": [],
+  "newly_eliminated_details": [],
+  "unknown_rejected_details": [
+    {
+      "wq_id": "WQ.INVALID.NODE",
+      "canonical_op_id": "NON_EXISTENT_OP_ID_9999",
+      "error": "UNKNOWN_OP_ID"
+    }
+  ],
+  "final_accounting": {
+    "authoritative_baseline": 3346,
+    "new_unique_reduction": 0,
+    "final_canonical_workload": 3346,
+    "final_speedup_vs_3346": 1.0,
+    "nonce_domain_size": 4294967296,
+    "total_baseline_domain_work_ops": 14370960572416,
+    "target_1e9_domain_level_work_ops": 14370.960572416,
+    "target_1e9_note": "The 10^9x target (~14,371 ops) is an amortized domain-level target across the full 2^32 space.",
+    "target_1e9_achieved": false,
+    "classification": "INCONCLUSIVE"
+  }
+}

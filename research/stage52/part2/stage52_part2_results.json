@@ -1,0 +1,883 @@
+{
+  "aggregate": {
+    "CCF": 0.3993380630673265,
+    "FN": 0,
+    "FP": 0,
+    "alpha_measured": null,
+    "candidates_covered_by_homogeneous_subspaces": 512,
+    "candidates_tested": 512,
+    "canonical_oracle_verification_work": 3604992,
+    "digest_mismatches": 0,
+    "exact": true,
+    "gross_sha256_operations_eliminated": 0,
+    "headers_tested": 2,
+    "heterogeneous_subspaces": 16,
+    "homogeneous_subspaces": 18,
+    "largest_final_homogeneous_subspace": 128,
+    "maximum_recursion_depth": 8,
+    "net_sha256_operations_eliminated": -12390,
+    "partition_construction_overhead": 12390,
+    "predicate_mismatches": 0,
+    "reusable_sha256_operations": 0,
+    "same_model_canonical_baseline_work": 2404944,
+    "state_mismatches": 0,
+    "total_experimental_work": 6022326,
+    "total_subspaces": 34
+  },
+  "interpretation": "Adaptive partitioning pruned trees down to 34 nodes across 2 headers (18 homogeneous, 16 heterogeneous). Max recursion depth = 8, covering 512/512 candidates. Zero SHA-256 operations eliminated. Net eliminated ops = -12390 (accounting for 12390 overhead ops). CCF = 0.399338.",
+  "partition_order_results": [
+    {
+      "bit_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "candidates_covered_by_homogeneous_subspaces": 256,
+      "heterogeneous_subspaces": 8,
+      "homogeneous_subspaces": 9,
+      "largest_final_homogeneous_subspace": 128,
+      "max_recursion_depth": 8,
+      "nodes": [
+        {
+          "depth": 0,
+          "homogeneous": false,
+          "path": "",
+          "shared_predicate": null,
+          "size": 256
+        },
+        {
+          "depth": 1,
+          "homogeneous": true,
+          "path": "0",
+          "shared_predicate": false,
+          "size": 128
+        },
+        {
+          "depth": 1,
+          "homogeneous": false,
+          "path": "1",
+          "shared_predicate": null,
+          "size": 128
+        },
+        {
+          "depth": 2,
+          "homogeneous": false,
+          "path": "10",
+          "shared_predicate": null,
+          "size": 64
+        },
+        {
+          "depth": 3,
+          "homogeneous": true,
+          "path": "100",
+          "shared_predicate": false,
+          "size": 32
+        },
+        {
+          "depth": 3,
+          "homogeneous": false,
+          "path": "101",
+          "shared_predicate": null,
+          "size": 32
+        },
+        {
+          "depth": 4,
+          "homogeneous": true,
+          "path": "1010",
+          "shared_predicate": false,
+          "size": 16
+        },
+        {
+          "depth": 4,
+          "homogeneous": false,
+          "path": "1011",
+          "shared_predicate": null,
+          "size": 16
+        },
+        {
+          "depth": 5,
+          "homogeneous": true,
+          "path": "10110",
+          "shared_predicate": false,
+          "size": 8
+        },
+        {
+          "depth": 5,
+          "homogeneous": false,
+          "path": "10111",
+          "shared_predicate": null,
+          "size": 8
+        },
+        {
+          "depth": 6,
+          "homogeneous": false,
+          "path": "101110",
+          "shared_predicate": null,
+          "size": 4
+        },
+        {
+          "depth": 7,
+          "homogeneous": false,
+          "path": "1011100",
+          "shared_predicate": null,
+          "size": 2
+        },
+        {
+          "depth": 8,
+          "homogeneous": true,
+          "path": "10111000",
+          "shared_predicate": true,
+          "size": 1
+        },
+        {
+          "depth": 8,
+          "homogeneous": true,
+          "path": "10111001",
+          "shared_predicate": false,
+          "size": 1
+        },
+        {
+          "depth": 7,
+          "homogeneous": true,
+          "path": "1011101",
+          "shared_predicate": false,
+          "size": 2
+        },
+        {
+          "depth": 6,
+          "homogeneous": true,
+          "path": "101111",
+          "shared_predicate": false,
+          "size": 4
+        },
+        {
+          "depth": 2,
+          "homogeneous": true,
+          "path": "11",
+          "shared_predicate": false,
+          "size": 64
+        }
+      ],
+      "partition_construction_ops": 2065,
+      "partition_order": "low_to_high",
+      "template": "genesis",
+      "total_subspaces": 17
+    },
+    {
+      "bit_order": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "candidates_covered_by_homogeneous_subspaces": 256,
+      "heterogeneous_subspaces": 8,
+      "homogeneous_subspaces": 9,
+      "largest_final_homogeneous_subspace": 128,
+      "max_recursion_depth": 8,
+      "nodes": [
+        {
+          "depth": 0,
+          "homogeneous": false,
+          "path": "",
+          "shared_predicate": null,
+          "size": 256
+        },
+        {
+          "depth": 1,
+          "homogeneous": false,
+          "path": "0",
+          "shared_predicate": null,
+          "size": 128
+        },
+        {
+          "depth": 2,
+          "homogeneous": false,
+          "path": "00",
+          "shared_predicate": null,
+          "size": 64
+        },
+        {
+          "depth": 3,
+          "homogeneous": false,
+          "path": "000",
+          "shared_predicate": null,
+          "size": 32
+        },
+        {
+          "depth": 4,
+          "homogeneous": true,
+          "path": "0000",
+          "shared_predicate": false,
+          "size": 16
+        },
+        {
+          "depth": 4,
+          "homogeneous": false,
+          "path": "0001",
+          "shared_predicate": null,
+          "size": 16
+        },
+        {
+          "depth": 5,
+          "homogeneous": true,
+          "path": "00010",
+          "shared_predicate": false,
+          "size": 8
+        },
+        {
+          "depth": 5,
+          "homogeneous": false,
+          "path": "00011",
+          "shared_predicate": null,
+          "size": 8
+        },
+        {
+          "depth": 6,
+          "homogeneous": true,
+          "path": "000110",
+          "shared_predicate": false,
+          "size": 4
+        },
+        {
+          "depth": 6,
+          "homogeneous": false,
+          "path": "000111",
+          "shared_predicate": null,
+          "size": 4
+        },
+        {
+          "depth": 7,
+          "homogeneous": false,
+          "path": "0001110",
+          "shared_predicate": null,
+          "size": 2
+        },
+        {
+          "depth": 8,
+          "homogeneous": true,
+          "path": "00011100",
+          "shared_predicate": false,
+          "size": 1
+        },
+        {
+          "depth": 8,
+          "homogeneous": true,
+          "path": "00011101",
+          "shared_predicate": true,
+          "size": 1
+        },
+        {
+          "depth": 7,
+          "homogeneous": true,
+          "path": "0001111",
+          "shared_predicate": false,
+          "size": 2
+        },
+        {
+          "depth": 3,
+          "homogeneous": true,
+          "path": "001",
+          "shared_predicate": false,
+          "size": 32
+        },
+        {
+          "depth": 2,
+          "homogeneous": true,
+          "path": "01",
+          "shared_predicate": false,
+          "size": 64
+        },
+        {
+          "depth": 1,
+          "homogeneous": true,
+          "path": "1",
+          "shared_predicate": false,
+          "size": 128
+        }
+      ],
+      "partition_construction_ops": 2065,
+      "partition_order": "high_to_low",
+      "template": "genesis",
+      "total_subspaces": 17
+    },
+    {
+      "bit_order": [
+        0,
+        7,
+        1,
+        6,
+        2,
+        5,
+        3,
+        4
+      ],
+      "candidates_covered_by_homogeneous_subspaces": 256,
+      "heterogeneous_subspaces": 8,
+      "homogeneous_subspaces": 9,
+      "largest_final_homogeneous_subspace": 128,
+      "max_recursion_depth": 8,
+      "nodes": [
+        {
+          "depth": 0,
+          "homogeneous": false,
+          "path": "",
+          "shared_predicate": null,
+          "size": 256
+        },
+        {
+          "depth": 1,
+          "homogeneous": true,
+          "path": "0",
+          "shared_predicate": false,
+          "size": 128
+        },
+        {
+          "depth": 1,
+          "homogeneous": false,
+          "path": "1",
+          "shared_predicate": null,
+          "size": 128
+        },
+        {
+          "depth": 2,
+          "homogeneous": false,
+          "path": "10",
+          "shared_predicate": null,
+          "size": 64
+        },
+        {
+          "depth": 3,
+          "homogeneous": false,
+          "path": "100",
+          "shared_predicate": null,
+          "size": 32
+        },
+        {
+          "depth": 4,
+          "homogeneous": false,
+          "path": "1000",
+          "shared_predicate": null,
+          "size": 16
+        },
+        {
+          "depth": 5,
+          "homogeneous": true,
+          "path": "10000",
+          "shared_predicate": false,
+          "size": 8
+        },
+        {
+          "depth": 5,
+          "homogeneous": false,
+          "path": "10001",
+          "shared_predicate": null,
+          "size": 8
+        },
+        {
+          "depth": 6,
+          "homogeneous": false,
+          "path": "100010",
+          "shared_predicate": null,
+          "size": 4
+        },
+        {
+          "depth": 7,
+          "homogeneous": true,
+          "path": "1000100",
+          "shared_predicate": false,
+          "size": 2
+        },
+        {
+          "depth": 7,
+          "homogeneous": false,
+          "path": "1000101",
+          "shared_predicate": null,
+          "size": 2
+        },
+        {
+          "depth": 8,
+          "homogeneous": true,
+          "path": "10001010",
+          "shared_predicate": false,
+          "size": 1
+        },
+        {
+          "depth": 8,
+          "homogeneous": true,
+          "path": "10001011",
+          "shared_predicate": true,
+          "size": 1
+        },
+        {
+          "depth": 6,
+          "homogeneous": true,
+          "path": "100011",
+          "shared_predicate": false,
+          "size": 4
+        },
+        {
+          "depth": 4,
+          "homogeneous": true,
+          "path": "1001",
+          "shared_predicate": false,
+          "size": 16
+        },
+        {
+          "depth": 3,
+          "homogeneous": true,
+          "path": "101",
+          "shared_predicate": false,
+          "size": 32
+        },
+        {
+          "depth": 2,
+          "homogeneous": true,
+          "path": "11",
+          "shared_predicate": false,
+          "size": 64
+        }
+      ],
+      "partition_construction_ops": 2065,
+      "partition_order": "alternating_ends",
+      "template": "genesis",
+      "total_subspaces": 17
+    },
+    {
+      "bit_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "candidates_covered_by_homogeneous_subspaces": 256,
+      "heterogeneous_subspaces": 8,
+      "homogeneous_subspaces": 9,
+      "largest_final_homogeneous_subspace": 128,
+      "max_recursion_depth": 8,
+      "nodes": [
+        {
+          "depth": 0,
+          "homogeneous": false,
+          "path": "",
+          "shared_predicate": null,
+          "size": 256
+        },
+        {
+          "depth": 1,
+          "homogeneous": true,
+          "path": "0",
+          "shared_predicate": false,
+          "size": 128
+        },
+        {
+          "depth": 1,
+          "homogeneous": false,
+          "path": "1",
+          "shared_predicate": null,
+          "size": 128
+        },
+        {
+          "depth": 2,
+          "homogeneous": false,
+          "path": "10",
+          "shared_predicate": null,
+          "size": 64
+        },
+        {
+          "depth": 3,
+          "homogeneous": false,
+          "path": "100",
+          "shared_predicate": null,
+          "size": 32
+        },
+        {
+          "depth": 4,
+          "homogeneous": false,
+          "path": "1000",
+          "shared_predicate": null,
+          "size": 16
+        },
+        {
+          "depth": 5,
+          "homogeneous": false,
+          "path": "10000",
+          "shared_predicate": null,
+          "size": 8
+        },
+        {
+          "depth": 6,
+          "homogeneous": false,
+          "path": "100000",
+          "shared_predicate": null,
+          "size": 4
+        },
+        {
+          "depth": 7,
+          "homogeneous": false,
+          "path": "1000000",
+          "shared_predicate": null,
+          "size": 2
+        },
+        {
+          "depth": 8,
+          "homogeneous": true,
+          "path": "10000000",
+          "shared_predicate": true,
+          "size": 1
+        },
+        {
+          "depth": 8,
+          "homogeneous": true,
+          "path": "10000001",
+          "shared_predicate": false,
+          "size": 1
+        },
+        {
+          "depth": 7,
+          "homogeneous": true,
+          "path": "1000001",
+          "shared_predicate": false,
+          "size": 2
+        },
+        {
+          "depth": 6,
+          "homogeneous": true,
+          "path": "100001",
+          "shared_predicate": false,
+          "size": 4
+        },
+        {
+          "depth": 5,
+          "homogeneous": true,
+          "path": "10001",
+          "shared_predicate": false,
+          "size": 8
+        },
+        {
+          "depth": 4,
+          "homogeneous": true,
+          "path": "1001",
+          "shared_predicate": false,
+          "size": 16
+        },
+        {
+          "depth": 3,
+          "homogeneous": true,
+          "path": "101",
+          "shared_predicate": false,
+          "size": 32
+        },
+        {
+          "depth": 2,
+          "homogeneous": true,
+          "path": "11",
+          "shared_predicate": false,
+          "size": 64
+        }
+      ],
+      "partition_construction_ops": 2065,
+      "partition_order": "low_to_high",
+      "template": "block1",
+      "total_subspaces": 17
+    },
+    {
+      "bit_order": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "candidates_covered_by_homogeneous_subspaces": 256,
+      "heterogeneous_subspaces": 8,
+      "homogeneous_subspaces": 9,
+      "largest_final_homogeneous_subspace": 128,
+      "max_recursion_depth": 8,
+      "nodes": [
+        {
+          "depth": 0,
+          "homogeneous": false,
+          "path": "",
+          "shared_predicate": null,
+          "size": 256
+        },
+        {
+          "depth": 1,
+          "homogeneous": false,
+          "path": "0",
+          "shared_predicate": null,
+          "size": 128
+        },
+        {
+          "depth": 2,
+          "homogeneous": false,
+          "path": "00",
+          "shared_predicate": null,
+          "size": 64
+        },
+        {
+          "depth": 3,
+          "homogeneous": false,
+          "path": "000",
+          "shared_predicate": null,
+          "size": 32
+        },
+        {
+          "depth": 4,
+          "homogeneous": false,
+          "path": "0000",
+          "shared_predicate": null,
+          "size": 16
+        },
+        {
+          "depth": 5,
+          "homogeneous": false,
+          "path": "00000",
+          "shared_predicate": null,
+          "size": 8
+        },
+        {
+          "depth": 6,
+          "homogeneous": false,
+          "path": "000000",
+          "shared_predicate": null,
+          "size": 4
+        },
+        {
+          "depth": 7,
+          "homogeneous": false,
+          "path": "0000000",
+          "shared_predicate": null,
+          "size": 2
+        },
+        {
+          "depth": 8,
+          "homogeneous": true,
+          "path": "00000000",
+          "shared_predicate": false,
+          "size": 1
+        },
+        {
+          "depth": 8,
+          "homogeneous": true,
+          "path": "00000001",
+          "shared_predicate": true,
+          "size": 1
+        },
+        {
+          "depth": 7,
+          "homogeneous": true,
+          "path": "0000001",
+          "shared_predicate": false,
+          "size": 2
+        },
+        {
+          "depth": 6,
+          "homogeneous": true,
+          "path": "000001",
+          "shared_predicate": false,
+          "size": 4
+        },
+        {
+          "depth": 5,
+          "homogeneous": true,
+          "path": "00001",
+          "shared_predicate": false,
+          "size": 8
+        },
+        {
+          "depth": 4,
+          "homogeneous": true,
+          "path": "0001",
+          "shared_predicate": false,
+          "size": 16
+        },
+        {
+          "depth": 3,
+          "homogeneous": true,
+          "path": "001",
+          "shared_predicate": false,
+          "size": 32
+        },
+        {
+          "depth": 2,
+          "homogeneous": true,
+          "path": "01",
+          "shared_predicate": false,
+          "size": 64
+        },
+        {
+          "depth": 1,
+          "homogeneous": true,
+          "path": "1",
+          "shared_predicate": false,
+          "size": 128
+        }
+      ],
+      "partition_construction_ops": 2065,
+      "partition_order": "high_to_low",
+      "template": "block1",
+      "total_subspaces": 17
+    },
+    {
+      "bit_order": [
+        0,
+        7,
+        1,
+        6,
+        2,
+        5,
+        3,
+        4
+      ],
+      "candidates_covered_by_homogeneous_subspaces": 256,
+      "heterogeneous_subspaces": 8,
+      "homogeneous_subspaces": 9,
+      "largest_final_homogeneous_subspace": 128,
+      "max_recursion_depth": 8,
+      "nodes": [
+        {
+          "depth": 0,
+          "homogeneous": false,
+          "path": "",
+          "shared_predicate": null,
+          "size": 256
+        },
+        {
+          "depth": 1,
+          "homogeneous": true,
+          "path": "0",
+          "shared_predicate": false,
+          "size": 128
+        },
+        {
+          "depth": 1,
+          "homogeneous": false,
+          "path": "1",
+          "shared_predicate": null,
+          "size": 128
+        },
+        {
+          "depth": 2,
+          "homogeneous": false,
+          "path": "10",
+          "shared_predicate": null,
+          "size": 64
+        },
+        {
+          "depth": 3,
+          "homogeneous": false,
+          "path": "100",
+          "shared_predicate": null,
+          "size": 32
+        },
+        {
+          "depth": 4,
+          "homogeneous": false,
+          "path": "1000",
+          "shared_predicate": null,
+          "size": 16
+        },
+        {
+          "depth": 5,
+          "homogeneous": false,
+          "path": "10000",
+          "shared_predicate": null,
+          "size": 8
+        },
+        {
+          "depth": 6,
+          "homogeneous": false,
+          "path": "100000",
+          "shared_predicate": null,
+          "size": 4
+        },
+        {
+          "depth": 7,
+          "homogeneous": false,
+          "path": "1000000",
+          "shared_predicate": null,
+          "size": 2
+        },
+        {
+          "depth": 8,
+          "homogeneous": true,
+          "path": "10000000",
+          "shared_predicate": true,
+          "size": 1
+        },
+        {
+          "depth": 8,
+          "homogeneous": true,
+          "path": "10000001",
+          "shared_predicate": false,
+          "size": 1
+        },
+        {
+          "depth": 7,
+          "homogeneous": true,
+          "path": "1000001",
+          "shared_predicate": false,
+          "size": 2
+        },
+        {
+          "depth": 6,
+          "homogeneous": true,
+          "path": "100001",
+          "shared_predicate": false,
+          "size": 4
+        },
+        {
+          "depth": 5,
+          "homogeneous": true,
+          "path": "10001",
+          "shared_predicate": false,
+          "size": 8
+        },
+        {
+          "depth": 4,
+          "homogeneous": true,
+          "path": "1001",
+          "shared_predicate": false,
+          "size": 16
+        },
+        {
+          "depth": 3,
+          "homogeneous": true,
+          "path": "101",
+          "shared_predicate": false,
+          "size": 32
+        },
+        {
+          "depth": 2,
+          "homogeneous": true,
+          "path": "11",
+          "shared_predicate": false,
+          "size": 64
+        }
+      ],
+      "partition_construction_ops": 2065,
+      "partition_order": "alternating_ends",
+      "template": "block1",
+      "total_subspaces": 17
+    }
+  ],
+  "stage": "STAGE 52 PART 2 \u2014 NONCE-DOMAIN ADAPTIVE SUBSPACE COMPRESSION"
+}

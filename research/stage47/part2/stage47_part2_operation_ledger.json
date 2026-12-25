@@ -1,0 +1,201 @@
+{
+  "aggregate": {
+    "CCF": 1.0007115411982355,
+    "FN": 0,
+    "FP": 0,
+    "early_exit_overhead": 2720,
+    "early_exit_sha_work": 9554000,
+    "early_exit_total_work": 9556720,
+    "equivalence_check_work": 1360,
+    "exact": true,
+    "full_canonical_sha_work": 9563520,
+    "net_work_saved_after_overhead": 6800,
+    "oracle_verification_work": 9563520,
+    "predicate_mismatches": 0,
+    "reached_final_word_1_check_count": 0,
+    "reached_final_word_1_check_percentage": 0.0,
+    "sha_work_saved": 9520,
+    "tested_candidates": 1360,
+    "total_experimental_work": 19121600
+  },
+  "operation_model": {
+    "accounting_note": "Modeled operation units follow the Stage 44 SHA-256 engine convention; memory width is not counted as saved work. Oracle-verification work is separate from optimized-path CCF.",
+    "branch_work_per_word": 1,
+    "canonical_compressions_per_candidate": 3,
+    "canonical_sha_work_per_candidate": 7032,
+    "comparison_work_per_word": 1,
+    "feed_forward_add_work": 1,
+    "round_work": 26,
+    "schedule_word_work": 14
+  },
+  "per_N": {
+    "1024": {
+      "CCF": 1.0007115411982355,
+      "FN": 0,
+      "FP": 0,
+      "N": 1024,
+      "canonical_false_count": 1024,
+      "canonical_true_count": 0,
+      "early_exit_overhead": 2048,
+      "early_exit_points": {
+        "after_final_word_0_check": {
+          "candidate_count": 1024,
+          "percentage": 100.0
+        },
+        "after_second_hash_round_64": {
+          "candidate_count": 1024,
+          "percentage": 100.0
+        },
+        "decided_after_final_word_1": {
+          "candidate_count": 0,
+          "percentage": 0.0
+        },
+        "decided_false_after_final_word_0": {
+          "candidate_count": 1024,
+          "percentage": 100.0
+        },
+        "reached_final_word_1_check": {
+          "candidate_count": 0,
+          "percentage": 0.0
+        }
+      },
+      "early_exit_sha_work": 7193600,
+      "early_exit_total_work": 7195648,
+      "equivalence_check_work": 1024,
+      "exact": true,
+      "full_canonical_sha_work": 7200768,
+      "net_work_saved_after_overhead": 5120,
+      "oracle_verification_work": 7200768,
+      "predicate_mismatches": 0,
+      "sha_work_saved": 7168,
+      "total_experimental_work": 14397440
+    },
+    "16": {
+      "CCF": 1.0007115411982355,
+      "FN": 0,
+      "FP": 0,
+      "N": 16,
+      "canonical_false_count": 16,
+      "canonical_true_count": 0,
+      "early_exit_overhead": 32,
+      "early_exit_points": {
+        "after_final_word_0_check": {
+          "candidate_count": 16,
+          "percentage": 100.0
+        },
+        "after_second_hash_round_64": {
+          "candidate_count": 16,
+          "percentage": 100.0
+        },
+        "decided_after_final_word_1": {
+          "candidate_count": 0,
+          "percentage": 0.0
+        },
+        "decided_false_after_final_word_0": {
+          "candidate_count": 16,
+          "percentage": 100.0
+        },
+        "reached_final_word_1_check": {
+          "candidate_count": 0,
+          "percentage": 0.0
+        }
+      },
+      "early_exit_sha_work": 112400,
+      "early_exit_total_work": 112432,
+      "equivalence_check_work": 16,
+      "exact": true,
+      "full_canonical_sha_work": 112512,
+      "net_work_saved_after_overhead": 80,
+      "oracle_verification_work": 112512,
+      "predicate_mismatches": 0,
+      "sha_work_saved": 112,
+      "total_experimental_work": 224960
+    },
+    "256": {
+      "CCF": 1.0007115411982355,
+      "FN": 0,
+      "FP": 0,
+      "N": 256,
+      "canonical_false_count": 256,
+      "canonical_true_count": 0,
+      "early_exit_overhead": 512,
+      "early_exit_points": {
+        "after_final_word_0_check": {
+          "candidate_count": 256,
+          "percentage": 100.0
+        },
+        "after_second_hash_round_64": {
+          "candidate_count": 256,
+          "percentage": 100.0
+        },
+        "decided_after_final_word_1": {
+          "candidate_count": 0,
+          "percentage": 0.0
+        },
+        "decided_false_after_final_word_0": {
+          "candidate_count": 256,
+          "percentage": 100.0
+        },
+        "reached_final_word_1_check": {
+          "candidate_count": 0,
+          "percentage": 0.0
+        }
+      },
+      "early_exit_sha_work": 1798400,
+      "early_exit_total_work": 1798912,
+      "equivalence_check_work": 256,
+      "exact": true,
+      "full_canonical_sha_work": 1800192,
+      "net_work_saved_after_overhead": 1280,
+      "oracle_verification_work": 1800192,
+      "predicate_mismatches": 0,
+      "sha_work_saved": 1792,
+      "total_experimental_work": 3599360
+    },
+    "64": {
+      "CCF": 1.0007115411982355,
+      "FN": 0,
+      "FP": 0,
+      "N": 64,
+      "canonical_false_count": 64,
+      "canonical_true_count": 0,
+      "early_exit_overhead": 128,
+      "early_exit_points": {
+        "after_final_word_0_check": {
+          "candidate_count": 64,
+          "percentage": 100.0
+        },
+        "after_second_hash_round_64": {
+          "candidate_count": 64,
+          "percentage": 100.0
+        },
+        "decided_after_final_word_1": {
+          "candidate_count": 0,
+          "percentage": 0.0
+        },
+        "decided_false_after_final_word_0": {
+          "candidate_count": 64,
+          "percentage": 100.0
+        },
+        "reached_final_word_1_check": {
+          "candidate_count": 0,
+          "percentage": 0.0
+        }
+      },
+      "early_exit_sha_work": 449600,
+      "early_exit_total_work": 449728,
+      "equivalence_check_work": 64,
+      "exact": true,
+      "full_canonical_sha_work": 450048,
+      "net_work_saved_after_overhead": 320,
+      "oracle_verification_work": 450048,
+      "predicate_mismatches": 0,
+      "sha_work_saved": 448,
+      "total_experimental_work": 899840
+    }
+  },
+  "scaling": {
+    "alpha": 1.0,
+    "model": "C_early_exit_total(N) = a*N^alpha (grid fit over requested N values)"
+  }
+}

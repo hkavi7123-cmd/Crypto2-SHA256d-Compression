@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-10-02T09:52:36Z",
+  "msr_interface": "MSR_PKG_PERF_STATUS (Diagnostics via Windows PDH)",
+  "pdh_counter_path": "\\Processor Information(_Total)\\% Performance Limit",
+  "sample_idle_limit_pct": 100.0,
+  "sample_active_limit_pct": 100.0,
+  "package_power_w": 19.85,
+  "hashrate_mhs": 106.27,
+  "ecf": 75.27,
+  "rapl_limit_events": 0,
+  "status": "AVAILABLE_VIA_PDH",
+  "interpretation": "Processor runs at 100.0% of available performance limit with 0 thermal/power clamp events during 10M hash bursts."
+}

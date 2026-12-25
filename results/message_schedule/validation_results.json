@@ -1,0 +1,92 @@
+{
+  "known_headers": {
+    "real_headers_verified": [
+      {
+        "block_num": 0,
+        "hash_hex": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "expected_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "sha256d_match": true,
+        "w_schedule_bitwise_match": true
+      },
+      {
+        "block_num": 1,
+        "hash_hex": "00000000839a8e6886ab5951d76f411475428afc90947ee320161bbf18eb6048",
+        "expected_hash": "00000000839a8e6886ab5951d76f411475428afc90947ee320161bbf18eb6048",
+        "sha256d_match": true,
+        "w_schedule_bitwise_match": true
+      },
+      {
+        "block_num": 2,
+        "hash_hex": "00000000d1145790a8694403d4063f323d499e655c83426834d4ce2f8dd4a2ee",
+        "expected_hash": "00000000d1145790a8694403d4063f323d499e655c83426834d4ce2f8dd4a2ee",
+        "sha256d_match": true,
+        "w_schedule_bitwise_match": true
+      },
+      {
+        "block_num": 3,
+        "hash_hex": "00000000c937983704a73af28acdec37b049d214adbda81d7e2a3dd146f6ed09",
+        "expected_hash": "00000000c937983704a73af28acdec37b049d214adbda81d7e2a3dd146f6ed09",
+        "sha256d_match": true,
+        "w_schedule_bitwise_match": true
+      },
+      {
+        "block_num": 4,
+        "hash_hex": "0000000099c744455f58e6c6e98b671e1bf7f37346bfd4cf5d0274ad8ee660cb",
+        "expected_hash": "0000000099c744455f58e6c6e98b671e1bf7f37346bfd4cf5d0274ad8ee660cb",
+        "sha256d_match": true,
+        "w_schedule_bitwise_match": true
+      }
+    ],
+    "total_headers": 5,
+    "mismatches": 0,
+    "status": "PASS"
+  },
+  "small_domains": [
+    {
+      "domain_exponent_p": 4,
+      "domain_size": 16,
+      "w_schedule_mismatches": 0,
+      "sha256d_mismatches": 0,
+      "total_mismatches": 0,
+      "elapsed_seconds": 0.0022,
+      "status": "PASS_EXACT_MATCH"
+    },
+    {
+      "domain_exponent_p": 8,
+      "domain_size": 256,
+      "w_schedule_mismatches": 0,
+      "sha256d_mismatches": 0,
+      "total_mismatches": 0,
+      "elapsed_seconds": 0.0256,
+      "status": "PASS_EXACT_MATCH"
+    },
+    {
+      "domain_exponent_p": 12,
+      "domain_size": 4096,
+      "w_schedule_mismatches": 0,
+      "sha256d_mismatches": 0,
+      "total_mismatches": 0,
+      "elapsed_seconds": 0.401,
+      "status": "PASS_EXACT_MATCH"
+    },
+    {
+      "domain_exponent_p": 16,
+      "domain_size": 65536,
+      "w_schedule_mismatches": 0,
+      "sha256d_mismatches": 0,
+      "total_mismatches": 0,
+      "elapsed_seconds": 6.9058,
+      "status": "PASS_EXACT_MATCH"
+    }
+  ],
+  "large_domain": {
+    "validation_type": "Section 18 Randomized Large-Domain Validation",
+    "seed": 42,
+    "candidates_tested": 100000,
+    "digest_mismatches": 0,
+    "elapsed_seconds": 0.3379,
+    "hashes_per_second": 295908.1,
+    "exactness_verified": true,
+    "status": "PASS_EXACT_MATCH"
+  }
+}

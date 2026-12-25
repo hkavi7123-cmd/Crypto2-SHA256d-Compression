@@ -1,0 +1,8 @@
+{
+  "stage": "Stage 99",
+  "sample_size_n": 12288,
+  "errors": 0,
+  "cp_95_upper": 0.00024376,
+  "hypothesis_status": "VERIFIED",
+  "outcome": "PASS"
+}

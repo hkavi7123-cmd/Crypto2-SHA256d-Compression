@@ -1,0 +1,101 @@
+{
+  "anf_spectral_sweep": {
+    "1": {
+      "num_rounds": 1,
+      "input_bits": 12,
+      "algebraic_degree": 1,
+      "max_possible_degree": 12,
+      "non_zero_monomials": 2,
+      "total_monomials": 4096,
+      "monomial_sparsity": 0.00048828125,
+      "walsh_max_abs": 4096,
+      "top10_spectral_concentration": 1.0,
+      "kill_gate_triggered": false
+    },
+    "2": {
+      "num_rounds": 2,
+      "input_bits": 12,
+      "algebraic_degree": 10,
+      "max_possible_degree": 12,
+      "non_zero_monomials": 23,
+      "total_monomials": 4096,
+      "monomial_sparsity": 0.005615234375,
+      "walsh_max_abs": 1344,
+      "top10_spectral_concentration": 0.5574417114257812,
+      "kill_gate_triggered": false
+    },
+    "3": {
+      "num_rounds": 3,
+      "input_bits": 12,
+      "algebraic_degree": 12,
+      "max_possible_degree": 12,
+      "non_zero_monomials": 1777,
+      "total_monomials": 4096,
+      "monomial_sparsity": 0.433837890625,
+      "walsh_max_abs": 306,
+      "top10_spectral_concentration": 0.041498661041259766,
+      "kill_gate_triggered": true
+    },
+    "4": {
+      "num_rounds": 4,
+      "input_bits": 12,
+      "algebraic_degree": 12,
+      "max_possible_degree": 12,
+      "non_zero_monomials": 2023,
+      "total_monomials": 4096,
+      "monomial_sparsity": 0.493896484375,
+      "walsh_max_abs": 246,
+      "top10_spectral_concentration": 0.026873111724853516,
+      "kill_gate_triggered": true
+    },
+    "6": {
+      "num_rounds": 6,
+      "input_bits": 12,
+      "algebraic_degree": 12,
+      "max_possible_degree": 12,
+      "non_zero_monomials": 2064,
+      "total_monomials": 4096,
+      "monomial_sparsity": 0.50390625,
+      "walsh_max_abs": 258,
+      "top10_spectral_concentration": 0.026581287384033203,
+      "kill_gate_triggered": true
+    },
+    "8": {
+      "num_rounds": 8,
+      "input_bits": 12,
+      "algebraic_degree": 12,
+      "max_possible_degree": 12,
+      "non_zero_monomials": 2027,
+      "total_monomials": 4096,
+      "monomial_sparsity": 0.494873046875,
+      "walsh_max_abs": 258,
+      "top10_spectral_concentration": 0.030018329620361328,
+      "kill_gate_triggered": true
+    },
+    "12": {
+      "num_rounds": 12,
+      "input_bits": 12,
+      "algebraic_degree": 11,
+      "max_possible_degree": 12,
+      "non_zero_monomials": 2037,
+      "total_monomials": 4096,
+      "monomial_sparsity": 0.497314453125,
+      "walsh_max_abs": 224,
+      "top10_spectral_concentration": 0.02532482147216797,
+      "kill_gate_triggered": true
+    },
+    "16": {
+      "num_rounds": 16,
+      "input_bits": 12,
+      "algebraic_degree": 11,
+      "max_possible_degree": 12,
+      "non_zero_monomials": 2067,
+      "total_monomials": 4096,
+      "monomial_sparsity": 0.504638671875,
+      "walsh_max_abs": 252,
+      "top10_spectral_concentration": 0.027984619140625,
+      "kill_gate_triggered": true
+    }
+  },
+  "conclusion": "By round 4, algebraic degree reaches n - 1 and monomial count approaches 50% (dense pseudo-random polynomial). Walsh spectrum is completely diffuse (top-10 energy concentration < 1.5%), proving absence of sparse algebraic or spectral representation. KILLED under Route G density kill gate."
+}

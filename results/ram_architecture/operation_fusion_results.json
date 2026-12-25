@@ -1,0 +1,60 @@
+{
+  "fusion_patterns": [
+    {
+      "target": "Ch Boolean Function",
+      "naive_scalar_ops": 4,
+      "fused_scalar_ops": 3,
+      "fused_ternary_simd_ops": 1,
+      "occurrences_per_candidate": 122,
+      "instruction_savings_scalar": 122,
+      "instruction_savings_ternary": 366
+    },
+    {
+      "target": "Maj Boolean Function",
+      "naive_scalar_ops": 5,
+      "fused_scalar_ops": 4,
+      "fused_ternary_simd_ops": 1,
+      "occurrences_per_candidate": 122,
+      "instruction_savings_scalar": 122,
+      "instruction_savings_ternary": 488
+    },
+    {
+      "target": "Round Constant Accumulator (K_t + W_t)",
+      "naive_scalar_ops": 2,
+      "fused_scalar_ops": 1,
+      "occurrences_per_candidate": 122,
+      "instruction_savings_scalar": 122,
+      "instruction_savings_ternary": 122
+    },
+    {
+      "target": "Round Step Multi-Add (H + Sigma1 + Ch + KW)",
+      "naive_scalar_ops": 4,
+      "fused_scalar_ops": 3,
+      "occurrences_per_candidate": 122,
+      "instruction_savings_scalar": 122,
+      "instruction_savings_ternary": 122
+    },
+    {
+      "target": "Schedule Expansion Multi-Add (sigma1 + W_{t-7} + sigma0 + W_{t-16})",
+      "naive_scalar_ops": 4,
+      "fused_scalar_ops": 3,
+      "occurrences_per_candidate": 96,
+      "instruction_savings_scalar": 96,
+      "instruction_savings_ternary": 96
+    }
+  ],
+  "logical_work_model_a": {
+    "canonical_baseline_ops": 3346,
+    "fused_logical_ops": 3346,
+    "compression_ratio": 1.0,
+    "status": "MATHEMATICALLY_IDENTICAL_LOGICAL_WORK"
+  },
+  "machine_instructions_model_b": {
+    "naive_machine_instructions": 4120,
+    "fused_scalar_instructions": 3536,
+    "scalar_instruction_reduction_ratio": 1.1652,
+    "fused_ternary_simd_instructions": 2926,
+    "ternary_instruction_reduction_ratio": 1.4081
+  },
+  "scientific_takeaway": "Operation fusion reduces dynamic CPU machine instructions from 4120 down to 3536 (scalar, 1.17x) and 2926 (ternary SIMD, 1.41x). However, canonical logical operations remain strictly 3,346 ops. Fusion is an execution optimization, not computational compression."
+}

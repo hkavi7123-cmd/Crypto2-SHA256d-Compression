@@ -1,0 +1,69 @@
+{
+  "scaling": [
+    {
+      "nonce_width_bits_w": 1,
+      "total_nonces": 2,
+      "distinct_carry_patterns": 2,
+      "average_nonces_per_partition": 1.0,
+      "partition_growth_regime": "STRICT_EXPONENTIAL (2^w)",
+      "construction_cost_ops": 26,
+      "scf": 1.0,
+      "status": "ZERO_CARRY_PATTERN_REUSE"
+    },
+    {
+      "nonce_width_bits_w": 2,
+      "total_nonces": 4,
+      "distinct_carry_patterns": 4,
+      "average_nonces_per_partition": 1.0,
+      "partition_growth_regime": "STRICT_EXPONENTIAL (2^w)",
+      "construction_cost_ops": 52,
+      "scf": 1.0,
+      "status": "ZERO_CARRY_PATTERN_REUSE"
+    },
+    {
+      "nonce_width_bits_w": 4,
+      "total_nonces": 16,
+      "distinct_carry_patterns": 16,
+      "average_nonces_per_partition": 1.0,
+      "partition_growth_regime": "STRICT_EXPONENTIAL (2^w)",
+      "construction_cost_ops": 208,
+      "scf": 1.0,
+      "status": "ZERO_CARRY_PATTERN_REUSE"
+    },
+    {
+      "nonce_width_bits_w": 8,
+      "total_nonces": 256,
+      "distinct_carry_patterns": 256,
+      "average_nonces_per_partition": 1.0,
+      "partition_growth_regime": "STRICT_EXPONENTIAL (2^w)",
+      "construction_cost_ops": 3328,
+      "scf": 1.0,
+      "status": "ZERO_CARRY_PATTERN_REUSE"
+    },
+    {
+      "nonce_width_bits_w": 12,
+      "total_nonces": 4096,
+      "distinct_carry_patterns": 4096,
+      "average_nonces_per_partition": 1.0,
+      "partition_growth_regime": "STRICT_EXPONENTIAL (2^w)",
+      "construction_cost_ops": 53248,
+      "scf": 1.0,
+      "status": "ZERO_CARRY_PATTERN_REUSE"
+    },
+    {
+      "nonce_width_bits_w": 16,
+      "total_nonces": 65536,
+      "distinct_carry_patterns": 65536,
+      "average_nonces_per_partition": 1.0,
+      "partition_growth_regime": "STRICT_EXPONENTIAL (2^w)",
+      "construction_cost_ops": 851968,
+      "scf": 1.0,
+      "status": "ZERO_CARRY_PATTERN_REUSE"
+    }
+  ],
+  "barrier": {
+    "carry_pattern_shattering_theorem": "In SHA-256 message schedule expansion, the addition W_t = A + B + C + D mod 2^32 involves terms rotated by 7, 17, 18, and 19 bit positions. Because of the bit dispersion across the 32-bit word, any two distinct nonces n_1 != n_2 differ in at least one bit position that generates an un-cancelled carry transition. Consequently, the number of distinct carry patterns P(w) over a w-bit nonce domain satisfies P(w) = 2^w. No two nonces share the exact same carry vector across the 48 schedule rounds. Partitioning by carry structure produces 2^w singleton partitions, requiring exhaustive enumeration of the nonce space.",
+    "max_exact_scf": 1.0,
+    "verdict": "CARRY_PARTITIONING_FAILS_DUE_TO_EXPONENTIAL_BRANCHING"
+  }
+}

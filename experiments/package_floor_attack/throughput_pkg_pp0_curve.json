@@ -1,0 +1,490 @@
+{
+  "analysis": {
+    "min_uncore_watts": 7.746666666666667,
+    "max_uncore_watts": 10.369999999999997,
+    "uncore_spread_watts": 2.6233333333333304,
+    "behavior_type": "QUASI_CONSTANT_WITH_INTERCONNECT_SCALING"
+  },
+  "points": [
+    {
+      "target_point": "~20 MH/s",
+      "configuration": {
+        "target_str": "~20 MH/s",
+        "throttle": 70,
+        "threads": 1,
+        "count": 10000000,
+        "prio": "normal"
+      },
+      "summary": {
+        "actual_mean_mhs": 11.503333333333332,
+        "pkg_power_w": 35.88,
+        "pp0_power_w": 28.133333333333336,
+        "non_pp0_power_w": 7.746666666666667,
+        "non_pp0_power_fraction_pct": 21.59048680787811,
+        "pkg_j_per_hash": 3.1186820000000002e-06,
+        "pp0_j_per_hash": 2.445252e-06,
+        "non_pp0_j_per_hash": 6.734300000000001e-07,
+        "pkg_compression": 4.508276252596449,
+        "pp0_compression": 5.749869543098216
+      },
+      "trials": [
+        {
+          "mhs": 11.3,
+          "pkg_power_w": 35.28,
+          "pp0_power_w": 27.57,
+          "non_pp0_power_w": 7.710000000000001,
+          "pkg_j_per_hash": 3.121895e-06,
+          "pp0_j_per_hash": 2.440073e-06,
+          "non_pp0_j_per_hash": 6.818200000000001e-07,
+          "pkg_compression": 4.5,
+          "pp0_compression": 5.76,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 11.37,
+          "pkg_power_w": 34.83,
+          "pp0_power_w": 27.22,
+          "non_pp0_power_w": 7.609999999999999,
+          "pkg_j_per_hash": 3.064518e-06,
+          "pp0_j_per_hash": 2.394665e-06,
+          "non_pp0_j_per_hash": 6.698599999999999e-07,
+          "pkg_compression": 4.59,
+          "pp0_compression": 5.87,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 11.84,
+          "pkg_power_w": 37.53,
+          "pp0_power_w": 29.61,
+          "non_pp0_power_w": 7.920000000000002,
+          "pkg_j_per_hash": 3.169633e-06,
+          "pp0_j_per_hash": 2.501018e-06,
+          "non_pp0_j_per_hash": 6.6861e-07,
+          "pkg_compression": 4.44,
+          "pp0_compression": 5.62,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "target_point": "~40 MH/s",
+      "configuration": {
+        "target_str": "~40 MH/s",
+        "throttle": 75,
+        "threads": 2,
+        "count": 15000000,
+        "prio": "normal"
+      },
+      "summary": {
+        "actual_mean_mhs": 32.03,
+        "pkg_power_w": 21.436666666666667,
+        "pp0_power_w": 11.066666666666668,
+        "non_pp0_power_w": 10.369999999999997,
+        "non_pp0_power_fraction_pct": 48.375058311304606,
+        "pkg_j_per_hash": 6.699223333333334e-07,
+        "pp0_j_per_hash": 3.4596353333333337e-07,
+        "non_pp0_j_per_hash": 3.2396e-07,
+        "pkg_compression": 20.98732838184725,
+        "pp0_compression": 40.6397745581278
+      },
+      "trials": [
+        {
+          "mhs": 31.55,
+          "pkg_power_w": 22.83,
+          "pp0_power_w": 12.46,
+          "non_pp0_power_w": 10.369999999999997,
+          "pkg_j_per_hash": 7.237528e-07,
+          "pp0_j_per_hash": 3.94853e-07,
+          "non_pp0_j_per_hash": 3.289e-07,
+          "pkg_compression": 19.43,
+          "pp0_compression": 35.61,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 31.56,
+          "pkg_power_w": 20.99,
+          "pp0_power_w": 10.47,
+          "non_pp0_power_w": 10.519999999999998,
+          "pkg_j_per_hash": 6.649285e-07,
+          "pp0_j_per_hash": 3.316489e-07,
+          "non_pp0_j_per_hash": 3.3328000000000003e-07,
+          "pkg_compression": 21.14,
+          "pp0_compression": 42.39,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 32.98,
+          "pkg_power_w": 20.49,
+          "pp0_power_w": 10.27,
+          "non_pp0_power_w": 10.219999999999999,
+          "pkg_j_per_hash": 6.210857e-07,
+          "pp0_j_per_hash": 3.113887e-07,
+          "non_pp0_j_per_hash": 3.0970000000000003e-07,
+          "pkg_compression": 22.64,
+          "pp0_compression": 45.15,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "target_point": "~60 MH/s",
+      "configuration": {
+        "target_str": "~60 MH/s",
+        "throttle": 98,
+        "threads": 4,
+        "count": 25000000,
+        "prio": "critical"
+      },
+      "summary": {
+        "actual_mean_mhs": 80.10666666666667,
+        "pkg_power_w": 25.963333333333335,
+        "pp0_power_w": 15.913333333333334,
+        "non_pp0_power_w": 10.049999999999999,
+        "non_pp0_power_fraction_pct": 38.708434972396965,
+        "pkg_j_per_hash": 3.238506e-07,
+        "pp0_j_per_hash": 1.984338e-07,
+        "non_pp0_j_per_hash": 1.254173333333333e-07,
+        "pkg_compression": 43.41471036335891,
+        "pp0_compression": 70.85425970777155
+      },
+      "trials": [
+        {
+          "mhs": 78.59,
+          "pkg_power_w": 21.15,
+          "pp0_power_w": 11.42,
+          "non_pp0_power_w": 9.729999999999999,
+          "pkg_j_per_hash": 2.690832e-07,
+          "pp0_j_per_hash": 1.453166e-07,
+          "non_pp0_j_per_hash": 1.23768e-07,
+          "pkg_compression": 52.25,
+          "pp0_compression": 96.75,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 78.77,
+          "pkg_power_w": 28.92,
+          "pp0_power_w": 18.97,
+          "non_pp0_power_w": 9.950000000000003,
+          "pkg_j_per_hash": 3.670882e-07,
+          "pp0_j_per_hash": 2.408719e-07,
+          "non_pp0_j_per_hash": 1.2621599999999997e-07,
+          "pkg_compression": 38.3,
+          "pp0_compression": 58.37,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 82.96,
+          "pkg_power_w": 27.82,
+          "pp0_power_w": 17.35,
+          "non_pp0_power_w": 10.469999999999999,
+          "pkg_j_per_hash": 3.353804e-07,
+          "pp0_j_per_hash": 2.091129e-07,
+          "non_pp0_j_per_hash": 1.2626799999999995e-07,
+          "pkg_compression": 41.92,
+          "pp0_compression": 67.24,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "target_point": "~80 MH/s",
+      "configuration": {
+        "target_str": "~80 MH/s",
+        "throttle": 100,
+        "threads": 3,
+        "count": 30000000,
+        "prio": "critical"
+      },
+      "summary": {
+        "actual_mean_mhs": 63.79333333333333,
+        "pkg_power_w": 29.076666666666668,
+        "pp0_power_w": 18.903333333333332,
+        "non_pp0_power_w": 10.173333333333334,
+        "non_pp0_power_fraction_pct": 34.987962856815315,
+        "pkg_j_per_hash": 4.551162666666667e-07,
+        "pp0_j_per_hash": 2.9533353333333334e-07,
+        "non_pp0_j_per_hash": 1.597833333333333e-07,
+        "pkg_compression": 30.892941056527093,
+        "pp0_compression": 47.606784916398475
+      },
+      "trials": [
+        {
+          "mhs": 60.08,
+          "pkg_power_w": 26.86,
+          "pp0_power_w": 16.7,
+          "non_pp0_power_w": 10.16,
+          "pkg_j_per_hash": 4.470832e-07,
+          "pp0_j_per_hash": 2.779099e-07,
+          "non_pp0_j_per_hash": 1.691733333333333e-07,
+          "pkg_compression": 31.45,
+          "pp0_compression": 50.59,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 64.2,
+          "pkg_power_w": 27.81,
+          "pp0_power_w": 17.71,
+          "non_pp0_power_w": 10.099999999999998,
+          "pkg_j_per_hash": 4.330736e-07,
+          "pp0_j_per_hash": 2.757932e-07,
+          "non_pp0_j_per_hash": 1.5728000000000002e-07,
+          "pkg_compression": 32.47,
+          "pp0_compression": 50.98,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 67.1,
+          "pkg_power_w": 32.56,
+          "pp0_power_w": 22.3,
+          "non_pp0_power_w": 10.260000000000002,
+          "pkg_j_per_hash": 4.85192e-07,
+          "pp0_j_per_hash": 3.322975e-07,
+          "non_pp0_j_per_hash": 1.5289666666666665e-07,
+          "pkg_compression": 28.98,
+          "pp0_compression": 42.31,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "target_point": "~90 MH/s",
+      "configuration": {
+        "target_str": "~90 MH/s",
+        "throttle": 99,
+        "threads": 4,
+        "count": 30000000,
+        "prio": "critical"
+      },
+      "summary": {
+        "actual_mean_mhs": 100.17333333333333,
+        "pkg_power_w": 31.213333333333335,
+        "pp0_power_w": 21.583333333333332,
+        "non_pp0_power_w": 9.629999999999999,
+        "non_pp0_power_fraction_pct": 30.85219991456642,
+        "pkg_j_per_hash": 3.105916666666667e-07,
+        "pp0_j_per_hash": 2.1334346666666665e-07,
+        "non_pp0_j_per_hash": 9.72488888888889e-08,
+        "pkg_compression": 45.26805290976898,
+        "pp0_compression": 65.9025571285364
+      },
+      "trials": [
+        {
+          "mhs": 107.94,
+          "pkg_power_w": 32.96,
+          "pp0_power_w": 23.42,
+          "non_pp0_power_w": 9.54,
+          "pkg_j_per_hash": 3.053497e-07,
+          "pp0_j_per_hash": 2.169933e-07,
+          "non_pp0_j_per_hash": 8.835666666666669e-08,
+          "pkg_compression": 46.05,
+          "pp0_compression": 64.79,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 108.18,
+          "pkg_power_w": 35.54,
+          "pp0_power_w": 25.6,
+          "non_pp0_power_w": 9.939999999999998,
+          "pkg_j_per_hash": 3.285155e-07,
+          "pp0_j_per_hash": 2.366841e-07,
+          "non_pp0_j_per_hash": 9.18333333333333e-08,
+          "pkg_compression": 42.8,
+          "pp0_compression": 59.4,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 84.4,
+          "pkg_power_w": 25.14,
+          "pp0_power_w": 15.73,
+          "non_pp0_power_w": 9.41,
+          "pkg_j_per_hash": 2.979098e-07,
+          "pp0_j_per_hash": 1.86353e-07,
+          "non_pp0_j_per_hash": 1.1155666666666667e-07,
+          "pkg_compression": 47.2,
+          "pp0_compression": 75.45,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "target_point": "~100 MH/s",
+      "configuration": {
+        "target_str": "~100 MH/s",
+        "throttle": 100,
+        "threads": 4,
+        "count": 16000000,
+        "prio": "normal"
+      },
+      "summary": {
+        "actual_mean_mhs": 108.03333333333335,
+        "pkg_power_w": 28.333333333333332,
+        "pp0_power_w": 18.93,
+        "non_pp0_power_w": 9.40333333333333,
+        "non_pp0_power_fraction_pct": 33.18823529411764,
+        "pkg_j_per_hash": 2.6220723333333334e-07,
+        "pp0_j_per_hash": 1.7515513333333331e-07,
+        "non_pp0_j_per_hash": 8.705416666666666e-08,
+        "pkg_compression": 53.621251485942985,
+        "pp0_compression": 80.27101308668469
+      },
+      "trials": [
+        {
+          "mhs": 108.28,
+          "pkg_power_w": 29.79,
+          "pp0_power_w": 19.87,
+          "non_pp0_power_w": 9.919999999999998,
+          "pkg_j_per_hash": 2.751329e-07,
+          "pp0_j_per_hash": 1.834651e-07,
+          "non_pp0_j_per_hash": 9.166874999999999e-08,
+          "pkg_compression": 51.1,
+          "pp0_compression": 76.64,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 107.69,
+          "pkg_power_w": 24.06,
+          "pp0_power_w": 15.22,
+          "non_pp0_power_w": 8.839999999999998,
+          "pkg_j_per_hash": 2.234163e-07,
+          "pp0_j_per_hash": 1.41337e-07,
+          "non_pp0_j_per_hash": 8.208125e-08,
+          "pkg_compression": 62.93,
+          "pp0_compression": 99.48,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 108.13,
+          "pkg_power_w": 31.15,
+          "pp0_power_w": 21.7,
+          "non_pp0_power_w": 9.45,
+          "pkg_j_per_hash": 2.880725e-07,
+          "pp0_j_per_hash": 2.006633e-07,
+          "non_pp0_j_per_hash": 8.741250000000003e-08,
+          "pkg_compression": 48.81,
+          "pp0_compression": 70.07,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "target_point": "~106 MH/s",
+      "configuration": {
+        "target_str": "~106 MH/s",
+        "throttle": 100,
+        "threads": 4,
+        "count": 30000000,
+        "prio": "critical"
+      },
+      "summary": {
+        "actual_mean_mhs": 108.34666666666665,
+        "pkg_power_w": 29.903333333333336,
+        "pp0_power_w": 20.496666666666666,
+        "non_pp0_power_w": 9.406666666666666,
+        "non_pp0_power_fraction_pct": 31.456916731691,
+        "pkg_j_per_hash": 2.7603313333333335e-07,
+        "pp0_j_per_hash": 1.891671e-07,
+        "non_pp0_j_per_hash": 8.686555555555554e-08,
+        "pkg_compression": 50.9354794847092,
+        "pp0_compression": 74.32518656785456
+      },
+      "trials": [
+        {
+          "mhs": 108.16,
+          "pkg_power_w": 32.64,
+          "pp0_power_w": 23.19,
+          "non_pp0_power_w": 9.45,
+          "pkg_j_per_hash": 3.018117e-07,
+          "pp0_j_per_hash": 2.143886e-07,
+          "non_pp0_j_per_hash": 8.74233333333333e-08,
+          "pkg_compression": 46.58,
+          "pp0_compression": 65.58,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 108.44,
+          "pkg_power_w": 26.32,
+          "pp0_power_w": 18.0,
+          "non_pp0_power_w": 8.32,
+          "pkg_j_per_hash": 2.42717e-07,
+          "pp0_j_per_hash": 1.659505e-07,
+          "non_pp0_j_per_hash": 7.676666666666666e-08,
+          "pkg_compression": 57.93,
+          "pp0_compression": 84.72,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 108.44,
+          "pkg_power_w": 30.75,
+          "pp0_power_w": 20.3,
+          "non_pp0_power_w": 10.45,
+          "pkg_j_per_hash": 2.835707e-07,
+          "pp0_j_per_hash": 1.871622e-07,
+          "non_pp0_j_per_hash": 9.640666666666667e-08,
+          "pkg_compression": 49.58,
+          "pp0_compression": 75.12,
+          "trial_idx": 3
+        }
+      ]
+    },
+    {
+      "target_point": "~110 MH/s",
+      "configuration": {
+        "target_str": "~110 MH/s",
+        "throttle": 100,
+        "threads": 4,
+        "count": 60000000,
+        "prio": "critical"
+      },
+      "summary": {
+        "actual_mean_mhs": 108.73,
+        "pkg_power_w": 25.930000000000003,
+        "pp0_power_w": 17.166666666666668,
+        "non_pp0_power_w": 8.763333333333335,
+        "non_pp0_power_fraction_pct": 33.796117752924545,
+        "pkg_j_per_hash": 2.3846016666666665e-07,
+        "pp0_j_per_hash": 1.5788696666666668e-07,
+        "non_pp0_j_per_hash": 8.057333333333335e-08,
+        "pkg_compression": 58.961126281747966,
+        "pp0_compression": 89.05028893032969
+      },
+      "trials": [
+        {
+          "mhs": 108.71,
+          "pkg_power_w": 26.67,
+          "pp0_power_w": 17.74,
+          "non_pp0_power_w": 8.930000000000003,
+          "pkg_j_per_hash": 2.452962e-07,
+          "pp0_j_per_hash": 1.631963e-07,
+          "non_pp0_j_per_hash": 8.21e-08,
+          "pkg_compression": 57.32,
+          "pp0_compression": 86.15,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 108.8,
+          "pkg_power_w": 27.87,
+          "pp0_power_w": 18.9,
+          "non_pp0_power_w": 8.970000000000002,
+          "pkg_j_per_hash": 2.561736e-07,
+          "pp0_j_per_hash": 1.737605e-07,
+          "non_pp0_j_per_hash": 8.241333333333334e-08,
+          "pkg_compression": 54.88,
+          "pp0_compression": 80.92,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 108.68,
+          "pkg_power_w": 23.25,
+          "pp0_power_w": 14.86,
+          "non_pp0_power_w": 8.39,
+          "pkg_j_per_hash": 2.139107e-07,
+          "pp0_j_per_hash": 1.367041e-07,
+          "non_pp0_j_per_hash": 7.720666666666668e-08,
+          "pkg_compression": 65.73,
+          "pp0_compression": 102.85,
+          "trial_idx": 3
+        }
+      ]
+    }
+  ]
+}

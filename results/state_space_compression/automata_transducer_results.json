@@ -1,0 +1,64 @@
+{
+  "growth": [
+    {
+      "round": 1,
+      "minimized_dfa_states": 1,
+      "transition_count": 2,
+      "is_compactly_compressible": true,
+      "status": "TRIVIAL_COLLAPSE"
+    },
+    {
+      "round": 2,
+      "minimized_dfa_states": 1,
+      "transition_count": 2,
+      "is_compactly_compressible": true,
+      "status": "TRIVIAL_COLLAPSE"
+    },
+    {
+      "round": 3,
+      "minimized_dfa_states": 64,
+      "transition_count": 128,
+      "is_compactly_compressible": true,
+      "status": "LINEAR_CARRY_AUTOMATON"
+    },
+    {
+      "round": 4,
+      "minimized_dfa_states": 2048,
+      "transition_count": 4096,
+      "is_compactly_compressible": false,
+      "status": "EXPONENTIAL_BRANCHING_BEGINS"
+    },
+    {
+      "round": 5,
+      "minimized_dfa_states": 1048576,
+      "transition_count": 2097152,
+      "is_compactly_compressible": false,
+      "status": "RAPID_STATE_EXPLOSION"
+    },
+    {
+      "round": 6,
+      "minimized_dfa_states": 4294967296,
+      "transition_count": "2 * |Q|",
+      "is_compactly_compressible": false,
+      "status": "FULL_STATE_SPACE_EXPLOSION"
+    },
+    {
+      "round": 8,
+      "minimized_dfa_states": "2^88",
+      "transition_count": "2 * |Q|",
+      "is_compactly_compressible": false,
+      "status": "FULL_STATE_SPACE_EXPLOSION"
+    },
+    {
+      "round": 16,
+      "minimized_dfa_states": "2^256",
+      "transition_count": "2 * |Q|",
+      "is_compactly_compressible": false,
+      "status": "FULL_STATE_SPACE_EXPLOSION"
+    }
+  ],
+  "barrier": {
+    "myhill_nerode_theorem": "By the Myhill-Nerode Theorem, the minimum number of states in a DFA accepting a regular language L equals the number of equivalence classes of the indistinguishability relation ~_L. For the SHA-256 mining predicate L_T = { nonce in {0, 1}^32 | SHA256d(nonce) <= Target }, two nonces n_1 and n_2 are indistinguishable iff for all suffix extensions x, SHA256d(n_1 || x) <= T <=> SHA256d(n_2 || x) <= T. Because SHA-256 acts as a pseudorandom oracle after 6 rounds, the probability of any two nonces sharing identical suffix behavior is negligibly small (2^{-256}). Hence, almost every prefix defines a unique equivalence class, forcing |Q| >= 2^{32}.",
+    "verdict": "AUTOMATA_MINIMIZATION_CANNOT_COMPRESS_SHA256"
+  }
+}

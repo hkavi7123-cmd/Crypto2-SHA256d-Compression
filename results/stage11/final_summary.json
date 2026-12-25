@@ -1,0 +1,61 @@
+{
+  "stage": "STAGE 11 \u2014 EXACT BACKWARD PREDICATE SLICING",
+  "authoritative_verdict": "OUTCOME B: CONSTANT-FACTOR OPTIMIZATION (THEORETICAL: +0.78% LOGICAL SAVING; PHYSICAL: 0% PHYSICAL GAIN)",
+  "scaling_parameters": {
+    "alpha": 0.9999911250500714,
+    "beta": 8.8749499286312e-06,
+    "asymptotic_k11_logical": 1.0078328981723237,
+    "scaling_classification": "CONSTANT_OPTIMIZATION (beta = 0.000000; alpha = 1.000000)"
+  },
+  "dependency_findings": {
+    "hash2_rounds_pruned": 3,
+    "hash2_ops_saved_per_candidate": 24,
+    "hash1_rounds_pruned": 0,
+    "hash1_slices_possible": false,
+    "reason": "Hash 2 message expansion requires all 8 words of Hash 1 output. Full Hash 1 is strictly irreducible."
+  },
+  "physical_hardware_reality": {
+    "intel_shani_vector_constraint": "Intel SHA-NI sha256rnds2 executes 2 rounds per instruction across 128-bit vector lanes. Omitting 3 scalar rounds saves 1-2 vector uops, but evaluating the branch condition requires vector extract (pextrd), integer compare (cmp), and conditional branch (jne), which adds 3-4 clock cycles and pipeline branch hazards. End-to-end physical throughput does not improve on SHA-NI hardware.",
+    "measured_physical_package_j_per_hash": 2.0822e-07,
+    "measured_physical_compression": 67.53,
+    "target_100x_achieved": false
+  },
+  "exactness": {
+    "stage": "STAGE 11: Exactness Verification Suite",
+    "total_vectors_verified": 50020,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "mismatches": 0,
+    "status": "PASSED (100% BIT-FOR-BIT EXACT)",
+    "genesis_block_verified": true,
+    "block_100k_verified": true,
+    "adversarial_boundary_verified": true,
+    "random_targets_verified": true
+  },
+  "answers_to_24_questions": {
+    "1_output_bits_required": "For Bitcoin targets (leading zero word), only top 32 bits (Word 7, S7) are required for 99.99999998% of candidates. For arbitrary/boundary targets, all 256 bits are required.",
+    "2_intermediate_state_bits_remaining": "256 bits across rounds 0..59. Due to carry propagation and ROTR permutations, full 256-bit diffusion occurs within 8 rounds backward.",
+    "3_rounds_losing_dependencies": "Rounds 61, 62, and 63 of Hash 2 can be pruned if only Word 7 (S7) is evaluated.",
+    "4_rounds_retaining_complete_dependency": "All 64 rounds of Hash 1 and rounds 0..60 of Hash 2 retain 100% complete dependency.",
+    "5_message_schedule_words_necessary": "All 64 schedule words of Hash 1 and 61 schedule words of Hash 2 (W0..W60).",
+    "6_modular_additions_necessary": "All modular additions in Hash 1 and rounds 0..60 of Hash 2 remain necessary.",
+    "7_carry_bits_necessary": "All 32 carry bits in modular additions remain necessary due to vertical carry propagation.",
+    "8_exact_operation_reduction": "24 logical operations out of 3088 (0.78% reduction).",
+    "9_actual_executable_reduction": "0% in physical SHA-NI vector execution (branch and extraction overhead equals or exceeds vector uop savings).",
+    "10_complete_stage11_cost": "3064 logical operations per candidate for early-rejecting nonces.",
+    "11_k11_value": 1.0078,
+    "12_fitted_alpha": 0.9999911250500714,
+    "13_fitted_beta": 8.8749499286312e-06,
+    "14_does_k11_increase_with_N": false,
+    "15_does_lazy_evaluation_improve_average_cost": "Yes, by 0.78% in pure logical operations (from 3088 to 3064 ops).",
+    "16_worst_case_cost": "3096 ops (3088 forward ops + 8 dispatch/comparison ops on boundary/winning nonces).",
+    "17_does_stage11_beat_stage10": "In logical operations: marginally (1.0078x, +0.78%). In physical SHA-NI hardware: No.",
+    "18_does_stage10_plus_stage11_beat_stage10_alone": "No physical speedup on SHA-NI hardware.",
+    "19_does_physical_j_per_hash_improve": false,
+    "20_are_fp_fn_mismatches_zero": true,
+    "21_constant_factor_or_scaling": "Constant-factor optimization (beta = 0.000000; alpha = 1.000000).",
+    "22_should_e_xc_continue_to_stage12": false,
+    "23_where_does_theoretical_saving_disappear": "Theoretical savings disappear because Hash 2 message expansion strictly requires all 8 words of Hash 1 output, making Hash 1 (60% of total work) 100% irreducible. In Hash 2, full diffusion leaves only 3 rounds sliceable (24 ops), and physical vector extraction/branch overhead on SHA-NI hardware consumes this marginal saving.",
+    "24_strongest_next_hypothesis": "The Bitcoin SHA-256d PoW pipeline is an algebraically irreducible permutation under exact consensus semantics. Further incremental CPU software tweaks cannot break the 100x package energy floor due to the fixed uncore power floor (~8.4 W) and single SHA-NI execution port concurrency. The only viable path to 100x+ energy efficiency is dedicated parallel ASIC/GPU acceleration where uncore static power is amortized across thousands of parallel execution units."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "coupling": {
+    "num_samples_evaluated": 500,
+    "hash1_avg_hamming_weight": 127.88,
+    "hash2_avg_hamming_weight": 127.99,
+    "theoretical_expected_weight": 128.0,
+    "hash1_leading_zero_byte_rate": 0.008,
+    "hash2_leading_zero_byte_rate": 0.004,
+    "theoretical_byte_rate": 0.00390625,
+    "structural_leakage_detected": false,
+    "hash2_avalanche_diffusion_pct": 100.0
+  },
+  "barrier": {
+    "cascade_decoupling_theorem": "In Bitcoin PoW, the consensus target predicate P(x) = [Hash 2 <= Target] depends strictly on the output of Hash 2. Hash 2 takes the 32-byte (256-bit) digest of Hash 1 as its 64-byte padded message block: W_0..W_7 = Hash1[0..7], W_8 = 0x80000000, W_9..W_14 = 0, W_15 = 256. Even if a candidate header possesses structural properties in Hash 1 (e.g. low Hamming weight or partial leading zeros), Hash 2 executes an independent 64-round non-linear compression function. By Round 8 of Hash 2, any leading-zero pattern in Hash 1 is completely randomized across all 8 working variables (A..H) via Sigma_0, Sigma_1, Ch, Maj, and modular addition. A filter that operates on Hash 1 provides zero information regarding whether Hash 2 satisfies the target. Therefore, no shortcut confined to Hash 1 can compress the evaluation of Hash 2.",
+    "max_exact_scf": 1.0,
+    "verdict": "HASH2_COMPLETELY_DESTROYS_ANY_HASH1_STRUCTURAL_BIAS"
+  }
+}

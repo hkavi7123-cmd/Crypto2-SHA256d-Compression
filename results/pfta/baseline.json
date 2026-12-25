@@ -1,0 +1,10 @@
+{
+  "mode": "BASELINE",
+  "trials": 30,
+  "median_hashrate_mhs": 3.6783,
+  "mean_hashrate_mhs": 3.6642,
+  "median_power_watts": 26.6056,
+  "mean_power_watts": 26.7195,
+  "median_joules_per_hash": 7.278398e-06,
+  "cv_percent": 2.06
+}

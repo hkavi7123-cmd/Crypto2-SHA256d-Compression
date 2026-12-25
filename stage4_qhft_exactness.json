@@ -1,0 +1,8 @@
+{
+  "exactness_protocol": "hashlib_oracle_bitwise_equality",
+  "false_positives": 0,
+  "false_negatives": 0,
+  "digest_mismatches": 0,
+  "state_mismatches": 0,
+  "overall_status": "EXACT"
+}

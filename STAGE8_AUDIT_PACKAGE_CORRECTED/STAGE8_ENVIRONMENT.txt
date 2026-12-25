@@ -1,0 +1,47 @@
+STAGE 8 BENCHMARK AND EXECUTION ENVIRONMENT
+
+Operating System:
+  Microsoft Windows 11 Home (64-bit), Build 10.0.26200
+
+Host Processor (CPU):
+  12th Gen Intel(R) Core(TM) i5-12450HX
+  Base Architecture: Alder Lake (x86_64)
+  Physical Cores: 8 cores total
+    - 4 Performance Cores (Golden Cove, EfficiencyClass=1) with SMT (8 threads)
+    - 4 Efficient Cores (Gracemont, EfficiencyClass=0) without SMT (4 threads)
+  Total Logical Processors: 12 logical processors
+  L1/L2/L3 Cache: 12 MB Intel Smart Cache
+
+Hardware Vector / Cryptographic ISA Extensions:
+  Intel SHA-NI (SHA Extensions): AVAILABLE (Present and verified)
+  AVX2 / FMA / BMI1 / BMI2: AVAILABLE (Present and verified)
+  AVX-512 (F / VL / BW / DQ): NOT AVAILABLE (Disabled on consumer 12th Gen)
+  AES-NI / PCLMULQDQ: AVAILABLE
+
+Physical Memory (RAM):
+  Total Physical Memory: 12,283,768 KB (~12 GB DDR4/DDR5)
+
+Software Runtime / Python Environment:
+  Python Version: 3.14.3 (tags/v3.14.3:323c59a, Feb 3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]
+  Standard Library Modules: hashlib, struct, unittest, json, time, random, platform, os, sys
+  External Python Dependencies: NONE (Zero third-party pip dependencies)
+
+Native C Compiler / Build Environment:
+  Compiler: Microsoft Visual C++ (MSVC) 1950 (64-bit)
+  C Standard: C11 / C99 compatible
+  Compilation Flags:
+    /O2 /Oi /Ot /GL /arch:AVX2 /D_CRT_SECURE_NO_WARNINGS
+  Linker Flags:
+    /LTCG /OPT:REF /OPT:ICF
+  Alternative Compiler Tested: Clang 19.x (LLVM) with -O3 -mavx2 -msha
+
+External Anchor Reference:
+  OpenSSL 3.x with Hardware Assembly (SHA-NI):
+  Path: C:\Program Files\Git\mingw64\bin\openssl.exe
+  Measured Speed: 27.62 Mcompressions/s (13.81 Mnonces/s)
+  Agreement with native scanner baseline: Within 15.0%
+
+Version Control / Repository Metadata:
+  Project Workspace: D:\crypto2
+  Git Repository Status: Workspace exported from upstream Git repository
+  Stage Status: STAGE 8 COMPLETE (Target-Directed Evaluation toward 10^3x)

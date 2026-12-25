@@ -1,0 +1,14 @@
+{
+  "pool_hostname": "YOUR_POOL_HOSTNAME_HERE",
+  "pool_port": 3333,
+  "protocol": "stratum+tcp",
+  "username": "YOUR_POOL_USERNAME_OR_BTC_ADDRESS",
+  "worker_name": "worker1",
+  "password": "x",
+  "tls_enabled": false,
+  "reconnect_delay_seconds": 5,
+  "logging_level": "INFO",
+  "max_search_nonces_per_job": 20000000,
+  "cpu_threads": 4,
+  "core_affinity_mask": "0x0F00"
+}

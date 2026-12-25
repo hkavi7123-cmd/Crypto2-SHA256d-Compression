@@ -1,0 +1,24 @@
+{
+  "pcie_power_sweep": [
+    {
+      "setting_name": "ASPM_Off",
+      "aspm_index": 0,
+      "description": "PCIe Link State Power Management Disabled",
+      "mean_mhs": 105.79,
+      "mean_package_w": 18.18,
+      "mean_uncore_w": 6.21,
+      "mean_j_per_hash": 1.7183395e-07,
+      "mean_ecf": 83.78
+    },
+    {
+      "setting_name": "ASPM_Maximum_Power_Savings",
+      "aspm_index": 2,
+      "description": "PCIe Link State Maximum Power Savings",
+      "mean_mhs": 107.09,
+      "mean_package_w": 20.21,
+      "mean_uncore_w": 6.43,
+      "mean_j_per_hash": 1.887218e-07,
+      "mean_ecf": 74.52
+    }
+  ]
+}

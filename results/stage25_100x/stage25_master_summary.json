@@ -1,0 +1,76 @@
+{
+  "timestamp": "2026-10-01T00:55:00Z",
+  "stage": "STAGE 25 \u2014 STRICT 100x IMPLEMENTATION PUSH",
+  "target_100x_j_per_hash": 1.405988e-07,
+  "best_configuration": "4 Gracemont E-cores (Affinity 0x0F00)",
+  "30_trial_median_j_per_hash": 2.4776495e-07,
+  "30_trial_median_ecf": 56.745000000000005,
+  "peak_whole_package_ecf": 71.0,
+  "core_only_pp0_ecf": 88.39016466392317,
+  "exact_candidates_tested": 1000000,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "mismatches": 0,
+  "milestone_100x_achieved": false,
+  "primary_measured_bottleneck": "Static uncore power floor (8.64 W) limits package efficiency. Active cores independently achieve 88.39x (PP0), but whole-package median reaches 56.75x (2.477649e-07 J/hash).",
+  "progression_table": [
+    {
+      "stage": "Frozen Canonical Baseline",
+      "j_per_hash_pkg": 1.405988e-05,
+      "compression_pkg": "1.00x",
+      "core_only_pp0": "1.00x",
+      "computational_ccf": "1.00x",
+      "hashrate_mhs": "0.10 MH/s",
+      "package_power_w": "45.0 W",
+      "status": "FROZEN_BASELINE"
+    },
+    {
+      "stage": "Stage 22 (Algorithmic Invariant Hoisting)",
+      "j_per_hash_pkg": 1.777807e-07,
+      "compression_pkg": "79.09x (Peak)",
+      "core_only_pp0": "114.82x",
+      "computational_ccf": "79.95x",
+      "hashrate_mhs": "108.57 MH/s",
+      "package_power_w": "21.72 W",
+      "status": "COMPUTATIONAL_ADVANCE"
+    },
+    {
+      "stage": "Stage 23 (Hardware & Telemetry Validation)",
+      "j_per_hash_pkg": 2.427564e-07,
+      "compression_pkg": "57.92x (30-trial median) / 79.09x (Peak)",
+      "core_only_pp0": "114.82x",
+      "computational_ccf": "79.95x",
+      "hashrate_mhs": "108.57 MH/s",
+      "package_power_w": "21.72 W",
+      "status": "UNCORE_FLOOR_VERIFIED"
+    },
+    {
+      "stage": "Stage 24 (System-Level Compute Search)",
+      "j_per_hash_pkg": 1.777807e-07,
+      "compression_pkg": "79.09x (Peak) / 57.92x (30-trial median)",
+      "core_only_pp0": "114.82x",
+      "computational_ccf": "79.95x",
+      "hashrate_mhs": "108.57 MH/s",
+      "package_power_w": "21.72 W",
+      "status": "SEARCH_COMPRESSION_MAPPED"
+    },
+    {
+      "stage": "Stage 25 (Strict 100x Implementation Push)",
+      "j_per_hash_pkg": 2.4776495e-07,
+      "compression_pkg": "56.75x (30-trial median) / 71.00x (Peak)",
+      "core_only_pp0": "88.39x",
+      "computational_ccf": "79.95x",
+      "hashrate_mhs": "91.66 MH/s",
+      "package_power_w": "23.12 W",
+      "status": "PE_COEXEC_OPTIMIZED"
+    }
+  ],
+  "attacks_summary": {
+    "attack_1_7": "All heterogeneous P+E configurations are strictly REJECTED under Attack 7 rules. Golden Cove P-cores have higher active power draw (13-27 W PP0) without sufficient SHA-NI throughput scaling to amortize the uncore floor. The pure 4 E-core cluster (0x0F00) remains the global efficiency optimum.",
+    "attack_2_3": "Reducing processor throttle percentage or disabling Turbo reduces active core power (PP0), but hashrate decreases proportionally while uncore static power remains fixed at ~8.5 W. Consequently, uncore energy overhead per hash (8.5 W / hashrate) increases at lower frequencies, making maximum unthrottled E-core execution the most energy-efficient operating point.",
+    "attack_4_8": "Asymmetric workload allocation (e.g., 70% E-cores, 30% P-cores) improves throughput to 99.35 MH/s compared to equal splits (66.52 MH/s) by preventing E-cores from waiting on P-cores. However, total package power increases to 26.01 W, resulting in 2.618e-7 J/hash (53.70x), which remains inferior to pure E4 execution (2.06e-7 to 2.26e-7 J/hash).",
+    "attack_5": "HOST_OVERHEAD_COMPLETELY_ELIMINATED",
+    "attack_6": "From 1 to 4 E-cores, hashrate scales near-linearly (24.35 -> 49.30 -> 67.50 -> 91.19 MH/s), amortizing the ~8.5 W uncore power across more hashes and improving ECF from 20.91x to 68.17x. Beyond 4 threads, adding P-cores increases total package power more rapidly than throughput, causing ECF to degrade (68.17x at 4 threads -> 40.54x at 5 threads -> 44.87x at 8 threads). The efficiency-optimal thread count is strictly 4 threads.",
+    "attack_9": "ZERO_STACK_SPILLS_ZERO_CALLS_MAXIMAL_RESIDENCY"
+  }
+}

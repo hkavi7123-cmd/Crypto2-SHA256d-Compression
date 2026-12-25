@@ -1,0 +1,15 @@
+{
+  "area": "1. Nonce-Independent Precomputation",
+  "batch_size": 1000000,
+  "precomputation_one_time_ops": 1831,
+  "midstate_ops": 1680,
+  "block2_prefix_ops": 82,
+  "hash2_padding_schedule_ops": 69,
+  "memory_required_bytes": 308,
+  "break_even_candidate_count": 1,
+  "remaining_ops_per_candidate": 3346,
+  "total_physical_work": 3346001831,
+  "baseline_work": 3346000000,
+  "ccr": 0.999999,
+  "historical_status": "BASELINE_INTEGRATED (Stage 10/13 historical credit, 0 new reduction beyond 3346)"
+}

@@ -1,0 +1,2250 @@
+Microsoft (R) COFF/PE Dumper Version 14.50.35726.0
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+
+Dump of file kernel_sha_4way_B.obj
+
+File Type: COFF OBJECT
+
+masm_sha_4way_B_batch:
+  0000000000000000: 53                 push        rbx
+  0000000000000001: 55                 push        rbp
+  0000000000000002: 56                 push        rsi
+  0000000000000003: 57                 push        rdi
+  0000000000000004: 41 54              push        r12
+  0000000000000006: 41 55              push        r13
+  0000000000000008: 41 56              push        r14
+  000000000000000A: 41 57              push        r15
+  000000000000000C: 48 81 EC A8 00 00  sub         rsp,0A8h
+                    00
+  0000000000000013: 66 0F 7F 34 24     movdqa      xmmword ptr [rsp],xmm6
+  0000000000000018: 66 0F 7F 7C 24 10  movdqa      xmmword ptr [rsp+10h],xmm7
+  000000000000001E: 66 44 0F 7F 44 24  movdqa      xmmword ptr [rsp+20h],xmm8
+                    20
+  0000000000000025: 66 44 0F 7F 4C 24  movdqa      xmmword ptr [rsp+30h],xmm9
+                    30
+  000000000000002C: 66 44 0F 7F 54 24  movdqa      xmmword ptr [rsp+40h],xmm10
+                    40
+  0000000000000033: 66 44 0F 7F 5C 24  movdqa      xmmword ptr [rsp+50h],xmm11
+                    50
+  000000000000003A: 66 44 0F 7F 64 24  movdqa      xmmword ptr [rsp+60h],xmm12
+                    60
+  0000000000000041: 66 44 0F 7F 6C 24  movdqa      xmmword ptr [rsp+70h],xmm13
+                    70
+  0000000000000048: 66 44 0F 7F B4 24  movdqa      xmmword ptr [rsp+80h],xmm14
+                    80 00 00 00
+  0000000000000052: 66 44 0F 7F BC 24  movdqa      xmmword ptr [rsp+90h],xmm15
+                    90 00 00 00
+  000000000000005C: 44 8B 94 24 10 01  mov         r10d,dword ptr [rsp+110h]
+                    00 00
+  0000000000000064: 44 8B 9C 24 18 01  mov         r11d,dword ptr [rsp+118h]
+                    00 00
+  000000000000006C: 4C 8B A4 24 20 01  mov         r12,qword ptr [rsp+120h]
+                    00 00
+  0000000000000074: 8B 41 14           mov         eax,dword ptr [rcx+14h]
+  0000000000000077: 66 44 0F 3A 22 F0  pinsrd      xmm14,eax,0
+                    00
+  000000000000007E: 8B 41 10           mov         eax,dword ptr [rcx+10h]
+  0000000000000081: 66 44 0F 3A 22 F0  pinsrd      xmm14,eax,1
+                    01
+  0000000000000088: 8B 41 04           mov         eax,dword ptr [rcx+4]
+  000000000000008B: 66 44 0F 3A 22 F0  pinsrd      xmm14,eax,2
+                    02
+  0000000000000092: 8B 01              mov         eax,dword ptr [rcx]
+  0000000000000094: 66 44 0F 3A 22 F0  pinsrd      xmm14,eax,3
+                    03
+  000000000000009B: 8B 41 1C           mov         eax,dword ptr [rcx+1Ch]
+  000000000000009E: 66 44 0F 3A 22 F8  pinsrd      xmm15,eax,0
+                    00
+  00000000000000A5: 8B 41 18           mov         eax,dword ptr [rcx+18h]
+  00000000000000A8: 66 44 0F 3A 22 F8  pinsrd      xmm15,eax,1
+                    01
+  00000000000000AF: 8B 41 0C           mov         eax,dword ptr [rcx+0Ch]
+  00000000000000B2: 66 44 0F 3A 22 F8  pinsrd      xmm15,eax,2
+                    02
+  00000000000000B9: 8B 41 08           mov         eax,dword ptr [rcx+8]
+  00000000000000BC: 66 44 0F 3A 22 F8  pinsrd      xmm15,eax,3
+                    03
+  00000000000000C3: 66 45 0F EF ED     pxor        xmm13,xmm13
+  00000000000000C8: 66 44 0F 3A 22 EA  pinsrd      xmm13,edx,0
+                    00
+  00000000000000CF: 66 45 0F 3A 22 E8  pinsrd      xmm13,r8d,1
+                    01
+  00000000000000D6: 66 45 0F 3A 22 E9  pinsrd      xmm13,r9d,2
+                    02
+  00000000000000DD: 48 33 F6           xor         rsi,rsi
+  00000000000000E0: 41 83 FB 04        cmp         r11d,4
+  00000000000000E4: 0F 82 4B 18 00 00  jb          0000000000001935
+  00000000000000EA: 49 8B DB           mov         rbx,r11
+  00000000000000ED: 48 83 EB 03        sub         rbx,3
+  00000000000000F1: 66 66 66 66 66 66  nop         word ptr [rax+rax]
+                    66 0F 1F 84 00 00
+                    00 00 00
+  0000000000000100: 41 8D 04 32        lea         eax,[r10+rsi]
+  0000000000000104: 0F C8              bswap       eax
+  0000000000000106: 66 41 0F 6F ED     movdqa      xmm5,xmm13
+  000000000000010B: 66 0F 3A 22 E8 03  pinsrd      xmm5,eax,3
+  0000000000000111: 41 8D 44 32 01     lea         eax,[r10+rsi+1]
+  0000000000000116: 0F C8              bswap       eax
+  0000000000000118: 66 45 0F 6F CD     movdqa      xmm9,xmm13
+  000000000000011D: 66 44 0F 3A 22 C8  pinsrd      xmm9,eax,3
+                    03
+  0000000000000124: 66 0F 6F 35 00 00  movdqa      xmm6,xmmword ptr [EO_PAD_80]
+                    00 00
+  000000000000012C: 66 0F EF FF        pxor        xmm7,xmm7
+  0000000000000130: 66 44 0F 6F 05 00  movdqa      xmm8,xmmword ptr [EO_PAD_H1_LEN]
+                    00 00 00
+  0000000000000139: 66 44 0F 6F D6     movdqa      xmm10,xmm6
+  000000000000013E: 66 45 0F EF DB     pxor        xmm11,xmm11
+  0000000000000143: 66 45 0F 6F E0     movdqa      xmm12,xmm8
+  0000000000000148: 66 41 0F 6F CE     movdqa      xmm1,xmm14
+  000000000000014D: 66 41 0F 6F D7     movdqa      xmm2,xmm15
+  0000000000000152: 66 41 0F 6F DE     movdqa      xmm3,xmm14
+  0000000000000157: 66 41 0F 6F E7     movdqa      xmm4,xmm15
+  000000000000015C: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_K256]
+                    00 00
+  0000000000000164: 66 0F FE C5        paddd       xmm0,xmm5
+  0000000000000168: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  000000000000016C: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000171: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000175: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_K256]
+                    00 00
+  000000000000017D: 66 41 0F FE C1     paddd       xmm0,xmm9
+  0000000000000182: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000186: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000018B: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  000000000000018F: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_H1_R4]
+                    00 00
+  0000000000000197: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  000000000000019B: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  000000000000019F: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000001A4: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000001A8: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000001AC: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_H1_R8]
+                    00 00
+  00000000000001B4: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000001B8: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000001BC: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000001C1: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000001C5: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000001C9: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_H1_R12]
+                    00 00
+  00000000000001D1: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000001D5: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000001D9: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000001DE: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000001E2: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000001E6: 0F 38 CC EE        sha256msg1  xmm5,xmm6
+  00000000000001EA: 66 41 0F 6F C0     movdqa      xmm0,xmm8
+  00000000000001EF: 66 0F 3A 0F C7 04  palignr     xmm0,xmm7,4
+  00000000000001F5: 66 0F FE E8        paddd       xmm5,xmm0
+  00000000000001F9: 41 0F 38 CD E8     sha256msg2  xmm5,xmm8
+  00000000000001FE: 45 0F 38 CC CA     sha256msg1  xmm9,xmm10
+  0000000000000203: 66 41 0F 6F C4     movdqa      xmm0,xmm12
+  0000000000000208: 66 41 0F 3A 0F C3  palignr     xmm0,xmm11,4
+                    04
+  000000000000020F: 66 44 0F FE C8     paddd       xmm9,xmm0
+  0000000000000214: 45 0F 38 CD CC     sha256msg2  xmm9,xmm12
+  0000000000000219: 66 0F 6F 05 40 00  movdqa      xmm0,xmmword ptr [EO_K256+40h]
+                    00 00
+  0000000000000221: 66 0F FE C5        paddd       xmm0,xmm5
+  0000000000000225: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000229: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000022E: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000232: 66 0F 6F 05 40 00  movdqa      xmm0,xmmword ptr [EO_K256+40h]
+                    00 00
+  000000000000023A: 66 41 0F FE C1     paddd       xmm0,xmm9
+  000000000000023F: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000243: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000248: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  000000000000024C: 0F 38 CC F7        sha256msg1  xmm6,xmm7
+  0000000000000250: 66 0F 6F C5        movdqa      xmm0,xmm5
+  0000000000000254: 66 41 0F 3A 0F C0  palignr     xmm0,xmm8,4
+                    04
+  000000000000025B: 66 0F FE F0        paddd       xmm6,xmm0
+  000000000000025F: 0F 38 CD F5        sha256msg2  xmm6,xmm5
+  0000000000000263: 45 0F 38 CC D3     sha256msg1  xmm10,xmm11
+  0000000000000268: 66 41 0F 6F C1     movdqa      xmm0,xmm9
+  000000000000026D: 66 41 0F 3A 0F C4  palignr     xmm0,xmm12,4
+                    04
+  0000000000000274: 66 44 0F FE D0     paddd       xmm10,xmm0
+  0000000000000279: 45 0F 38 CD D1     sha256msg2  xmm10,xmm9
+  000000000000027E: 66 0F 6F 05 50 00  movdqa      xmm0,xmmword ptr [EO_K256+50h]
+                    00 00
+  0000000000000286: 66 0F FE C6        paddd       xmm0,xmm6
+  000000000000028A: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  000000000000028E: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000293: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000297: 66 0F 6F 05 50 00  movdqa      xmm0,xmmword ptr [EO_K256+50h]
+                    00 00
+  000000000000029F: 66 41 0F FE C2     paddd       xmm0,xmm10
+  00000000000002A4: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000002A8: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000002AD: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000002B1: 41 0F 38 CC F8     sha256msg1  xmm7,xmm8
+  00000000000002B6: 66 0F 6F C6        movdqa      xmm0,xmm6
+  00000000000002BA: 66 0F 3A 0F C5 04  palignr     xmm0,xmm5,4
+  00000000000002C0: 66 0F FE F8        paddd       xmm7,xmm0
+  00000000000002C4: 0F 38 CD FE        sha256msg2  xmm7,xmm6
+  00000000000002C8: 45 0F 38 CC DC     sha256msg1  xmm11,xmm12
+  00000000000002CD: 66 41 0F 6F C2     movdqa      xmm0,xmm10
+  00000000000002D2: 66 41 0F 3A 0F C1  palignr     xmm0,xmm9,4
+                    04
+  00000000000002D9: 66 44 0F FE D8     paddd       xmm11,xmm0
+  00000000000002DE: 45 0F 38 CD DA     sha256msg2  xmm11,xmm10
+  00000000000002E3: 66 0F 6F 05 60 00  movdqa      xmm0,xmmword ptr [EO_K256+60h]
+                    00 00
+  00000000000002EB: 66 0F FE C7        paddd       xmm0,xmm7
+  00000000000002EF: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000002F3: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000002F8: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000002FC: 66 0F 6F 05 60 00  movdqa      xmm0,xmmword ptr [EO_K256+60h]
+                    00 00
+  0000000000000304: 66 41 0F FE C3     paddd       xmm0,xmm11
+  0000000000000309: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  000000000000030D: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000312: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000316: 44 0F 38 CC C5     sha256msg1  xmm8,xmm5
+  000000000000031B: 66 0F 6F C7        movdqa      xmm0,xmm7
+  000000000000031F: 66 0F 3A 0F C6 04  palignr     xmm0,xmm6,4
+  0000000000000325: 66 44 0F FE C0     paddd       xmm8,xmm0
+  000000000000032A: 44 0F 38 CD C7     sha256msg2  xmm8,xmm7
+  000000000000032F: 45 0F 38 CC E1     sha256msg1  xmm12,xmm9
+  0000000000000334: 66 41 0F 6F C3     movdqa      xmm0,xmm11
+  0000000000000339: 66 41 0F 3A 0F C2  palignr     xmm0,xmm10,4
+                    04
+  0000000000000340: 66 44 0F FE E0     paddd       xmm12,xmm0
+  0000000000000345: 45 0F 38 CD E3     sha256msg2  xmm12,xmm11
+  000000000000034A: 66 0F 6F 05 70 00  movdqa      xmm0,xmmword ptr [EO_K256+70h]
+                    00 00
+  0000000000000352: 66 41 0F FE C0     paddd       xmm0,xmm8
+  0000000000000357: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  000000000000035B: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000360: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000364: 66 0F 6F 05 70 00  movdqa      xmm0,xmmword ptr [EO_K256+70h]
+                    00 00
+  000000000000036C: 66 41 0F FE C4     paddd       xmm0,xmm12
+  0000000000000371: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000375: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000037A: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  000000000000037E: 0F 38 CC EE        sha256msg1  xmm5,xmm6
+  0000000000000382: 66 41 0F 6F C0     movdqa      xmm0,xmm8
+  0000000000000387: 66 0F 3A 0F C7 04  palignr     xmm0,xmm7,4
+  000000000000038D: 66 0F FE E8        paddd       xmm5,xmm0
+  0000000000000391: 41 0F 38 CD E8     sha256msg2  xmm5,xmm8
+  0000000000000396: 45 0F 38 CC CA     sha256msg1  xmm9,xmm10
+  000000000000039B: 66 41 0F 6F C4     movdqa      xmm0,xmm12
+  00000000000003A0: 66 41 0F 3A 0F C3  palignr     xmm0,xmm11,4
+                    04
+  00000000000003A7: 66 44 0F FE C8     paddd       xmm9,xmm0
+  00000000000003AC: 45 0F 38 CD CC     sha256msg2  xmm9,xmm12
+  00000000000003B1: 66 0F 6F 05 80 00  movdqa      xmm0,xmmword ptr [EO_K256+80h]
+                    00 00
+  00000000000003B9: 66 0F FE C5        paddd       xmm0,xmm5
+  00000000000003BD: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000003C1: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000003C6: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000003CA: 66 0F 6F 05 80 00  movdqa      xmm0,xmmword ptr [EO_K256+80h]
+                    00 00
+  00000000000003D2: 66 41 0F FE C1     paddd       xmm0,xmm9
+  00000000000003D7: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000003DB: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000003E0: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000003E4: 0F 38 CC F7        sha256msg1  xmm6,xmm7
+  00000000000003E8: 66 0F 6F C5        movdqa      xmm0,xmm5
+  00000000000003EC: 66 41 0F 3A 0F C0  palignr     xmm0,xmm8,4
+                    04
+  00000000000003F3: 66 0F FE F0        paddd       xmm6,xmm0
+  00000000000003F7: 0F 38 CD F5        sha256msg2  xmm6,xmm5
+  00000000000003FB: 45 0F 38 CC D3     sha256msg1  xmm10,xmm11
+  0000000000000400: 66 41 0F 6F C1     movdqa      xmm0,xmm9
+  0000000000000405: 66 41 0F 3A 0F C4  palignr     xmm0,xmm12,4
+                    04
+  000000000000040C: 66 44 0F FE D0     paddd       xmm10,xmm0
+  0000000000000411: 45 0F 38 CD D1     sha256msg2  xmm10,xmm9
+  0000000000000416: 66 0F 6F 05 90 00  movdqa      xmm0,xmmword ptr [EO_K256+90h]
+                    00 00
+  000000000000041E: 66 0F FE C6        paddd       xmm0,xmm6
+  0000000000000422: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000426: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000042B: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  000000000000042F: 66 0F 6F 05 90 00  movdqa      xmm0,xmmword ptr [EO_K256+90h]
+                    00 00
+  0000000000000437: 66 41 0F FE C2     paddd       xmm0,xmm10
+  000000000000043C: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000440: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000445: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000449: 41 0F 38 CC F8     sha256msg1  xmm7,xmm8
+  000000000000044E: 66 0F 6F C6        movdqa      xmm0,xmm6
+  0000000000000452: 66 0F 3A 0F C5 04  palignr     xmm0,xmm5,4
+  0000000000000458: 66 0F FE F8        paddd       xmm7,xmm0
+  000000000000045C: 0F 38 CD FE        sha256msg2  xmm7,xmm6
+  0000000000000460: 45 0F 38 CC DC     sha256msg1  xmm11,xmm12
+  0000000000000465: 66 41 0F 6F C2     movdqa      xmm0,xmm10
+  000000000000046A: 66 41 0F 3A 0F C1  palignr     xmm0,xmm9,4
+                    04
+  0000000000000471: 66 44 0F FE D8     paddd       xmm11,xmm0
+  0000000000000476: 45 0F 38 CD DA     sha256msg2  xmm11,xmm10
+  000000000000047B: 66 0F 6F 05 A0 00  movdqa      xmm0,xmmword ptr [EO_K256+0A0h]
+                    00 00
+  0000000000000483: 66 0F FE C7        paddd       xmm0,xmm7
+  0000000000000487: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  000000000000048B: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000490: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000494: 66 0F 6F 05 A0 00  movdqa      xmm0,xmmword ptr [EO_K256+0A0h]
+                    00 00
+  000000000000049C: 66 41 0F FE C3     paddd       xmm0,xmm11
+  00000000000004A1: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000004A5: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000004AA: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000004AE: 44 0F 38 CC C5     sha256msg1  xmm8,xmm5
+  00000000000004B3: 66 0F 6F C7        movdqa      xmm0,xmm7
+  00000000000004B7: 66 0F 3A 0F C6 04  palignr     xmm0,xmm6,4
+  00000000000004BD: 66 44 0F FE C0     paddd       xmm8,xmm0
+  00000000000004C2: 44 0F 38 CD C7     sha256msg2  xmm8,xmm7
+  00000000000004C7: 45 0F 38 CC E1     sha256msg1  xmm12,xmm9
+  00000000000004CC: 66 41 0F 6F C3     movdqa      xmm0,xmm11
+  00000000000004D1: 66 41 0F 3A 0F C2  palignr     xmm0,xmm10,4
+                    04
+  00000000000004D8: 66 44 0F FE E0     paddd       xmm12,xmm0
+  00000000000004DD: 45 0F 38 CD E3     sha256msg2  xmm12,xmm11
+  00000000000004E2: 66 0F 6F 05 B0 00  movdqa      xmm0,xmmword ptr [EO_K256+0B0h]
+                    00 00
+  00000000000004EA: 66 41 0F FE C0     paddd       xmm0,xmm8
+  00000000000004EF: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000004F3: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000004F8: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000004FC: 66 0F 6F 05 B0 00  movdqa      xmm0,xmmword ptr [EO_K256+0B0h]
+                    00 00
+  0000000000000504: 66 41 0F FE C4     paddd       xmm0,xmm12
+  0000000000000509: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  000000000000050D: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000512: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000516: 0F 38 CC EE        sha256msg1  xmm5,xmm6
+  000000000000051A: 66 41 0F 6F C0     movdqa      xmm0,xmm8
+  000000000000051F: 66 0F 3A 0F C7 04  palignr     xmm0,xmm7,4
+  0000000000000525: 66 0F FE E8        paddd       xmm5,xmm0
+  0000000000000529: 41 0F 38 CD E8     sha256msg2  xmm5,xmm8
+  000000000000052E: 45 0F 38 CC CA     sha256msg1  xmm9,xmm10
+  0000000000000533: 66 41 0F 6F C4     movdqa      xmm0,xmm12
+  0000000000000538: 66 41 0F 3A 0F C3  palignr     xmm0,xmm11,4
+                    04
+  000000000000053F: 66 44 0F FE C8     paddd       xmm9,xmm0
+  0000000000000544: 45 0F 38 CD CC     sha256msg2  xmm9,xmm12
+  0000000000000549: 66 0F 6F 05 C0 00  movdqa      xmm0,xmmword ptr [EO_K256+0C0h]
+                    00 00
+  0000000000000551: 66 0F FE C5        paddd       xmm0,xmm5
+  0000000000000555: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000559: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000055E: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000562: 66 0F 6F 05 C0 00  movdqa      xmm0,xmmword ptr [EO_K256+0C0h]
+                    00 00
+  000000000000056A: 66 41 0F FE C1     paddd       xmm0,xmm9
+  000000000000056F: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000573: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000578: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  000000000000057C: 0F 38 CC F7        sha256msg1  xmm6,xmm7
+  0000000000000580: 66 0F 6F C5        movdqa      xmm0,xmm5
+  0000000000000584: 66 41 0F 3A 0F C0  palignr     xmm0,xmm8,4
+                    04
+  000000000000058B: 66 0F FE F0        paddd       xmm6,xmm0
+  000000000000058F: 0F 38 CD F5        sha256msg2  xmm6,xmm5
+  0000000000000593: 45 0F 38 CC D3     sha256msg1  xmm10,xmm11
+  0000000000000598: 66 41 0F 6F C1     movdqa      xmm0,xmm9
+  000000000000059D: 66 41 0F 3A 0F C4  palignr     xmm0,xmm12,4
+                    04
+  00000000000005A4: 66 44 0F FE D0     paddd       xmm10,xmm0
+  00000000000005A9: 45 0F 38 CD D1     sha256msg2  xmm10,xmm9
+  00000000000005AE: 66 0F 6F 05 D0 00  movdqa      xmm0,xmmword ptr [EO_K256+0D0h]
+                    00 00
+  00000000000005B6: 66 0F FE C6        paddd       xmm0,xmm6
+  00000000000005BA: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000005BE: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000005C3: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000005C7: 66 0F 6F 05 D0 00  movdqa      xmm0,xmmword ptr [EO_K256+0D0h]
+                    00 00
+  00000000000005CF: 66 41 0F FE C2     paddd       xmm0,xmm10
+  00000000000005D4: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000005D8: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000005DD: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000005E1: 41 0F 38 CC F8     sha256msg1  xmm7,xmm8
+  00000000000005E6: 66 0F 6F C6        movdqa      xmm0,xmm6
+  00000000000005EA: 66 0F 3A 0F C5 04  palignr     xmm0,xmm5,4
+  00000000000005F0: 66 0F FE F8        paddd       xmm7,xmm0
+  00000000000005F4: 0F 38 CD FE        sha256msg2  xmm7,xmm6
+  00000000000005F8: 45 0F 38 CC DC     sha256msg1  xmm11,xmm12
+  00000000000005FD: 66 41 0F 6F C2     movdqa      xmm0,xmm10
+  0000000000000602: 66 41 0F 3A 0F C1  palignr     xmm0,xmm9,4
+                    04
+  0000000000000609: 66 44 0F FE D8     paddd       xmm11,xmm0
+  000000000000060E: 45 0F 38 CD DA     sha256msg2  xmm11,xmm10
+  0000000000000613: 66 0F 6F 05 E0 00  movdqa      xmm0,xmmword ptr [EO_K256+0E0h]
+                    00 00
+  000000000000061B: 66 0F FE C7        paddd       xmm0,xmm7
+  000000000000061F: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000623: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000628: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  000000000000062C: 66 0F 6F 05 E0 00  movdqa      xmm0,xmmword ptr [EO_K256+0E0h]
+                    00 00
+  0000000000000634: 66 41 0F FE C3     paddd       xmm0,xmm11
+  0000000000000639: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  000000000000063D: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000642: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000646: 44 0F 38 CC C5     sha256msg1  xmm8,xmm5
+  000000000000064B: 66 0F 6F C7        movdqa      xmm0,xmm7
+  000000000000064F: 66 0F 3A 0F C6 04  palignr     xmm0,xmm6,4
+  0000000000000655: 66 44 0F FE C0     paddd       xmm8,xmm0
+  000000000000065A: 44 0F 38 CD C7     sha256msg2  xmm8,xmm7
+  000000000000065F: 45 0F 38 CC E1     sha256msg1  xmm12,xmm9
+  0000000000000664: 66 41 0F 6F C3     movdqa      xmm0,xmm11
+  0000000000000669: 66 41 0F 3A 0F C2  palignr     xmm0,xmm10,4
+                    04
+  0000000000000670: 66 44 0F FE E0     paddd       xmm12,xmm0
+  0000000000000675: 45 0F 38 CD E3     sha256msg2  xmm12,xmm11
+  000000000000067A: 66 0F 6F 05 F0 00  movdqa      xmm0,xmmword ptr [EO_K256+0F0h]
+                    00 00
+  0000000000000682: 66 41 0F FE C0     paddd       xmm0,xmm8
+  0000000000000687: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  000000000000068B: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000690: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000694: 66 0F 6F 05 F0 00  movdqa      xmm0,xmmword ptr [EO_K256+0F0h]
+                    00 00
+  000000000000069C: 66 41 0F FE C4     paddd       xmm0,xmm12
+  00000000000006A1: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000006A5: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000006AA: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000006AE: 66 41 0F FE CE     paddd       xmm1,xmm14
+  00000000000006B3: 66 41 0F FE D7     paddd       xmm2,xmm15
+  00000000000006B8: 66 41 0F FE DE     paddd       xmm3,xmm14
+  00000000000006BD: 66 41 0F FE E7     paddd       xmm4,xmm15
+  00000000000006C2: 66 0F 6F E9        movdqa      xmm5,xmm1
+  00000000000006C6: 0F C6 EA BB        shufps      xmm5,xmm2,0BBh
+  00000000000006CA: 66 0F 6F F1        movdqa      xmm6,xmm1
+  00000000000006CE: 0F C6 F2 11        shufps      xmm6,xmm2,11h
+  00000000000006D2: 66 44 0F 6F CB     movdqa      xmm9,xmm3
+  00000000000006D7: 44 0F C6 CC BB     shufps      xmm9,xmm4,0BBh
+  00000000000006DC: 66 44 0F 6F D3     movdqa      xmm10,xmm3
+  00000000000006E1: 44 0F C6 D4 11     shufps      xmm10,xmm4,11h
+  00000000000006E6: 66 0F 6F 3D 00 00  movdqa      xmm7,xmmword ptr [EO_PAD_80]
+                    00 00
+  00000000000006EE: 66 44 0F 6F 05 00  movdqa      xmm8,xmmword ptr [EO_PAD_H2_LEN]
+                    00 00 00
+  00000000000006F7: 66 44 0F 6F DF     movdqa      xmm11,xmm7
+  00000000000006FC: 66 45 0F 6F E0     movdqa      xmm12,xmm8
+  0000000000000701: 66 0F 6F 0D 00 00  movdqa      xmm1,xmmword ptr [EO_H2_INIT0]
+                    00 00
+  0000000000000709: 66 0F 6F 15 00 00  movdqa      xmm2,xmmword ptr [EO_H2_INIT1]
+                    00 00
+  0000000000000711: 66 0F 6F D9        movdqa      xmm3,xmm1
+  0000000000000715: 66 0F 6F E2        movdqa      xmm4,xmm2
+  0000000000000719: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_K256]
+                    00 00
+  0000000000000721: 66 0F FE C5        paddd       xmm0,xmm5
+  0000000000000725: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000729: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000072E: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000732: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_K256]
+                    00 00
+  000000000000073A: 66 41 0F FE C1     paddd       xmm0,xmm9
+  000000000000073F: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000743: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000748: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  000000000000074C: 66 0F 6F 05 10 00  movdqa      xmm0,xmmword ptr [EO_K256+10h]
+                    00 00
+  0000000000000754: 66 0F FE C6        paddd       xmm0,xmm6
+  0000000000000758: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  000000000000075C: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000761: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000765: 66 0F 6F 05 10 00  movdqa      xmm0,xmmword ptr [EO_K256+10h]
+                    00 00
+  000000000000076D: 66 41 0F FE C2     paddd       xmm0,xmm10
+  0000000000000772: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000776: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000077B: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  000000000000077F: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_H2_R4_KW]
+                    00 00
+  0000000000000787: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  000000000000078B: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  000000000000078F: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000794: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000798: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  000000000000079C: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_H2_R6_KW]
+                    00 00
+  00000000000007A4: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000007A8: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000007AC: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000007B1: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000007B5: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000007B9: 0F 38 CC EE        sha256msg1  xmm5,xmm6
+  00000000000007BD: 66 41 0F 6F C0     movdqa      xmm0,xmm8
+  00000000000007C2: 66 0F 3A 0F C7 04  palignr     xmm0,xmm7,4
+  00000000000007C8: 66 0F FE E8        paddd       xmm5,xmm0
+  00000000000007CC: 41 0F 38 CD E8     sha256msg2  xmm5,xmm8
+  00000000000007D1: 45 0F 38 CC CA     sha256msg1  xmm9,xmm10
+  00000000000007D6: 66 41 0F 6F C4     movdqa      xmm0,xmm12
+  00000000000007DB: 66 41 0F 3A 0F C3  palignr     xmm0,xmm11,4
+                    04
+  00000000000007E2: 66 44 0F FE C8     paddd       xmm9,xmm0
+  00000000000007E7: 45 0F 38 CD CC     sha256msg2  xmm9,xmm12
+  00000000000007EC: 66 0F 6F 05 40 00  movdqa      xmm0,xmmword ptr [EO_K256+40h]
+                    00 00
+  00000000000007F4: 66 0F FE C5        paddd       xmm0,xmm5
+  00000000000007F8: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000007FC: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000801: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000805: 66 0F 6F 05 40 00  movdqa      xmm0,xmmword ptr [EO_K256+40h]
+                    00 00
+  000000000000080D: 66 41 0F FE C1     paddd       xmm0,xmm9
+  0000000000000812: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000816: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000081B: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  000000000000081F: 0F 38 CC F7        sha256msg1  xmm6,xmm7
+  0000000000000823: 66 0F 6F C5        movdqa      xmm0,xmm5
+  0000000000000827: 66 41 0F 3A 0F C0  palignr     xmm0,xmm8,4
+                    04
+  000000000000082E: 66 0F FE F0        paddd       xmm6,xmm0
+  0000000000000832: 0F 38 CD F5        sha256msg2  xmm6,xmm5
+  0000000000000836: 45 0F 38 CC D3     sha256msg1  xmm10,xmm11
+  000000000000083B: 66 41 0F 6F C1     movdqa      xmm0,xmm9
+  0000000000000840: 66 41 0F 3A 0F C4  palignr     xmm0,xmm12,4
+                    04
+  0000000000000847: 66 44 0F FE D0     paddd       xmm10,xmm0
+  000000000000084C: 45 0F 38 CD D1     sha256msg2  xmm10,xmm9
+  0000000000000851: 66 0F 6F 05 50 00  movdqa      xmm0,xmmword ptr [EO_K256+50h]
+                    00 00
+  0000000000000859: 66 0F FE C6        paddd       xmm0,xmm6
+  000000000000085D: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000861: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000866: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  000000000000086A: 66 0F 6F 05 50 00  movdqa      xmm0,xmmword ptr [EO_K256+50h]
+                    00 00
+  0000000000000872: 66 41 0F FE C2     paddd       xmm0,xmm10
+  0000000000000877: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  000000000000087B: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000880: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000884: 41 0F 38 CC F8     sha256msg1  xmm7,xmm8
+  0000000000000889: 66 0F 6F C6        movdqa      xmm0,xmm6
+  000000000000088D: 66 0F 3A 0F C5 04  palignr     xmm0,xmm5,4
+  0000000000000893: 66 0F FE F8        paddd       xmm7,xmm0
+  0000000000000897: 0F 38 CD FE        sha256msg2  xmm7,xmm6
+  000000000000089B: 45 0F 38 CC DC     sha256msg1  xmm11,xmm12
+  00000000000008A0: 66 41 0F 6F C2     movdqa      xmm0,xmm10
+  00000000000008A5: 66 41 0F 3A 0F C1  palignr     xmm0,xmm9,4
+                    04
+  00000000000008AC: 66 44 0F FE D8     paddd       xmm11,xmm0
+  00000000000008B1: 45 0F 38 CD DA     sha256msg2  xmm11,xmm10
+  00000000000008B6: 66 0F 6F 05 60 00  movdqa      xmm0,xmmword ptr [EO_K256+60h]
+                    00 00
+  00000000000008BE: 66 0F FE C7        paddd       xmm0,xmm7
+  00000000000008C2: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000008C6: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000008CB: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000008CF: 66 0F 6F 05 60 00  movdqa      xmm0,xmmword ptr [EO_K256+60h]
+                    00 00
+  00000000000008D7: 66 41 0F FE C3     paddd       xmm0,xmm11
+  00000000000008DC: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000008E0: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000008E5: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000008E9: 44 0F 38 CC C5     sha256msg1  xmm8,xmm5
+  00000000000008EE: 66 0F 6F C7        movdqa      xmm0,xmm7
+  00000000000008F2: 66 0F 3A 0F C6 04  palignr     xmm0,xmm6,4
+  00000000000008F8: 66 44 0F FE C0     paddd       xmm8,xmm0
+  00000000000008FD: 44 0F 38 CD C7     sha256msg2  xmm8,xmm7
+  0000000000000902: 45 0F 38 CC E1     sha256msg1  xmm12,xmm9
+  0000000000000907: 66 41 0F 6F C3     movdqa      xmm0,xmm11
+  000000000000090C: 66 41 0F 3A 0F C2  palignr     xmm0,xmm10,4
+                    04
+  0000000000000913: 66 44 0F FE E0     paddd       xmm12,xmm0
+  0000000000000918: 45 0F 38 CD E3     sha256msg2  xmm12,xmm11
+  000000000000091D: 66 0F 6F 05 70 00  movdqa      xmm0,xmmword ptr [EO_K256+70h]
+                    00 00
+  0000000000000925: 66 41 0F FE C0     paddd       xmm0,xmm8
+  000000000000092A: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  000000000000092E: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000933: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000937: 66 0F 6F 05 70 00  movdqa      xmm0,xmmword ptr [EO_K256+70h]
+                    00 00
+  000000000000093F: 66 41 0F FE C4     paddd       xmm0,xmm12
+  0000000000000944: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000948: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000094D: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000951: 0F 38 CC EE        sha256msg1  xmm5,xmm6
+  0000000000000955: 66 41 0F 6F C0     movdqa      xmm0,xmm8
+  000000000000095A: 66 0F 3A 0F C7 04  palignr     xmm0,xmm7,4
+  0000000000000960: 66 0F FE E8        paddd       xmm5,xmm0
+  0000000000000964: 41 0F 38 CD E8     sha256msg2  xmm5,xmm8
+  0000000000000969: 45 0F 38 CC CA     sha256msg1  xmm9,xmm10
+  000000000000096E: 66 41 0F 6F C4     movdqa      xmm0,xmm12
+  0000000000000973: 66 41 0F 3A 0F C3  palignr     xmm0,xmm11,4
+                    04
+  000000000000097A: 66 44 0F FE C8     paddd       xmm9,xmm0
+  000000000000097F: 45 0F 38 CD CC     sha256msg2  xmm9,xmm12
+  0000000000000984: 66 0F 6F 05 80 00  movdqa      xmm0,xmmword ptr [EO_K256+80h]
+                    00 00
+  000000000000098C: 66 0F FE C5        paddd       xmm0,xmm5
+  0000000000000990: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000994: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000999: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  000000000000099D: 66 0F 6F 05 80 00  movdqa      xmm0,xmmword ptr [EO_K256+80h]
+                    00 00
+  00000000000009A5: 66 41 0F FE C1     paddd       xmm0,xmm9
+  00000000000009AA: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000009AE: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000009B3: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000009B7: 0F 38 CC F7        sha256msg1  xmm6,xmm7
+  00000000000009BB: 66 0F 6F C5        movdqa      xmm0,xmm5
+  00000000000009BF: 66 41 0F 3A 0F C0  palignr     xmm0,xmm8,4
+                    04
+  00000000000009C6: 66 0F FE F0        paddd       xmm6,xmm0
+  00000000000009CA: 0F 38 CD F5        sha256msg2  xmm6,xmm5
+  00000000000009CE: 45 0F 38 CC D3     sha256msg1  xmm10,xmm11
+  00000000000009D3: 66 41 0F 6F C1     movdqa      xmm0,xmm9
+  00000000000009D8: 66 41 0F 3A 0F C4  palignr     xmm0,xmm12,4
+                    04
+  00000000000009DF: 66 44 0F FE D0     paddd       xmm10,xmm0
+  00000000000009E4: 45 0F 38 CD D1     sha256msg2  xmm10,xmm9
+  00000000000009E9: 66 0F 6F 05 90 00  movdqa      xmm0,xmmword ptr [EO_K256+90h]
+                    00 00
+  00000000000009F1: 66 0F FE C6        paddd       xmm0,xmm6
+  00000000000009F5: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000009F9: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000009FE: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000A02: 66 0F 6F 05 90 00  movdqa      xmm0,xmmword ptr [EO_K256+90h]
+                    00 00
+  0000000000000A0A: 66 41 0F FE C2     paddd       xmm0,xmm10
+  0000000000000A0F: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000A13: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000A18: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000A1C: 41 0F 38 CC F8     sha256msg1  xmm7,xmm8
+  0000000000000A21: 66 0F 6F C6        movdqa      xmm0,xmm6
+  0000000000000A25: 66 0F 3A 0F C5 04  palignr     xmm0,xmm5,4
+  0000000000000A2B: 66 0F FE F8        paddd       xmm7,xmm0
+  0000000000000A2F: 0F 38 CD FE        sha256msg2  xmm7,xmm6
+  0000000000000A33: 45 0F 38 CC DC     sha256msg1  xmm11,xmm12
+  0000000000000A38: 66 41 0F 6F C2     movdqa      xmm0,xmm10
+  0000000000000A3D: 66 41 0F 3A 0F C1  palignr     xmm0,xmm9,4
+                    04
+  0000000000000A44: 66 44 0F FE D8     paddd       xmm11,xmm0
+  0000000000000A49: 45 0F 38 CD DA     sha256msg2  xmm11,xmm10
+  0000000000000A4E: 66 0F 6F 05 A0 00  movdqa      xmm0,xmmword ptr [EO_K256+0A0h]
+                    00 00
+  0000000000000A56: 66 0F FE C7        paddd       xmm0,xmm7
+  0000000000000A5A: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000A5E: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000A63: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000A67: 66 0F 6F 05 A0 00  movdqa      xmm0,xmmword ptr [EO_K256+0A0h]
+                    00 00
+  0000000000000A6F: 66 41 0F FE C3     paddd       xmm0,xmm11
+  0000000000000A74: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000A78: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000A7D: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000A81: 44 0F 38 CC C5     sha256msg1  xmm8,xmm5
+  0000000000000A86: 66 0F 6F C7        movdqa      xmm0,xmm7
+  0000000000000A8A: 66 0F 3A 0F C6 04  palignr     xmm0,xmm6,4
+  0000000000000A90: 66 44 0F FE C0     paddd       xmm8,xmm0
+  0000000000000A95: 44 0F 38 CD C7     sha256msg2  xmm8,xmm7
+  0000000000000A9A: 45 0F 38 CC E1     sha256msg1  xmm12,xmm9
+  0000000000000A9F: 66 41 0F 6F C3     movdqa      xmm0,xmm11
+  0000000000000AA4: 66 41 0F 3A 0F C2  palignr     xmm0,xmm10,4
+                    04
+  0000000000000AAB: 66 44 0F FE E0     paddd       xmm12,xmm0
+  0000000000000AB0: 45 0F 38 CD E3     sha256msg2  xmm12,xmm11
+  0000000000000AB5: 66 0F 6F 05 B0 00  movdqa      xmm0,xmmword ptr [EO_K256+0B0h]
+                    00 00
+  0000000000000ABD: 66 41 0F FE C0     paddd       xmm0,xmm8
+  0000000000000AC2: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000AC6: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000ACB: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000ACF: 66 0F 6F 05 B0 00  movdqa      xmm0,xmmword ptr [EO_K256+0B0h]
+                    00 00
+  0000000000000AD7: 66 41 0F FE C4     paddd       xmm0,xmm12
+  0000000000000ADC: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000AE0: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000AE5: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000AE9: 0F 38 CC EE        sha256msg1  xmm5,xmm6
+  0000000000000AED: 66 41 0F 6F C0     movdqa      xmm0,xmm8
+  0000000000000AF2: 66 0F 3A 0F C7 04  palignr     xmm0,xmm7,4
+  0000000000000AF8: 66 0F FE E8        paddd       xmm5,xmm0
+  0000000000000AFC: 41 0F 38 CD E8     sha256msg2  xmm5,xmm8
+  0000000000000B01: 45 0F 38 CC CA     sha256msg1  xmm9,xmm10
+  0000000000000B06: 66 41 0F 6F C4     movdqa      xmm0,xmm12
+  0000000000000B0B: 66 41 0F 3A 0F C3  palignr     xmm0,xmm11,4
+                    04
+  0000000000000B12: 66 44 0F FE C8     paddd       xmm9,xmm0
+  0000000000000B17: 45 0F 38 CD CC     sha256msg2  xmm9,xmm12
+  0000000000000B1C: 66 0F 6F 05 C0 00  movdqa      xmm0,xmmword ptr [EO_K256+0C0h]
+                    00 00
+  0000000000000B24: 66 0F FE C5        paddd       xmm0,xmm5
+  0000000000000B28: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000B2C: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000B31: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000B35: 66 0F 6F 05 C0 00  movdqa      xmm0,xmmword ptr [EO_K256+0C0h]
+                    00 00
+  0000000000000B3D: 66 41 0F FE C1     paddd       xmm0,xmm9
+  0000000000000B42: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000B46: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000B4B: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000B4F: 0F 38 CC F7        sha256msg1  xmm6,xmm7
+  0000000000000B53: 66 0F 6F C5        movdqa      xmm0,xmm5
+  0000000000000B57: 66 41 0F 3A 0F C0  palignr     xmm0,xmm8,4
+                    04
+  0000000000000B5E: 66 0F FE F0        paddd       xmm6,xmm0
+  0000000000000B62: 0F 38 CD F5        sha256msg2  xmm6,xmm5
+  0000000000000B66: 45 0F 38 CC D3     sha256msg1  xmm10,xmm11
+  0000000000000B6B: 66 41 0F 6F C1     movdqa      xmm0,xmm9
+  0000000000000B70: 66 41 0F 3A 0F C4  palignr     xmm0,xmm12,4
+                    04
+  0000000000000B77: 66 44 0F FE D0     paddd       xmm10,xmm0
+  0000000000000B7C: 45 0F 38 CD D1     sha256msg2  xmm10,xmm9
+  0000000000000B81: 66 0F 6F 05 D0 00  movdqa      xmm0,xmmword ptr [EO_K256+0D0h]
+                    00 00
+  0000000000000B89: 66 0F FE C6        paddd       xmm0,xmm6
+  0000000000000B8D: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000B91: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000B96: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000B9A: 66 0F 6F 05 D0 00  movdqa      xmm0,xmmword ptr [EO_K256+0D0h]
+                    00 00
+  0000000000000BA2: 66 41 0F FE C2     paddd       xmm0,xmm10
+  0000000000000BA7: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000BAB: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000BB0: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000BB4: 41 0F 38 CC F8     sha256msg1  xmm7,xmm8
+  0000000000000BB9: 66 0F 6F C6        movdqa      xmm0,xmm6
+  0000000000000BBD: 66 0F 3A 0F C5 04  palignr     xmm0,xmm5,4
+  0000000000000BC3: 66 0F FE F8        paddd       xmm7,xmm0
+  0000000000000BC7: 0F 38 CD FE        sha256msg2  xmm7,xmm6
+  0000000000000BCB: 45 0F 38 CC DC     sha256msg1  xmm11,xmm12
+  0000000000000BD0: 66 41 0F 6F C2     movdqa      xmm0,xmm10
+  0000000000000BD5: 66 41 0F 3A 0F C1  palignr     xmm0,xmm9,4
+                    04
+  0000000000000BDC: 66 44 0F FE D8     paddd       xmm11,xmm0
+  0000000000000BE1: 45 0F 38 CD DA     sha256msg2  xmm11,xmm10
+  0000000000000BE6: 66 0F 6F 05 E0 00  movdqa      xmm0,xmmword ptr [EO_K256+0E0h]
+                    00 00
+  0000000000000BEE: 66 0F FE C7        paddd       xmm0,xmm7
+  0000000000000BF2: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000BF6: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000BFB: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000BFF: 66 0F 6F 05 E0 00  movdqa      xmm0,xmmword ptr [EO_K256+0E0h]
+                    00 00
+  0000000000000C07: 66 41 0F FE C3     paddd       xmm0,xmm11
+  0000000000000C0C: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000C10: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000C15: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000C19: 44 0F 38 CC C5     sha256msg1  xmm8,xmm5
+  0000000000000C1E: 66 0F 6F C7        movdqa      xmm0,xmm7
+  0000000000000C22: 66 0F 3A 0F C6 04  palignr     xmm0,xmm6,4
+  0000000000000C28: 66 44 0F FE C0     paddd       xmm8,xmm0
+  0000000000000C2D: 44 0F 38 CD C7     sha256msg2  xmm8,xmm7
+  0000000000000C32: 45 0F 38 CC E1     sha256msg1  xmm12,xmm9
+  0000000000000C37: 66 41 0F 6F C3     movdqa      xmm0,xmm11
+  0000000000000C3C: 66 41 0F 3A 0F C2  palignr     xmm0,xmm10,4
+                    04
+  0000000000000C43: 66 44 0F FE E0     paddd       xmm12,xmm0
+  0000000000000C48: 45 0F 38 CD E3     sha256msg2  xmm12,xmm11
+  0000000000000C4D: 66 0F 6F 05 F0 00  movdqa      xmm0,xmmword ptr [EO_K256+0F0h]
+                    00 00
+  0000000000000C55: 66 41 0F FE C0     paddd       xmm0,xmm8
+  0000000000000C5A: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000C5E: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000C63: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000C67: 66 0F 6F 05 F0 00  movdqa      xmm0,xmmword ptr [EO_K256+0F0h]
+                    00 00
+  0000000000000C6F: 66 41 0F FE C4     paddd       xmm0,xmm12
+  0000000000000C74: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000C78: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000C7D: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000C81: 4D 85 E4           test        r12,r12
+  0000000000000C84: 0F 84 9E 0C 00 00  je          0000000000001928
+  0000000000000C8A: 66 0F FE 0D 00 00  paddd       xmm1,xmmword ptr [EO_H2_INIT0]
+                    00 00
+  0000000000000C92: 66 0F FE 15 00 00  paddd       xmm2,xmmword ptr [EO_H2_INIT1]
+                    00 00
+  0000000000000C9A: 66 0F FE 1D 00 00  paddd       xmm3,xmmword ptr [EO_H2_INIT0]
+                    00 00
+  0000000000000CA2: 66 0F FE 25 00 00  paddd       xmm4,xmmword ptr [EO_H2_INIT1]
+                    00 00
+  0000000000000CAA: 66 0F 6F E9        movdqa      xmm5,xmm1
+  0000000000000CAE: 0F C6 EA BB        shufps      xmm5,xmm2,0BBh
+  0000000000000CB2: 66 0F 6F F1        movdqa      xmm6,xmm1
+  0000000000000CB6: 0F C6 F2 11        shufps      xmm6,xmm2,11h
+  0000000000000CBA: 66 0F 38 00 2D 00  pshufb      xmm5,xmmword ptr [EO_BSWAP_MASK]
+                    00 00 00
+  0000000000000CC3: 66 0F 38 00 35 00  pshufb      xmm6,xmmword ptr [EO_BSWAP_MASK]
+                    00 00 00
+  0000000000000CCC: 48 8B FE           mov         rdi,rsi
+  0000000000000CCF: 48 C1 E7 05        shl         rdi,5
+  0000000000000CD3: 49 03 FC           add         rdi,r12
+  0000000000000CD6: F3 0F 7F 2F        movdqu      xmmword ptr [rdi],xmm5
+  0000000000000CDA: F3 0F 7F 77 10     movdqu      xmmword ptr [rdi+10h],xmm6
+  0000000000000CDF: 66 44 0F 6F CB     movdqa      xmm9,xmm3
+  0000000000000CE4: 44 0F C6 CC BB     shufps      xmm9,xmm4,0BBh
+  0000000000000CE9: 66 44 0F 6F D3     movdqa      xmm10,xmm3
+  0000000000000CEE: 44 0F C6 D4 11     shufps      xmm10,xmm4,11h
+  0000000000000CF3: 66 44 0F 38 00 0D  pshufb      xmm9,xmmword ptr [EO_BSWAP_MASK]
+                    00 00 00 00
+  0000000000000CFD: 66 44 0F 38 00 15  pshufb      xmm10,xmmword ptr [EO_BSWAP_MASK]
+                    00 00 00 00
+  0000000000000D07: F3 44 0F 7F 4F 20  movdqu      xmmword ptr [rdi+20h],xmm9
+  0000000000000D0D: F3 44 0F 7F 57 30  movdqu      xmmword ptr [rdi+30h],xmm10
+  0000000000000D13: 41 8D 44 32 02     lea         eax,[r10+rsi+2]
+  0000000000000D18: 0F C8              bswap       eax
+  0000000000000D1A: 66 41 0F 6F ED     movdqa      xmm5,xmm13
+  0000000000000D1F: 66 0F 3A 22 E8 03  pinsrd      xmm5,eax,3
+  0000000000000D25: 41 8D 44 32 03     lea         eax,[r10+rsi+3]
+  0000000000000D2A: 0F C8              bswap       eax
+  0000000000000D2C: 66 45 0F 6F CD     movdqa      xmm9,xmm13
+  0000000000000D31: 66 44 0F 3A 22 C8  pinsrd      xmm9,eax,3
+                    03
+  0000000000000D38: 66 0F 6F 35 00 00  movdqa      xmm6,xmmword ptr [EO_PAD_80]
+                    00 00
+  0000000000000D40: 66 0F EF FF        pxor        xmm7,xmm7
+  0000000000000D44: 66 44 0F 6F 05 00  movdqa      xmm8,xmmword ptr [EO_PAD_H1_LEN]
+                    00 00 00
+  0000000000000D4D: 66 44 0F 6F D6     movdqa      xmm10,xmm6
+  0000000000000D52: 66 45 0F EF DB     pxor        xmm11,xmm11
+  0000000000000D57: 66 45 0F 6F E0     movdqa      xmm12,xmm8
+  0000000000000D5C: 66 41 0F 6F CE     movdqa      xmm1,xmm14
+  0000000000000D61: 66 41 0F 6F D7     movdqa      xmm2,xmm15
+  0000000000000D66: 66 41 0F 6F DE     movdqa      xmm3,xmm14
+  0000000000000D6B: 66 41 0F 6F E7     movdqa      xmm4,xmm15
+  0000000000000D70: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_K256]
+                    00 00
+  0000000000000D78: 66 0F FE C5        paddd       xmm0,xmm5
+  0000000000000D7C: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000D80: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000D85: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000D89: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_K256]
+                    00 00
+  0000000000000D91: 66 41 0F FE C1     paddd       xmm0,xmm9
+  0000000000000D96: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000D9A: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000D9F: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000DA3: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_H1_R4]
+                    00 00
+  0000000000000DAB: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000DAF: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000DB3: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000DB8: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000DBC: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000DC0: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_H1_R8]
+                    00 00
+  0000000000000DC8: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000DCC: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000DD0: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000DD5: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000DD9: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000DDD: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_H1_R12]
+                    00 00
+  0000000000000DE5: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000DE9: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000DED: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000DF2: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000DF6: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000DFA: 0F 38 CC EE        sha256msg1  xmm5,xmm6
+  0000000000000DFE: 66 41 0F 6F C0     movdqa      xmm0,xmm8
+  0000000000000E03: 66 0F 3A 0F C7 04  palignr     xmm0,xmm7,4
+  0000000000000E09: 66 0F FE E8        paddd       xmm5,xmm0
+  0000000000000E0D: 41 0F 38 CD E8     sha256msg2  xmm5,xmm8
+  0000000000000E12: 45 0F 38 CC CA     sha256msg1  xmm9,xmm10
+  0000000000000E17: 66 41 0F 6F C4     movdqa      xmm0,xmm12
+  0000000000000E1C: 66 41 0F 3A 0F C3  palignr     xmm0,xmm11,4
+                    04
+  0000000000000E23: 66 44 0F FE C8     paddd       xmm9,xmm0
+  0000000000000E28: 45 0F 38 CD CC     sha256msg2  xmm9,xmm12
+  0000000000000E2D: 66 0F 6F 05 40 00  movdqa      xmm0,xmmword ptr [EO_K256+40h]
+                    00 00
+  0000000000000E35: 66 0F FE C5        paddd       xmm0,xmm5
+  0000000000000E39: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000E3D: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000E42: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000E46: 66 0F 6F 05 40 00  movdqa      xmm0,xmmword ptr [EO_K256+40h]
+                    00 00
+  0000000000000E4E: 66 41 0F FE C1     paddd       xmm0,xmm9
+  0000000000000E53: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000E57: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000E5C: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000E60: 0F 38 CC F7        sha256msg1  xmm6,xmm7
+  0000000000000E64: 66 0F 6F C5        movdqa      xmm0,xmm5
+  0000000000000E68: 66 41 0F 3A 0F C0  palignr     xmm0,xmm8,4
+                    04
+  0000000000000E6F: 66 0F FE F0        paddd       xmm6,xmm0
+  0000000000000E73: 0F 38 CD F5        sha256msg2  xmm6,xmm5
+  0000000000000E77: 45 0F 38 CC D3     sha256msg1  xmm10,xmm11
+  0000000000000E7C: 66 41 0F 6F C1     movdqa      xmm0,xmm9
+  0000000000000E81: 66 41 0F 3A 0F C4  palignr     xmm0,xmm12,4
+                    04
+  0000000000000E88: 66 44 0F FE D0     paddd       xmm10,xmm0
+  0000000000000E8D: 45 0F 38 CD D1     sha256msg2  xmm10,xmm9
+  0000000000000E92: 66 0F 6F 05 50 00  movdqa      xmm0,xmmword ptr [EO_K256+50h]
+                    00 00
+  0000000000000E9A: 66 0F FE C6        paddd       xmm0,xmm6
+  0000000000000E9E: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000EA2: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000EA7: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000EAB: 66 0F 6F 05 50 00  movdqa      xmm0,xmmword ptr [EO_K256+50h]
+                    00 00
+  0000000000000EB3: 66 41 0F FE C2     paddd       xmm0,xmm10
+  0000000000000EB8: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000EBC: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000EC1: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000EC5: 41 0F 38 CC F8     sha256msg1  xmm7,xmm8
+  0000000000000ECA: 66 0F 6F C6        movdqa      xmm0,xmm6
+  0000000000000ECE: 66 0F 3A 0F C5 04  palignr     xmm0,xmm5,4
+  0000000000000ED4: 66 0F FE F8        paddd       xmm7,xmm0
+  0000000000000ED8: 0F 38 CD FE        sha256msg2  xmm7,xmm6
+  0000000000000EDC: 45 0F 38 CC DC     sha256msg1  xmm11,xmm12
+  0000000000000EE1: 66 41 0F 6F C2     movdqa      xmm0,xmm10
+  0000000000000EE6: 66 41 0F 3A 0F C1  palignr     xmm0,xmm9,4
+                    04
+  0000000000000EED: 66 44 0F FE D8     paddd       xmm11,xmm0
+  0000000000000EF2: 45 0F 38 CD DA     sha256msg2  xmm11,xmm10
+  0000000000000EF7: 66 0F 6F 05 60 00  movdqa      xmm0,xmmword ptr [EO_K256+60h]
+                    00 00
+  0000000000000EFF: 66 0F FE C7        paddd       xmm0,xmm7
+  0000000000000F03: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000F07: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000F0C: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000F10: 66 0F 6F 05 60 00  movdqa      xmm0,xmmword ptr [EO_K256+60h]
+                    00 00
+  0000000000000F18: 66 41 0F FE C3     paddd       xmm0,xmm11
+  0000000000000F1D: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000F21: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000F26: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000F2A: 44 0F 38 CC C5     sha256msg1  xmm8,xmm5
+  0000000000000F2F: 66 0F 6F C7        movdqa      xmm0,xmm7
+  0000000000000F33: 66 0F 3A 0F C6 04  palignr     xmm0,xmm6,4
+  0000000000000F39: 66 44 0F FE C0     paddd       xmm8,xmm0
+  0000000000000F3E: 44 0F 38 CD C7     sha256msg2  xmm8,xmm7
+  0000000000000F43: 45 0F 38 CC E1     sha256msg1  xmm12,xmm9
+  0000000000000F48: 66 41 0F 6F C3     movdqa      xmm0,xmm11
+  0000000000000F4D: 66 41 0F 3A 0F C2  palignr     xmm0,xmm10,4
+                    04
+  0000000000000F54: 66 44 0F FE E0     paddd       xmm12,xmm0
+  0000000000000F59: 45 0F 38 CD E3     sha256msg2  xmm12,xmm11
+  0000000000000F5E: 66 0F 6F 05 70 00  movdqa      xmm0,xmmword ptr [EO_K256+70h]
+                    00 00
+  0000000000000F66: 66 41 0F FE C0     paddd       xmm0,xmm8
+  0000000000000F6B: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000F6F: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000F74: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000F78: 66 0F 6F 05 70 00  movdqa      xmm0,xmmword ptr [EO_K256+70h]
+                    00 00
+  0000000000000F80: 66 41 0F FE C4     paddd       xmm0,xmm12
+  0000000000000F85: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000F89: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000F8E: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000F92: 0F 38 CC EE        sha256msg1  xmm5,xmm6
+  0000000000000F96: 66 41 0F 6F C0     movdqa      xmm0,xmm8
+  0000000000000F9B: 66 0F 3A 0F C7 04  palignr     xmm0,xmm7,4
+  0000000000000FA1: 66 0F FE E8        paddd       xmm5,xmm0
+  0000000000000FA5: 41 0F 38 CD E8     sha256msg2  xmm5,xmm8
+  0000000000000FAA: 45 0F 38 CC CA     sha256msg1  xmm9,xmm10
+  0000000000000FAF: 66 41 0F 6F C4     movdqa      xmm0,xmm12
+  0000000000000FB4: 66 41 0F 3A 0F C3  palignr     xmm0,xmm11,4
+                    04
+  0000000000000FBB: 66 44 0F FE C8     paddd       xmm9,xmm0
+  0000000000000FC0: 45 0F 38 CD CC     sha256msg2  xmm9,xmm12
+  0000000000000FC5: 66 0F 6F 05 80 00  movdqa      xmm0,xmmword ptr [EO_K256+80h]
+                    00 00
+  0000000000000FCD: 66 0F FE C5        paddd       xmm0,xmm5
+  0000000000000FD1: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000000FD5: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000FDA: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000000FDE: 66 0F 6F 05 80 00  movdqa      xmm0,xmmword ptr [EO_K256+80h]
+                    00 00
+  0000000000000FE6: 66 41 0F FE C1     paddd       xmm0,xmm9
+  0000000000000FEB: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000000FEF: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000000FF4: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000000FF8: 0F 38 CC F7        sha256msg1  xmm6,xmm7
+  0000000000000FFC: 66 0F 6F C5        movdqa      xmm0,xmm5
+  0000000000001000: 66 41 0F 3A 0F C0  palignr     xmm0,xmm8,4
+                    04
+  0000000000001007: 66 0F FE F0        paddd       xmm6,xmm0
+  000000000000100B: 0F 38 CD F5        sha256msg2  xmm6,xmm5
+  000000000000100F: 45 0F 38 CC D3     sha256msg1  xmm10,xmm11
+  0000000000001014: 66 41 0F 6F C1     movdqa      xmm0,xmm9
+  0000000000001019: 66 41 0F 3A 0F C4  palignr     xmm0,xmm12,4
+                    04
+  0000000000001020: 66 44 0F FE D0     paddd       xmm10,xmm0
+  0000000000001025: 45 0F 38 CD D1     sha256msg2  xmm10,xmm9
+  000000000000102A: 66 0F 6F 05 90 00  movdqa      xmm0,xmmword ptr [EO_K256+90h]
+                    00 00
+  0000000000001032: 66 0F FE C6        paddd       xmm0,xmm6
+  0000000000001036: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  000000000000103A: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000103F: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001043: 66 0F 6F 05 90 00  movdqa      xmm0,xmmword ptr [EO_K256+90h]
+                    00 00
+  000000000000104B: 66 41 0F FE C2     paddd       xmm0,xmm10
+  0000000000001050: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001054: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001059: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  000000000000105D: 41 0F 38 CC F8     sha256msg1  xmm7,xmm8
+  0000000000001062: 66 0F 6F C6        movdqa      xmm0,xmm6
+  0000000000001066: 66 0F 3A 0F C5 04  palignr     xmm0,xmm5,4
+  000000000000106C: 66 0F FE F8        paddd       xmm7,xmm0
+  0000000000001070: 0F 38 CD FE        sha256msg2  xmm7,xmm6
+  0000000000001074: 45 0F 38 CC DC     sha256msg1  xmm11,xmm12
+  0000000000001079: 66 41 0F 6F C2     movdqa      xmm0,xmm10
+  000000000000107E: 66 41 0F 3A 0F C1  palignr     xmm0,xmm9,4
+                    04
+  0000000000001085: 66 44 0F FE D8     paddd       xmm11,xmm0
+  000000000000108A: 45 0F 38 CD DA     sha256msg2  xmm11,xmm10
+  000000000000108F: 66 0F 6F 05 A0 00  movdqa      xmm0,xmmword ptr [EO_K256+0A0h]
+                    00 00
+  0000000000001097: 66 0F FE C7        paddd       xmm0,xmm7
+  000000000000109B: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  000000000000109F: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000010A4: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000010A8: 66 0F 6F 05 A0 00  movdqa      xmm0,xmmword ptr [EO_K256+0A0h]
+                    00 00
+  00000000000010B0: 66 41 0F FE C3     paddd       xmm0,xmm11
+  00000000000010B5: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000010B9: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000010BE: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000010C2: 44 0F 38 CC C5     sha256msg1  xmm8,xmm5
+  00000000000010C7: 66 0F 6F C7        movdqa      xmm0,xmm7
+  00000000000010CB: 66 0F 3A 0F C6 04  palignr     xmm0,xmm6,4
+  00000000000010D1: 66 44 0F FE C0     paddd       xmm8,xmm0
+  00000000000010D6: 44 0F 38 CD C7     sha256msg2  xmm8,xmm7
+  00000000000010DB: 45 0F 38 CC E1     sha256msg1  xmm12,xmm9
+  00000000000010E0: 66 41 0F 6F C3     movdqa      xmm0,xmm11
+  00000000000010E5: 66 41 0F 3A 0F C2  palignr     xmm0,xmm10,4
+                    04
+  00000000000010EC: 66 44 0F FE E0     paddd       xmm12,xmm0
+  00000000000010F1: 45 0F 38 CD E3     sha256msg2  xmm12,xmm11
+  00000000000010F6: 66 0F 6F 05 B0 00  movdqa      xmm0,xmmword ptr [EO_K256+0B0h]
+                    00 00
+  00000000000010FE: 66 41 0F FE C0     paddd       xmm0,xmm8
+  0000000000001103: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001107: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000110C: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001110: 66 0F 6F 05 B0 00  movdqa      xmm0,xmmword ptr [EO_K256+0B0h]
+                    00 00
+  0000000000001118: 66 41 0F FE C4     paddd       xmm0,xmm12
+  000000000000111D: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001121: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001126: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  000000000000112A: 0F 38 CC EE        sha256msg1  xmm5,xmm6
+  000000000000112E: 66 41 0F 6F C0     movdqa      xmm0,xmm8
+  0000000000001133: 66 0F 3A 0F C7 04  palignr     xmm0,xmm7,4
+  0000000000001139: 66 0F FE E8        paddd       xmm5,xmm0
+  000000000000113D: 41 0F 38 CD E8     sha256msg2  xmm5,xmm8
+  0000000000001142: 45 0F 38 CC CA     sha256msg1  xmm9,xmm10
+  0000000000001147: 66 41 0F 6F C4     movdqa      xmm0,xmm12
+  000000000000114C: 66 41 0F 3A 0F C3  palignr     xmm0,xmm11,4
+                    04
+  0000000000001153: 66 44 0F FE C8     paddd       xmm9,xmm0
+  0000000000001158: 45 0F 38 CD CC     sha256msg2  xmm9,xmm12
+  000000000000115D: 66 0F 6F 05 C0 00  movdqa      xmm0,xmmword ptr [EO_K256+0C0h]
+                    00 00
+  0000000000001165: 66 0F FE C5        paddd       xmm0,xmm5
+  0000000000001169: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  000000000000116D: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001172: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001176: 66 0F 6F 05 C0 00  movdqa      xmm0,xmmword ptr [EO_K256+0C0h]
+                    00 00
+  000000000000117E: 66 41 0F FE C1     paddd       xmm0,xmm9
+  0000000000001183: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001187: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000118C: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001190: 0F 38 CC F7        sha256msg1  xmm6,xmm7
+  0000000000001194: 66 0F 6F C5        movdqa      xmm0,xmm5
+  0000000000001198: 66 41 0F 3A 0F C0  palignr     xmm0,xmm8,4
+                    04
+  000000000000119F: 66 0F FE F0        paddd       xmm6,xmm0
+  00000000000011A3: 0F 38 CD F5        sha256msg2  xmm6,xmm5
+  00000000000011A7: 45 0F 38 CC D3     sha256msg1  xmm10,xmm11
+  00000000000011AC: 66 41 0F 6F C1     movdqa      xmm0,xmm9
+  00000000000011B1: 66 41 0F 3A 0F C4  palignr     xmm0,xmm12,4
+                    04
+  00000000000011B8: 66 44 0F FE D0     paddd       xmm10,xmm0
+  00000000000011BD: 45 0F 38 CD D1     sha256msg2  xmm10,xmm9
+  00000000000011C2: 66 0F 6F 05 D0 00  movdqa      xmm0,xmmword ptr [EO_K256+0D0h]
+                    00 00
+  00000000000011CA: 66 0F FE C6        paddd       xmm0,xmm6
+  00000000000011CE: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000011D2: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000011D7: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000011DB: 66 0F 6F 05 D0 00  movdqa      xmm0,xmmword ptr [EO_K256+0D0h]
+                    00 00
+  00000000000011E3: 66 41 0F FE C2     paddd       xmm0,xmm10
+  00000000000011E8: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000011EC: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000011F1: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000011F5: 41 0F 38 CC F8     sha256msg1  xmm7,xmm8
+  00000000000011FA: 66 0F 6F C6        movdqa      xmm0,xmm6
+  00000000000011FE: 66 0F 3A 0F C5 04  palignr     xmm0,xmm5,4
+  0000000000001204: 66 0F FE F8        paddd       xmm7,xmm0
+  0000000000001208: 0F 38 CD FE        sha256msg2  xmm7,xmm6
+  000000000000120C: 45 0F 38 CC DC     sha256msg1  xmm11,xmm12
+  0000000000001211: 66 41 0F 6F C2     movdqa      xmm0,xmm10
+  0000000000001216: 66 41 0F 3A 0F C1  palignr     xmm0,xmm9,4
+                    04
+  000000000000121D: 66 44 0F FE D8     paddd       xmm11,xmm0
+  0000000000001222: 45 0F 38 CD DA     sha256msg2  xmm11,xmm10
+  0000000000001227: 66 0F 6F 05 E0 00  movdqa      xmm0,xmmword ptr [EO_K256+0E0h]
+                    00 00
+  000000000000122F: 66 0F FE C7        paddd       xmm0,xmm7
+  0000000000001233: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001237: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000123C: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001240: 66 0F 6F 05 E0 00  movdqa      xmm0,xmmword ptr [EO_K256+0E0h]
+                    00 00
+  0000000000001248: 66 41 0F FE C3     paddd       xmm0,xmm11
+  000000000000124D: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001251: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001256: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  000000000000125A: 44 0F 38 CC C5     sha256msg1  xmm8,xmm5
+  000000000000125F: 66 0F 6F C7        movdqa      xmm0,xmm7
+  0000000000001263: 66 0F 3A 0F C6 04  palignr     xmm0,xmm6,4
+  0000000000001269: 66 44 0F FE C0     paddd       xmm8,xmm0
+  000000000000126E: 44 0F 38 CD C7     sha256msg2  xmm8,xmm7
+  0000000000001273: 45 0F 38 CC E1     sha256msg1  xmm12,xmm9
+  0000000000001278: 66 41 0F 6F C3     movdqa      xmm0,xmm11
+  000000000000127D: 66 41 0F 3A 0F C2  palignr     xmm0,xmm10,4
+                    04
+  0000000000001284: 66 44 0F FE E0     paddd       xmm12,xmm0
+  0000000000001289: 45 0F 38 CD E3     sha256msg2  xmm12,xmm11
+  000000000000128E: 66 0F 6F 05 F0 00  movdqa      xmm0,xmmword ptr [EO_K256+0F0h]
+                    00 00
+  0000000000001296: 66 41 0F FE C0     paddd       xmm0,xmm8
+  000000000000129B: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  000000000000129F: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000012A4: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000012A8: 66 0F 6F 05 F0 00  movdqa      xmm0,xmmword ptr [EO_K256+0F0h]
+                    00 00
+  00000000000012B0: 66 41 0F FE C4     paddd       xmm0,xmm12
+  00000000000012B5: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000012B9: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000012BE: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000012C2: 66 41 0F FE CE     paddd       xmm1,xmm14
+  00000000000012C7: 66 41 0F FE D7     paddd       xmm2,xmm15
+  00000000000012CC: 66 41 0F FE DE     paddd       xmm3,xmm14
+  00000000000012D1: 66 41 0F FE E7     paddd       xmm4,xmm15
+  00000000000012D6: 66 0F 6F E9        movdqa      xmm5,xmm1
+  00000000000012DA: 0F C6 EA BB        shufps      xmm5,xmm2,0BBh
+  00000000000012DE: 66 0F 6F F1        movdqa      xmm6,xmm1
+  00000000000012E2: 0F C6 F2 11        shufps      xmm6,xmm2,11h
+  00000000000012E6: 66 44 0F 6F CB     movdqa      xmm9,xmm3
+  00000000000012EB: 44 0F C6 CC BB     shufps      xmm9,xmm4,0BBh
+  00000000000012F0: 66 44 0F 6F D3     movdqa      xmm10,xmm3
+  00000000000012F5: 44 0F C6 D4 11     shufps      xmm10,xmm4,11h
+  00000000000012FA: 66 0F 6F 3D 00 00  movdqa      xmm7,xmmword ptr [EO_PAD_80]
+                    00 00
+  0000000000001302: 66 44 0F 6F 05 00  movdqa      xmm8,xmmword ptr [EO_PAD_H2_LEN]
+                    00 00 00
+  000000000000130B: 66 44 0F 6F DF     movdqa      xmm11,xmm7
+  0000000000001310: 66 45 0F 6F E0     movdqa      xmm12,xmm8
+  0000000000001315: 66 0F 6F 0D 00 00  movdqa      xmm1,xmmword ptr [EO_H2_INIT0]
+                    00 00
+  000000000000131D: 66 0F 6F 15 00 00  movdqa      xmm2,xmmword ptr [EO_H2_INIT1]
+                    00 00
+  0000000000001325: 66 0F 6F D9        movdqa      xmm3,xmm1
+  0000000000001329: 66 0F 6F E2        movdqa      xmm4,xmm2
+  000000000000132D: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_K256]
+                    00 00
+  0000000000001335: 66 0F FE C5        paddd       xmm0,xmm5
+  0000000000001339: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  000000000000133D: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001342: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001346: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_K256]
+                    00 00
+  000000000000134E: 66 41 0F FE C1     paddd       xmm0,xmm9
+  0000000000001353: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001357: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000135C: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001360: 66 0F 6F 05 10 00  movdqa      xmm0,xmmword ptr [EO_K256+10h]
+                    00 00
+  0000000000001368: 66 0F FE C6        paddd       xmm0,xmm6
+  000000000000136C: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001370: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001375: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001379: 66 0F 6F 05 10 00  movdqa      xmm0,xmmword ptr [EO_K256+10h]
+                    00 00
+  0000000000001381: 66 41 0F FE C2     paddd       xmm0,xmm10
+  0000000000001386: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  000000000000138A: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000138F: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001393: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_H2_R4_KW]
+                    00 00
+  000000000000139B: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  000000000000139F: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000013A3: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000013A8: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000013AC: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000013B0: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_H2_R6_KW]
+                    00 00
+  00000000000013B8: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000013BC: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000013C0: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000013C5: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000013C9: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000013CD: 0F 38 CC EE        sha256msg1  xmm5,xmm6
+  00000000000013D1: 66 41 0F 6F C0     movdqa      xmm0,xmm8
+  00000000000013D6: 66 0F 3A 0F C7 04  palignr     xmm0,xmm7,4
+  00000000000013DC: 66 0F FE E8        paddd       xmm5,xmm0
+  00000000000013E0: 41 0F 38 CD E8     sha256msg2  xmm5,xmm8
+  00000000000013E5: 45 0F 38 CC CA     sha256msg1  xmm9,xmm10
+  00000000000013EA: 66 41 0F 6F C4     movdqa      xmm0,xmm12
+  00000000000013EF: 66 41 0F 3A 0F C3  palignr     xmm0,xmm11,4
+                    04
+  00000000000013F6: 66 44 0F FE C8     paddd       xmm9,xmm0
+  00000000000013FB: 45 0F 38 CD CC     sha256msg2  xmm9,xmm12
+  0000000000001400: 66 0F 6F 05 40 00  movdqa      xmm0,xmmword ptr [EO_K256+40h]
+                    00 00
+  0000000000001408: 66 0F FE C5        paddd       xmm0,xmm5
+  000000000000140C: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001410: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001415: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001419: 66 0F 6F 05 40 00  movdqa      xmm0,xmmword ptr [EO_K256+40h]
+                    00 00
+  0000000000001421: 66 41 0F FE C1     paddd       xmm0,xmm9
+  0000000000001426: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  000000000000142A: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000142F: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001433: 0F 38 CC F7        sha256msg1  xmm6,xmm7
+  0000000000001437: 66 0F 6F C5        movdqa      xmm0,xmm5
+  000000000000143B: 66 41 0F 3A 0F C0  palignr     xmm0,xmm8,4
+                    04
+  0000000000001442: 66 0F FE F0        paddd       xmm6,xmm0
+  0000000000001446: 0F 38 CD F5        sha256msg2  xmm6,xmm5
+  000000000000144A: 45 0F 38 CC D3     sha256msg1  xmm10,xmm11
+  000000000000144F: 66 41 0F 6F C1     movdqa      xmm0,xmm9
+  0000000000001454: 66 41 0F 3A 0F C4  palignr     xmm0,xmm12,4
+                    04
+  000000000000145B: 66 44 0F FE D0     paddd       xmm10,xmm0
+  0000000000001460: 45 0F 38 CD D1     sha256msg2  xmm10,xmm9
+  0000000000001465: 66 0F 6F 05 50 00  movdqa      xmm0,xmmword ptr [EO_K256+50h]
+                    00 00
+  000000000000146D: 66 0F FE C6        paddd       xmm0,xmm6
+  0000000000001471: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001475: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000147A: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  000000000000147E: 66 0F 6F 05 50 00  movdqa      xmm0,xmmword ptr [EO_K256+50h]
+                    00 00
+  0000000000001486: 66 41 0F FE C2     paddd       xmm0,xmm10
+  000000000000148B: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  000000000000148F: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001494: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001498: 41 0F 38 CC F8     sha256msg1  xmm7,xmm8
+  000000000000149D: 66 0F 6F C6        movdqa      xmm0,xmm6
+  00000000000014A1: 66 0F 3A 0F C5 04  palignr     xmm0,xmm5,4
+  00000000000014A7: 66 0F FE F8        paddd       xmm7,xmm0
+  00000000000014AB: 0F 38 CD FE        sha256msg2  xmm7,xmm6
+  00000000000014AF: 45 0F 38 CC DC     sha256msg1  xmm11,xmm12
+  00000000000014B4: 66 41 0F 6F C2     movdqa      xmm0,xmm10
+  00000000000014B9: 66 41 0F 3A 0F C1  palignr     xmm0,xmm9,4
+                    04
+  00000000000014C0: 66 44 0F FE D8     paddd       xmm11,xmm0
+  00000000000014C5: 45 0F 38 CD DA     sha256msg2  xmm11,xmm10
+  00000000000014CA: 66 0F 6F 05 60 00  movdqa      xmm0,xmmword ptr [EO_K256+60h]
+                    00 00
+  00000000000014D2: 66 0F FE C7        paddd       xmm0,xmm7
+  00000000000014D6: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000014DA: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000014DF: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000014E3: 66 0F 6F 05 60 00  movdqa      xmm0,xmmword ptr [EO_K256+60h]
+                    00 00
+  00000000000014EB: 66 41 0F FE C3     paddd       xmm0,xmm11
+  00000000000014F0: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000014F4: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000014F9: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000014FD: 44 0F 38 CC C5     sha256msg1  xmm8,xmm5
+  0000000000001502: 66 0F 6F C7        movdqa      xmm0,xmm7
+  0000000000001506: 66 0F 3A 0F C6 04  palignr     xmm0,xmm6,4
+  000000000000150C: 66 44 0F FE C0     paddd       xmm8,xmm0
+  0000000000001511: 44 0F 38 CD C7     sha256msg2  xmm8,xmm7
+  0000000000001516: 45 0F 38 CC E1     sha256msg1  xmm12,xmm9
+  000000000000151B: 66 41 0F 6F C3     movdqa      xmm0,xmm11
+  0000000000001520: 66 41 0F 3A 0F C2  palignr     xmm0,xmm10,4
+                    04
+  0000000000001527: 66 44 0F FE E0     paddd       xmm12,xmm0
+  000000000000152C: 45 0F 38 CD E3     sha256msg2  xmm12,xmm11
+  0000000000001531: 66 0F 6F 05 70 00  movdqa      xmm0,xmmword ptr [EO_K256+70h]
+                    00 00
+  0000000000001539: 66 41 0F FE C0     paddd       xmm0,xmm8
+  000000000000153E: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001542: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001547: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  000000000000154B: 66 0F 6F 05 70 00  movdqa      xmm0,xmmword ptr [EO_K256+70h]
+                    00 00
+  0000000000001553: 66 41 0F FE C4     paddd       xmm0,xmm12
+  0000000000001558: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  000000000000155C: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001561: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001565: 0F 38 CC EE        sha256msg1  xmm5,xmm6
+  0000000000001569: 66 41 0F 6F C0     movdqa      xmm0,xmm8
+  000000000000156E: 66 0F 3A 0F C7 04  palignr     xmm0,xmm7,4
+  0000000000001574: 66 0F FE E8        paddd       xmm5,xmm0
+  0000000000001578: 41 0F 38 CD E8     sha256msg2  xmm5,xmm8
+  000000000000157D: 45 0F 38 CC CA     sha256msg1  xmm9,xmm10
+  0000000000001582: 66 41 0F 6F C4     movdqa      xmm0,xmm12
+  0000000000001587: 66 41 0F 3A 0F C3  palignr     xmm0,xmm11,4
+                    04
+  000000000000158E: 66 44 0F FE C8     paddd       xmm9,xmm0
+  0000000000001593: 45 0F 38 CD CC     sha256msg2  xmm9,xmm12
+  0000000000001598: 66 0F 6F 05 80 00  movdqa      xmm0,xmmword ptr [EO_K256+80h]
+                    00 00
+  00000000000015A0: 66 0F FE C5        paddd       xmm0,xmm5
+  00000000000015A4: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000015A8: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000015AD: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000015B1: 66 0F 6F 05 80 00  movdqa      xmm0,xmmword ptr [EO_K256+80h]
+                    00 00
+  00000000000015B9: 66 41 0F FE C1     paddd       xmm0,xmm9
+  00000000000015BE: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000015C2: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000015C7: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000015CB: 0F 38 CC F7        sha256msg1  xmm6,xmm7
+  00000000000015CF: 66 0F 6F C5        movdqa      xmm0,xmm5
+  00000000000015D3: 66 41 0F 3A 0F C0  palignr     xmm0,xmm8,4
+                    04
+  00000000000015DA: 66 0F FE F0        paddd       xmm6,xmm0
+  00000000000015DE: 0F 38 CD F5        sha256msg2  xmm6,xmm5
+  00000000000015E2: 45 0F 38 CC D3     sha256msg1  xmm10,xmm11
+  00000000000015E7: 66 41 0F 6F C1     movdqa      xmm0,xmm9
+  00000000000015EC: 66 41 0F 3A 0F C4  palignr     xmm0,xmm12,4
+                    04
+  00000000000015F3: 66 44 0F FE D0     paddd       xmm10,xmm0
+  00000000000015F8: 45 0F 38 CD D1     sha256msg2  xmm10,xmm9
+  00000000000015FD: 66 0F 6F 05 90 00  movdqa      xmm0,xmmword ptr [EO_K256+90h]
+                    00 00
+  0000000000001605: 66 0F FE C6        paddd       xmm0,xmm6
+  0000000000001609: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  000000000000160D: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001612: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001616: 66 0F 6F 05 90 00  movdqa      xmm0,xmmword ptr [EO_K256+90h]
+                    00 00
+  000000000000161E: 66 41 0F FE C2     paddd       xmm0,xmm10
+  0000000000001623: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001627: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000162C: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001630: 41 0F 38 CC F8     sha256msg1  xmm7,xmm8
+  0000000000001635: 66 0F 6F C6        movdqa      xmm0,xmm6
+  0000000000001639: 66 0F 3A 0F C5 04  palignr     xmm0,xmm5,4
+  000000000000163F: 66 0F FE F8        paddd       xmm7,xmm0
+  0000000000001643: 0F 38 CD FE        sha256msg2  xmm7,xmm6
+  0000000000001647: 45 0F 38 CC DC     sha256msg1  xmm11,xmm12
+  000000000000164C: 66 41 0F 6F C2     movdqa      xmm0,xmm10
+  0000000000001651: 66 41 0F 3A 0F C1  palignr     xmm0,xmm9,4
+                    04
+  0000000000001658: 66 44 0F FE D8     paddd       xmm11,xmm0
+  000000000000165D: 45 0F 38 CD DA     sha256msg2  xmm11,xmm10
+  0000000000001662: 66 0F 6F 05 A0 00  movdqa      xmm0,xmmword ptr [EO_K256+0A0h]
+                    00 00
+  000000000000166A: 66 0F FE C7        paddd       xmm0,xmm7
+  000000000000166E: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001672: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001677: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  000000000000167B: 66 0F 6F 05 A0 00  movdqa      xmm0,xmmword ptr [EO_K256+0A0h]
+                    00 00
+  0000000000001683: 66 41 0F FE C3     paddd       xmm0,xmm11
+  0000000000001688: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  000000000000168C: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001691: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001695: 44 0F 38 CC C5     sha256msg1  xmm8,xmm5
+  000000000000169A: 66 0F 6F C7        movdqa      xmm0,xmm7
+  000000000000169E: 66 0F 3A 0F C6 04  palignr     xmm0,xmm6,4
+  00000000000016A4: 66 44 0F FE C0     paddd       xmm8,xmm0
+  00000000000016A9: 44 0F 38 CD C7     sha256msg2  xmm8,xmm7
+  00000000000016AE: 45 0F 38 CC E1     sha256msg1  xmm12,xmm9
+  00000000000016B3: 66 41 0F 6F C3     movdqa      xmm0,xmm11
+  00000000000016B8: 66 41 0F 3A 0F C2  palignr     xmm0,xmm10,4
+                    04
+  00000000000016BF: 66 44 0F FE E0     paddd       xmm12,xmm0
+  00000000000016C4: 45 0F 38 CD E3     sha256msg2  xmm12,xmm11
+  00000000000016C9: 66 0F 6F 05 B0 00  movdqa      xmm0,xmmword ptr [EO_K256+0B0h]
+                    00 00
+  00000000000016D1: 66 41 0F FE C0     paddd       xmm0,xmm8
+  00000000000016D6: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000016DA: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000016DF: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000016E3: 66 0F 6F 05 B0 00  movdqa      xmm0,xmmword ptr [EO_K256+0B0h]
+                    00 00
+  00000000000016EB: 66 41 0F FE C4     paddd       xmm0,xmm12
+  00000000000016F0: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000016F4: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000016F9: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000016FD: 0F 38 CC EE        sha256msg1  xmm5,xmm6
+  0000000000001701: 66 41 0F 6F C0     movdqa      xmm0,xmm8
+  0000000000001706: 66 0F 3A 0F C7 04  palignr     xmm0,xmm7,4
+  000000000000170C: 66 0F FE E8        paddd       xmm5,xmm0
+  0000000000001710: 41 0F 38 CD E8     sha256msg2  xmm5,xmm8
+  0000000000001715: 45 0F 38 CC CA     sha256msg1  xmm9,xmm10
+  000000000000171A: 66 41 0F 6F C4     movdqa      xmm0,xmm12
+  000000000000171F: 66 41 0F 3A 0F C3  palignr     xmm0,xmm11,4
+                    04
+  0000000000001726: 66 44 0F FE C8     paddd       xmm9,xmm0
+  000000000000172B: 45 0F 38 CD CC     sha256msg2  xmm9,xmm12
+  0000000000001730: 66 0F 6F 05 C0 00  movdqa      xmm0,xmmword ptr [EO_K256+0C0h]
+                    00 00
+  0000000000001738: 66 0F FE C5        paddd       xmm0,xmm5
+  000000000000173C: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001740: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001745: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001749: 66 0F 6F 05 C0 00  movdqa      xmm0,xmmword ptr [EO_K256+0C0h]
+                    00 00
+  0000000000001751: 66 41 0F FE C1     paddd       xmm0,xmm9
+  0000000000001756: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  000000000000175A: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000175F: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001763: 0F 38 CC F7        sha256msg1  xmm6,xmm7
+  0000000000001767: 66 0F 6F C5        movdqa      xmm0,xmm5
+  000000000000176B: 66 41 0F 3A 0F C0  palignr     xmm0,xmm8,4
+                    04
+  0000000000001772: 66 0F FE F0        paddd       xmm6,xmm0
+  0000000000001776: 0F 38 CD F5        sha256msg2  xmm6,xmm5
+  000000000000177A: 45 0F 38 CC D3     sha256msg1  xmm10,xmm11
+  000000000000177F: 66 41 0F 6F C1     movdqa      xmm0,xmm9
+  0000000000001784: 66 41 0F 3A 0F C4  palignr     xmm0,xmm12,4
+                    04
+  000000000000178B: 66 44 0F FE D0     paddd       xmm10,xmm0
+  0000000000001790: 45 0F 38 CD D1     sha256msg2  xmm10,xmm9
+  0000000000001795: 66 0F 6F 05 D0 00  movdqa      xmm0,xmmword ptr [EO_K256+0D0h]
+                    00 00
+  000000000000179D: 66 0F FE C6        paddd       xmm0,xmm6
+  00000000000017A1: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000017A5: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000017AA: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000017AE: 66 0F 6F 05 D0 00  movdqa      xmm0,xmmword ptr [EO_K256+0D0h]
+                    00 00
+  00000000000017B6: 66 41 0F FE C2     paddd       xmm0,xmm10
+  00000000000017BB: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000017BF: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000017C4: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000017C8: 41 0F 38 CC F8     sha256msg1  xmm7,xmm8
+  00000000000017CD: 66 0F 6F C6        movdqa      xmm0,xmm6
+  00000000000017D1: 66 0F 3A 0F C5 04  palignr     xmm0,xmm5,4
+  00000000000017D7: 66 0F FE F8        paddd       xmm7,xmm0
+  00000000000017DB: 0F 38 CD FE        sha256msg2  xmm7,xmm6
+  00000000000017DF: 45 0F 38 CC DC     sha256msg1  xmm11,xmm12
+  00000000000017E4: 66 41 0F 6F C2     movdqa      xmm0,xmm10
+  00000000000017E9: 66 41 0F 3A 0F C1  palignr     xmm0,xmm9,4
+                    04
+  00000000000017F0: 66 44 0F FE D8     paddd       xmm11,xmm0
+  00000000000017F5: 45 0F 38 CD DA     sha256msg2  xmm11,xmm10
+  00000000000017FA: 66 0F 6F 05 E0 00  movdqa      xmm0,xmmword ptr [EO_K256+0E0h]
+                    00 00
+  0000000000001802: 66 0F FE C7        paddd       xmm0,xmm7
+  0000000000001806: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  000000000000180A: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000180F: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001813: 66 0F 6F 05 E0 00  movdqa      xmm0,xmmword ptr [EO_K256+0E0h]
+                    00 00
+  000000000000181B: 66 41 0F FE C3     paddd       xmm0,xmm11
+  0000000000001820: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001824: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001829: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  000000000000182D: 44 0F 38 CC C5     sha256msg1  xmm8,xmm5
+  0000000000001832: 66 0F 6F C7        movdqa      xmm0,xmm7
+  0000000000001836: 66 0F 3A 0F C6 04  palignr     xmm0,xmm6,4
+  000000000000183C: 66 44 0F FE C0     paddd       xmm8,xmm0
+  0000000000001841: 44 0F 38 CD C7     sha256msg2  xmm8,xmm7
+  0000000000001846: 45 0F 38 CC E1     sha256msg1  xmm12,xmm9
+  000000000000184B: 66 41 0F 6F C3     movdqa      xmm0,xmm11
+  0000000000001850: 66 41 0F 3A 0F C2  palignr     xmm0,xmm10,4
+                    04
+  0000000000001857: 66 44 0F FE E0     paddd       xmm12,xmm0
+  000000000000185C: 45 0F 38 CD E3     sha256msg2  xmm12,xmm11
+  0000000000001861: 66 0F 6F 05 F0 00  movdqa      xmm0,xmmword ptr [EO_K256+0F0h]
+                    00 00
+  0000000000001869: 66 41 0F FE C0     paddd       xmm0,xmm8
+  000000000000186E: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001872: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001877: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  000000000000187B: 66 0F 6F 05 F0 00  movdqa      xmm0,xmmword ptr [EO_K256+0F0h]
+                    00 00
+  0000000000001883: 66 41 0F FE C4     paddd       xmm0,xmm12
+  0000000000001888: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  000000000000188C: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001891: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001895: 4D 85 E4           test        r12,r12
+  0000000000001898: 0F 84 8A 00 00 00  je          0000000000001928
+  000000000000189E: 66 0F FE 0D 00 00  paddd       xmm1,xmmword ptr [EO_H2_INIT0]
+                    00 00
+  00000000000018A6: 66 0F FE 15 00 00  paddd       xmm2,xmmword ptr [EO_H2_INIT1]
+                    00 00
+  00000000000018AE: 66 0F FE 1D 00 00  paddd       xmm3,xmmword ptr [EO_H2_INIT0]
+                    00 00
+  00000000000018B6: 66 0F FE 25 00 00  paddd       xmm4,xmmword ptr [EO_H2_INIT1]
+                    00 00
+  00000000000018BE: 66 0F 6F E9        movdqa      xmm5,xmm1
+  00000000000018C2: 0F C6 EA BB        shufps      xmm5,xmm2,0BBh
+  00000000000018C6: 66 0F 6F F1        movdqa      xmm6,xmm1
+  00000000000018CA: 0F C6 F2 11        shufps      xmm6,xmm2,11h
+  00000000000018CE: 66 0F 38 00 2D 00  pshufb      xmm5,xmmword ptr [EO_BSWAP_MASK]
+                    00 00 00
+  00000000000018D7: 66 0F 38 00 35 00  pshufb      xmm6,xmmword ptr [EO_BSWAP_MASK]
+                    00 00 00
+  00000000000018E0: 48 8D 7E 02        lea         rdi,[rsi+2]
+  00000000000018E4: 48 C1 E7 05        shl         rdi,5
+  00000000000018E8: 49 03 FC           add         rdi,r12
+  00000000000018EB: F3 0F 7F 2F        movdqu      xmmword ptr [rdi],xmm5
+  00000000000018EF: F3 0F 7F 77 10     movdqu      xmmword ptr [rdi+10h],xmm6
+  00000000000018F4: 66 44 0F 6F CB     movdqa      xmm9,xmm3
+  00000000000018F9: 44 0F C6 CC BB     shufps      xmm9,xmm4,0BBh
+  00000000000018FE: 66 44 0F 6F D3     movdqa      xmm10,xmm3
+  0000000000001903: 44 0F C6 D4 11     shufps      xmm10,xmm4,11h
+  0000000000001908: 66 44 0F 38 00 0D  pshufb      xmm9,xmmword ptr [EO_BSWAP_MASK]
+                    00 00 00 00
+  0000000000001912: 66 44 0F 38 00 15  pshufb      xmm10,xmmword ptr [EO_BSWAP_MASK]
+                    00 00 00 00
+  000000000000191C: F3 44 0F 7F 4F 20  movdqu      xmmword ptr [rdi+20h],xmm9
+  0000000000001922: F3 44 0F 7F 57 30  movdqu      xmmword ptr [rdi+30h],xmm10
+  0000000000001928: 48 83 C6 04        add         rsi,4
+  000000000000192C: 48 3B F3           cmp         rsi,rbx
+  000000000000192F: 0F 86 CB E7 FF FF  jbe         0000000000000100
+  0000000000001935: 49 8B C3           mov         rax,r11
+  0000000000001938: 48 2B C6           sub         rax,rsi
+  000000000000193B: 48 83 F8 02        cmp         rax,2
+  000000000000193F: 0F 82 1D 0C 00 00  jb          0000000000002562
+  0000000000001945: 48 8B DE           mov         rbx,rsi
+  0000000000001948: 48 FF C3           inc         rbx
+  000000000000194B: 41 8D 04 32        lea         eax,[r10+rsi]
+  000000000000194F: 0F C8              bswap       eax
+  0000000000001951: 66 41 0F 6F ED     movdqa      xmm5,xmm13
+  0000000000001956: 66 0F 3A 22 E8 03  pinsrd      xmm5,eax,3
+  000000000000195C: 41 8D 44 32 01     lea         eax,[r10+rsi+1]
+  0000000000001961: 0F C8              bswap       eax
+  0000000000001963: 66 45 0F 6F CD     movdqa      xmm9,xmm13
+  0000000000001968: 66 44 0F 3A 22 C8  pinsrd      xmm9,eax,3
+                    03
+  000000000000196F: 66 0F 6F 35 00 00  movdqa      xmm6,xmmword ptr [EO_PAD_80]
+                    00 00
+  0000000000001977: 66 0F EF FF        pxor        xmm7,xmm7
+  000000000000197B: 66 44 0F 6F 05 00  movdqa      xmm8,xmmword ptr [EO_PAD_H1_LEN]
+                    00 00 00
+  0000000000001984: 66 44 0F 6F D6     movdqa      xmm10,xmm6
+  0000000000001989: 66 45 0F EF DB     pxor        xmm11,xmm11
+  000000000000198E: 66 45 0F 6F E0     movdqa      xmm12,xmm8
+  0000000000001993: 66 41 0F 6F CE     movdqa      xmm1,xmm14
+  0000000000001998: 66 41 0F 6F D7     movdqa      xmm2,xmm15
+  000000000000199D: 66 41 0F 6F DE     movdqa      xmm3,xmm14
+  00000000000019A2: 66 41 0F 6F E7     movdqa      xmm4,xmm15
+  00000000000019A7: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_K256]
+                    00 00
+  00000000000019AF: 66 0F FE C5        paddd       xmm0,xmm5
+  00000000000019B3: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000019B7: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000019BC: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000019C0: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_K256]
+                    00 00
+  00000000000019C8: 66 41 0F FE C1     paddd       xmm0,xmm9
+  00000000000019CD: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000019D1: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000019D6: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000019DA: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_H1_R4]
+                    00 00
+  00000000000019E2: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000019E6: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000019EA: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000019EF: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000019F3: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000019F7: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_H1_R8]
+                    00 00
+  00000000000019FF: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001A03: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001A07: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001A0C: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001A10: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001A14: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_H1_R12]
+                    00 00
+  0000000000001A1C: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001A20: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001A24: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001A29: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001A2D: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001A31: 0F 38 CC EE        sha256msg1  xmm5,xmm6
+  0000000000001A35: 66 41 0F 6F C0     movdqa      xmm0,xmm8
+  0000000000001A3A: 66 0F 3A 0F C7 04  palignr     xmm0,xmm7,4
+  0000000000001A40: 66 0F FE E8        paddd       xmm5,xmm0
+  0000000000001A44: 41 0F 38 CD E8     sha256msg2  xmm5,xmm8
+  0000000000001A49: 45 0F 38 CC CA     sha256msg1  xmm9,xmm10
+  0000000000001A4E: 66 41 0F 6F C4     movdqa      xmm0,xmm12
+  0000000000001A53: 66 41 0F 3A 0F C3  palignr     xmm0,xmm11,4
+                    04
+  0000000000001A5A: 66 44 0F FE C8     paddd       xmm9,xmm0
+  0000000000001A5F: 45 0F 38 CD CC     sha256msg2  xmm9,xmm12
+  0000000000001A64: 66 0F 6F 05 40 00  movdqa      xmm0,xmmword ptr [EO_K256+40h]
+                    00 00
+  0000000000001A6C: 66 0F FE C5        paddd       xmm0,xmm5
+  0000000000001A70: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001A74: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001A79: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001A7D: 66 0F 6F 05 40 00  movdqa      xmm0,xmmword ptr [EO_K256+40h]
+                    00 00
+  0000000000001A85: 66 41 0F FE C1     paddd       xmm0,xmm9
+  0000000000001A8A: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001A8E: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001A93: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001A97: 0F 38 CC F7        sha256msg1  xmm6,xmm7
+  0000000000001A9B: 66 0F 6F C5        movdqa      xmm0,xmm5
+  0000000000001A9F: 66 41 0F 3A 0F C0  palignr     xmm0,xmm8,4
+                    04
+  0000000000001AA6: 66 0F FE F0        paddd       xmm6,xmm0
+  0000000000001AAA: 0F 38 CD F5        sha256msg2  xmm6,xmm5
+  0000000000001AAE: 45 0F 38 CC D3     sha256msg1  xmm10,xmm11
+  0000000000001AB3: 66 41 0F 6F C1     movdqa      xmm0,xmm9
+  0000000000001AB8: 66 41 0F 3A 0F C4  palignr     xmm0,xmm12,4
+                    04
+  0000000000001ABF: 66 44 0F FE D0     paddd       xmm10,xmm0
+  0000000000001AC4: 45 0F 38 CD D1     sha256msg2  xmm10,xmm9
+  0000000000001AC9: 66 0F 6F 05 50 00  movdqa      xmm0,xmmword ptr [EO_K256+50h]
+                    00 00
+  0000000000001AD1: 66 0F FE C6        paddd       xmm0,xmm6
+  0000000000001AD5: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001AD9: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001ADE: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001AE2: 66 0F 6F 05 50 00  movdqa      xmm0,xmmword ptr [EO_K256+50h]
+                    00 00
+  0000000000001AEA: 66 41 0F FE C2     paddd       xmm0,xmm10
+  0000000000001AEF: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001AF3: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001AF8: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001AFC: 41 0F 38 CC F8     sha256msg1  xmm7,xmm8
+  0000000000001B01: 66 0F 6F C6        movdqa      xmm0,xmm6
+  0000000000001B05: 66 0F 3A 0F C5 04  palignr     xmm0,xmm5,4
+  0000000000001B0B: 66 0F FE F8        paddd       xmm7,xmm0
+  0000000000001B0F: 0F 38 CD FE        sha256msg2  xmm7,xmm6
+  0000000000001B13: 45 0F 38 CC DC     sha256msg1  xmm11,xmm12
+  0000000000001B18: 66 41 0F 6F C2     movdqa      xmm0,xmm10
+  0000000000001B1D: 66 41 0F 3A 0F C1  palignr     xmm0,xmm9,4
+                    04
+  0000000000001B24: 66 44 0F FE D8     paddd       xmm11,xmm0
+  0000000000001B29: 45 0F 38 CD DA     sha256msg2  xmm11,xmm10
+  0000000000001B2E: 66 0F 6F 05 60 00  movdqa      xmm0,xmmword ptr [EO_K256+60h]
+                    00 00
+  0000000000001B36: 66 0F FE C7        paddd       xmm0,xmm7
+  0000000000001B3A: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001B3E: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001B43: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001B47: 66 0F 6F 05 60 00  movdqa      xmm0,xmmword ptr [EO_K256+60h]
+                    00 00
+  0000000000001B4F: 66 41 0F FE C3     paddd       xmm0,xmm11
+  0000000000001B54: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001B58: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001B5D: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001B61: 44 0F 38 CC C5     sha256msg1  xmm8,xmm5
+  0000000000001B66: 66 0F 6F C7        movdqa      xmm0,xmm7
+  0000000000001B6A: 66 0F 3A 0F C6 04  palignr     xmm0,xmm6,4
+  0000000000001B70: 66 44 0F FE C0     paddd       xmm8,xmm0
+  0000000000001B75: 44 0F 38 CD C7     sha256msg2  xmm8,xmm7
+  0000000000001B7A: 45 0F 38 CC E1     sha256msg1  xmm12,xmm9
+  0000000000001B7F: 66 41 0F 6F C3     movdqa      xmm0,xmm11
+  0000000000001B84: 66 41 0F 3A 0F C2  palignr     xmm0,xmm10,4
+                    04
+  0000000000001B8B: 66 44 0F FE E0     paddd       xmm12,xmm0
+  0000000000001B90: 45 0F 38 CD E3     sha256msg2  xmm12,xmm11
+  0000000000001B95: 66 0F 6F 05 70 00  movdqa      xmm0,xmmword ptr [EO_K256+70h]
+                    00 00
+  0000000000001B9D: 66 41 0F FE C0     paddd       xmm0,xmm8
+  0000000000001BA2: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001BA6: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001BAB: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001BAF: 66 0F 6F 05 70 00  movdqa      xmm0,xmmword ptr [EO_K256+70h]
+                    00 00
+  0000000000001BB7: 66 41 0F FE C4     paddd       xmm0,xmm12
+  0000000000001BBC: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001BC0: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001BC5: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001BC9: 0F 38 CC EE        sha256msg1  xmm5,xmm6
+  0000000000001BCD: 66 41 0F 6F C0     movdqa      xmm0,xmm8
+  0000000000001BD2: 66 0F 3A 0F C7 04  palignr     xmm0,xmm7,4
+  0000000000001BD8: 66 0F FE E8        paddd       xmm5,xmm0
+  0000000000001BDC: 41 0F 38 CD E8     sha256msg2  xmm5,xmm8
+  0000000000001BE1: 45 0F 38 CC CA     sha256msg1  xmm9,xmm10
+  0000000000001BE6: 66 41 0F 6F C4     movdqa      xmm0,xmm12
+  0000000000001BEB: 66 41 0F 3A 0F C3  palignr     xmm0,xmm11,4
+                    04
+  0000000000001BF2: 66 44 0F FE C8     paddd       xmm9,xmm0
+  0000000000001BF7: 45 0F 38 CD CC     sha256msg2  xmm9,xmm12
+  0000000000001BFC: 66 0F 6F 05 80 00  movdqa      xmm0,xmmword ptr [EO_K256+80h]
+                    00 00
+  0000000000001C04: 66 0F FE C5        paddd       xmm0,xmm5
+  0000000000001C08: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001C0C: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001C11: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001C15: 66 0F 6F 05 80 00  movdqa      xmm0,xmmword ptr [EO_K256+80h]
+                    00 00
+  0000000000001C1D: 66 41 0F FE C1     paddd       xmm0,xmm9
+  0000000000001C22: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001C26: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001C2B: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001C2F: 0F 38 CC F7        sha256msg1  xmm6,xmm7
+  0000000000001C33: 66 0F 6F C5        movdqa      xmm0,xmm5
+  0000000000001C37: 66 41 0F 3A 0F C0  palignr     xmm0,xmm8,4
+                    04
+  0000000000001C3E: 66 0F FE F0        paddd       xmm6,xmm0
+  0000000000001C42: 0F 38 CD F5        sha256msg2  xmm6,xmm5
+  0000000000001C46: 45 0F 38 CC D3     sha256msg1  xmm10,xmm11
+  0000000000001C4B: 66 41 0F 6F C1     movdqa      xmm0,xmm9
+  0000000000001C50: 66 41 0F 3A 0F C4  palignr     xmm0,xmm12,4
+                    04
+  0000000000001C57: 66 44 0F FE D0     paddd       xmm10,xmm0
+  0000000000001C5C: 45 0F 38 CD D1     sha256msg2  xmm10,xmm9
+  0000000000001C61: 66 0F 6F 05 90 00  movdqa      xmm0,xmmword ptr [EO_K256+90h]
+                    00 00
+  0000000000001C69: 66 0F FE C6        paddd       xmm0,xmm6
+  0000000000001C6D: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001C71: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001C76: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001C7A: 66 0F 6F 05 90 00  movdqa      xmm0,xmmword ptr [EO_K256+90h]
+                    00 00
+  0000000000001C82: 66 41 0F FE C2     paddd       xmm0,xmm10
+  0000000000001C87: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001C8B: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001C90: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001C94: 41 0F 38 CC F8     sha256msg1  xmm7,xmm8
+  0000000000001C99: 66 0F 6F C6        movdqa      xmm0,xmm6
+  0000000000001C9D: 66 0F 3A 0F C5 04  palignr     xmm0,xmm5,4
+  0000000000001CA3: 66 0F FE F8        paddd       xmm7,xmm0
+  0000000000001CA7: 0F 38 CD FE        sha256msg2  xmm7,xmm6
+  0000000000001CAB: 45 0F 38 CC DC     sha256msg1  xmm11,xmm12
+  0000000000001CB0: 66 41 0F 6F C2     movdqa      xmm0,xmm10
+  0000000000001CB5: 66 41 0F 3A 0F C1  palignr     xmm0,xmm9,4
+                    04
+  0000000000001CBC: 66 44 0F FE D8     paddd       xmm11,xmm0
+  0000000000001CC1: 45 0F 38 CD DA     sha256msg2  xmm11,xmm10
+  0000000000001CC6: 66 0F 6F 05 A0 00  movdqa      xmm0,xmmword ptr [EO_K256+0A0h]
+                    00 00
+  0000000000001CCE: 66 0F FE C7        paddd       xmm0,xmm7
+  0000000000001CD2: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001CD6: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001CDB: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001CDF: 66 0F 6F 05 A0 00  movdqa      xmm0,xmmword ptr [EO_K256+0A0h]
+                    00 00
+  0000000000001CE7: 66 41 0F FE C3     paddd       xmm0,xmm11
+  0000000000001CEC: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001CF0: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001CF5: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001CF9: 44 0F 38 CC C5     sha256msg1  xmm8,xmm5
+  0000000000001CFE: 66 0F 6F C7        movdqa      xmm0,xmm7
+  0000000000001D02: 66 0F 3A 0F C6 04  palignr     xmm0,xmm6,4
+  0000000000001D08: 66 44 0F FE C0     paddd       xmm8,xmm0
+  0000000000001D0D: 44 0F 38 CD C7     sha256msg2  xmm8,xmm7
+  0000000000001D12: 45 0F 38 CC E1     sha256msg1  xmm12,xmm9
+  0000000000001D17: 66 41 0F 6F C3     movdqa      xmm0,xmm11
+  0000000000001D1C: 66 41 0F 3A 0F C2  palignr     xmm0,xmm10,4
+                    04
+  0000000000001D23: 66 44 0F FE E0     paddd       xmm12,xmm0
+  0000000000001D28: 45 0F 38 CD E3     sha256msg2  xmm12,xmm11
+  0000000000001D2D: 66 0F 6F 05 B0 00  movdqa      xmm0,xmmword ptr [EO_K256+0B0h]
+                    00 00
+  0000000000001D35: 66 41 0F FE C0     paddd       xmm0,xmm8
+  0000000000001D3A: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001D3E: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001D43: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001D47: 66 0F 6F 05 B0 00  movdqa      xmm0,xmmword ptr [EO_K256+0B0h]
+                    00 00
+  0000000000001D4F: 66 41 0F FE C4     paddd       xmm0,xmm12
+  0000000000001D54: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001D58: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001D5D: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001D61: 0F 38 CC EE        sha256msg1  xmm5,xmm6
+  0000000000001D65: 66 41 0F 6F C0     movdqa      xmm0,xmm8
+  0000000000001D6A: 66 0F 3A 0F C7 04  palignr     xmm0,xmm7,4
+  0000000000001D70: 66 0F FE E8        paddd       xmm5,xmm0
+  0000000000001D74: 41 0F 38 CD E8     sha256msg2  xmm5,xmm8
+  0000000000001D79: 45 0F 38 CC CA     sha256msg1  xmm9,xmm10
+  0000000000001D7E: 66 41 0F 6F C4     movdqa      xmm0,xmm12
+  0000000000001D83: 66 41 0F 3A 0F C3  palignr     xmm0,xmm11,4
+                    04
+  0000000000001D8A: 66 44 0F FE C8     paddd       xmm9,xmm0
+  0000000000001D8F: 45 0F 38 CD CC     sha256msg2  xmm9,xmm12
+  0000000000001D94: 66 0F 6F 05 C0 00  movdqa      xmm0,xmmword ptr [EO_K256+0C0h]
+                    00 00
+  0000000000001D9C: 66 0F FE C5        paddd       xmm0,xmm5
+  0000000000001DA0: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001DA4: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001DA9: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001DAD: 66 0F 6F 05 C0 00  movdqa      xmm0,xmmword ptr [EO_K256+0C0h]
+                    00 00
+  0000000000001DB5: 66 41 0F FE C1     paddd       xmm0,xmm9
+  0000000000001DBA: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001DBE: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001DC3: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001DC7: 0F 38 CC F7        sha256msg1  xmm6,xmm7
+  0000000000001DCB: 66 0F 6F C5        movdqa      xmm0,xmm5
+  0000000000001DCF: 66 41 0F 3A 0F C0  palignr     xmm0,xmm8,4
+                    04
+  0000000000001DD6: 66 0F FE F0        paddd       xmm6,xmm0
+  0000000000001DDA: 0F 38 CD F5        sha256msg2  xmm6,xmm5
+  0000000000001DDE: 45 0F 38 CC D3     sha256msg1  xmm10,xmm11
+  0000000000001DE3: 66 41 0F 6F C1     movdqa      xmm0,xmm9
+  0000000000001DE8: 66 41 0F 3A 0F C4  palignr     xmm0,xmm12,4
+                    04
+  0000000000001DEF: 66 44 0F FE D0     paddd       xmm10,xmm0
+  0000000000001DF4: 45 0F 38 CD D1     sha256msg2  xmm10,xmm9
+  0000000000001DF9: 66 0F 6F 05 D0 00  movdqa      xmm0,xmmword ptr [EO_K256+0D0h]
+                    00 00
+  0000000000001E01: 66 0F FE C6        paddd       xmm0,xmm6
+  0000000000001E05: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001E09: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001E0E: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001E12: 66 0F 6F 05 D0 00  movdqa      xmm0,xmmword ptr [EO_K256+0D0h]
+                    00 00
+  0000000000001E1A: 66 41 0F FE C2     paddd       xmm0,xmm10
+  0000000000001E1F: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001E23: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001E28: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001E2C: 41 0F 38 CC F8     sha256msg1  xmm7,xmm8
+  0000000000001E31: 66 0F 6F C6        movdqa      xmm0,xmm6
+  0000000000001E35: 66 0F 3A 0F C5 04  palignr     xmm0,xmm5,4
+  0000000000001E3B: 66 0F FE F8        paddd       xmm7,xmm0
+  0000000000001E3F: 0F 38 CD FE        sha256msg2  xmm7,xmm6
+  0000000000001E43: 45 0F 38 CC DC     sha256msg1  xmm11,xmm12
+  0000000000001E48: 66 41 0F 6F C2     movdqa      xmm0,xmm10
+  0000000000001E4D: 66 41 0F 3A 0F C1  palignr     xmm0,xmm9,4
+                    04
+  0000000000001E54: 66 44 0F FE D8     paddd       xmm11,xmm0
+  0000000000001E59: 45 0F 38 CD DA     sha256msg2  xmm11,xmm10
+  0000000000001E5E: 66 0F 6F 05 E0 00  movdqa      xmm0,xmmword ptr [EO_K256+0E0h]
+                    00 00
+  0000000000001E66: 66 0F FE C7        paddd       xmm0,xmm7
+  0000000000001E6A: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001E6E: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001E73: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001E77: 66 0F 6F 05 E0 00  movdqa      xmm0,xmmword ptr [EO_K256+0E0h]
+                    00 00
+  0000000000001E7F: 66 41 0F FE C3     paddd       xmm0,xmm11
+  0000000000001E84: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001E88: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001E8D: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001E91: 44 0F 38 CC C5     sha256msg1  xmm8,xmm5
+  0000000000001E96: 66 0F 6F C7        movdqa      xmm0,xmm7
+  0000000000001E9A: 66 0F 3A 0F C6 04  palignr     xmm0,xmm6,4
+  0000000000001EA0: 66 44 0F FE C0     paddd       xmm8,xmm0
+  0000000000001EA5: 44 0F 38 CD C7     sha256msg2  xmm8,xmm7
+  0000000000001EAA: 45 0F 38 CC E1     sha256msg1  xmm12,xmm9
+  0000000000001EAF: 66 41 0F 6F C3     movdqa      xmm0,xmm11
+  0000000000001EB4: 66 41 0F 3A 0F C2  palignr     xmm0,xmm10,4
+                    04
+  0000000000001EBB: 66 44 0F FE E0     paddd       xmm12,xmm0
+  0000000000001EC0: 45 0F 38 CD E3     sha256msg2  xmm12,xmm11
+  0000000000001EC5: 66 0F 6F 05 F0 00  movdqa      xmm0,xmmword ptr [EO_K256+0F0h]
+                    00 00
+  0000000000001ECD: 66 41 0F FE C0     paddd       xmm0,xmm8
+  0000000000001ED2: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001ED6: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001EDB: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001EDF: 66 0F 6F 05 F0 00  movdqa      xmm0,xmmword ptr [EO_K256+0F0h]
+                    00 00
+  0000000000001EE7: 66 41 0F FE C4     paddd       xmm0,xmm12
+  0000000000001EEC: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001EF0: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001EF5: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001EF9: 66 41 0F FE CE     paddd       xmm1,xmm14
+  0000000000001EFE: 66 41 0F FE D7     paddd       xmm2,xmm15
+  0000000000001F03: 66 41 0F FE DE     paddd       xmm3,xmm14
+  0000000000001F08: 66 41 0F FE E7     paddd       xmm4,xmm15
+  0000000000001F0D: 66 0F 6F E9        movdqa      xmm5,xmm1
+  0000000000001F11: 0F C6 EA BB        shufps      xmm5,xmm2,0BBh
+  0000000000001F15: 66 0F 6F F1        movdqa      xmm6,xmm1
+  0000000000001F19: 0F C6 F2 11        shufps      xmm6,xmm2,11h
+  0000000000001F1D: 66 44 0F 6F CB     movdqa      xmm9,xmm3
+  0000000000001F22: 44 0F C6 CC BB     shufps      xmm9,xmm4,0BBh
+  0000000000001F27: 66 44 0F 6F D3     movdqa      xmm10,xmm3
+  0000000000001F2C: 44 0F C6 D4 11     shufps      xmm10,xmm4,11h
+  0000000000001F31: 66 0F 6F 3D 00 00  movdqa      xmm7,xmmword ptr [EO_PAD_80]
+                    00 00
+  0000000000001F39: 66 44 0F 6F 05 00  movdqa      xmm8,xmmword ptr [EO_PAD_H2_LEN]
+                    00 00 00
+  0000000000001F42: 66 44 0F 6F DF     movdqa      xmm11,xmm7
+  0000000000001F47: 66 45 0F 6F E0     movdqa      xmm12,xmm8
+  0000000000001F4C: 66 0F 6F 0D 00 00  movdqa      xmm1,xmmword ptr [EO_H2_INIT0]
+                    00 00
+  0000000000001F54: 66 0F 6F 15 00 00  movdqa      xmm2,xmmword ptr [EO_H2_INIT1]
+                    00 00
+  0000000000001F5C: 66 0F 6F D9        movdqa      xmm3,xmm1
+  0000000000001F60: 66 0F 6F E2        movdqa      xmm4,xmm2
+  0000000000001F64: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_K256]
+                    00 00
+  0000000000001F6C: 66 0F FE C5        paddd       xmm0,xmm5
+  0000000000001F70: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001F74: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001F79: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001F7D: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_K256]
+                    00 00
+  0000000000001F85: 66 41 0F FE C1     paddd       xmm0,xmm9
+  0000000000001F8A: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001F8E: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001F93: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001F97: 66 0F 6F 05 10 00  movdqa      xmm0,xmmword ptr [EO_K256+10h]
+                    00 00
+  0000000000001F9F: 66 0F FE C6        paddd       xmm0,xmm6
+  0000000000001FA3: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001FA7: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001FAC: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001FB0: 66 0F 6F 05 10 00  movdqa      xmm0,xmmword ptr [EO_K256+10h]
+                    00 00
+  0000000000001FB8: 66 41 0F FE C2     paddd       xmm0,xmm10
+  0000000000001FBD: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001FC1: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001FC6: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001FCA: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_H2_R4_KW]
+                    00 00
+  0000000000001FD2: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001FD6: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001FDA: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001FDF: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000001FE3: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000001FE7: 66 0F 6F 05 00 00  movdqa      xmm0,xmmword ptr [EO_H2_R6_KW]
+                    00 00
+  0000000000001FEF: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000001FF3: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000001FF7: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000001FFC: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000002000: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000002004: 0F 38 CC EE        sha256msg1  xmm5,xmm6
+  0000000000002008: 66 41 0F 6F C0     movdqa      xmm0,xmm8
+  000000000000200D: 66 0F 3A 0F C7 04  palignr     xmm0,xmm7,4
+  0000000000002013: 66 0F FE E8        paddd       xmm5,xmm0
+  0000000000002017: 41 0F 38 CD E8     sha256msg2  xmm5,xmm8
+  000000000000201C: 45 0F 38 CC CA     sha256msg1  xmm9,xmm10
+  0000000000002021: 66 41 0F 6F C4     movdqa      xmm0,xmm12
+  0000000000002026: 66 41 0F 3A 0F C3  palignr     xmm0,xmm11,4
+                    04
+  000000000000202D: 66 44 0F FE C8     paddd       xmm9,xmm0
+  0000000000002032: 45 0F 38 CD CC     sha256msg2  xmm9,xmm12
+  0000000000002037: 66 0F 6F 05 40 00  movdqa      xmm0,xmmword ptr [EO_K256+40h]
+                    00 00
+  000000000000203F: 66 0F FE C5        paddd       xmm0,xmm5
+  0000000000002043: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000002047: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000204C: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000002050: 66 0F 6F 05 40 00  movdqa      xmm0,xmmword ptr [EO_K256+40h]
+                    00 00
+  0000000000002058: 66 41 0F FE C1     paddd       xmm0,xmm9
+  000000000000205D: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000002061: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000002066: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  000000000000206A: 0F 38 CC F7        sha256msg1  xmm6,xmm7
+  000000000000206E: 66 0F 6F C5        movdqa      xmm0,xmm5
+  0000000000002072: 66 41 0F 3A 0F C0  palignr     xmm0,xmm8,4
+                    04
+  0000000000002079: 66 0F FE F0        paddd       xmm6,xmm0
+  000000000000207D: 0F 38 CD F5        sha256msg2  xmm6,xmm5
+  0000000000002081: 45 0F 38 CC D3     sha256msg1  xmm10,xmm11
+  0000000000002086: 66 41 0F 6F C1     movdqa      xmm0,xmm9
+  000000000000208B: 66 41 0F 3A 0F C4  palignr     xmm0,xmm12,4
+                    04
+  0000000000002092: 66 44 0F FE D0     paddd       xmm10,xmm0
+  0000000000002097: 45 0F 38 CD D1     sha256msg2  xmm10,xmm9
+  000000000000209C: 66 0F 6F 05 50 00  movdqa      xmm0,xmmword ptr [EO_K256+50h]
+                    00 00
+  00000000000020A4: 66 0F FE C6        paddd       xmm0,xmm6
+  00000000000020A8: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000020AC: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000020B1: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000020B5: 66 0F 6F 05 50 00  movdqa      xmm0,xmmword ptr [EO_K256+50h]
+                    00 00
+  00000000000020BD: 66 41 0F FE C2     paddd       xmm0,xmm10
+  00000000000020C2: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000020C6: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000020CB: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000020CF: 41 0F 38 CC F8     sha256msg1  xmm7,xmm8
+  00000000000020D4: 66 0F 6F C6        movdqa      xmm0,xmm6
+  00000000000020D8: 66 0F 3A 0F C5 04  palignr     xmm0,xmm5,4
+  00000000000020DE: 66 0F FE F8        paddd       xmm7,xmm0
+  00000000000020E2: 0F 38 CD FE        sha256msg2  xmm7,xmm6
+  00000000000020E6: 45 0F 38 CC DC     sha256msg1  xmm11,xmm12
+  00000000000020EB: 66 41 0F 6F C2     movdqa      xmm0,xmm10
+  00000000000020F0: 66 41 0F 3A 0F C1  palignr     xmm0,xmm9,4
+                    04
+  00000000000020F7: 66 44 0F FE D8     paddd       xmm11,xmm0
+  00000000000020FC: 45 0F 38 CD DA     sha256msg2  xmm11,xmm10
+  0000000000002101: 66 0F 6F 05 60 00  movdqa      xmm0,xmmword ptr [EO_K256+60h]
+                    00 00
+  0000000000002109: 66 0F FE C7        paddd       xmm0,xmm7
+  000000000000210D: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000002111: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000002116: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  000000000000211A: 66 0F 6F 05 60 00  movdqa      xmm0,xmmword ptr [EO_K256+60h]
+                    00 00
+  0000000000002122: 66 41 0F FE C3     paddd       xmm0,xmm11
+  0000000000002127: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  000000000000212B: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000002130: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000002134: 44 0F 38 CC C5     sha256msg1  xmm8,xmm5
+  0000000000002139: 66 0F 6F C7        movdqa      xmm0,xmm7
+  000000000000213D: 66 0F 3A 0F C6 04  palignr     xmm0,xmm6,4
+  0000000000002143: 66 44 0F FE C0     paddd       xmm8,xmm0
+  0000000000002148: 44 0F 38 CD C7     sha256msg2  xmm8,xmm7
+  000000000000214D: 45 0F 38 CC E1     sha256msg1  xmm12,xmm9
+  0000000000002152: 66 41 0F 6F C3     movdqa      xmm0,xmm11
+  0000000000002157: 66 41 0F 3A 0F C2  palignr     xmm0,xmm10,4
+                    04
+  000000000000215E: 66 44 0F FE E0     paddd       xmm12,xmm0
+  0000000000002163: 45 0F 38 CD E3     sha256msg2  xmm12,xmm11
+  0000000000002168: 66 0F 6F 05 70 00  movdqa      xmm0,xmmword ptr [EO_K256+70h]
+                    00 00
+  0000000000002170: 66 41 0F FE C0     paddd       xmm0,xmm8
+  0000000000002175: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000002179: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000217E: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000002182: 66 0F 6F 05 70 00  movdqa      xmm0,xmmword ptr [EO_K256+70h]
+                    00 00
+  000000000000218A: 66 41 0F FE C4     paddd       xmm0,xmm12
+  000000000000218F: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000002193: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000002198: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  000000000000219C: 0F 38 CC EE        sha256msg1  xmm5,xmm6
+  00000000000021A0: 66 41 0F 6F C0     movdqa      xmm0,xmm8
+  00000000000021A5: 66 0F 3A 0F C7 04  palignr     xmm0,xmm7,4
+  00000000000021AB: 66 0F FE E8        paddd       xmm5,xmm0
+  00000000000021AF: 41 0F 38 CD E8     sha256msg2  xmm5,xmm8
+  00000000000021B4: 45 0F 38 CC CA     sha256msg1  xmm9,xmm10
+  00000000000021B9: 66 41 0F 6F C4     movdqa      xmm0,xmm12
+  00000000000021BE: 66 41 0F 3A 0F C3  palignr     xmm0,xmm11,4
+                    04
+  00000000000021C5: 66 44 0F FE C8     paddd       xmm9,xmm0
+  00000000000021CA: 45 0F 38 CD CC     sha256msg2  xmm9,xmm12
+  00000000000021CF: 66 0F 6F 05 80 00  movdqa      xmm0,xmmword ptr [EO_K256+80h]
+                    00 00
+  00000000000021D7: 66 0F FE C5        paddd       xmm0,xmm5
+  00000000000021DB: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000021DF: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000021E4: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000021E8: 66 0F 6F 05 80 00  movdqa      xmm0,xmmword ptr [EO_K256+80h]
+                    00 00
+  00000000000021F0: 66 41 0F FE C1     paddd       xmm0,xmm9
+  00000000000021F5: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000021F9: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000021FE: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000002202: 0F 38 CC F7        sha256msg1  xmm6,xmm7
+  0000000000002206: 66 0F 6F C5        movdqa      xmm0,xmm5
+  000000000000220A: 66 41 0F 3A 0F C0  palignr     xmm0,xmm8,4
+                    04
+  0000000000002211: 66 0F FE F0        paddd       xmm6,xmm0
+  0000000000002215: 0F 38 CD F5        sha256msg2  xmm6,xmm5
+  0000000000002219: 45 0F 38 CC D3     sha256msg1  xmm10,xmm11
+  000000000000221E: 66 41 0F 6F C1     movdqa      xmm0,xmm9
+  0000000000002223: 66 41 0F 3A 0F C4  palignr     xmm0,xmm12,4
+                    04
+  000000000000222A: 66 44 0F FE D0     paddd       xmm10,xmm0
+  000000000000222F: 45 0F 38 CD D1     sha256msg2  xmm10,xmm9
+  0000000000002234: 66 0F 6F 05 90 00  movdqa      xmm0,xmmword ptr [EO_K256+90h]
+                    00 00
+  000000000000223C: 66 0F FE C6        paddd       xmm0,xmm6
+  0000000000002240: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000002244: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000002249: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  000000000000224D: 66 0F 6F 05 90 00  movdqa      xmm0,xmmword ptr [EO_K256+90h]
+                    00 00
+  0000000000002255: 66 41 0F FE C2     paddd       xmm0,xmm10
+  000000000000225A: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  000000000000225E: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000002263: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000002267: 41 0F 38 CC F8     sha256msg1  xmm7,xmm8
+  000000000000226C: 66 0F 6F C6        movdqa      xmm0,xmm6
+  0000000000002270: 66 0F 3A 0F C5 04  palignr     xmm0,xmm5,4
+  0000000000002276: 66 0F FE F8        paddd       xmm7,xmm0
+  000000000000227A: 0F 38 CD FE        sha256msg2  xmm7,xmm6
+  000000000000227E: 45 0F 38 CC DC     sha256msg1  xmm11,xmm12
+  0000000000002283: 66 41 0F 6F C2     movdqa      xmm0,xmm10
+  0000000000002288: 66 41 0F 3A 0F C1  palignr     xmm0,xmm9,4
+                    04
+  000000000000228F: 66 44 0F FE D8     paddd       xmm11,xmm0
+  0000000000002294: 45 0F 38 CD DA     sha256msg2  xmm11,xmm10
+  0000000000002299: 66 0F 6F 05 A0 00  movdqa      xmm0,xmmword ptr [EO_K256+0A0h]
+                    00 00
+  00000000000022A1: 66 0F FE C7        paddd       xmm0,xmm7
+  00000000000022A5: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000022A9: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000022AE: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000022B2: 66 0F 6F 05 A0 00  movdqa      xmm0,xmmword ptr [EO_K256+0A0h]
+                    00 00
+  00000000000022BA: 66 41 0F FE C3     paddd       xmm0,xmm11
+  00000000000022BF: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000022C3: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000022C8: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000022CC: 44 0F 38 CC C5     sha256msg1  xmm8,xmm5
+  00000000000022D1: 66 0F 6F C7        movdqa      xmm0,xmm7
+  00000000000022D5: 66 0F 3A 0F C6 04  palignr     xmm0,xmm6,4
+  00000000000022DB: 66 44 0F FE C0     paddd       xmm8,xmm0
+  00000000000022E0: 44 0F 38 CD C7     sha256msg2  xmm8,xmm7
+  00000000000022E5: 45 0F 38 CC E1     sha256msg1  xmm12,xmm9
+  00000000000022EA: 66 41 0F 6F C3     movdqa      xmm0,xmm11
+  00000000000022EF: 66 41 0F 3A 0F C2  palignr     xmm0,xmm10,4
+                    04
+  00000000000022F6: 66 44 0F FE E0     paddd       xmm12,xmm0
+  00000000000022FB: 45 0F 38 CD E3     sha256msg2  xmm12,xmm11
+  0000000000002300: 66 0F 6F 05 B0 00  movdqa      xmm0,xmmword ptr [EO_K256+0B0h]
+                    00 00
+  0000000000002308: 66 41 0F FE C0     paddd       xmm0,xmm8
+  000000000000230D: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000002311: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000002316: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  000000000000231A: 66 0F 6F 05 B0 00  movdqa      xmm0,xmmword ptr [EO_K256+0B0h]
+                    00 00
+  0000000000002322: 66 41 0F FE C4     paddd       xmm0,xmm12
+  0000000000002327: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  000000000000232B: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000002330: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000002334: 0F 38 CC EE        sha256msg1  xmm5,xmm6
+  0000000000002338: 66 41 0F 6F C0     movdqa      xmm0,xmm8
+  000000000000233D: 66 0F 3A 0F C7 04  palignr     xmm0,xmm7,4
+  0000000000002343: 66 0F FE E8        paddd       xmm5,xmm0
+  0000000000002347: 41 0F 38 CD E8     sha256msg2  xmm5,xmm8
+  000000000000234C: 45 0F 38 CC CA     sha256msg1  xmm9,xmm10
+  0000000000002351: 66 41 0F 6F C4     movdqa      xmm0,xmm12
+  0000000000002356: 66 41 0F 3A 0F C3  palignr     xmm0,xmm11,4
+                    04
+  000000000000235D: 66 44 0F FE C8     paddd       xmm9,xmm0
+  0000000000002362: 45 0F 38 CD CC     sha256msg2  xmm9,xmm12
+  0000000000002367: 66 0F 6F 05 C0 00  movdqa      xmm0,xmmword ptr [EO_K256+0C0h]
+                    00 00
+  000000000000236F: 66 0F FE C5        paddd       xmm0,xmm5
+  0000000000002373: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000002377: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  000000000000237C: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  0000000000002380: 66 0F 6F 05 C0 00  movdqa      xmm0,xmmword ptr [EO_K256+0C0h]
+                    00 00
+  0000000000002388: 66 41 0F FE C1     paddd       xmm0,xmm9
+  000000000000238D: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  0000000000002391: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000002396: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  000000000000239A: 0F 38 CC F7        sha256msg1  xmm6,xmm7
+  000000000000239E: 66 0F 6F C5        movdqa      xmm0,xmm5
+  00000000000023A2: 66 41 0F 3A 0F C0  palignr     xmm0,xmm8,4
+                    04
+  00000000000023A9: 66 0F FE F0        paddd       xmm6,xmm0
+  00000000000023AD: 0F 38 CD F5        sha256msg2  xmm6,xmm5
+  00000000000023B1: 45 0F 38 CC D3     sha256msg1  xmm10,xmm11
+  00000000000023B6: 66 41 0F 6F C1     movdqa      xmm0,xmm9
+  00000000000023BB: 66 41 0F 3A 0F C4  palignr     xmm0,xmm12,4
+                    04
+  00000000000023C2: 66 44 0F FE D0     paddd       xmm10,xmm0
+  00000000000023C7: 45 0F 38 CD D1     sha256msg2  xmm10,xmm9
+  00000000000023CC: 66 0F 6F 05 D0 00  movdqa      xmm0,xmmword ptr [EO_K256+0D0h]
+                    00 00
+  00000000000023D4: 66 0F FE C6        paddd       xmm0,xmm6
+  00000000000023D8: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000023DC: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000023E1: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000023E5: 66 0F 6F 05 D0 00  movdqa      xmm0,xmmword ptr [EO_K256+0D0h]
+                    00 00
+  00000000000023ED: 66 41 0F FE C2     paddd       xmm0,xmm10
+  00000000000023F2: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000023F6: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000023FB: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000023FF: 41 0F 38 CC F8     sha256msg1  xmm7,xmm8
+  0000000000002404: 66 0F 6F C6        movdqa      xmm0,xmm6
+  0000000000002408: 66 0F 3A 0F C5 04  palignr     xmm0,xmm5,4
+  000000000000240E: 66 0F FE F8        paddd       xmm7,xmm0
+  0000000000002412: 0F 38 CD FE        sha256msg2  xmm7,xmm6
+  0000000000002416: 45 0F 38 CC DC     sha256msg1  xmm11,xmm12
+  000000000000241B: 66 41 0F 6F C2     movdqa      xmm0,xmm10
+  0000000000002420: 66 41 0F 3A 0F C1  palignr     xmm0,xmm9,4
+                    04
+  0000000000002427: 66 44 0F FE D8     paddd       xmm11,xmm0
+  000000000000242C: 45 0F 38 CD DA     sha256msg2  xmm11,xmm10
+  0000000000002431: 66 0F 6F 05 E0 00  movdqa      xmm0,xmmword ptr [EO_K256+0E0h]
+                    00 00
+  0000000000002439: 66 0F FE C7        paddd       xmm0,xmm7
+  000000000000243D: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  0000000000002441: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000002446: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  000000000000244A: 66 0F 6F 05 E0 00  movdqa      xmm0,xmmword ptr [EO_K256+0E0h]
+                    00 00
+  0000000000002452: 66 41 0F FE C3     paddd       xmm0,xmm11
+  0000000000002457: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  000000000000245B: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  0000000000002460: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  0000000000002464: 44 0F 38 CC C5     sha256msg1  xmm8,xmm5
+  0000000000002469: 66 0F 6F C7        movdqa      xmm0,xmm7
+  000000000000246D: 66 0F 3A 0F C6 04  palignr     xmm0,xmm6,4
+  0000000000002473: 66 44 0F FE C0     paddd       xmm8,xmm0
+  0000000000002478: 44 0F 38 CD C7     sha256msg2  xmm8,xmm7
+  000000000000247D: 45 0F 38 CC E1     sha256msg1  xmm12,xmm9
+  0000000000002482: 66 41 0F 6F C3     movdqa      xmm0,xmm11
+  0000000000002487: 66 41 0F 3A 0F C2  palignr     xmm0,xmm10,4
+                    04
+  000000000000248E: 66 44 0F FE E0     paddd       xmm12,xmm0
+  0000000000002493: 45 0F 38 CD E3     sha256msg2  xmm12,xmm11
+  0000000000002498: 66 0F 6F 05 F0 00  movdqa      xmm0,xmmword ptr [EO_K256+0F0h]
+                    00 00
+  00000000000024A0: 66 41 0F FE C0     paddd       xmm0,xmm8
+  00000000000024A5: 0F 38 CB D1        sha256rnds2 xmm2,xmm1,xmm0
+  00000000000024A9: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000024AE: 0F 38 CB CA        sha256rnds2 xmm1,xmm2,xmm0
+  00000000000024B2: 66 0F 6F 05 F0 00  movdqa      xmm0,xmmword ptr [EO_K256+0F0h]
+                    00 00
+  00000000000024BA: 66 41 0F FE C4     paddd       xmm0,xmm12
+  00000000000024BF: 0F 38 CB E3        sha256rnds2 xmm4,xmm3,xmm0
+  00000000000024C3: 66 0F 70 C0 0E     pshufd      xmm0,xmm0,0Eh
+  00000000000024C8: 0F 38 CB DC        sha256rnds2 xmm3,xmm4,xmm0
+  00000000000024CC: 4D 85 E4           test        r12,r12
+  00000000000024CF: 0F 84 53 F4 FF FF  je          0000000000001928
+  00000000000024D5: 66 0F FE 0D 00 00  paddd       xmm1,xmmword ptr [EO_H2_INIT0]
+                    00 00
+  00000000000024DD: 66 0F FE 15 00 00  paddd       xmm2,xmmword ptr [EO_H2_INIT1]
+                    00 00
+  00000000000024E5: 66 0F FE 1D 00 00  paddd       xmm3,xmmword ptr [EO_H2_INIT0]
+                    00 00
+  00000000000024ED: 66 0F FE 25 00 00  paddd       xmm4,xmmword ptr [EO_H2_INIT1]
+                    00 00
+  00000000000024F5: 66 0F 6F E9        movdqa      xmm5,xmm1
+  00000000000024F9: 0F C6 EA BB        shufps      xmm5,xmm2,0BBh
+  00000000000024FD: 66 0F 6F F1        movdqa      xmm6,xmm1
+  0000000000002501: 0F C6 F2 11        shufps      xmm6,xmm2,11h
+  0000000000002505: 66 0F 38 00 2D 00  pshufb      xmm5,xmmword ptr [EO_BSWAP_MASK]
+                    00 00 00
+  000000000000250E: 66 0F 38 00 35 00  pshufb      xmm6,xmmword ptr [EO_BSWAP_MASK]
+                    00 00 00
+  0000000000002517: 48 8B FE           mov         rdi,rsi
+  000000000000251A: 48 C1 E7 05        shl         rdi,5
+  000000000000251E: 49 03 FC           add         rdi,r12
+  0000000000002521: F3 0F 7F 2F        movdqu      xmmword ptr [rdi],xmm5
+  0000000000002525: F3 0F 7F 77 10     movdqu      xmmword ptr [rdi+10h],xmm6
+  000000000000252A: 66 44 0F 6F CB     movdqa      xmm9,xmm3
+  000000000000252F: 44 0F C6 CC BB     shufps      xmm9,xmm4,0BBh
+  0000000000002534: 66 44 0F 6F D3     movdqa      xmm10,xmm3
+  0000000000002539: 44 0F C6 D4 11     shufps      xmm10,xmm4,11h
+  000000000000253E: 66 44 0F 38 00 0D  pshufb      xmm9,xmmword ptr [EO_BSWAP_MASK]
+                    00 00 00 00
+  0000000000002548: 66 44 0F 38 00 15  pshufb      xmm10,xmmword ptr [EO_BSWAP_MASK]
+                    00 00 00 00
+  0000000000002552: F3 44 0F 7F 4F 20  movdqu      xmmword ptr [rdi+20h],xmm9
+  0000000000002558: F3 44 0F 7F 57 30  movdqu      xmmword ptr [rdi+30h],xmm10
+  000000000000255E: 48 83 C6 02        add         rsi,2
+  0000000000002562: 66 0F 6F 34 24     movdqa      xmm6,xmmword ptr [rsp]
+  0000000000002567: 66 0F 6F 7C 24 10  movdqa      xmm7,xmmword ptr [rsp+10h]
+  000000000000256D: 66 44 0F 6F 44 24  movdqa      xmm8,xmmword ptr [rsp+20h]
+                    20
+  0000000000002574: 66 44 0F 6F 4C 24  movdqa      xmm9,xmmword ptr [rsp+30h]
+                    30
+  000000000000257B: 66 44 0F 6F 54 24  movdqa      xmm10,xmmword ptr [rsp+40h]
+                    40
+  0000000000002582: 66 44 0F 6F 5C 24  movdqa      xmm11,xmmword ptr [rsp+50h]
+                    50
+  0000000000002589: 66 44 0F 6F 64 24  movdqa      xmm12,xmmword ptr [rsp+60h]
+                    60
+  0000000000002590: 66 44 0F 6F 6C 24  movdqa      xmm13,xmmword ptr [rsp+70h]
+                    70
+  0000000000002597: 66 44 0F 6F B4 24  movdqa      xmm14,xmmword ptr [rsp+80h]
+                    80 00 00 00
+  00000000000025A1: 66 44 0F 6F BC 24  movdqa      xmm15,xmmword ptr [rsp+90h]
+                    90 00 00 00
+  00000000000025AB: 48 81 C4 A8 00 00  add         rsp,0A8h
+                    00
+  00000000000025B2: 41 5F              pop         r15
+  00000000000025B4: 41 5E              pop         r14
+  00000000000025B6: 41 5D              pop         r13
+  00000000000025B8: 41 5C              pop         r12
+  00000000000025BA: 5F                 pop         rdi
+  00000000000025BB: 5E                 pop         rsi
+  00000000000025BC: 5D                 pop         rbp
+  00000000000025BD: 5B                 pop         rbx
+  00000000000025BE: C3                 ret
+
+  Summary
+
+         1B0 .data
+          70 .debug$S
+           C .pdata
+        25BF .text$mn
+          40 .xdata

@@ -1,0 +1,75 @@
+{
+  "pairs": [
+    {
+      "delta_a": 1,
+      "delta_b": 1,
+      "delta_sum": 2,
+      "composition_holds_homomorphically": false,
+      "operator_is_state_dependent": true,
+      "application_cost_ops": 3346,
+      "logical_transitions_represented": 1,
+      "scf": 1.0,
+      "status": "NON_LINEAR_ALGEBRAIC_DIVERGENCE"
+    },
+    {
+      "delta_a": 1,
+      "delta_b": 2,
+      "delta_sum": 3,
+      "composition_holds_homomorphically": false,
+      "operator_is_state_dependent": true,
+      "application_cost_ops": 3346,
+      "logical_transitions_represented": 1,
+      "scf": 1.0,
+      "status": "NON_LINEAR_ALGEBRAIC_DIVERGENCE"
+    },
+    {
+      "delta_a": 2,
+      "delta_b": 2,
+      "delta_sum": 4,
+      "composition_holds_homomorphically": false,
+      "operator_is_state_dependent": true,
+      "application_cost_ops": 3346,
+      "logical_transitions_represented": 1,
+      "scf": 1.0,
+      "status": "NON_LINEAR_ALGEBRAIC_DIVERGENCE"
+    },
+    {
+      "delta_a": 1,
+      "delta_b": 4,
+      "delta_sum": 5,
+      "composition_holds_homomorphically": false,
+      "operator_is_state_dependent": true,
+      "application_cost_ops": 3346,
+      "logical_transitions_represented": 1,
+      "scf": 1.0,
+      "status": "NON_LINEAR_ALGEBRAIC_DIVERGENCE"
+    },
+    {
+      "delta_a": 4,
+      "delta_b": 4,
+      "delta_sum": 8,
+      "composition_holds_homomorphically": false,
+      "operator_is_state_dependent": true,
+      "application_cost_ops": 3346,
+      "logical_transitions_represented": 1,
+      "scf": 1.0,
+      "status": "NON_LINEAR_ALGEBRAIC_DIVERGENCE"
+    },
+    {
+      "delta_a": 16,
+      "delta_b": 16,
+      "delta_sum": 32,
+      "composition_holds_homomorphically": false,
+      "operator_is_state_dependent": true,
+      "application_cost_ops": 3346,
+      "logical_transitions_represented": 1,
+      "scf": 1.0,
+      "status": "NON_LINEAR_ALGEBRAIC_DIVERGENCE"
+    }
+  ],
+  "analysis": {
+    "algebraic_ring_conflict": "Transition operators T_Delta must propagate through alternating GF(2) XOR rotations and Z_{2^32} additions with carry. Because (x + Delta) >>> r != (x >>> r) + (Delta >>> r) mod 2^32, the differential operator T_Delta is strictly dependent on the full 256-bit state vector S(n). Precomputing T_Delta requires knowing S(n), which eliminates any computational sharing across distinct nonces.",
+    "state_compression_factor_scf": 1.0,
+    "verdict": "TRANSITION_ALGEBRA_COLLAPSES_TO_FORWARD_EVALUATION"
+  }
+}

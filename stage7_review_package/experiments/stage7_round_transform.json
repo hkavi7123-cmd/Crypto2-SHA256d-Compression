@@ -1,0 +1,26 @@
+{
+  "operator_g2": {
+    "naive_ops": 52,
+    "transformed_ops": 47,
+    "gain": 1.1063829787234043
+  },
+  "operator_g4": {
+    "naive_ops": 104,
+    "transformed_ops": 92,
+    "gain": 1.1304347826086956
+  },
+  "exhaustive_verification": {
+    "w=4": true,
+    "w=8": true,
+    "w=16": true,
+    "w=32": true
+  },
+  "full_32bit_benchmark": {
+    "num_trials": 100000,
+    "t_naive_s": 1.1985330000170507,
+    "t_opt_s": 0.7673298000008799,
+    "speedup": 1.5619528917235799,
+    "g_fundamental": 1.1304347826086956
+  },
+  "kill_gate_decision": "KILL as standalone 10^9 route (gain 1.13x << 10^9), but retain G_k direct stream indexing for combined evaluation."
+}

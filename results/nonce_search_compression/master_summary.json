@@ -1,0 +1,11 @@
+{
+  "stage": "EXACT NONCE-SEARCH COMPRESSION",
+  "authoritative_baseline_ops": 3346,
+  "achieved_compression_ratio_ccr": 1.0,
+  "scaling_exponent_alpha": 1.0,
+  "target_10e9_achieved": false,
+  "exactness_verified": true,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "overall_classification": "SEARCH_SPACE_LINEARITY_CONFIRMED"
+}

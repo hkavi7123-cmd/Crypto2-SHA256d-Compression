@@ -1,0 +1,213 @@
+[
+  {
+    "transformation_id": "STAGE4.TRANS.TYPE_A.INVARIANT",
+    "source_workload_id": "InvariantKernel",
+    "input_signature": "bee94e469d8a3251",
+    "state_signature": "dc937b59892604f5",
+    "dependency_signature": "4446db1dd44beb41",
+    "transformation_type": "TYPE_A",
+    "preconditions": {
+      "invariant_state_valid": true
+    },
+    "transformation_graph": {
+      "shared_node": "I(x)",
+      "residual_op": "ADD(I, p)"
+    },
+    "output_mapping": {
+      "res": "I + p"
+    },
+    "verification_rule": {
+      "type": "EXACT_BITWISE_ZERO_DIFF",
+      "tolerance": 0.0
+    },
+    "costs": {
+      "c_construction": 0.0,
+      "c_storage": 1.0,
+      "c_lookup": 1.0,
+      "c_application": 1.0,
+      "c_verification": 1.0,
+      "c_transfer": 0.0,
+      "c_maintenance": 0.0
+    },
+    "break_even": {
+      "n_break_even": 1,
+      "asymptotic_ccr": 3.0,
+      "asymptotic_mu": 0.3333333333333333
+    },
+    "exactness_class": "EXACT",
+    "provenance": "Stage 4 Type A Invariant Engine",
+    "ledger_operation_ids": [
+      "STAGE4.CACHE.CONSTRUCT.STAGE4.TRANS.TYPE_A.INVARIANT",
+      "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_A.INVARIANT"
+    ]
+  },
+  {
+    "transformation_id": "STAGE4.TRANS.TYPE_B.DELTA",
+    "source_workload_id": "DeltaRecurrenceKernel",
+    "input_signature": "98be7a2eb90ea9e5",
+    "state_signature": "238eb8a1e8a47ac7",
+    "dependency_signature": "ad3a9d0cb6caf268",
+    "transformation_type": "TYPE_B",
+    "preconditions": {
+      "linear_region": true
+    },
+    "transformation_graph": {
+      "base_state": "F(x0)",
+      "step_op": "F(x0) + rate * delta"
+    },
+    "output_mapping": {
+      "res": "base_fx + rate * delta"
+    },
+    "verification_rule": {
+      "type": "EXACT_BITWISE_TOLERANCE",
+      "tolerance": 1e-12
+    },
+    "costs": {
+      "c_construction": 0.0,
+      "c_storage": 2.0,
+      "c_lookup": 1.0,
+      "c_application": 2.0,
+      "c_verification": 1.0,
+      "c_transfer": 0.0,
+      "c_maintenance": 0.0
+    },
+    "break_even": {
+      "n_break_even": 2,
+      "asymptotic_ccr": 1.5,
+      "asymptotic_mu": 0.6666666666666666
+    },
+    "exactness_class": "EXACT",
+    "provenance": "Stage 4 Type B Parameter Delta Engine",
+    "ledger_operation_ids": [
+      "STAGE4.CACHE.CONSTRUCT.STAGE4.TRANS.TYPE_B.DELTA",
+      "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_B.DELTA"
+    ]
+  },
+  {
+    "transformation_id": "STAGE4.TRANS.TYPE_C.PREFIX",
+    "source_workload_id": "PipelinePrefixKernel",
+    "input_signature": "562aa653141c35a5",
+    "state_signature": "dc937b59892604f5",
+    "dependency_signature": "04158848f0c8b4a6",
+    "transformation_type": "TYPE_C",
+    "preconditions": {
+      "shared_data_constant": true
+    },
+    "transformation_graph": {
+      "prefix_node": "P(data)",
+      "residual_op": "P + R_i"
+    },
+    "output_mapping": {
+      "res": "P + R_i"
+    },
+    "verification_rule": {
+      "type": "EXACT_BITWISE_TOLERANCE",
+      "tolerance": 1e-12
+    },
+    "costs": {
+      "c_construction": 0.0,
+      "c_storage": 1.0,
+      "c_lookup": 1.0,
+      "c_application": 1.0,
+      "c_verification": 1.0,
+      "c_transfer": 0.0,
+      "c_maintenance": 0.0
+    },
+    "break_even": {
+      "n_break_even": 1,
+      "asymptotic_ccr": 7.0,
+      "asymptotic_mu": 0.14285714285714285
+    },
+    "exactness_class": "EXACT",
+    "provenance": "Stage 4 Type C Shared Prefix Engine",
+    "ledger_operation_ids": [
+      "STAGE4.CACHE.CONSTRUCT.STAGE4.TRANS.TYPE_C.PREFIX",
+      "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX"
+    ]
+  },
+  {
+    "transformation_id": "STAGE4.TRANS.TYPE_D.COMPOSED",
+    "source_workload_id": "ComposedAffineKernel",
+    "input_signature": "0221079a4a5487dd",
+    "state_signature": "6b9d467369cb5ce9",
+    "dependency_signature": "b8ac294ac74ffb65",
+    "transformation_type": "TYPE_D",
+    "preconditions": {
+      "affine_composition_valid": true
+    },
+    "transformation_graph": {
+      "composed_coefficients": "A=a2*a1, B=a2*b1+b2",
+      "eval": "A*x+B"
+    },
+    "output_mapping": {
+      "res": "A*x+B"
+    },
+    "verification_rule": {
+      "type": "EXACT_BITWISE_TOLERANCE",
+      "tolerance": 1e-12
+    },
+    "costs": {
+      "c_construction": 0.0,
+      "c_storage": 2.0,
+      "c_lookup": 1.0,
+      "c_application": 2.0,
+      "c_verification": 1.0,
+      "c_transfer": 0.0,
+      "c_maintenance": 0.0
+    },
+    "break_even": {
+      "n_break_even": Infinity,
+      "asymptotic_ccr": 0.0,
+      "asymptotic_mu": 1.0
+    },
+    "exactness_class": "EXACT",
+    "provenance": "Stage 4 Type D Composition Engine",
+    "ledger_operation_ids": [
+      "STAGE4.CACHE.CONSTRUCT.STAGE4.TRANS.TYPE_D.COMPOSED",
+      "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_D.COMPOSED"
+    ]
+  },
+  {
+    "transformation_id": "STAGE4.TRANS.TYPE_F.INCREMENTAL",
+    "source_workload_id": "RunningStatisticsKernel",
+    "input_signature": "e3c3893eb354a3ca",
+    "state_signature": "ff3d1a59f5966f76",
+    "dependency_signature": "0a59fd9f308ee132",
+    "transformation_type": "TYPE_F",
+    "preconditions": {
+      "stream_order_monotonic": true
+    },
+    "transformation_graph": {
+      "state": "(count, mean, m2)",
+      "step": "Welford(state, x_new)"
+    },
+    "output_mapping": {
+      "mean": "mean",
+      "var": "m2/count"
+    },
+    "verification_rule": {
+      "type": "NUMERICAL_ABSOLUTE_TOLERANCE",
+      "tolerance": 1e-08
+    },
+    "costs": {
+      "c_construction": 0.0,
+      "c_storage": 3.0,
+      "c_lookup": 1.0,
+      "c_application": 5.0,
+      "c_verification": 1.0,
+      "c_transfer": 0.0,
+      "c_maintenance": 0.0
+    },
+    "break_even": {
+      "n_break_even": 1,
+      "asymptotic_ccr": 28.571428571428573,
+      "asymptotic_mu": 0.035
+    },
+    "exactness_class": "EXACT",
+    "provenance": "Stage 4 Type F Incremental Engine",
+    "ledger_operation_ids": [
+      "STAGE4.CACHE.CONSTRUCT.STAGE4.TRANS.TYPE_F.INCREMENTAL",
+      "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL"
+    ]
+  }
+]

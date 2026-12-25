@@ -1,0 +1,78 @@
+{
+  "platform": "12th Gen Intel Core i5-12450HX",
+  "power_source": "AC_POWER",
+  "summary": {
+    "mean_idle_pkg_watts": 21.54765715804733,
+    "mean_idle_pp0_watts": 14.027987339986248,
+    "mean_idle_pp1_watts": 0.009677617598605658,
+    "mean_idle_uncore_watts": 7.5099922004624755,
+    "mean_uncore_fraction_pct": 37.555112138200215
+  },
+  "states": [
+    {
+      "duration_s": 5.000247999909334,
+      "pkg_joules": 90.8327820024,
+      "pkg_watts": 18.16565538430234,
+      "pp0_joules": 54.3145220028,
+      "pp0_watts": 10.862365627421848,
+      "pp1_joules": 0.0730779984,
+      "pp1_watts": 0.014614874782475803,
+      "uncore_watts": 7.288674882098016,
+      "uncore_fraction_pct": 40.12337968492151,
+      "state": "normal_idle_screen_on",
+      "description": "Standard desktop idle with display active and static UI"
+    },
+    {
+      "duration_s": 5.000440700096078,
+      "pkg_joules": 84.2254449984,
+      "pkg_watts": 16.843604404064163,
+      "pp0_joules": 45.3783880008,
+      "pp0_watts": 9.074877740261593,
+      "pp1_joules": 0.0408699972,
+      "pp1_watts": 0.00817327904702774,
+      "uncore_watts": 7.760553384755542,
+      "uncore_fraction_pct": 46.074184590104785,
+      "state": "network_idle",
+      "description": "Idle state with zero active network traffic"
+    },
+    {
+      "duration_s": 5.0007100000511855,
+      "pkg_joules": 78.7218419988,
+      "pkg_watts": 15.742133016710474,
+      "pp0_joules": 42.2837970012,
+      "pp0_watts": 8.455558710816504,
+      "pp1_joules": 0.039589002,
+      "pp1_watts": 0.007916676231894028,
+      "uncore_watts": 7.278657629662075,
+      "uncore_fraction_pct": 46.23679409858682,
+      "state": "network_active",
+      "description": "Idle CPU with active network stack and packet handling"
+    },
+    {
+      "duration_s": 5.000209300080314,
+      "pkg_joules": 114.3877489992,
+      "pkg_watts": 22.87659218532366,
+      "pp0_joules": 77.1282779976,
+      "pp0_watts": 15.425009908357465,
+      "pp1_joules": 0.0425170008,
+      "pp1_watts": 0.008503044222432267,
+      "uncore_watts": 7.443079232743762,
+      "uncore_fraction_pct": 32.53578667857193,
+      "state": "light_gpu_dwm_active",
+      "description": "Desktop window manager rendering active"
+    },
+    {
+      "duration_s": 10.000311899930239,
+      "pkg_joules": 341.1136469988,
+      "pkg_watts": 34.11030079983601,
+      "pp0_joules": 263.2294569996,
+      "pp0_watts": 26.322124713073826,
+      "pp1_joules": 0.0918050004,
+      "pp1_watts": 0.009180213709198453,
+      "uncore_watts": 7.7789958730529865,
+      "uncore_fraction_pct": 22.805415638816015,
+      "state": "sustained_10s_idle",
+      "description": "Extended 10-second idle measurement for maximum statistical stability"
+    }
+  ]
+}

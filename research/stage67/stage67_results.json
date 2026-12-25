@@ -1,0 +1,150 @@
+{
+  "stage": "Stage 67",
+  "title": "Cross-Header Invariant Discovery",
+  "description": "Tests whether any header-precomputed values or intermediate states are invariant across 6 distinct Bitcoin block headers.",
+  "outcome": "PASS",
+  "hypothesis_status": "FALSIFIED",
+  "universal_constants": {
+    "p1_padding_words": {
+      "W4": "0x80000000",
+      "W5_to_W14": "0x0",
+      "W15": "0x280"
+    },
+    "p1_sigma_constants": {
+      "s0_w4": "0x11002000",
+      "s0_w15": "0xa00055",
+      "s1_w15": "0x1100000"
+    },
+    "p2_padding_words": {
+      "U8": "0x80000000",
+      "U9_to_U14": "0x0",
+      "U15": "0x100"
+    },
+    "p2_sigma_constants": {
+      "s0_w8": "0x11002000",
+      "s0_w15": "0x400022",
+      "s1_w15": "0xa00000"
+    },
+    "kw_p1_const_count": 12,
+    "kw_p2_const_count": 8
+  },
+  "field_uniqueness_across_headers": {
+    "w0": {
+      "unique_values": 6,
+      "out_of": 6,
+      "cross_header_invariant": false
+    },
+    "w1": {
+      "unique_values": 6,
+      "out_of": 6,
+      "cross_header_invariant": false
+    },
+    "w2": {
+      "unique_values": 2,
+      "out_of": 6,
+      "cross_header_invariant": false
+    },
+    "w16": {
+      "unique_values": 6,
+      "out_of": 6,
+      "cross_header_invariant": false
+    },
+    "w17": {
+      "unique_values": 6,
+      "out_of": 6,
+      "cross_header_invariant": false
+    },
+    "k18": {
+      "unique_values": 6,
+      "out_of": 6,
+      "cross_header_invariant": false
+    },
+    "k19": {
+      "unique_values": 6,
+      "out_of": 6,
+      "cross_header_invariant": false
+    },
+    "k31": {
+      "unique_values": 6,
+      "out_of": 6,
+      "cross_header_invariant": false
+    },
+    "k32": {
+      "unique_values": 6,
+      "out_of": 6,
+      "cross_header_invariant": false
+    },
+    "k_r3": {
+      "unique_values": 6,
+      "out_of": 6,
+      "cross_header_invariant": false
+    },
+    "t2_r3": {
+      "unique_values": 6,
+      "out_of": 6,
+      "cross_header_invariant": false
+    },
+    "k_p1r4": {
+      "unique_values": 6,
+      "out_of": 6,
+      "cross_header_invariant": false
+    },
+    "b4_xor_c4": {
+      "unique_values": 6,
+      "out_of": 6,
+      "cross_header_invariant": false
+    },
+    "b4_and_c4": {
+      "unique_values": 6,
+      "out_of": 6,
+      "cross_header_invariant": false
+    },
+    "f4_xor_g4": {
+      "unique_values": 6,
+      "out_of": 6,
+      "cross_header_invariant": false
+    },
+    "k_p1r5": {
+      "unique_values": 6,
+      "out_of": 6,
+      "cross_header_invariant": false
+    },
+    "k_p1r6": {
+      "unique_values": 6,
+      "out_of": 6,
+      "cross_header_invariant": false
+    },
+    "midstate": {
+      "unique_values": 6,
+      "out_of": 6,
+      "cross_header_invariant": false
+    },
+    "s3": {
+      "unique_values": 6,
+      "out_of": 6,
+      "cross_header_invariant": false
+    }
+  },
+  "new_cross_header_invariants_found": [],
+  "midstate_pairwise_hamming_ratio": {
+    "pairs": 15,
+    "mean": 0.48776,
+    "min": 0.421875,
+    "max": 0.535156
+  },
+  "setup_ops_per_header_primitive": 136,
+  "aggregate_summary": {
+    "headers_tested": 6,
+    "total_candidate_evaluations": 24,
+    "canonical_baseline_candidate_ops_primitive": 4592,
+    "stage57_61_64_candidate_ops_primitive": 4233,
+    "additional_ops_saved_beyond_stage64": 0,
+    "total_gross_ops_saved_per_candidate_primitive": 359,
+    "total_reconstruction_mismatches": 0,
+    "total_digest_mismatches": 0,
+    "total_fp_count": 0,
+    "total_fn_count": 0,
+    "exactness_verified": true
+  },
+  "interpretation": "All 19 header-dependent precomputation fields had 6/6 distinct values across the 6 Bitcoin headers (new invariants found: 0). Midstate pairwise Hamming distance averaged 48.78%. Universal padding constants are already pre-folded. Additional arithmetic ops saved beyond Stage 57/61/64: 0 (FALSIFIED)."
+}

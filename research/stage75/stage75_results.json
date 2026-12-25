@@ -1,0 +1,61 @@
+{
+  "stage": "Stage 75",
+  "title": "Final Compression-Bound Audit (Stages 1\u201375, Reconciled)",
+  "description": "Reconciles historical claimed op counts against dynamic instrumented OpCounter measurements across Stage 1\u201375.",
+  "outcome": "PASS",
+  "hypothesis_status": "VERIFIED",
+  "reconciliation": {
+    "historical_claimed_legacy_model": {
+      "canonical_ops": 4688,
+      "stage65_claimed_ops": 4264,
+      "claimed_saved": 424,
+      "claimed_ccf_no_setup": 1.0994371,
+      "claimed_ccf_b4096_stage66": 1.0994269,
+      "claimed_ccf_b4096_stage65": 1.0996915,
+      "note": "Contains manual counting discrepancies in Stage 63/64/65 (KW_P1/P2 rounds counted 24 instead of 25; P1R6 counted 23 instead of 24; P2R1 counted 23 instead of 22; Stage 65 U[16..31] miscounted as 571/572 instead of 588)."
+    },
+    "reconciled_legacy_14_per_word_model": {
+      "canonical_ops": 4688,
+      "stage57_61_64_ops": 4297,
+      "saved": 391,
+      "compression_pct": 8.3404,
+      "ccf": 1.0909937
+    },
+    "strict_primitive_32bit_model_instrumented": {
+      "definition": "add32=xor=and=or=not=shr=rotr=1 (counted dynamically by OpCounter)",
+      "canonical_ops": 4592,
+      "stage57_61_64_ops": 4233,
+      "stage57_61_64_saved": 359,
+      "stage57_61_64_pct": 7.8179,
+      "stage57_61_64_ccf": 1.0848098,
+      "stage70_boolean_min_ops": 3987,
+      "stage70_saved_vs_canonical": 605,
+      "stage70_pct_vs_canonical": 13.1751,
+      "stage70_ccf_vs_canonical": 1.1517432,
+      "setup_ops_per_header": 136
+    },
+    "add32_only_count": {
+      "canonical_add32": 1200,
+      "optimized_add32": 1092,
+      "add32_eliminated": 108,
+      "add32_reduction_pct": 9.0
+    }
+  },
+  "category_separation": {
+    "algorithmic_factorization": "Stages 57/61/62/63/64: 359 primitive ops saved (4,592 -> 4,233, 7.82%, 1.0848x); 108 add32 eliminated (9.00%).",
+    "boolean_gate_minimization": "Stage 70: 246 additional abstract Boolean ops saved (4,233 -> 3,987, total 13.18%, 1.1517x); ISA-dependent on ANDN/SHA-NI.",
+    "energy_efficiency": "Not measured in unprivileged software (requires hardware RAPL/power meter).",
+    "throughput_parallelism": "Benchmarked separately in Stages 86-90 (SIMD/NumPy/multicore).",
+    "memory_optimization": "Profiled separately in Stages 91-92."
+  },
+  "aggregate_summary": {
+    "canonical_ops_primitive": 4592,
+    "stage64_ops_primitive": 4233,
+    "stage70_ops_primitive": 3987,
+    "legacy_claimed_ops": 4264,
+    "legacy_reconciled_ops": 4297,
+    "exactness_verified": true,
+    "total_digest_mismatches": 0
+  },
+  "interpretation": "Audit reconciled Stages 1\u201375 with dynamic OpCounter. Strict primitive model: Canonical 4592 -> S57/61/64 4233 (359 saved, 7.82%, 1.0848x) -> Stage 70 Boolean-minimized 3987 (605 saved, 13.18%, 1.1517x). Modular additions (add32): 1,200 -> 1092 (108 eliminated, 9.00%). Historical Stage 65 claim of 4,264 (424 saved) was overstated by 33 ops in the legacy 14/word model due to manual miscounts. No universal impossibility theorem is claimed; exponential scaling was NOT demonstrated."
+}

@@ -1,0 +1,82 @@
+{
+  "track1_carry_save_algebra": {
+    "num_trials": 10000,
+    "distributive_xor_matches": 3,
+    "distributive_add_matches": 0,
+    "mean_hamming_distance_xor": 15.9662,
+    "mean_hamming_distance_add": 13.9492,
+    "falsified": false
+  },
+  "track2_differential_avalanche": {
+    "num_samples": 200,
+    "round_diffs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      18.68,
+      48.56,
+      80.96,
+      110.65,
+      125.99,
+      128.1,
+      127.57,
+      127.61,
+      127.75,
+      127.84,
+      128.46,
+      128.5,
+      128.59,
+      128.42,
+      128.03
+    ],
+    "sparse_rounds_count": 5,
+    "saturation_round": 9,
+    "round_64_hamming_distance": 128.32
+  },
+  "track3_target_predicate_degrees_of_freedom": {
+    "known_bits_round64": 32,
+    "unknown_bits_round64": 224,
+    "backward_branching_factor": "2^224",
+    "earliest_deterministic_check_round": 61,
+    "filter_efficiency": {
+      "rounds_saved_if_checked_at_r61": 3,
+      "max_possible_theoretical_speedup": 1.0491803278688525
+    }
+  },
+  "track4_matrix_rank_expansion_gf2": {
+    "candidate_count_N": 256,
+    "state_dimension": 256,
+    "ranks_by_round": {
+      "round_0": 1,
+      "round_1": 1,
+      "round_2": 1,
+      "round_3": 1,
+      "round_4": 16,
+      "round_5": 63,
+      "round_6": 127,
+      "round_7": 191,
+      "round_8": 247,
+      "round_9": 256,
+      "round_10": 255,
+      "round_11": 256,
+      "round_12": 255,
+      "round_13": 255,
+      "round_14": 256,
+      "round_15": 255,
+      "round_16": 255
+    },
+    "full_rank_achieved_round": 9
+  },
+  "track5_bitslice_vs_shani_comparison": {
+    "bitwise_ops_per_32bit_add": 145,
+    "total_bitwise_ops_sha256d": 180496,
+    "bitsliced_inst_per_candidate_avx2": 705.06,
+    "bitsliced_inst_per_candidate_avx512": 352.53,
+    "hardware_shani_inst_per_candidate": 32.0,
+    "shani_speedup_vs_avx2_bitslicing": 22.03,
+    "shani_speedup_vs_avx512_bitslicing": 11.02,
+    "verdict": "Hardware SHA-NI is physically 11x to 22x denser and more efficient than software bitslicing."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "description": "Deterministic Known Bitcoin Block Header Vectors for Integration Verification",
+  "block_vectors": [
+    {
+      "height": 0,
+      "name": "Genesis Block",
+      "version": 1,
+      "prev_block_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "merkle_root": "3ba3edfd7a7b12b27ac72c3e67768f617fc81bc3888a51323a9fb8aa4b1e5e4a",
+      "timestamp": 1231006505,
+      "nbits": 486604799,
+      "nonce": 2083236893,
+      "expected_hash_hex": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+      "header80_hex": "0100000000000000000000000000000000000000000000000000000000000000000000003ba3edfd7a7b12b27ac72c3e67768f617fc81bc3888a51323a9fb8aa4b1e5e4a29ab5f49ffff001d1dac2b7c"
+    },
+    {
+      "height": 1,
+      "name": "Block 1",
+      "version": 1,
+      "prev_block_hash": "6fe28c0ab6f1b372c1a6a246ae63f74f931e8365e15a089c68d6190000000000",
+      "merkle_root": "982051fd1e4ba744bbbe680e1fee14677ba1a3c3540bf7b1cdb606e857233e0e",
+      "timestamp": 1231469665,
+      "nbits": 486604799,
+      "nonce": 2573394689,
+      "expected_hash_hex": "00000000839a8e6886ab5951d76f411475428afc90947ee320161bbf18eb6048",
+      "header80_hex": "010000006fe28c0ab6f1b372c1a6a246ae63f74f931e8365e15a089c68d6190000000000982051fd1e4ba744bbbe680e1fee14677ba1a3c3540bf7b1cdb606e857233e0e61bc6649ffff001d01e36299"
+    },
+    {
+      "height": 2,
+      "name": "Block 2",
+      "version": 1,
+      "prev_block_hash": "55bd840a78798ad0da853f68974f3d183e2bd1db6a842c1feecf222a00000000",
+      "merkle_root": "ff104ccb05421ab93e63f8c3ce5c2c2e9dbb37de2764b3a3175c8166562cac7d",
+      "timestamp": 1231731025,
+      "nbits": 486604799,
+      "nonce": 1889418792,
+      "expected_hash_hex": "00000000d1145790a8694403d4063f323d499e655c83426834d4ce2f8dd4a2ee",
+      "header80_hex": "0100000055bd840a78798ad0da853f68974f3d183e2bd1db6a842c1feecf222a00000000ff104ccb05421ab93e63f8c3ce5c2c2e9dbb37de2764b3a3175c8166562cac7d51b96a49ffff001d283e9e70"
+    },
+    {
+      "height": 3,
+      "name": "Block 3",
+      "version": 1,
+      "prev_block_hash": "7de867cc8adc5cc8fb6b898ca4462cf9fd667d7830a275277447e60800000000",
+      "merkle_root": "338f121232e169d3100edd82004dc2a1f0e1f030c6c488fa61eafa930b0528fe",
+      "timestamp": 1232346882,
+      "nbits": 486604799,
+      "nonce": 2595206198,
+      "expected_hash_hex": "00000000c937983704a73af28acdec37b049d214adbda81d7e2a3dd146f6ed09",
+      "header80_hex": "010000007de867cc8adc5cc8fb6b898ca4462cf9fd667d7830a275277447e60800000000338f121232e169d3100edd82004dc2a1f0e1f030c6c488fa61eafa930b0528fe021f7449ffff001d36b4af9a"
+    },
+    {
+      "height": 4,
+      "name": "Block 4",
+      "version": 1,
+      "prev_block_hash": "a7c3299ed2475e1d6ea5ed18d5bfe243224add249cce99c5c67cc9fb00000000",
+      "merkle_root": "601c73862a0a7238e376f497783c8ecca2cf61a4f002ec8898024230787f399c",
+      "timestamp": 1238988213,
+      "nbits": 486604799,
+      "nonce": 2145410362,
+      "expected_hash_hex": "0000000099c744455f58e6c6e98b671e1bf7f37346bfd4cf5d0274ad8ee660cb",
+      "header80_hex": "01000000a7c3299ed2475e1d6ea5ed18d5bfe243224add249cce99c5c67cc9fb00000000601c73862a0a7238e376f497783c8ecca2cf61a4f002ec8898024230787f399cb575d949ffff001d3a5de07f"
+    },
+    {
+      "height": 170,
+      "name": "Block 170",
+      "version": 1,
+      "prev_block_hash": "50120119172a610421a6c3011dd330d9df07b63616c2cc1f1cd0020000000000",
+      "merkle_root": "665d39d320961438e074cb8538e1149b52c475b47e4d9b65c19d864941a59155",
+      "timestamp": 1291471943,
+      "nbits": 437430451,
+      "nonce": 2900867883,
+      "expected_hash_hex": "bda70d7ecdf60f6ca4cffd40ab144a003d5029982a35d70f3b3769f13e834d1e",
+      "header80_hex": "0100000050120119172a610421a6c3011dd330d9df07b63616c2cc1f1cd0020000000000665d39d320961438e074cb8538e1149b52c475b47e4d9b65c19d864941a59155474cfa4cb3a8121a2bbbe7ac"
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "stage": "Next Stage \u2014 Computational Work Compression Discovery",
+  "authoritative_baseline": 3346,
+  "overall_classification": "NO_MEANINGFUL_COMPRESSION",
+  "target_10e9_status": "NOT_ACHIEVED (CCR = 1.0000x)",
+  "track_g_homomorphism": {
+    "tested_widths": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      24,
+      32
+    ],
+    "commutativity": {
+      "k_1": {
+        "projection_width": 1,
+        "add_error_rate": 0.0,
+        "xor_error_rate": 0.0,
+        "ch_error_rate": 0.0,
+        "maj_error_rate": 0.0,
+        "rotr_error_rate": 0.495,
+        "sigma0_error_rate": 0.494,
+        "commutes_exactly": false
+      },
+      "k_2": {
+        "projection_width": 2,
+        "add_error_rate": 0.0,
+        "xor_error_rate": 0.0,
+        "ch_error_rate": 0.0,
+        "maj_error_rate": 0.0,
+        "rotr_error_rate": 0.747,
+        "sigma0_error_rate": 0.74,
+        "commutes_exactly": false
+      },
+      "k_4": {
+        "projection_width": 4,
+        "add_error_rate": 0.0,
+        "xor_error_rate": 0.0,
+        "ch_error_rate": 0.0,
+        "maj_error_rate": 0.0,
+        "rotr_error_rate": 0.937,
+        "sigma0_error_rate": 0.929,
+        "commutes_exactly": false
+      },
+      "k_8": {
+        "projection_width": 8,
+        "add_error_rate": 0.0,
+        "xor_error_rate": 0.0,
+        "ch_error_rate": 0.0,
+        "maj_error_rate": 0.0,
+        "rotr_error_rate": 0.996,
+        "sigma0_error_rate": 0.993,
+        "commutes_exactly": false
+      },
+      "k_16": {
+        "projection_width": 16,
+        "add_error_rate": 0.0,
+        "xor_error_rate": 0.0,
+        "ch_error_rate": 0.0,
+        "maj_error_rate": 0.0,
+        "rotr_error_rate": 0.994,
+        "sigma0_error_rate": 1.0,
+        "commutes_exactly": false
+      },
+      "k_24": {
+        "projection_width": 24,
+        "add_error_rate": 0.0,
+        "xor_error_rate": 0.0,
+        "ch_error_rate": 0.0,
+        "maj_error_rate": 0.0,
+        "rotr_error_rate": 0.988,
+        "sigma0_error_rate": 0.993,
+        "commutes_exactly": false
+      },
+      "k_32": {
+        "projection_width": 32,
+        "add_error_rate": 0.0,
+        "xor_error_rate": 0.0,
+        "ch_error_rate": 0.0,
+        "maj_error_rate": 0.0,
+        "rotr_error_rate": 0.0,
+        "sigma0_error_rate": 0.0,
+        "commutes_exactly": true
+      }
+    },
+    "error_propagation": {
+      "round_bit_error_rates": {
+        "4": [
+          0.525,
+          0.505,
+          0.52,
+          0.52,
+          0.5,
+          0.52,
+          0.525,
+          0.48,
+          0.48,
+          0.51,
+          0.47,
+          0.53,
+          0.5,
+          0.47,
+          0.505,
+          0.49
+        ],
+        "8": [
+          0.445,
+          0.495,
+          0.4975,
+          0.4975,
+          0.49,
+          0.4925,
+          0.48,
+          0.485,
+          0.515,
+          0.5475,
+          0.5125,
+          0.4425,
+          0.5025,
+          0.4875,
+          0.5075,
+          0.46
+        ],
+        "16": [
+          0.4913,
+          0.5,
+          0.5175,
+          0.5012,
+          0.4625,
+          0.4763,
+          0.4913,
+          0.5088,
+          0.5075,
+          0.5188,
+          0.5012,
+          0.5425,
+          0.4938,
+          0.5,
+          0.49,
+          0.5038
+        ],
+        "24": [
+          0.3683,
+          0.3733,
+          0.4225,
+          0.4058,
+          0.3517,
+          0.38,
+          0.37,
+          0.3933,
+          0.3533,
+          0.3483,
+          0.3675,
+          0.3508,
+          0.4225,
+          0.3425,
+          0.3758,
+          0.3808
+        ],
+        "32": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "conclusion": "Rotation mixing across MSB/LSB boundaries destroys homomorphism for all k < 32"
+    },
+    "soundness": {
+      "k_4": {
+        "width": 4,
+        "candidates_tested": 1000,
+        "true_qualifiers": 0,
+        "false_negatives": 0,
+        "false_positives": 1000,
+        "sound": true,
+        "exact": false
+      },
+      "k_8": {
+        "width": 8,
+        "candidates_tested": 1000,
+        "true_qualifiers": 0,
+        "false_negatives": 0,
+        "false_positives": 1000,
+        "sound": true,
+        "exact": false
+      },
+      "k_16": {
+        "width": 16,
+        "candidates_tested": 1000,
+        "true_qualifiers": 0,
+        "false_negatives": 0,
+        "false_positives": 1000,
+        "sound": true,
+        "exact": false
+      },
+      "k_32": {
+        "width": 32,
+        "candidates_tested": 1000,
+        "true_qualifiers": 0,
+        "false_negatives": 0,
+        "false_positives": 1000,
+        "sound": true,
+        "exact": false
+      }
+    },
+    "accounting": {
+      "track": "Track G \u2014 Computational Homomorphism",
+      "ensemble_size": 1024,
+      "c_baseline": 3426304,
+      "c_projection": 2048,
+      "c_verification": 3426304,
+      "c_total": 3428352,
+      "ccr": 0.9994,
+      "marginal_cost": 1.0006,
+      "status": "OVERHEAD_DOMINATED_AND_EXACTNESS_VIOLATION"
+    }
+  },
+  "tracks_c_and_e_interval": {
+    "expansion_trace": {
+      "interval_size": 16,
+      "trace": [
+        {
+          "round": 3,
+          "w3_low": "0x10000000",
+          "w3_high": "0x1000000f",
+          "initial_width": 16,
+          "width_ratio": 3.725290298461914e-09
+        },
+        {
+          "round": 4,
+          "action": "Sigma1 rotation of nonce-dependent E4",
+          "low": "0x0",
+          "high": "0xffffffff",
+          "width": 4294967296,
+          "width_ratio": 1.0,
+          "collapsed_to_full_domain": true
+        },
+        {
+          "round": 5,
+          "action": "Addition with rotated full-domain term",
+          "low": "0x0",
+          "high": "0xffffffff",
+          "width": 4294967296,
+          "width_ratio": 1.0,
+          "collapsed_to_full_domain": true
+        }
+      ],
+      "collapse_round": 4,
+      "retained_precision_beyond_round_4": 0.0
+    },
+    "soundness": {
+      "intervals_tested": 100,
+      "interval_size": 16,
+      "total_candidates": 1600,
+      "intervals_rejected": 0,
+      "pruning_coverage": 0.0,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "sound": true,
+      "decision": "ZERO_PRUNING_POWER_DUE_TO_EXPONENTIAL_BOUND_COLLAPSE"
+    },
+    "accounting": {
+      "track": "Track C & E \u2014 Collective Interval Certificate",
+      "ensemble_size": 1024,
+      "interval_size": 16,
+      "c_baseline": 3426304,
+      "c_certificate": 3072,
+      "c_verification": 3426304,
+      "c_total": 3429376,
+      "ccr": 0.9991,
+      "marginal_cost": 1.0009,
+      "status": "OVERHEAD_DOMINATED_ZERO_SAVINGS"
+    }
+  },
+  "tracks_b_d_f_h_work_quantum": {
+    "shared_pool_identified": 146,
+    "power_law_fit": {
+      "alpha": 1.0,
+      "scaling_coefficient_a": 3346.0,
+      "is_sublinear": false
+    },
+    "scaling_summary": [
+      {
+        "ensemble_size": 2,
+        "c_independent": 6692,
+        "c_shared_pool_identified": 146,
+        "c_shared_already_in_baseline": 146,
+        "c_new_shared_credit": 0,
+        "c_residual_per_candidate": 3346,
+        "c_overhead": 3,
+        "c_total_physical": 6692,
+        "ccr": 1.0,
+        "status": "BASELINE_INTEGRATED_NO_NEW_SAVINGS",
+        "marginal_cost_mu": 1.0
+      },
+      {
+        "ensemble_size": 4,
+        "c_independent": 13384,
+        "c_shared_pool_identified": 146,
+        "c_shared_already_in_baseline": 146,
+        "c_new_shared_credit": 0,
+        "c_residual_per_candidate": 3346,
+        "c_overhead": 6,
+        "c_total_physical": 13384,
+        "ccr": 1.0,
+        "status": "BASELINE_INTEGRATED_NO_NEW_SAVINGS",
+        "marginal_cost_mu": 1.0
+      },
+      {
+        "ensemble_size": 16,
+        "c_independent": 53536,
+        "c_shared_pool_identified": 146,
+        "c_shared_already_in_baseline": 146,
+        "c_new_shared_credit": 0,
+        "c_residual_per_candidate": 3346,
+        "c_overhead": 24,
+        "c_total_physical": 53536,
+        "ccr": 1.0,
+        "status": "BASELINE_INTEGRATED_NO_NEW_SAVINGS",
+        "marginal_cost_mu": 1.0
+      },
+      {
+        "ensemble_size": 256,
+        "c_independent": 856576,
+        "c_shared_pool_identified": 146,
+        "c_shared_already_in_baseline": 146,
+        "c_new_shared_credit": 0,
+        "c_residual_per_candidate": 3346,
+        "c_overhead": 384,
+        "c_total_physical": 856576,
+        "ccr": 1.0,
+        "status": "BASELINE_INTEGRATED_NO_NEW_SAVINGS",
+        "marginal_cost_mu": 1.0
+      },
+      {
+        "ensemble_size": 4096,
+        "c_independent": 13705216,
+        "c_shared_pool_identified": 146,
+        "c_shared_already_in_baseline": 146,
+        "c_new_shared_credit": 0,
+        "c_residual_per_candidate": 3346,
+        "c_overhead": 6144,
+        "c_total_physical": 13705216,
+        "ccr": 1.0,
+        "status": "BASELINE_INTEGRATED_NO_NEW_SAVINGS",
+        "marginal_cost_mu": 1.0
+      },
+      {
+        "ensemble_size": 65536,
+        "c_independent": 219283456,
+        "c_shared_pool_identified": 146,
+        "c_shared_already_in_baseline": 146,
+        "c_new_shared_credit": 0,
+        "c_residual_per_candidate": 3346,
+        "c_overhead": 98304,
+        "c_total_physical": 219283456,
+        "ccr": 1.0,
+        "status": "BASELINE_INTEGRATED_NO_NEW_SAVINGS",
+        "marginal_cost_mu": 1.0
+      }
+    ]
+  },
+  "weak_hardware_profile": {
+    "hardware_specs": {
+      "os_caption": "Windows 11 (10.0.26200)",
+      "cpu_model": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+      "cpu_architecture": "AMD64",
+      "physical_cores": 6,
+      "logical_processors": 12,
+      "total_ram_gb": 11.71,
+      "available_ram_gb": 1.38,
+      "python_version": "3.14.3"
+    },
+    "benchmark_results": {
+      "candidates_evaluated": 10000,
+      "baseline": {
+        "wall_clock_seconds": 0.02,
+        "hash_rate_hps": 499303.47,
+        "memory_delta_bytes": 0,
+        "logical_operations": 33460000
+      },
+      "transformed_pipeline": {
+        "wall_clock_seconds": 0.0133,
+        "hash_rate_hps": 749675.77,
+        "memory_delta_bytes": 0,
+        "logical_operations": 33460000
+      },
+      "comparative_metrics": {
+        "wall_clock_speedup": 1.5014,
+        "computational_compression_factor_ccr": 1.0,
+        "physical_work_reduction": 0,
+        "classification": "EXECUTION_SPEEDUP_ONLY"
+      }
+    }
+  }
+}

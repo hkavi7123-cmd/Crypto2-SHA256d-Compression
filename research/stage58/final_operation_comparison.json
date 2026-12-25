@@ -1,0 +1,43 @@
+{
+  "stage": "STAGE 58 — FINAL CROSS-STAGE SYNTHESIS AND VALIDATION",
+  "baseline_canonical_sha256d": {
+    "chunk1_midstate_work": 2344,
+    "chunk2_schedule_work": 672,
+    "chunk2_round_work": 1664,
+    "chunk2_feed_forward": 8,
+    "pass2_schedule_work": 672,
+    "pass2_round_work": 1664,
+    "pass2_feed_forward": 8,
+    "total_ops_per_candidate": 4688,
+    "ops_per_compression": 2344
+  },
+  "stage55_56_first_order_factorization": {
+    "first_order_setup_ops_per_header": 28,
+    "chunk2_schedule_ops_per_candidate": 644,
+    "gross_ops_eliminated_per_candidate": 28,
+    "net_ops_eliminated_512_candidates": 14224,
+    "net_ops_eliminated_32736_candidates": 914928,
+    "max_engine_ccf": 1.0060048947708091,
+    "asymptotic_alpha": 0.9940309487538059
+  },
+  "stage57_second_order_factorization": {
+    "first_order_setup_ops_per_header": 28,
+    "second_order_setup_ops_per_header": 29,
+    "total_setup_ops_per_header": 57,
+    "chunk2_schedule_ops_per_candidate": 521,
+    "gross_ops_eliminated_per_candidate": 151,
+    "net_ops_eliminated_512_candidates": 77198,
+    "net_ops_eliminated_32736_candidates": 4941426,
+    "max_engine_ccf": 1.033274538034181,
+    "asymptotic_alpha": 0.967797001852493,
+    "improvement_factor_over_stage56": 5.392857142857143
+  },
+  "historical_baseline_reconciliation": {
+    "stage10_audit_baseline": 3472,
+    "stage13_14_combined_baseline": 3346,
+    "stage17_20_baseline": 3088,
+    "stage29_baseline": 3000,
+    "stage40_42_baseline": 2454,
+    "canonical_full_pipeline_baseline": 4688
+  }
+}

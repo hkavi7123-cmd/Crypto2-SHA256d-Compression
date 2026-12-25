@@ -1,0 +1,191 @@
+{
+  "experiment": "EXPERIMENT_A_BIT_SLICED_SHA256D",
+  "validation": {
+    "real_block_results": {
+      "Genesis_Block": {
+        "winning_nonce": 2083236893,
+        "digest_match": true,
+        "pow_valid": true,
+        "target": "0xffff0000000000000000000000000000000000000000000000000000"
+      },
+      "Block_1": {
+        "winning_nonce": 2573394689,
+        "digest_match": true,
+        "pow_valid": true,
+        "target": "0xffff0000000000000000000000000000000000000000000000000000"
+      },
+      "Block_2": {
+        "winning_nonce": 1889418792,
+        "digest_match": true,
+        "pow_valid": true,
+        "target": "0xffff0000000000000000000000000000000000000000000000000000"
+      },
+      "Block_3": {
+        "winning_nonce": 2595206198,
+        "digest_match": true,
+        "pow_valid": true,
+        "target": "0xffff0000000000000000000000000000000000000000000000000000"
+      },
+      "Block_4": {
+        "winning_nonce": 2145410362,
+        "digest_match": true,
+        "pow_valid": true,
+        "target": "0xffff0000000000000000000000000000000000000000000000000000"
+      }
+    },
+    "boundary_cases_tested": 12,
+    "boundary_mismatches": 0,
+    "random_nonces_tested": 10000,
+    "random_mismatches": 0,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "exactness_status": "VERIFIED (FP=0, FN=0, mismatches=0)"
+  },
+  "ripple_adder_gates": 157,
+  "prefix_kogge_stone_gates": 482,
+  "total_circuit_gates": 245744,
+  "baseline_scalar_workload": 3346,
+  "scaling_summary": [
+    {
+      "N": 32,
+      "scalar_baseline_total": 107072,
+      "bitslice_vector_gates_total": 245744,
+      "bitslice_logical_gates_per_candidate": 245744,
+      "bitslice_vector_ops_per_cand": 7679.5,
+      "wall_clock_seconds": 0.014980099978856742,
+      "wall_clock_ms": 14.980099978856742,
+      "throughput_cands_per_sec": 2136.167318320007,
+      "amortization_factor_A_N": 0.43570544957353996,
+      "cost_ratio_R_N": 2.2951285116557085,
+      "exact_match": true,
+      "metric_clarification": "The bit-sliced gate metric is a separate implementation-level metric and is not directly interchangeable with the canonical 3346-operation ledger."
+    },
+    {
+      "N": 64,
+      "scalar_baseline_total": 214144,
+      "bitslice_vector_gates_total": 245744,
+      "bitslice_logical_gates_per_candidate": 245744,
+      "bitslice_vector_ops_per_cand": 3839.75,
+      "wall_clock_seconds": 0.014585800003260374,
+      "wall_clock_ms": 14.585800003260374,
+      "throughput_cands_per_sec": 4387.829257613161,
+      "amortization_factor_A_N": 0.8714108991470799,
+      "cost_ratio_R_N": 1.1475642558278543,
+      "exact_match": true,
+      "metric_clarification": "The bit-sliced gate metric is a separate implementation-level metric and is not directly interchangeable with the canonical 3346-operation ledger."
+    },
+    {
+      "N": 128,
+      "scalar_baseline_total": 428288,
+      "bitslice_vector_gates_total": 245744,
+      "bitslice_logical_gates_per_candidate": 245744,
+      "bitslice_vector_ops_per_cand": 1919.875,
+      "wall_clock_seconds": 0.014874899992719293,
+      "wall_clock_ms": 14.874899992719293,
+      "throughput_cands_per_sec": 8605.099870429463,
+      "amortization_factor_A_N": 1.7428217982941598,
+      "cost_ratio_R_N": 0.5737821279139271,
+      "exact_match": true,
+      "metric_clarification": "The bit-sliced gate metric is a separate implementation-level metric and is not directly interchangeable with the canonical 3346-operation ledger."
+    },
+    {
+      "N": 256,
+      "scalar_baseline_total": 856576,
+      "bitslice_vector_gates_total": 245744,
+      "bitslice_logical_gates_per_candidate": 245744,
+      "bitslice_vector_ops_per_cand": 959.9375,
+      "wall_clock_seconds": 0.017849600000772625,
+      "wall_clock_ms": 17.849600000772625,
+      "throughput_cands_per_sec": 14342.058084714445,
+      "amortization_factor_A_N": 3.4856435965883197,
+      "cost_ratio_R_N": 0.28689106395696357,
+      "exact_match": true,
+      "metric_clarification": "The bit-sliced gate metric is a separate implementation-level metric and is not directly interchangeable with the canonical 3346-operation ledger."
+    },
+    {
+      "N": 512,
+      "scalar_baseline_total": 1713152,
+      "bitslice_vector_gates_total": 245744,
+      "bitslice_logical_gates_per_candidate": 245744,
+      "bitslice_vector_ops_per_cand": 479.96875,
+      "wall_clock_seconds": 0.02661130001069978,
+      "wall_clock_ms": 26.61130001069978,
+      "throughput_cands_per_sec": 19239.9469320979,
+      "amortization_factor_A_N": 6.971287193176639,
+      "cost_ratio_R_N": 0.14344553197848178,
+      "exact_match": true,
+      "metric_clarification": "The bit-sliced gate metric is a separate implementation-level metric and is not directly interchangeable with the canonical 3346-operation ledger."
+    },
+    {
+      "N": 1024,
+      "scalar_baseline_total": 3426304,
+      "bitslice_vector_gates_total": 245744,
+      "bitslice_logical_gates_per_candidate": 245744,
+      "bitslice_vector_ops_per_cand": 239.984375,
+      "wall_clock_seconds": 0.04054289998020977,
+      "wall_clock_ms": 40.54289998020977,
+      "throughput_cands_per_sec": 25257.196710147666,
+      "amortization_factor_A_N": 13.942574386353279,
+      "cost_ratio_R_N": 0.07172276598924089,
+      "exact_match": true,
+      "metric_clarification": "The bit-sliced gate metric is a separate implementation-level metric and is not directly interchangeable with the canonical 3346-operation ledger."
+    },
+    {
+      "N": 2048,
+      "scalar_baseline_total": 6852608,
+      "bitslice_vector_gates_total": 245744,
+      "bitslice_logical_gates_per_candidate": 245744,
+      "bitslice_vector_ops_per_cand": 119.9921875,
+      "wall_clock_seconds": 0.07704150001518428,
+      "wall_clock_ms": 77.04150001518428,
+      "throughput_cands_per_sec": 26583.075350250903,
+      "amortization_factor_A_N": 27.885148772706557,
+      "cost_ratio_R_N": 0.035861382994620446,
+      "exact_match": true,
+      "metric_clarification": "The bit-sliced gate metric is a separate implementation-level metric and is not directly interchangeable with the canonical 3346-operation ledger."
+    },
+    {
+      "N": 4096,
+      "scalar_baseline_total": 13705216,
+      "bitslice_vector_gates_total": 245744,
+      "bitslice_logical_gates_per_candidate": 245744,
+      "bitslice_vector_ops_per_cand": 59.99609375,
+      "wall_clock_seconds": 0.17622629995457828,
+      "wall_clock_ms": 176.22629995457828,
+      "throughput_cands_per_sec": 23242.841738467698,
+      "amortization_factor_A_N": 55.770297545413115,
+      "cost_ratio_R_N": 0.017930691497310223,
+      "exact_match": true,
+      "metric_clarification": "The bit-sliced gate metric is a separate implementation-level metric and is not directly interchangeable with the canonical 3346-operation ledger."
+    },
+    {
+      "N": 8192,
+      "scalar_baseline_total": 27410432,
+      "bitslice_vector_gates_total": 245744,
+      "bitslice_logical_gates_per_candidate": 245744,
+      "bitslice_vector_ops_per_cand": 29.998046875,
+      "wall_clock_seconds": 0.436594300030265,
+      "wall_clock_ms": 436.594300030265,
+      "throughput_cands_per_sec": 18763.41491272819,
+      "amortization_factor_A_N": 111.54059509082623,
+      "cost_ratio_R_N": 0.008965345748655111,
+      "exact_match": true,
+      "metric_clarification": "The bit-sliced gate metric is a separate implementation-level metric and is not directly interchangeable with the canonical 3346-operation ledger."
+    },
+    {
+      "N": 16384,
+      "scalar_baseline_total": 54820864,
+      "bitslice_vector_gates_total": 245744,
+      "bitslice_logical_gates_per_candidate": 245744,
+      "bitslice_vector_ops_per_cand": 14.9990234375,
+      "wall_clock_seconds": 1.1789058999856934,
+      "wall_clock_ms": 1178.9058999856934,
+      "throughput_cands_per_sec": 13897.631694097747,
+      "amortization_factor_A_N": 223.08119018165246,
+      "cost_ratio_R_N": 0.004482672874327556,
+      "exact_match": true,
+      "metric_clarification": "The bit-sliced gate metric is a separate implementation-level metric and is not directly interchangeable with the canonical 3346-operation ledger."
+    }
+  ],
+  "verdict": "HARDWARE_SIMD_SPEEDUP_WITHOUT_ALGORITHMIC_REDUCTION"
+}

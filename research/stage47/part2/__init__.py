@@ -1,0 +1,1 @@
+"""Stage 47 Part 2: early-exit computational predicate test."""

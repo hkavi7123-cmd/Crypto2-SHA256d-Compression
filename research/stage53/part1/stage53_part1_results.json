@@ -1,0 +1,51 @@
+{
+  "aggregate": {
+    "CCF": 0.3957780931642183,
+    "FN": 0,
+    "FP": 0,
+    "alpha_measured": null,
+    "candidate_trace_generation_work": 2404944,
+    "candidates_tested": 512,
+    "canonical_oracle_verification_work": 3604992,
+    "digest_state_mismatches": 0,
+    "exact": true,
+    "exact_state_equivalence_groups": 66560,
+    "groups_containing_gt_1_candidate": 0,
+    "headers_tested": 2,
+    "largest_equivalence_group": 1,
+    "predicate_mismatches": 0,
+    "same_model_canonical_baseline_work": 2404944,
+    "sha256_operations_actually_eliminated": 0,
+    "sha256_operations_theoretically_eliminated": 0,
+    "total_candidates_in_reusable_groups": 0,
+    "total_experimental_work": 6076496,
+    "transition_points_checked": 66560,
+    "transition_state_grouping_work": 66560
+  },
+  "header_results": [
+    {
+      "candidates_count": 256,
+      "digest_mismatches": 0,
+      "distinct_checkpoint_slots": 130,
+      "groups_gt_1": 0,
+      "largest_equivalence_group": 1,
+      "reusable_candidates_count": 0,
+      "state_equivalence_groups": 33280,
+      "template_name": "genesis",
+      "transition_checkpoints_checked": 33280
+    },
+    {
+      "candidates_count": 256,
+      "digest_mismatches": 0,
+      "distinct_checkpoint_slots": 130,
+      "groups_gt_1": 0,
+      "largest_equivalence_group": 1,
+      "reusable_candidates_count": 0,
+      "state_equivalence_groups": 33280,
+      "template_name": "block1",
+      "transition_checkpoints_checked": 33280
+    }
+  ],
+  "interpretation": "Tested 512 candidates across 130 round/transition checkpoints (66,560 state evaluations). Zero candidates reach an identical complete intermediate state (registers + remaining schedule). Zero SHA-256 operations were theoretically or actually eliminated. CCF = 0.395778.",
+  "stage": "STAGE 53 PART 1 \u2014 EXACT STATE-TRANSITION EQUIVALENCE TEST"
+}

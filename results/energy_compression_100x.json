@@ -1,0 +1,41 @@
+{
+  "status": "COMPLETED",
+  "timestamp": "2026-09-29 20:38:16",
+  "hardware": {
+    "cpu": "12th Gen Intel Core i5-12450HX",
+    "cores": "4 Golden Cove P-cores + 4 Gracemont E-cores (12 threads)",
+    "os": "Windows 11 Enterprise",
+    "rapl_sensor": "\\Energy Meter(rapl_package0_pkg)\\Energy"
+  },
+  "exactness": {
+    "passed": true,
+    "total_tested": 271,
+    "mismatches": 0,
+    "false_positives": 0,
+    "false_negatives": 0
+  },
+  "baseline": {
+    "name": "Original Baseline (Frozen Ref)",
+    "joules_per_output": 1.405988e-05,
+    "reference_file": "results/BASELINE_71_798X.json"
+  },
+  "target": {
+    "target_joules_per_output": 1.405988e-07,
+    "target_compression": 100.0
+  },
+  "best_result": {
+    "name": "Batch-Sweep N=10000000",
+    "batch_size": 10000000,
+    "median_joules_per_output": 1.7257510008e-07,
+    "min_joules_per_output": 1.4234349996e-07,
+    "compression_ratio_median": 81.4710812480034,
+    "compression_ratio_peak": 98.77430303421633,
+    "energy_reduction_percent": 98.77257060458552,
+    "improvement_over_71_798x": 1.1347250084688667,
+    "mean_power_watts": 17.221435828888282,
+    "mean_throughput_mops": 97.63200565485863,
+    "trials_count": 10
+  },
+  "target_status": "100X NOT YET ACHIEVED",
+  "remaining_gap_factor": 1.2274293954144702
+}

@@ -1,0 +1,82 @@
+{
+  "timestamp": "20261002_213521",
+  "hardware": "Intel Core i5-12450HX (4 E-cores, affinity 0x0F00)",
+  "scaling_exponent_alpha": 1.0000000000000002,
+  "prefactor_beta": 2466.1400000000017,
+  "is_sublinear": false,
+  "verdict": "STRICTLY LINEAR SCALING (alpha = 1.000000) \u2014 Sublinear exact PoW is mathematically bounded by SHA-256 full diffusion.",
+  "sweep_points": [
+    {
+      "log2_N": 10,
+      "N": 1024,
+      "elapsed_seconds": 0.0004313,
+      "hashrate_mhs": 2.3742174820310686,
+      "total_physical_ops": 2525327.36,
+      "ops_per_candidate": 2466.14,
+      "ccf_vs_3472": 1.4079
+    },
+    {
+      "log2_N": 12,
+      "N": 4096,
+      "elapsed_seconds": 0.0008064,
+      "hashrate_mhs": 5.079365079365079,
+      "total_physical_ops": 10101309.44,
+      "ops_per_candidate": 2466.14,
+      "ccf_vs_3472": 1.4079
+    },
+    {
+      "log2_N": 14,
+      "N": 16384,
+      "elapsed_seconds": 0.001085,
+      "hashrate_mhs": 15.100460829493088,
+      "total_physical_ops": 40405237.76,
+      "ops_per_candidate": 2466.14,
+      "ccf_vs_3472": 1.4079
+    },
+    {
+      "log2_N": 16,
+      "N": 65536,
+      "elapsed_seconds": 0.0015737,
+      "hashrate_mhs": 41.64453199466226,
+      "total_physical_ops": 161620951.04,
+      "ops_per_candidate": 2466.14,
+      "ccf_vs_3472": 1.4079
+    },
+    {
+      "log2_N": 18,
+      "N": 262144,
+      "elapsed_seconds": 0.0058199,
+      "hashrate_mhs": 45.04269832814997,
+      "total_physical_ops": 646483804.16,
+      "ops_per_candidate": 2466.14,
+      "ccf_vs_3472": 1.4079
+    },
+    {
+      "log2_N": 20,
+      "N": 1048576,
+      "elapsed_seconds": 0.0266047,
+      "hashrate_mhs": 39.41318639187813,
+      "total_physical_ops": 2585935216.64,
+      "ops_per_candidate": 2466.14,
+      "ccf_vs_3472": 1.4079
+    },
+    {
+      "log2_N": 22,
+      "N": 4194304,
+      "elapsed_seconds": 0.1056059,
+      "hashrate_mhs": 39.71656886594404,
+      "total_physical_ops": 10343740866.56,
+      "ops_per_candidate": 2466.14,
+      "ccf_vs_3472": 1.4079
+    },
+    {
+      "log2_N": 24,
+      "N": 16777216,
+      "elapsed_seconds": 0.4148453,
+      "hashrate_mhs": 40.44210215229629,
+      "total_physical_ops": 41374963466.24,
+      "ops_per_candidate": 2466.14,
+      "ccf_vs_3472": 1.4079
+    }
+  ]
+}

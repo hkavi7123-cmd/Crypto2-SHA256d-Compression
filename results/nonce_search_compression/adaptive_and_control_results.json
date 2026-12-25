@@ -1,0 +1,10 @@
+{
+  "control_experiment": "Statistical/Heuristic Nonce Filter (Area 14 Control)",
+  "candidates_input": 1001,
+  "candidates_rejected": 116,
+  "rejection_rate": 0.11588411588411589,
+  "false_negatives": 1,
+  "valid_solution_lost": true,
+  "consensus_compatible": false,
+  "scientific_takeaway": "Heuristic filters achieve cheap candidate rejection, but fundamentally generate False Negatives (FN > 0). Discarding a valid Bitcoin proof-of-work solution forfeits the block reward (100% loss). Therefore, statistical/heuristic acceleration is strictly unacceptable for Bitcoin mining."
+}

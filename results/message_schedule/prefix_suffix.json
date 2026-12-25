@@ -1,0 +1,43 @@
+{
+  "stages": {
+    "stage_a_prefix": {
+      "name": "Stage A: Nonce-Independent Header Prefix",
+      "components": [
+        "Hash 1 Block 0 full compression (64 rounds)",
+        "Hash 1 Block 1 rounds 0..2 (pre-injection)",
+        "W_16, W_17 message words precomputation"
+      ],
+      "operations_per_header": 3425,
+      "amortized_operations_per_nonce": 0,
+      "status": "ALREADY_PRECOMPUTED_IN_CANONICAL_BASELINE"
+    },
+    "stage_b_core": {
+      "name": "Stage B(n): Nonce-Dependent Cryptographic Core",
+      "components": [
+        "Hash 1 Block 1 rounds 3..63",
+        "Message schedule expansion W_18..W_63 (46 words)",
+        "Hash 2 rounds 0..61"
+      ],
+      "operations_per_nonce": 3346,
+      "can_compress_b_below_3346": false,
+      "status": "AT_CANONICAL_BASELINE_BOUNDARY"
+    },
+    "stage_c_suffix": {
+      "name": "Stage C: Final Rounds Suffix",
+      "components": [
+        "Hash 2 rounds 62, 63, 64",
+        "Target comparison"
+      ],
+      "operations_for_failing_candidates": 0,
+      "operations_for_passing_candidates": 54,
+      "status": "PRUNED_AT_ROUND_61_INVARIANT"
+    },
+    "total_effective_operations_per_candidate": 3346,
+    "resulting_scf": 1.0
+  },
+  "barrier": {
+    "decomposition_theorem": "The decomposition F = C o B(n) o A maximizes constant factoring: Stage A precomputes the entire Hash 1 Block 0 midstate and Block 1 rounds 0..2, amortizing ~3,425 operations to 0 ops per candidate. Stage C eliminates rounds 62..64 of Hash 2 for 1 - 2^-32 of candidates via the E_61 invariant. However, the remaining core Stage B(n) encompasses 61 rounds of Hash 1, 46 rounds of message expansion, and 61 rounds of Hash 2. Because B(n) contains non-linear functions (Ch, Maj, modular addition) with avalanche diffusion saturating all 256 state bits within 8 rounds of Hash 1 and all 256 bits of Hash 2, B(n) cannot be further decomposed into constant sub-stages. The computational work of B(n) is bounded from below by the canonical baseline of 3,346 operations.",
+    "max_exact_scf": 1.0,
+    "verdict": "PREFIX_SUFFIX_FACTORIZATION_CANNOT_REDUCE_CORE_BELOW_3346_OPS"
+  }
+}

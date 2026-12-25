@@ -1,0 +1,156 @@
+{
+  "aggregate": {
+    "CCF": 0.3993380630673265,
+    "FN": 0,
+    "FP": 0,
+    "alpha_measured": null,
+    "candidates_covered_by_homogeneous_subspaces": 512,
+    "candidates_tested": 512,
+    "canonical_oracle_verification_work": 3604992,
+    "digest_mismatches": 0,
+    "exact": true,
+    "gross_sha256_operations_eliminated": 0,
+    "headers_tested": 2,
+    "heterogeneous_subspaces": 16,
+    "homogeneous_subspaces": 18,
+    "largest_final_homogeneous_subspace": 128,
+    "maximum_recursion_depth": 8,
+    "net_sha256_operations_eliminated": -12390,
+    "partition_construction_overhead": 12390,
+    "predicate_mismatches": 0,
+    "reusable_sha256_operations": 0,
+    "same_model_canonical_baseline_work": 2404944,
+    "state_mismatches": 0,
+    "total_experimental_work": 6022326,
+    "total_subspaces": 34
+  },
+  "interpretation": "Adaptive partitioning pruned trees down to 34 nodes across 2 headers (18 homogeneous, 16 heterogeneous). Max recursion depth = 8, covering 512/512 candidates. Zero SHA-256 operations eliminated. Net eliminated ops = -12390 (accounting for 12390 overhead ops). CCF = 0.399338.",
+  "partition_order_summaries": [
+    {
+      "bit_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "candidates_covered_by_homogeneous_subspaces": 256,
+      "heterogeneous_subspaces": 8,
+      "homogeneous_subspaces": 9,
+      "largest_final_homogeneous_subspace": 128,
+      "max_recursion_depth": 8,
+      "partition_construction_ops": 2065,
+      "partition_order": "low_to_high",
+      "template": "genesis",
+      "total_subspaces": 17
+    },
+    {
+      "bit_order": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "candidates_covered_by_homogeneous_subspaces": 256,
+      "heterogeneous_subspaces": 8,
+      "homogeneous_subspaces": 9,
+      "largest_final_homogeneous_subspace": 128,
+      "max_recursion_depth": 8,
+      "partition_construction_ops": 2065,
+      "partition_order": "high_to_low",
+      "template": "genesis",
+      "total_subspaces": 17
+    },
+    {
+      "bit_order": [
+        0,
+        7,
+        1,
+        6,
+        2,
+        5,
+        3,
+        4
+      ],
+      "candidates_covered_by_homogeneous_subspaces": 256,
+      "heterogeneous_subspaces": 8,
+      "homogeneous_subspaces": 9,
+      "largest_final_homogeneous_subspace": 128,
+      "max_recursion_depth": 8,
+      "partition_construction_ops": 2065,
+      "partition_order": "alternating_ends",
+      "template": "genesis",
+      "total_subspaces": 17
+    },
+    {
+      "bit_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "candidates_covered_by_homogeneous_subspaces": 256,
+      "heterogeneous_subspaces": 8,
+      "homogeneous_subspaces": 9,
+      "largest_final_homogeneous_subspace": 128,
+      "max_recursion_depth": 8,
+      "partition_construction_ops": 2065,
+      "partition_order": "low_to_high",
+      "template": "block1",
+      "total_subspaces": 17
+    },
+    {
+      "bit_order": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "candidates_covered_by_homogeneous_subspaces": 256,
+      "heterogeneous_subspaces": 8,
+      "homogeneous_subspaces": 9,
+      "largest_final_homogeneous_subspace": 128,
+      "max_recursion_depth": 8,
+      "partition_construction_ops": 2065,
+      "partition_order": "high_to_low",
+      "template": "block1",
+      "total_subspaces": 17
+    },
+    {
+      "bit_order": [
+        0,
+        7,
+        1,
+        6,
+        2,
+        5,
+        3,
+        4
+      ],
+      "candidates_covered_by_homogeneous_subspaces": 256,
+      "heterogeneous_subspaces": 8,
+      "homogeneous_subspaces": 9,
+      "largest_final_homogeneous_subspace": 128,
+      "max_recursion_depth": 8,
+      "partition_construction_ops": 2065,
+      "partition_order": "alternating_ends",
+      "template": "block1",
+      "total_subspaces": 17
+    }
+  ]
+}

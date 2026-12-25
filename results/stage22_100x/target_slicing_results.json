@@ -1,0 +1,18 @@
+{
+  "test_count": 50000,
+  "mismatches": 0,
+  "fp_count": 0,
+  "fn_count": 0,
+  "exactness_verified": true,
+  "logical_operations_baseline": 3088,
+  "logical_operations_sliced": 3064,
+  "logical_saving_ops": 24,
+  "logical_saving_pct": 0.7772020725388601,
+  "microarchitectural_analysis": {
+    "shani_instructions_saved": 1,
+    "extraction_instruction_overhead": 2,
+    "branch_hazard_cycles": 15,
+    "net_hardware_speedup_shani": 0.0,
+    "verdict": "LOGICAL_GAIN_OFFSET_BY_SIMD_DIVERGENCE"
+  }
+}

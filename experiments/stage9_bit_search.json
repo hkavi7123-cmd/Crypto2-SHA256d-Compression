@@ -1,0 +1,60 @@
+{
+  "route": "Route C (Exact Range/Interval Search over Nonce Bits)",
+  "status": "KILLED",
+  "reason": "Progressive bit-solving fails because SHA-256 diffusion reaches 32 unknown bits per word by round 6. For any prefix of m bits (m <= 24), the remaining 32-m free bits span the entire 2^32 codomain of H7. No branch can be certified impossible to reach the target before evaluating the full 64 rounds. The branching factor remains exactly 2.0 at every bit depth, causing the search tree to explore 2^32 leaves with additional tree traversal overhead, yielding negative algorithmic gain.",
+  "depth_measurements": [
+    {
+      "depth_m_bits": 1,
+      "prefixes_tested": 2,
+      "eliminated_branches": 0,
+      "surviving_fraction": 1.0,
+      "branching_factor": 2.0,
+      "unknown_bits_at_round_6": 32,
+      "certificate_derived": false,
+      "runtime_sec": 0.0
+    },
+    {
+      "depth_m_bits": 2,
+      "prefixes_tested": 4,
+      "eliminated_branches": 0,
+      "surviving_fraction": 1.0,
+      "branching_factor": 2.0,
+      "unknown_bits_at_round_6": 32,
+      "certificate_derived": false,
+      "runtime_sec": 0.0
+    },
+    {
+      "depth_m_bits": 4,
+      "prefixes_tested": 16,
+      "eliminated_branches": 0,
+      "surviving_fraction": 1.0,
+      "branching_factor": 2.0,
+      "unknown_bits_at_round_6": 32,
+      "certificate_derived": false,
+      "runtime_sec": 0.0
+    },
+    {
+      "depth_m_bits": 8,
+      "prefixes_tested": 256,
+      "eliminated_branches": 0,
+      "surviving_fraction": 1.0,
+      "branching_factor": 2.0,
+      "unknown_bits_at_round_6": 32,
+      "certificate_derived": false,
+      "runtime_sec": 0.0
+    },
+    {
+      "depth_m_bits": 12,
+      "prefixes_tested": 256,
+      "eliminated_branches": 0,
+      "surviving_fraction": 1.0,
+      "branching_factor": 2.0,
+      "unknown_bits_at_round_6": 32,
+      "certificate_derived": false,
+      "runtime_sec": 0.0
+    }
+  ],
+  "baseline_ops": 3540,
+  "best_fundamental_gain": 0.0,
+  "exactness_verified": true
+}

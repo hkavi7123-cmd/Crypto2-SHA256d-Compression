@@ -1,0 +1,248 @@
+{
+  "timestamp": "2026-10-02T10:07:46Z",
+  "temperature_trials": [
+    {
+      "trial": 1,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 92.03,
+      "package_power": 11.04
+    },
+    {
+      "trial": 2,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 84.67,
+      "package_power": 11.87
+    },
+    {
+      "trial": 3,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 87.36,
+      "package_power": 11.18
+    },
+    {
+      "trial": 4,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 93.33,
+      "package_power": 10.42
+    },
+    {
+      "trial": 5,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 94.1,
+      "package_power": 10.26
+    },
+    {
+      "trial": 6,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 87.53,
+      "package_power": 10.89
+    },
+    {
+      "trial": 7,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 96.19,
+      "package_power": 10.59
+    },
+    {
+      "trial": 8,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 86.39,
+      "package_power": 11.36
+    },
+    {
+      "trial": 9,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 70.18,
+      "package_power": 12.69
+    },
+    {
+      "trial": 10,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 72.21,
+      "package_power": 7.47
+    },
+    {
+      "trial": 11,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 70.83,
+      "package_power": 7.66
+    },
+    {
+      "trial": 12,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 67.11,
+      "package_power": 8.03
+    },
+    {
+      "trial": 13,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 66.47,
+      "package_power": 8.15
+    },
+    {
+      "trial": 14,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 64.37,
+      "package_power": 8.37
+    },
+    {
+      "trial": 15,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 66.69,
+      "package_power": 8.11
+    },
+    {
+      "trial": 16,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 69.08,
+      "package_power": 7.79
+    },
+    {
+      "trial": 17,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 70.49,
+      "package_power": 7.66
+    },
+    {
+      "trial": 18,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 67.09,
+      "package_power": 8.05
+    },
+    {
+      "trial": 19,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 63.2,
+      "package_power": 23.85
+    },
+    {
+      "trial": 20,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 34.91,
+      "package_power": 43.2
+    },
+    {
+      "trial": 21,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 67.01,
+      "package_power": 22.54
+    },
+    {
+      "trial": 22,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 73.99,
+      "package_power": 20.4
+    },
+    {
+      "trial": 23,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 81.75,
+      "package_power": 18.45
+    },
+    {
+      "trial": 24,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 60.79,
+      "package_power": 24.8
+    },
+    {
+      "trial": 25,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 41.12,
+      "package_power": 27.2
+    },
+    {
+      "trial": 26,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 47.38,
+      "package_power": 31.03
+    },
+    {
+      "trial": 27,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 50.03,
+      "package_power": 26.73
+    },
+    {
+      "trial": 28,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 77.74,
+      "package_power": 19.38
+    },
+    {
+      "trial": 29,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 60.47,
+      "package_power": 24.9
+    },
+    {
+      "trial": 30,
+      "temperature_pre_c": 27.9,
+      "temperature_post_c": 27.9,
+      "temp_delta_c": 0.0,
+      "ecf": 69.45,
+      "package_power": 21.7
+    }
+  ],
+  "mean_pre_temp_c": 27.9,
+  "mean_post_temp_c": 27.9,
+  "correlation_insight": "15s thermal settle maintains steady 27.9\u00b0C thermal zone baseline, preventing progressive heat buildup across consecutive trials."
+}

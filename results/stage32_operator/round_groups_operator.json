@@ -1,0 +1,68 @@
+{
+  "N": 16,
+  "block_definitions": [
+    {
+      "name": "Block_A",
+      "rounds": [
+        0,
+        3
+      ],
+      "count": 4,
+      "desc": "Nonce Injection"
+    },
+    {
+      "name": "Block_B",
+      "rounds": [
+        4,
+        7
+      ],
+      "count": 4,
+      "desc": "Initial Padding W4"
+    },
+    {
+      "name": "Block_C",
+      "rounds": [
+        8,
+        15
+      ],
+      "count": 8,
+      "desc": "Zero Words W5..W14"
+    },
+    {
+      "name": "Block_D",
+      "rounds": [
+        16,
+        31
+      ],
+      "count": 16,
+      "desc": "Schedule Recursion Start"
+    },
+    {
+      "name": "Block_E",
+      "rounds": [
+        32,
+        47
+      ],
+      "count": 16,
+      "desc": "Full Schedule Diffusion"
+    },
+    {
+      "name": "Block_F",
+      "rounds": [
+        48,
+        63
+      ],
+      "count": 16,
+      "desc": "Final Accumulator Feedforward"
+    }
+  ],
+  "c_construction": 144,
+  "c_application": 96000,
+  "c_total": 96528,
+  "ops_per_hash": 6033.0,
+  "ocf": 0.4972650422675286,
+  "ccf": 0.4972650422675286,
+  "mismatches": 0,
+  "exactness_passed": true,
+  "verdict": "ROUND_BLOCK_OPERATORS_CONSTANT_FACTOR_BOUNDED"
+}

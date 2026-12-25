@@ -1,0 +1,7 @@
+{
+  "baseline_canonical_operations": 3346,
+  "shared_dag_operations": 146,
+  "shared_dag_status": "BASELINE_INTEGRATED",
+  "new_operations_eliminated": 0,
+  "final_operations_per_candidate": 3346
+}

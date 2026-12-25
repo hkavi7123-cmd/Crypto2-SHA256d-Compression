@@ -1,0 +1,122 @@
+{
+  "timestamp": "2026-10-06 19:07:24",
+  "experiments": {
+    "d1_bitslicing": {
+      "paradigm": "D1_BATCHED_BITSLICING",
+      "vector_scaling": {
+        "W_32": {
+          "vector_width": 32,
+          "total_vector_gates": 249840,
+          "gate_evals_per_candidate": 7807.5,
+          "baseline_ops_per_candidate": 3346,
+          "hardware_parallelism_factor": "32x",
+          "algorithmic_operation_ratio": 2.3333831440526,
+          "algorithmic_reduction": 0
+        },
+        "W_64": {
+          "vector_width": 64,
+          "total_vector_gates": 249840,
+          "gate_evals_per_candidate": 3903.75,
+          "baseline_ops_per_candidate": 3346,
+          "hardware_parallelism_factor": "64x",
+          "algorithmic_operation_ratio": 1.1666915720263,
+          "algorithmic_reduction": 0
+        },
+        "W_128": {
+          "vector_width": 128,
+          "total_vector_gates": 249840,
+          "gate_evals_per_candidate": 1951.875,
+          "baseline_ops_per_candidate": 3346,
+          "hardware_parallelism_factor": "128x",
+          "algorithmic_operation_ratio": 0.58334578601315,
+          "algorithmic_reduction": 0
+        },
+        "W_256": {
+          "vector_width": 256,
+          "total_vector_gates": 249840,
+          "gate_evals_per_candidate": 975.9375,
+          "baseline_ops_per_candidate": 3346,
+          "hardware_parallelism_factor": "256x",
+          "algorithmic_operation_ratio": 0.291672893006575,
+          "algorithmic_reduction": 0
+        },
+        "W_512": {
+          "vector_width": 512,
+          "total_vector_gates": 249840,
+          "gate_evals_per_candidate": 487.96875,
+          "baseline_ops_per_candidate": 3346,
+          "hardware_parallelism_factor": "512x",
+          "algorithmic_operation_ratio": 0.1458364465032875,
+          "algorithmic_reduction": 0
+        }
+      },
+      "new_operations_eliminated": 0,
+      "verdict": "HARDWARE_SPEEDUP_WITHOUT_ALGORITHMIC_REDUCTION",
+      "reason": "Bitslicing provides genuine SIMD hardware throughput acceleration (up to 512x in 512-bit AVX-512), but strictly EXPANDS algorithmic operations (from 1 atomic CPU word addition to 157 bit-level gate operations). It does NOT reduce algorithmic work below 3,346 ops/candidate."
+    },
+    "d2_parallel_search": {
+      "paradigm": "D2_PARALLEL_SEARCH_STRUCTURES",
+      "previously_extracted_shared_ops": 105,
+      "new_shared_ops_beyond_stage13": 0,
+      "verdict": "NO_REDUCTION",
+      "reason": "Complete diffusion by Round 4 prevents cross-candidate state sharing beyond the 105 operations already validated in Stage 13."
+    },
+    "d3_hardware_pipelining": {
+      "paradigm": "D3_HARDWARE_PIPELINING",
+      "hardware_throughput_speedup": "1e9 cands/sec at 1 GHz",
+      "logical_operations_eliminated": 0,
+      "verdict": "HARDWARE_SPEEDUP_WITHOUT_ALGORITHMIC_REDUCTION",
+      "reason": "Pipelining and parallel ASIC execution increase wall-clock throughput via physical hardware replication, but execute the complete unrolled logic for every nonce."
+    },
+    "d4_fused_schedule": {
+      "paradigm": "D4_FUSED_SCHEDULE_COMPRESSION",
+      "memory_saved_bytes": 256,
+      "operations_eliminated": 0,
+      "verdict": "NO_REDUCTION",
+      "reason": "Fusing schedule expansion with round execution reduces register/memory footprint from 64 words to a 16-word sliding buffer, but executes identical arithmetic operations."
+    },
+    "d5_differential_recurrence": {
+      "paradigm": "D5_DIFFERENTIAL_RECURRENCE",
+      "round3_delta_hamming_weight": 1,
+      "round8_delta_hamming_weight": 45,
+      "round16_delta_hamming_weight": 128,
+      "operations_to_compute_delta": 3346,
+      "operations_eliminated": 0,
+      "verdict": "NO_REDUCTION",
+      "reason": "Evaluating differential transition Delta_n requires computing the full carry chains of both states; differential recurrence cannot skip the underlying cryptographic computation."
+    },
+    "d6_transition_matrix": {
+      "paradigm": "D6_TRANSITION_MATRIX_PROPAGATION",
+      "algebraic_degree_per_round": "Doubles each round (degree 31 in 32-bit addition)",
+      "linear_matrix_representation_possible": false,
+      "operations_eliminated": 0,
+      "verdict": "NO_REDUCTION",
+      "reason": "Non-linear carry propagation prevents exact low-degree matrix transition representations."
+    },
+    "total_operations_eliminated": 0,
+    "baseline_workload": 3346,
+    "effective_workload": 3346,
+    "gain_vs_3346": 1.0,
+    "classification": "NO_ADDITIONAL_REDUCTION"
+  },
+  "final_accounting": {
+    "baseline_midstate_reference": 3856,
+    "canonical_baseline": 3472,
+    "stage10_integrated_ops": 384,
+    "stage13_unique_ops": 105,
+    "stage14_unique_ops": 21,
+    "stage14_overlap_with_stage10": 75,
+    "track_d_claimed_ops": 0,
+    "track_d_unique_new_ops": 0,
+    "track_d_overlap_ops": 0,
+    "total_unique_post_baseline_eliminated": 126,
+    "authoritative_classical_workload": 3346,
+    "track_d_effective_workload": 3346,
+    "track_d_speedup_vs_3346": 1.0,
+    "track_d_speedup_vs_3472": 1.0376569037656904,
+    "track_d_speedup_vs_3856": 1.152420800956366,
+    "target_1e9_cost_ops_per_cand": 3.472e-06,
+    "target_1e9_achieved": false,
+    "final_classification": "NO_ADDITIONAL_REDUCTION"
+  }
+}

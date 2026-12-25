@@ -1,0 +1,8 @@
+{
+  "stage": "Stage 74",
+  "total_3way_candidates_verified": 512,
+  "standard_vector_mismatches": 0,
+  "three_way_mismatches": 0,
+  "hypothesis_status": "VERIFIED",
+  "outcome": "PASS"
+}

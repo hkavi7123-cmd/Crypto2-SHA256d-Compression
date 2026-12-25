@@ -1,0 +1,59 @@
+{
+  "stage": "ECHO-OMEGA / Phase 10: Shared-Basis Search",
+  "measurements": {
+    "64": {
+      "N": 64,
+      "output_bit_dimension": 256,
+      "effective_basis_rank": 64,
+      "basis_ratio_m_over_N": 1.0,
+      "direct_eval_cost_ops": 3472,
+      "linear_reconstruction_cost_ops": 3472,
+      "basis_speedup_factor": 1.0,
+      "sublinear_scaling_achieved": false
+    },
+    "128": {
+      "N": 128,
+      "output_bit_dimension": 256,
+      "effective_basis_rank": 128,
+      "basis_ratio_m_over_N": 1.0,
+      "direct_eval_cost_ops": 3472,
+      "linear_reconstruction_cost_ops": 3472,
+      "basis_speedup_factor": 1.0,
+      "sublinear_scaling_achieved": false
+    },
+    "256": {
+      "N": 256,
+      "output_bit_dimension": 256,
+      "effective_basis_rank": 256,
+      "basis_ratio_m_over_N": 1.0,
+      "direct_eval_cost_ops": 3472,
+      "linear_reconstruction_cost_ops": 3472,
+      "basis_speedup_factor": 1.0,
+      "sublinear_scaling_achieved": false
+    },
+    "512": {
+      "N": 512,
+      "output_bit_dimension": 256,
+      "effective_basis_rank": 256,
+      "basis_ratio_m_over_N": 0.5,
+      "direct_eval_cost_ops": 3472,
+      "linear_reconstruction_cost_ops": 16777216,
+      "basis_speedup_factor": 0.00020694732666015625,
+      "sublinear_scaling_achieved": false
+    },
+    "1024": {
+      "N": 1024,
+      "output_bit_dimension": 256,
+      "effective_basis_rank": 256,
+      "basis_ratio_m_over_N": 0.25,
+      "direct_eval_cost_ops": 3472,
+      "linear_reconstruction_cost_ops": 16777216,
+      "basis_speedup_factor": 0.00020694732666015625,
+      "sublinear_scaling_achieved": false
+    }
+  },
+  "verdict": {
+    "shared_basis_compression_achieved": false,
+    "authoritative_finding": "Shared-basis search fails to compress computation. Although any 256 linearly independent outputs span GF(2)^256, determining the linear coefficients for an unknown target requires either knowing the output in advance or solving a 256x256 linear system (cost ~1.67e7 ops, which is 4,800x slower than direct SHA-256d). No small basis allows sublinear evaluation of future exact candidates."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "controller_probes": [
+    {
+      "candidate": "Cfg_10M_15s",
+      "count": 10000000,
+      "settle_s": 15.0,
+      "mhs": 68.96,
+      "package_w": 10.98,
+      "j_per_hash": 1.592344e-07,
+      "ecf": 88.3
+    },
+    {
+      "candidate": "Cfg_20M_15s",
+      "count": 20000000,
+      "settle_s": 15.0,
+      "mhs": 70.77,
+      "package_w": 11.15,
+      "j_per_hash": 1.575966e-07,
+      "ecf": 89.21
+    },
+    {
+      "candidate": "Cfg_10M_20s",
+      "count": 10000000,
+      "settle_s": 20.0,
+      "mhs": 67.49,
+      "package_w": 9.87,
+      "j_per_hash": 1.461926e-07,
+      "ecf": 96.17
+    }
+  ],
+  "selected_configuration": {
+    "name": "Cfg_10M_20s",
+    "count": 10000000,
+    "settle": 20.0
+  },
+  "policy": "Lowest Measured J/hash across real hardware probe trials"
+}

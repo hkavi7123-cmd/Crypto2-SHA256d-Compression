@@ -1,0 +1,56 @@
+{
+  "stage": "Stage 91",
+  "title": "Memory Footprint & Working Set Profiling",
+  "description": "Real tracemalloc heap footprint measurements for precomputation and vectorized batches.",
+  "outcome": "PASS",
+  "hypothesis_status": "VERIFIED NO-GAIN",
+  "precomp_memory_bytes": {
+    "current": 1680,
+    "peak": 15700
+  },
+  "batch_memory_profiles": [
+    {
+      "batch_size": 16,
+      "current_bytes": 1344,
+      "peak_bytes": 27600,
+      "peak_kb": 26.95,
+      "bytes_per_candidate_peak": 1725.0
+    },
+    {
+      "batch_size": 64,
+      "current_bytes": 4848,
+      "peak_bytes": 55760,
+      "peak_kb": 54.45,
+      "bytes_per_candidate_peak": 871.25
+    },
+    {
+      "batch_size": 256,
+      "current_bytes": 18960,
+      "peak_bytes": 175088,
+      "peak_kb": 170.98,
+      "bytes_per_candidate_peak": 683.94
+    },
+    {
+      "batch_size": 1024,
+      "current_bytes": 75536,
+      "peak_bytes": 652588,
+      "peak_kb": 637.29,
+      "bytes_per_candidate_peak": 637.29
+    },
+    {
+      "batch_size": 4096,
+      "current_bytes": 299408,
+      "peak_bytes": 2559916,
+      "peak_kb": 2499.92,
+      "bytes_per_candidate_peak": 624.98
+    }
+  ],
+  "hardware_cache_miss_counters": "NOT MEASURED ON CURRENT HARDWARE (requires perf/VTune/uProf PMC driver)",
+  "aggregate_summary": {
+    "precomp_peak_bytes": 15700,
+    "b4096_peak_kb": 2499.92,
+    "additional_arithmetic_ops_saved": 0,
+    "exactness_verified": true
+  },
+  "interpretation": "tracemalloc measured precomp peak=15700 B (15.33 KB). Vectorized batch peak heap ranged from 26.95 KB (B=16) to 2499.92 KB (B=4096, 624.98 B/cand). Hardware L1/L2/L3 cache miss counters not measurable on this host. 0 arithmetic ops saved."
+}

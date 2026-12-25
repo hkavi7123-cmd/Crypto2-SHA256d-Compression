@@ -1,0 +1,72 @@
+{
+  "track": "Track 02: Multi-Candidate Algebraic Relations & Syzygies",
+  "experiments": [
+    {
+      "name": "differential_diffusion",
+      "pairs_tested": 4,
+      "data": [
+        {
+          "pair": [
+            "0x0",
+            "0x1"
+          ],
+          "input_diff": "0x1",
+          "first_diff_round": 3,
+          "full_diffusion_round": 4
+        },
+        {
+          "pair": [
+            "0x0",
+            "0x2"
+          ],
+          "input_diff": "0x2",
+          "first_diff_round": 3,
+          "full_diffusion_round": 4
+        },
+        {
+          "pair": [
+            "0x0",
+            "0x80000000"
+          ],
+          "input_diff": "0x80000000",
+          "first_diff_round": 3,
+          "full_diffusion_round": 4
+        },
+        {
+          "pair": [
+            "0x12345678",
+            "0x12345679"
+          ],
+          "input_diff": "0x1",
+          "first_diff_round": 3,
+          "full_diffusion_round": 4
+        }
+      ],
+      "conclusion": "Differences reach full entropy by round 7 of Block 1. No invariant difference survives to round 63."
+    },
+    {
+      "name": "message_schedule_syzygies",
+      "is_linear": false,
+      "linear_rounds_count": 11,
+      "observation": "Message schedule expansion is non-linear over Z_{2^32} due to bit shifts/rotations in sigma0 and sigma1."
+    },
+    {
+      "name": "syzygy_search_output",
+      "nonces_checked": 1024,
+      "msw_collisions": 0
+    },
+    {
+      "name": "relation_operational_audit",
+      "audit": {
+        "relation_name": "cross_nonce_differential_reuse",
+        "num_candidates": 2,
+        "baseline_cost": 6944,
+        "total_relation_cost": 10416.0,
+        "net_saved": -3472.0,
+        "gain": 1.0,
+        "classification": "REPRESENTATIONAL_ONLY",
+        "reason": "Establishing and exploiting relation costs 10416.0 ops >= baseline (6944.0 ops). Work is merely transformed, not avoided."
+      }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "verified_stage_baseline": "Stage 65 (Stage 57 + Stage 61 + Stage 62 + Stage 63 + Stage 64 + Stage 65 cumulative)",
+  "total_test_vectors": 6,
+  "test_vectors_results": [
+    {
+      "name": "Genesis Block",
+      "winning_nonce": 2083236893,
+      "calculated_hash_hex": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+      "expected_hash_hex": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+      "is_valid_block": true,
+      "hash_match_expected": true,
+      "canonical_oracle_matched": true,
+      "window_scan_candidates": 16,
+      "window_winning_found": true
+    },
+    {
+      "name": "Block 1",
+      "winning_nonce": 2573394689,
+      "calculated_hash_hex": "00000000839a8e6886ab5951d76f411475428afc90947ee320161bbf18eb6048",
+      "expected_hash_hex": "00000000839a8e6886ab5951d76f411475428afc90947ee320161bbf18eb6048",
+      "is_valid_block": true,
+      "hash_match_expected": true,
+      "canonical_oracle_matched": true,
+      "window_scan_candidates": 16,
+      "window_winning_found": true
+    },
+    {
+      "name": "Block 2",
+      "winning_nonce": 1889418792,
+      "calculated_hash_hex": "00000000d1145790a8694403d4063f323d499e655c83426834d4ce2f8dd4a2ee",
+      "expected_hash_hex": "00000000d1145790a8694403d4063f323d499e655c83426834d4ce2f8dd4a2ee",
+      "is_valid_block": true,
+      "hash_match_expected": true,
+      "canonical_oracle_matched": true,
+      "window_scan_candidates": 16,
+      "window_winning_found": true
+    },
+    {
+      "name": "Block 3",
+      "winning_nonce": 2595206198,
+      "calculated_hash_hex": "00000000c937983704a73af28acdec37b049d214adbda81d7e2a3dd146f6ed09",
+      "expected_hash_hex": "00000000c937983704a73af28acdec37b049d214adbda81d7e2a3dd146f6ed09",
+      "is_valid_block": true,
+      "hash_match_expected": true,
+      "canonical_oracle_matched": true,
+      "window_scan_candidates": 16,
+      "window_winning_found": true
+    },
+    {
+      "name": "Block 4",
+      "winning_nonce": 2145410362,
+      "calculated_hash_hex": "0000000099c744455f58e6c6e98b671e1bf7f37346bfd4cf5d0274ad8ee660cb",
+      "expected_hash_hex": "0000000099c744455f58e6c6e98b671e1bf7f37346bfd4cf5d0274ad8ee660cb",
+      "is_valid_block": true,
+      "hash_match_expected": true,
+      "canonical_oracle_matched": true,
+      "window_scan_candidates": 16,
+      "window_winning_found": true
+    },
+    {
+      "name": "Block 170",
+      "winning_nonce": 2900867883,
+      "calculated_hash_hex": "bda70d7ecdf60f6ca4cffd40ab144a003d5029982a35d70f3b3769f13e834d1e",
+      "expected_hash_hex": "bda70d7ecdf60f6ca4cffd40ab144a003d5029982a35d70f3b3769f13e834d1e",
+      "is_valid_block": false,
+      "hash_match_expected": true,
+      "canonical_oracle_matched": true,
+      "window_scan_candidates": 16,
+      "window_winning_found": false
+    }
+  ],
+  "scaling_ledger": [
+    {
+      "batch_size_per_header": 16,
+      "total_nonces": 96,
+      "canonical_ops": 450048,
+      "stage65_optimized_ops": 409344,
+      "gross_ops_saved": 40704,
+      "setup_ops": 978,
+      "net_ops_saved": 39726,
+      "ccf_vs_baseline": 1.0968166464386506,
+      "scaling_alpha": 0.9117294155290102,
+      "exactness": true
+    },
+    {
+      "batch_size_per_header": 64,
+      "total_nonces": 384,
+      "canonical_ops": 1800192,
+      "stage65_optimized_ops": 1637376,
+      "gross_ops_saved": 162816,
+      "setup_ops": 978,
+      "net_ops_saved": 161838,
+      "ccf_vs_baseline": 1.0987808495599851,
+      "scaling_alpha": 0.9100995893771331,
+      "exactness": true
+    },
+    {
+      "batch_size_per_header": 256,
+      "total_nonces": 1536,
+      "canonical_ops": 7200768,
+      "stage65_optimized_ops": 6549504,
+      "gross_ops_saved": 651264,
+      "setup_ops": 978,
+      "net_ops_saved": 650286,
+      "ccf_vs_baseline": 1.0992730000632014,
+      "scaling_alpha": 0.9096921328391638,
+      "exactness": true
+    },
+    {
+      "batch_size_per_header": 1024,
+      "total_nonces": 6144,
+      "canonical_ops": 28803072,
+      "stage65_optimized_ops": 26198016,
+      "gross_ops_saved": 2605056,
+      "setup_ops": 978,
+      "net_ops_saved": 2604078,
+      "ccf_vs_baseline": 1.099396106583329,
+      "scaling_alpha": 0.9095902687046715,
+      "exactness": true
+    },
+    {
+      "batch_size_per_header": 4096,
+      "total_nonces": 24576,
+      "canonical_ops": 115212288,
+      "stage65_optimized_ops": 104792064,
+      "gross_ops_saved": 10420224,
+      "setup_ops": 978,
+      "net_ops_saved": 10419246,
+      "ccf_vs_baseline": 1.0994268875217879,
+      "scaling_alpha": 0.9095648026710484,
+      "exactness": true
+    }
+  ],
+  "cumulative_metrics": {
+    "candidates_evaluated": 32838,
+    "canonical_ops_per_candidate": 4688,
+    "optimized_ops_per_candidate": 4264,
+    "gross_ops_saved_per_candidate": 424,
+    "total_canonical_ops": 153944544,
+    "total_optimized_ops": 140021232,
+    "total_header_setup_ops": 6846,
+    "total_gross_ops_saved": 13923312,
+    "total_net_ops_saved": 13916466,
+    "engine_ccf": 1.099437148217636,
+    "scaling_alpha": 0.909556313993174,
+    "hash_mismatches": 0,
+    "state_mismatches": 0,
+    "digest_mismatches": 0,
+    "predicate_mismatches": 0,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "exactness": true
+  },
+  "overall_exactness": true
+}

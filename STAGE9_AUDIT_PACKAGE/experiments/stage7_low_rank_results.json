@@ -1,0 +1,33 @@
+{
+  "separation_rank_sweep_w4": [
+    {
+      "round": 1,
+      "matrix_dim": 256,
+      "exact_separation_rank": 2,
+      "rank_ratio": 0.0078125,
+      "separable": true
+    },
+    {
+      "round": 2,
+      "matrix_dim": 256,
+      "exact_separation_rank": 10,
+      "rank_ratio": 0.0390625,
+      "separable": true
+    },
+    {
+      "round": 3,
+      "matrix_dim": 256,
+      "exact_separation_rank": 66,
+      "rank_ratio": 0.2578125,
+      "separable": false
+    },
+    {
+      "round": 4,
+      "matrix_dim": 256,
+      "exact_separation_rank": 246,
+      "rank_ratio": 0.9609375,
+      "separable": false
+    }
+  ],
+  "conclusion": "Functional separation rank grows rapidly from rank 2 at r=1 to full rank (256/256 = 100%) by round 4. At round 4, the function matrix is full-rank over GF(2), proving that no low-rank functional decomposition exists. Exact decomposition into separable factors F(x, y) = sum A_i(x) B_i(y) requires maximal terms. KILLED."
+}

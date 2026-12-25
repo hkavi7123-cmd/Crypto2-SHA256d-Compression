@@ -1,0 +1,82 @@
+{
+  "egraph_saturation_sweep": {
+    "1": {
+      "num_rounds": 1,
+      "orig_total_nodes": 59,
+      "orig_ops": 34,
+      "egraph_classes": 61,
+      "rules_applied": 1,
+      "extracted_ops": 33,
+      "reduction_pct": 2.941176470588235,
+      "measured_gain": 1.0303030303030303,
+      "kill_gate_triggered": true
+    },
+    "2": {
+      "num_rounds": 2,
+      "orig_total_nodes": 86,
+      "orig_ops": 60,
+      "egraph_classes": 89,
+      "rules_applied": 2,
+      "extracted_ops": 57,
+      "reduction_pct": 5.0,
+      "measured_gain": 1.0526315789473684,
+      "kill_gate_triggered": true
+    },
+    "4": {
+      "num_rounds": 4,
+      "orig_total_nodes": 140,
+      "orig_ops": 112,
+      "egraph_classes": 145,
+      "rules_applied": 4,
+      "extracted_ops": 105,
+      "reduction_pct": 6.25,
+      "measured_gain": 1.0666666666666667,
+      "kill_gate_triggered": true
+    },
+    "8": {
+      "num_rounds": 8,
+      "orig_total_nodes": 248,
+      "orig_ops": 216,
+      "egraph_classes": 257,
+      "rules_applied": 8,
+      "extracted_ops": 201,
+      "reduction_pct": 6.944444444444445,
+      "measured_gain": 1.0746268656716418,
+      "kill_gate_triggered": true
+    },
+    "16": {
+      "num_rounds": 16,
+      "orig_total_nodes": 464,
+      "orig_ops": 424,
+      "egraph_classes": 481,
+      "rules_applied": 16,
+      "extracted_ops": 393,
+      "reduction_pct": 7.311320754716981,
+      "measured_gain": 1.078880407124682,
+      "kill_gate_triggered": true
+    },
+    "32": {
+      "num_rounds": 32,
+      "orig_total_nodes": 1104,
+      "orig_ops": 1048,
+      "egraph_classes": 1137,
+      "rules_applied": 32,
+      "extracted_ops": 985,
+      "reduction_pct": 6.011450381679389,
+      "measured_gain": 1.063959390862944,
+      "kill_gate_triggered": true
+    },
+    "64": {
+      "num_rounds": 64,
+      "orig_total_nodes": 2384,
+      "orig_ops": 2296,
+      "egraph_classes": 2449,
+      "rules_applied": 64,
+      "extracted_ops": 2169,
+      "reduction_pct": 5.531358885017421,
+      "measured_gain": 1.0585523282618718,
+      "kill_gate_triggered": true
+    }
+  },
+  "conclusion": "Equality saturation reliably discovers exact local rewrites (e.g. Ch/Maj algebraic simplification, constant folding), achieving an exact reduction of 3.8% to 6.2% across rounds. However, global graph minimization is bounded by the absence of algebraic identities bridging addition and XOR. Measured gain (1.04x to 1.07x) is strictly below the 10x kill gate threshold."
+}

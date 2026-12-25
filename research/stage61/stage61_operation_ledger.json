@@ -1,0 +1,102 @@
+{
+  "stage": "STAGE 61 \u2014 PASS 2 MESSAGE-SCHEDULE FACTORIZATION",
+  "batch_ledger": [
+    {
+      "batch_size": 16,
+      "total_candidates": 96,
+      "canonical_baseline_full_work": 464112,
+      "stage57_work": 449958,
+      "stage61_work": 441894,
+      "gross_operations_eliminated": 22560,
+      "setup_operations": 342,
+      "net_operations_eliminated": 22218,
+      "Factorized_Engine_CCF_vs_Baseline": 1.0502790261918016,
+      "Factorized_Engine_CCF_vs_Stage57": 1.0182487202813344,
+      "scaling_alpha": 0.952127934636467,
+      "exactness": true
+    },
+    {
+      "batch_size": 64,
+      "total_candidates": 384,
+      "canonical_baseline_full_work": 1814256,
+      "stage57_work": 1756614,
+      "stage61_work": 1724358,
+      "gross_operations_eliminated": 90240,
+      "setup_operations": 342,
+      "net_operations_eliminated": 89898,
+      "Factorized_Engine_CCF_vs_Baseline": 1.052134185592551,
+      "Factorized_Engine_CCF_vs_Stage57": 1.0187060923543718,
+      "scaling_alpha": 0.9504491097177025,
+      "exactness": true
+    },
+    {
+      "batch_size": 256,
+      "total_candidates": 1536,
+      "canonical_baseline_full_work": 7214832,
+      "stage57_work": 6983238,
+      "stage61_work": 6854214,
+      "gross_operations_eliminated": 360960,
+      "setup_operations": 342,
+      "net_operations_eliminated": 360618,
+      "Factorized_Engine_CCF_vs_Baseline": 1.05261259715556,
+      "Factorized_Engine_CCF_vs_Stage57": 1.0188240402181783,
+      "scaling_alpha": 0.950017131376032,
+      "exactness": true
+    },
+    {
+      "batch_size": 1024,
+      "total_candidates": 6144,
+      "canonical_baseline_full_work": 28817136,
+      "stage57_work": 27889734,
+      "stage61_work": 27373638,
+      "gross_operations_eliminated": 1443840,
+      "setup_operations": 342,
+      "net_operations_eliminated": 1443498,
+      "Factorized_Engine_CCF_vs_Baseline": 1.0527331442024623,
+      "Factorized_Engine_CCF_vs_Stage57": 1.0188537599569338,
+      "scaling_alpha": 0.9499083462006772,
+      "exactness": true
+    },
+    {
+      "batch_size": 4096,
+      "total_candidates": 24576,
+      "canonical_baseline_full_work": 115226352,
+      "stage57_work": 111515718,
+      "stage61_work": 109451334,
+      "gross_operations_eliminated": 5775360,
+      "setup_operations": 342,
+      "net_operations_eliminated": 5775018,
+      "Factorized_Engine_CCF_vs_Baseline": 1.0527633404632601,
+      "Factorized_Engine_CCF_vs_Stage57": 1.0188612045605583,
+      "scaling_alpha": 0.9498811001150154,
+      "exactness": true
+    }
+  ],
+  "aggregate_ledger": {
+    "headers_tested": 6,
+    "batch_sizes_tested": [
+      16,
+      64,
+      256,
+      1024,
+      4096
+    ],
+    "total_candidate_evaluations": 32736,
+    "cumulative_net_operations_eliminated": 7691250,
+    "pass1_chunk2_gross_ops_saved_per_candidate": 151,
+    "pass2_gross_ops_saved_per_candidate": 84,
+    "total_gross_ops_saved_per_candidate": 235,
+    "header_setup_ops": 57,
+    "canonical_baseline_candidate_ops": 4688,
+    "stage61_candidate_ops": 4453,
+    "asymptotic_alpha": 0.9498811001150154,
+    "max_engine_ccf_vs_baseline": 1.0527633404632601,
+    "total_reconstruction_mismatches": 0,
+    "total_state_mismatches": 0,
+    "total_digest_mismatches": 0,
+    "total_predicate_mismatches": 0,
+    "total_FP": 0,
+    "total_FN": 0,
+    "exactness": true
+  }
+}

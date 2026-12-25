@@ -1,0 +1,8 @@
+{
+  "baseline_canonical_operations": 3346,
+  "candidate_1_monoid_operations": 3350,
+  "candidate_2_multipoint_operations": 137455730688,
+  "candidate_3_residue_sieve_operations": 231900,
+  "new_operations_eliminated": 0,
+  "final_operations_per_candidate": 3346
+}

@@ -1,0 +1,13 @@
+{
+  "stage": "Stage 84",
+  "cpython_bytecode_counts": {
+    "sigma0_helper_bytecodes": 15,
+    "sigma0_inline_bytecodes": 23,
+    "ch_std_bytecodes": 12,
+    "ch_min_bytecodes": 9,
+    "maj_std_bytecodes": 13,
+    "maj_min_bytecodes": 11
+  },
+  "hypothesis_status": "VERIFIED NO-GAIN",
+  "outcome": "PASS"
+}

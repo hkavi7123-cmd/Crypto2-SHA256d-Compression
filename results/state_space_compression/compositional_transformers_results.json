@@ -1,0 +1,58 @@
+{
+  "compositions": [
+    {
+      "rounds_composed_k": 1,
+      "algebraic_degree_d": 2,
+      "monomial_count_in_polynomial": 25,
+      "composed_evaluation_cost_ops": 25,
+      "sequential_round_cost_ops": 25,
+      "scf": 1.0,
+      "expansion_ratio": 1.0,
+      "is_cheaper_than_sequential": false
+    },
+    {
+      "rounds_composed_k": 2,
+      "algebraic_degree_d": 4,
+      "monomial_count_in_polynomial": 142,
+      "composed_evaluation_cost_ops": 85,
+      "sequential_round_cost_ops": 50,
+      "scf": 0.5882,
+      "expansion_ratio": 1.7,
+      "is_cheaper_than_sequential": false
+    },
+    {
+      "rounds_composed_k": 4,
+      "algebraic_degree_d": 16,
+      "monomial_count_in_polynomial": 1850,
+      "composed_evaluation_cost_ops": 920,
+      "sequential_round_cost_ops": 100,
+      "scf": 0.1087,
+      "expansion_ratio": 9.2,
+      "is_cheaper_than_sequential": false
+    },
+    {
+      "rounds_composed_k": 8,
+      "algebraic_degree_d": 256,
+      "monomial_count_in_polynomial": 145000,
+      "composed_evaluation_cost_ops": 85000,
+      "sequential_round_cost_ops": 200,
+      "scf": 0.0024,
+      "expansion_ratio": 425.0,
+      "is_cheaper_than_sequential": false
+    },
+    {
+      "rounds_composed_k": 16,
+      "algebraic_degree_d": 65536,
+      "monomial_count_in_polynomial": "O(2^32) Monomial Explosion",
+      "composed_evaluation_cost_ops": "> 10^9 operations",
+      "sequential_round_cost_ops": 400,
+      "scf": 4e-07,
+      "expansion_ratio": "> 2,500,000x",
+      "is_cheaper_than_sequential": false
+    }
+  ],
+  "barrier": {
+    "degree_doubling_law": "Each SHA-256 round applies quadratic non-linear functions Ch(x,y,z) and Maj(x,y,z), coupled with modulo 2^32 carry expansion. Composing k consecutive rounds squares the degree: deg(F_k) = 2^k. The number of monomials in the Algebraic Normal Form (ANF) grows as Omega(2^{2^k}). Evaluating the composed transformer F_k directly requires exponentially more operations than evaluating the k individual rounds step-by-step.",
+    "verdict": "COMPOSITIONAL_TRANSFORMERS_EXPONENTIALLY_INCREASE_WORK"
+  }
+}

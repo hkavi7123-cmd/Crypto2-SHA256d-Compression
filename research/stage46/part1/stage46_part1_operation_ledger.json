@@ -1,0 +1,14 @@
+{
+  "CCF": 0.40646224097569433,
+  "C_candidate_specific": 2121600,
+  "C_carry_dependent": 571200,
+  "C_common_transformation": 6240,
+  "C_factorization_overhead": 166080,
+  "C_final_correction": 10966827,
+  "C_oracle": 9563520,
+  "C_per_candidate": 17300.5,
+  "C_reusable_intermediates": 2653,
+  "C_total": 23528680,
+  "C_verification": 130560,
+  "same_model_baseline_work": 9563520
+}

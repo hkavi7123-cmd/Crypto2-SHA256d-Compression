@@ -1,0 +1,27 @@
+{
+  "battery": {
+    "num_pairs_evaluated": 50,
+    "rounds_0_to_8_state_diff_bits": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "round_9_injection_diff_bits": 31.16,
+    "round_16_saturation_diff_bits": 128.94,
+    "round_63_final_diff_bits": 129.52,
+    "avalanche_saturation_round": 16,
+    "can_shortcut_state_transformation": false,
+    "verdict": "STATE_DIFF_SATURATES_50_PCT_AVALANCHE_BY_ROUND_16"
+  },
+  "barrier": {
+    "midstate_decorrelation_theorem": "In SHA-256 Block 0, the first 9 words W_0..W_8 (36 bytes: Version + PrevBlockHash) are identical across all extranonces, producing identical states State_0..State_8. At round 9, word W_9 injects the first 32 bits of the Merkle root difference. Because words W_9 through W_15 (7 consecutive words) all differ pseudo-randomly between extranonces, and because Ch, Maj, Sigma0, Sigma1 apply non-linear operations with carry propagation, the state difference Delta State_t reaches the theoretical 50% avalanche limit (128 of 256 bits flipped) by round 16. From round 16 to round 63, the difference is statistically indistinguishable from uniform random noise. No transformation State(E_2) = State(E_1) (+) F(E_1, E_2) exists with cost less than direct 64-round compression of Block 0 (~3,350 ops). Consequently, the midstate for each extranonce requires full, independent evaluation.",
+    "max_exact_scf": 1.0,
+    "verdict": "CROSS_EXTRANONCE_DIFFERENTIALS_OFFER_ZERO_COMPUTATIONAL_REDUCTION"
+  }
+}

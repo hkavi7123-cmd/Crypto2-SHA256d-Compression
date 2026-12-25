@@ -1,0 +1,17 @@
+{
+  "baseline_ops": 3472,
+  "stage10_claimed_saved": 384,
+  "stage13_claimed_saved": 105,
+  "stage14_claimed_saved": 96,
+  "naive_sum_saved": 585,
+  "naive_subtracted_cost": 2887,
+  "naive_multiplied_gain": 1.1777758404479999,
+  "double_counted_ops": 459,
+  "genuine_stage13_additional_ops": 105,
+  "genuine_stage14_additional_ops": 21,
+  "total_genuine_saved": 126,
+  "actual_effective_ops": 3346,
+  "actual_combined_gain_vs_3472": 1.0376569037656904,
+  "actual_combined_gain_vs_midstate": 1.152420800956366,
+  "actual_combined_gain_vs_naive": 1.5373580394500896
+}

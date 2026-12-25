@@ -1,0 +1,14 @@
+{
+  "sample_count": 25000,
+  "mean_hamming_weight": 128.0396,
+  "expected_ideal_mean": 128.0,
+  "min_hamming_weight": 95,
+  "max_hamming_weight": 160,
+  "stddev_hamming_weight": 7.984270898665158,
+  "expected_ideal_stddev": 8.0,
+  "deterministic_invariants_count": 0,
+  "min_bit_flip_probability": 0.49032,
+  "max_bit_flip_probability": 0.51044,
+  "differential_verdict": "PERFECT_PSEUDORANDOM_DIFFUSION_NO_INVARIANTS",
+  "falsification_reason": "Across 25,000 consecutive differential transitions, the mean Hamming distance is 128.04 bits (ideal: 128.0) with standard deviation 7.98 (ideal: 8.0). Every single bit position flips with probability in [0.4903, 0.5104] (~0.5). Zero invariant bit patterns exist. Nonce differences cannot be used for deterministic search pruning."
+}

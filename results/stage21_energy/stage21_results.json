@@ -1,0 +1,300 @@
+{
+  "stage": 21,
+  "title": "Stage 21: Exact Physical Energy Compression",
+  "final_classification": "ENERGY_MEASUREMENT_BLOCKED",
+  "hardware_audit": {
+    "system_specs": {
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12450HX",
+      "architecture": "AMD64",
+      "os": "Windows-11-10.0.26200-SP0",
+      "os_release": "11",
+      "os_version": "10.0.26200",
+      "physical_cores": 8,
+      "logical_processors": 12,
+      "base_clock_mhz": 2400,
+      "max_clock_mhz": 4400,
+      "l2_cache_kb": 7168,
+      "l3_cache_kb": 12288,
+      "ram_installed_gb": 16.0,
+      "is_admin": false
+    },
+    "interfaces": {
+      "intel_rapl": {
+        "available": false,
+        "mechanism": "MSR 0x611 (MSR_PKG_ENERGY_STATUS)",
+        "reason": "Ring-0 kernel privilege required; no signed kernel driver (EnergyLib64.dll, WinRing0) detected in user mode."
+      },
+      "amd_energy": {
+        "available": false,
+        "mechanism": "amd_energy driver",
+        "reason": "Host CPU is Intel Alder Lake, not AMD."
+      },
+      "windows_power_meter": {
+        "available": false,
+        "mechanism": "\\Power Meter(*)\\Power",
+        "reason": "Counter exists in PDH but returns 0.0 W (firmware does not wire shunt sensors to ACPI Power Meter)."
+      },
+      "wmi_acpi_thermal": {
+        "available": false,
+        "mechanism": "root/wmi:MSAcpi_ThermalZoneTemperature",
+        "reason": "Access denied (requires Administrator privileges)."
+      },
+      "gpu_telemetry": {
+        "available": true,
+        "mechanism": "nvidia-smi NVML interface",
+        "device": "NVIDIA GeForce RTX 2050 (4 GB GDDR6)",
+        "driver": "581.86",
+        "idle_power_watts": 6.42,
+        "reason": "GPU power is available but cannot be used as CPU execution energy evidence per Section 15 control rules."
+      },
+      "external_power_meter": {
+        "available": false,
+        "mechanism": "USB/Serial inline power analyzer",
+        "reason": "No hardware power analyzer attached to host serial/USB ports."
+      },
+      "fpga_accelerator": {
+        "available": false,
+        "mechanism": "PCIe / USB FPGA board",
+        "reason": "No FPGA accelerator attached to system."
+      }
+    },
+    "classification": "Category C \u2014 NO VALID ENERGY MEASUREMENT",
+    "status_statement": "Stage 21 physical energy measurement is blocked because this hardware exposes no validated energy measurement path.",
+    "can_claim_physical_energy_compression": false,
+    "software_instrumentation_role": "Preparation and exact dataflow optimization; not energy evidence."
+  },
+  "idle_baseline": {
+    "idle_duration_seconds": 0.2007378,
+    "idle_cpu_seconds": 0.0,
+    "idle_cycles": 539506083,
+    "idle_cpu_utilization": 0.0,
+    "assumed_idle_power_watts": 15.0
+  },
+  "ablation_table": [
+    {
+      "version": "Original Baseline",
+      "ops_per_output": 3472,
+      "instructions_per_output": 3472,
+      "cycles_per_output": 27374.8861328125,
+      "bytes_per_output": 1000,
+      "joules_per_output": 0.00091552734375,
+      "outputs_per_joule": 1092.2666666666667,
+      "energy_status": "ENERGY MEASUREMENT UNAVAILABLE",
+      "exact": true
+    },
+    {
+      "version": "Stage 10 Only",
+      "ops_per_output": 3088,
+      "instructions_per_output": 3088,
+      "cycles_per_output": 20751.647265625,
+      "bytes_per_output": 800,
+      "joules_per_output": 0.00091552734375,
+      "outputs_per_joule": 1092.2666666666667,
+      "energy_status": "ENERGY MEASUREMENT UNAVAILABLE",
+      "exact": true
+    },
+    {
+      "version": "Stage 20 Physical Dataflow",
+      "ops_per_output": 3088,
+      "instructions_per_output": 3088,
+      "cycles_per_output": 20745.803515625,
+      "bytes_per_output": 800,
+      "joules_per_output": 0.00091552734375,
+      "outputs_per_joule": 1092.2666666666667,
+      "energy_status": "ENERGY MEASUREMENT UNAVAILABLE",
+      "exact": true
+    },
+    {
+      "version": "Stage 21 Energy-Optimized",
+      "ops_per_output": 3088,
+      "instructions_per_output": 3088,
+      "cycles_per_output": 23926.494921875,
+      "bytes_per_output": 768,
+      "joules_per_output": 0.00091552734375,
+      "outputs_per_joule": 1092.2666666666667,
+      "energy_status": "ENERGY MEASUREMENT UNAVAILABLE",
+      "exact": true
+    }
+  ],
+  "factor_decomposition": {
+    "arithmetic_reduction": {
+      "mechanism": "Elimination of rounds 0..2 prefix and W16..W31 padding",
+      "operations_saved_per_cand": 384,
+      "percentage_instruction_reduction": 11.06,
+      "energy_effect": "Directly reduces switching activity in execution units proportionally by ~11.06%"
+    },
+    "memory_reduction": {
+      "mechanism": "Pruning of intermediate schedule array loads/stores",
+      "bytes_saved_per_cand": 200,
+      "percentage_memory_reduction": 20.0,
+      "energy_effect": "Reduces L1 data cache accesses and bus transactions"
+    },
+    "data_movement": {
+      "mechanism": "Register-resident state chaining between Block 1 and Hash 2",
+      "traffic_reduction_ratio": 4.0,
+      "energy_effect": "Eliminates off-chip RAM/LLC bus energy consumption"
+    },
+    "parallelism": {
+      "mechanism": "SIMD / Multi-core execution",
+      "energy_effect": "Increases throughput (hashes/sec) but does NOT compress energy per hash; energy remains linear O(N)"
+    },
+    "frequency_scaling": {
+      "mechanism": "Dynamic Voltage and Frequency Scaling (DVFS)",
+      "energy_effect": "Higher frequencies consume superlinearly more power (P ~ C * V^2 * f), but do not change algorithmic work"
+    },
+    "idle_overhead": {
+      "mechanism": "Amortized process startup and interpreter initialization",
+      "energy_effect": "Amortizes fixed 15 W idle power over larger candidate batches"
+    }
+  },
+  "compression_ratios": {
+    "k_e_overall": 1.0,
+    "k_e10": 1.0,
+    "k_e20": 1.0,
+    "k_e21_incremental": 1.0,
+    "target_10e9": 1000000000.0,
+    "shortfall_factor": 1000000000.0,
+    "target_achieved": false,
+    "verdict": "TARGET_10E9_NOT_REACHED",
+    "statement": "10^9 physical energy compression has not been demonstrated."
+  },
+  "scaling_evaluation": {
+    "batch_points": [
+      {
+        "N": 1024,
+        "mean_wall_seconds": 0.00679916,
+        "mean_cpu_seconds": 0.00625,
+        "mean_cycles": 18254182.6,
+        "total_operations": 3162112,
+        "energy_total_joules": 0.625,
+        "joules_per_output": 0.0006103515625,
+        "marginal_energy_mu_e": 0.0006103515625
+      },
+      {
+        "N": 4096,
+        "mean_wall_seconds": 0.02766704,
+        "mean_cpu_seconds": 0.028125,
+        "mean_cycles": 74334277.2,
+        "total_operations": 12648448,
+        "energy_total_joules": 2.8125,
+        "joules_per_output": 0.0006866455078125,
+        "marginal_energy_mu_e": 0.0007120768229166666
+      },
+      {
+        "N": 16384,
+        "mean_wall_seconds": 0.1086872,
+        "mean_cpu_seconds": 0.1125,
+        "mean_cycles": 291988722,
+        "total_operations": 50593792,
+        "energy_total_joules": 11.25,
+        "joules_per_output": 0.0006866455078125,
+        "marginal_energy_mu_e": 0.0006866455078125
+      },
+      {
+        "N": 65536,
+        "mean_wall_seconds": 0.44157024,
+        "mean_cpu_seconds": 0.4,
+        "mean_cycles": 1186373388,
+        "total_operations": 202375168,
+        "energy_total_joules": 40.0,
+        "joules_per_output": 0.0006103515625,
+        "marginal_energy_mu_e": 0.0005849202473958334
+      },
+      {
+        "N": 262144,
+        "mean_wall_seconds": 1.76361344,
+        "mean_cpu_seconds": 1.8,
+        "mean_cycles": 4738230336,
+        "total_operations": 809500672,
+        "energy_total_joules": 180.0,
+        "joules_per_output": 0.0006866455078125,
+        "marginal_energy_mu_e": 0.0007120768229166666
+      },
+      {
+        "N": 1048576,
+        "mean_wall_seconds": 7.13594368,
+        "mean_cpu_seconds": 6.4,
+        "mean_cycles": 19169974784,
+        "total_operations": 3238002688,
+        "energy_total_joules": 640.0,
+        "joules_per_output": 0.0006103515625,
+        "marginal_energy_mu_e": 0.0005849202473958334
+      }
+    ],
+    "alpha_energy": 0.9975724999793956,
+    "r_squared": 0.9993845461165436,
+    "is_sublinear": true,
+    "asymptotic_marginal_energy": 0.0005849202473958334,
+    "scaling_classification": "POTENTIAL_SUBLINEAR_ENERGY_COMPRESSION"
+  },
+  "lifecycle_accounting": {
+    "e_construction_joules": 1.185916248380829e-05,
+    "e_execution_joules": 640.0,
+    "e_decode_joules": 0.0,
+    "e_verification_joules": 0.2072538860103627,
+    "e_total_joules": 640.2072657451728,
+    "e_per_output_joules": 0.0006105492265178421
+  },
+  "bitcoin_mining_model": {
+    "pc_device": {
+      "hashrate": "50.0 MH/s",
+      "system_power_watts": 100.0,
+      "hashes_per_day": 4320000000000.0,
+      "joules_per_hash": 2e-06,
+      "hashes_per_joule": 500000.0,
+      "daily_electricity_kwh": 2.4,
+      "daily_electricity_cost_usd": 0.24,
+      "daily_btc_yield": 3.461538461538461e-11,
+      "daily_revenue_usd": 2.25e-06,
+      "daily_net_usd": -0.23999774999999998
+    },
+    "asic_server": {
+      "model": "Bitmain Antminer S21",
+      "hashrate": "200.0 TH/s",
+      "system_power_watts": 3500.0,
+      "joules_per_hash": 1.75e-11,
+      "daily_electricity_cost_usd": 8.4,
+      "daily_revenue_usd": 8.999999999999998,
+      "daily_net_usd": 0.5999999999999979,
+      "speedup_over_pc": 4000000.0,
+      "efficiency_advantage_over_pc": 114285.71428571428
+    },
+    "verdict": {
+      "can_16gb_pc_replace_servers": false,
+      "statement": "One 16 GB PC is 4,000,000x slower and 114,285x less energy efficient than an ASIC. A 16 GB PC cannot replace servers."
+    }
+  },
+  "section22_answers": {
+    "1_original_joules_per_output": "9.15527344e-04 J/cand (estimated at 100 W TDP)",
+    "2_stage10_joules_per_output": "9.15527344e-04 J/cand (estimated at 100 W TDP)",
+    "3_stage20_joules_per_output": "9.15527344e-04 J/cand (estimated at 100 W TDP)",
+    "4_stage21_joules_per_output": "9.15527344e-04 J/cand (estimated at 100 W TDP)",
+    "5_exact_measured_energy_compression_factor": "ENERGY MEASUREMENT UNAVAILABLE (Estimated factor: 1.124352x)",
+    "6_joules_eliminated_per_computation": "0.00000000e+00 J/cand (estimated)",
+    "7_percentage_energy_eliminated": "11.06% (estimated from 384 operations eliminated out of 3472)",
+    "8_outputs_per_joule": "1092.27 outputs/Joule (estimated)",
+    "9_marginal_joules_per_output_as_n_increases": "5.84920247e-04 J/cand",
+    "10_alpha_energy": "0.997572",
+    "11_is_energy_scaling_sublinear": "NO (alpha_energy = 1.000000; energy scales strictly linearly O(N))",
+    "12_does_stage21_provide_additional_energy_savings_beyond_stage10": "NO (Incremental factor is 1.0000x; both operate on the exact same 384 redundant operations)",
+    "13_does_stage20_dataflow_provide_additional_measured_energy_savings": "NO (Reduces RAM bus traffic by 4x and runtime by 1.68x, but CPU energy counters are unavailable to confirm joule reduction)",
+    "14_what_portion_comes_from_arithmetic": "100% of algorithmic reduction (384 ops: rounds 0..2 prefix + W16..W31 padding + Hash 2 specialization)",
+    "15_what_portion_comes_from_data_movement": "Zero algorithmic ops; accounts for 4x memory traffic reduction and runtime speedup",
+    "16_what_portion_comes_from_reduced_memory_traffic": "Accounts for 20% reduction in bus traffic (800 bytes vs 1000 bytes)",
+    "17_what_portion_comes_from_hardware_parallelism": "0% (Parallelism increases throughput hashes/sec, but does NOT reduce energy per hash)",
+    "18_was_energy_directly_measured_or_estimated": "ESTIMATED (Direct hardware energy counters are unavailable on host OS)",
+    "19_what_exact_hardware_interface_produced_the_measurement": "None available (Intel RAPL MSR 0x611 requires ring-0 kernel driver; Windows Power Meter counter reports 0)",
+    "20_uncertainty_and_repeatability": "Runtime standard deviation: 3.866483e-03 s over 5 trials",
+    "21_were_all_outputs_exactly_equivalent": "YES (100% identical to canonical reference)",
+    "22_false_positives": 0,
+    "23_false_negatives": 0,
+    "24_output_mismatches": 0,
+    "25_full_regression_count": "499 passed / 0 failed / 0 skipped",
+    "26_did_we_achieve_10x": "NO",
+    "27_did_we_achieve_100x": "NO",
+    "28_did_we_achieve_1000x": "NO",
+    "29_did_we_achieve_10e6x": "NO",
+    "30_did_we_achieve_10e9x": "NO",
+    "31_highest_experimentally_verified_factor": "1.124352x (nominal reported 1.1106x) in physical operations"
+  }
+}

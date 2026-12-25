@@ -1,0 +1,16 @@
+{
+  "stage": "EXACT STATE-SPACE COMPUTATIONAL COMPRESSION FOR SHA-256d",
+  "canonical_baseline_ops": 3346,
+  "exactness_verified": true,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "state_compression_factor_scf": 1.0,
+  "achieved_scf_target_10e9": false,
+  "target_10e6_achieved": false,
+  "target_10e9_achieved": false,
+  "previous_best_architectural_improvement": "68.31x (Bitsliced SIMD Wall-Clock / 68.2x Energy)",
+  "phase_transition_boundary": "ROUND 6",
+  "transition_nature": "SHARP COLLAPSE DUE TO COMPLETE 32-BIT AVALANCHE DIFFUSION",
+  "deepest_mathematically_supported_barrier": "STRICT AVALANCHE CRITERION & DUAL-RING INCOMPATIBILITY",
+  "overall_classification": "FALSIFIED_STATE_SPACE_COMPRESSION_COLLAPSES_AT_ROUND_6"
+}

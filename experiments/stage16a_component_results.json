@@ -1,0 +1,172 @@
+{
+  "ch_bit": {
+    "qubits": 5,
+    "ancilla": 1,
+    "toffoli": 1,
+    "cnot": 5,
+    "t_count": 7
+  },
+  "ch_32bit": {
+    "qubits": 129,
+    "ancilla": 1,
+    "toffoli": 32,
+    "cnot": 160,
+    "t_count": 224
+  },
+  "maj_bit": {
+    "qubits": 5,
+    "ancilla": 1,
+    "toffoli": 2,
+    "cnot": 4,
+    "t_count": 14
+  },
+  "maj_32bit": {
+    "qubits": 129,
+    "ancilla": 1,
+    "toffoli": 64,
+    "cnot": 128,
+    "t_count": 448
+  },
+  "sigma0_32bit": {
+    "qubits": 64,
+    "ancilla": 0,
+    "toffoli": 0,
+    "cnot": 64,
+    "t_count": 0
+  },
+  "sigma1_32bit": {
+    "qubits": 64,
+    "ancilla": 0,
+    "toffoli": 0,
+    "cnot": 64,
+    "t_count": 0
+  },
+  "sigma0_small_32bit": {
+    "qubits": 64,
+    "ancilla": 0,
+    "toffoli": 0,
+    "cnot": 64,
+    "t_count": 0
+  },
+  "sigma1_small_32bit": {
+    "qubits": 64,
+    "ancilla": 0,
+    "toffoli": 0,
+    "cnot": 64,
+    "t_count": 0
+  },
+  "adder_cuccaro_32bit": {
+    "total_qubits": 65,
+    "logical_qubits": 64,
+    "ancilla_qubits": 1,
+    "total_gates": 192,
+    "not_gates": 0,
+    "cnot_gates": 128,
+    "toffoli_gates": 64,
+    "non_clifford_gates": 64,
+    "t_count": 448,
+    "t_depth": 192,
+    "circuit_depth": 161,
+    "adder_type": "Cuccaro_CDKM_InPlace",
+    "uncomputed_ancilla_count": 1,
+    "dirty_ancilla_count": 0
+  },
+  "adder_barenco_vbe_32bit": {
+    "total_qubits": 127,
+    "logical_qubits": 96,
+    "ancilla_qubits": 31,
+    "total_gates": 217,
+    "not_gates": 0,
+    "cnot_gates": 95,
+    "toffoli_gates": 122,
+    "non_clifford_gates": 122,
+    "t_count": 854,
+    "t_depth": 186,
+    "circuit_depth": 65,
+    "adder_type": "Barenco_VBE_OutOfPlace",
+    "uncomputed_ancilla_count": 31,
+    "dirty_ancilla_count": 0
+  },
+  "adder_draper_cla_32bit": {
+    "total_qubits": 126,
+    "logical_qubits": 64,
+    "ancilla_qubits": 62,
+    "total_gates": 156,
+    "not_gates": 0,
+    "cnot_gates": 32,
+    "toffoli_gates": 124,
+    "non_clifford_gates": 124,
+    "t_count": 868,
+    "t_depth": 12,
+    "circuit_depth": 5,
+    "adder_type": "Draper_BrentKung_CLA",
+    "uncomputed_ancilla_count": 62,
+    "dirty_ancilla_count": 0
+  },
+  "one_sha256_round": {
+    "round_additions": 7,
+    "round_toffoli": 537,
+    "round_cnot": 1298,
+    "round_t_count": 3759,
+    "round_depth": 480,
+    "round_clean_ancilla": 65
+  },
+  "message_schedule_48words": {
+    "mode": "materialized",
+    "words_expanded": 48,
+    "qubits": 2048,
+    "ancilla": 65,
+    "toffoli": 9072,
+    "cnot": 24288,
+    "t_count": 63504,
+    "total_gates": 33360
+  },
+  "sha256_block_compression": {
+    "component": "SHA256_Block_Compression",
+    "logical_qubits": 768,
+    "schedule_qubits": 1536,
+    "ancilla_qubits": 65,
+    "total_qubits": 2369,
+    "toffoli": 43944,
+    "cnot": 108368,
+    "t_count": 307608,
+    "total_gates": 152312,
+    "additions_count": 600,
+    "circuit_depth": 7040,
+    "t_depth": 2058
+  },
+  "complete_sha256d": {
+    "component": "Complete_SHA256d",
+    "logical_qubits": 288,
+    "total_qubits_peak": 2625,
+    "ancilla_qubits_peak": 65,
+    "toffoli": 87888,
+    "cnot": 216736,
+    "t_count": 615216,
+    "total_gates": 304624,
+    "additions_count": 1200,
+    "circuit_depth": 14080,
+    "t_depth": 4116
+  },
+  "threshold_comparator_256bit": {
+    "component": "Reversible_256bit_Threshold_Comparator",
+    "qubits": 256,
+    "ancilla": 1,
+    "toffoli": 256,
+    "cnot": 512,
+    "t_count": 1792,
+    "total_gates": 768
+  },
+  "complete_clean_pow_oracle": {
+    "component": "Complete_Clean_Reversible_PoW_Oracle",
+    "logical_qubits": 33,
+    "peak_qubits": 2625,
+    "toffoli": 176032,
+    "cnot": 433984,
+    "t_count": 1232224,
+    "total_gates": 610016,
+    "total_additions": 2400,
+    "circuit_depth": 28416,
+    "t_depth": 8242
+  }
+}

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+<rect width="800" height="450" fill="#1e1e2e" rx="8"/>
+<text x="400.0" y="36" fill="#cdd6f4" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Graph 1: Package ECF vs Core Configuration</text>
+<text x="20" y="225.0" fill="#a6adc8" font-family="sans-serif" font-size="12" transform="rotate(-90 20 225.0)" text-anchor="middle">Package ECF (x)</text>
+<line x1="80" y1="370.0" x2="760" y2="370.0" stroke="#313244" stroke-dasharray="4"/>
+<text x="70" y="374.0" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">0.0</text>
+<line x1="80" y1="292.5" x2="760" y2="292.5" stroke="#313244" stroke-dasharray="4"/>
+<text x="70" y="296.5" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">17.5</text>
+<line x1="80" y1="215.0" x2="760" y2="215.0" stroke="#313244" stroke-dasharray="4"/>
+<text x="70" y="219.0" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">35.0</text>
+<line x1="80" y1="137.5" x2="760" y2="137.5" stroke="#313244" stroke-dasharray="4"/>
+<text x="70" y="141.5" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">52.5</text>
+<line x1="80" y1="60.0" x2="760" y2="60.0" stroke="#313244" stroke-dasharray="4"/>
+<text x="70" y="64.0" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">70.0</text>
+<rect x="89.3" y="316.0" width="43.3" height="54.0" fill="#89b4fa" rx="4"/>
+<text x="110.9" y="310.0" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">12.2</text>
+<text x="110.9" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 110.9 390.0)">A1 (1 P-Cor)</text>
+<rect x="151.1" y="285.8" width="43.3" height="84.2" fill="#89b4fa" rx="4"/>
+<text x="172.7" y="279.8" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">19.0</text>
+<text x="172.7" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 172.7 390.0)">A2 (2 P-Cor)</text>
+<rect x="212.9" y="256.9" width="43.3" height="113.1" fill="#89b4fa" rx="4"/>
+<text x="234.5" y="250.9" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">25.5</text>
+<text x="234.5" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 234.5 390.0)">A3 (4 P-Cor)</text>
+<rect x="274.7" y="263.2" width="43.3" height="106.8" fill="#89b4fa" rx="4"/>
+<text x="296.4" y="257.2" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">24.1</text>
+<text x="296.4" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 296.4 390.0)">A4 (1 E-Cor)</text>
+<rect x="336.5" y="217.5" width="43.3" height="152.5" fill="#89b4fa" rx="4"/>
+<text x="358.2" y="211.5" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">34.4</text>
+<text x="358.2" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 358.2 390.0)">A5 (2 E-Cor)</text>
+<rect x="398.4" y="115.3" width="43.3" height="254.7" fill="#89b4fa" rx="4"/>
+<text x="420.0" y="109.3" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">57.5</text>
+<text x="420.0" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 420.0 390.0)">A6 (4 E-Cor)</text>
+<rect x="460.2" y="290.2" width="43.3" height="79.8" fill="#89b4fa" rx="4"/>
+<text x="481.8" y="284.2" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">18.0</text>
+<text x="481.8" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 481.8 390.0)">A7 (1 P + 1)</text>
+<rect x="522.0" y="235.1" width="43.3" height="134.9" fill="#89b4fa" rx="4"/>
+<text x="543.6" y="229.1" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">30.5</text>
+<text x="543.6" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 543.6 390.0)">A8 (2 P + 2)</text>
+<rect x="583.8" y="187.5" width="43.3" height="182.5" fill="#89b4fa" rx="4"/>
+<text x="605.5" y="181.5" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">41.2</text>
+<text x="605.5" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 605.5 390.0)">A9 (4 P + 4)</text>
+<rect x="645.6" y="100.4" width="43.3" height="269.6" fill="#a6e3a1" rx="4"/>
+<text x="667.3" y="94.4" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">60.9</text>
+<text x="667.3" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 667.3 390.0)">A10 (Stage 2)</text>
+<rect x="707.5" y="201.3" width="43.3" height="168.7" fill="#89b4fa" rx="4"/>
+<text x="729.1" y="195.3" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">38.1</text>
+<text x="729.1" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 729.1 390.0)">A11 (All 12 )</text>
+</svg>

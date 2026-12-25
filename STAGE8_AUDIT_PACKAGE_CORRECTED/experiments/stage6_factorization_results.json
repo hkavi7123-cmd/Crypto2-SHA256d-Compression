@@ -1,0 +1,68 @@
+{
+  "factor_network_sweep": {
+    "1": {
+      "num_rounds": 1,
+      "total_nodes": 59,
+      "factors_count": 59,
+      "max_factor_arity": 3,
+      "max_intermediate_rank_words": 28,
+      "min_boundary_cut_bits": 256,
+      "kill_gate_triggered": true
+    },
+    "2": {
+      "num_rounds": 2,
+      "total_nodes": 86,
+      "factors_count": 86,
+      "max_factor_arity": 3,
+      "max_intermediate_rank_words": 32,
+      "min_boundary_cut_bits": 256,
+      "kill_gate_triggered": true
+    },
+    "4": {
+      "num_rounds": 4,
+      "total_nodes": 140,
+      "factors_count": 140,
+      "max_factor_arity": 3,
+      "max_intermediate_rank_words": 34,
+      "min_boundary_cut_bits": 256,
+      "kill_gate_triggered": true
+    },
+    "8": {
+      "num_rounds": 8,
+      "total_nodes": 248,
+      "factors_count": 248,
+      "max_factor_arity": 3,
+      "max_intermediate_rank_words": 42,
+      "min_boundary_cut_bits": 256,
+      "kill_gate_triggered": true
+    },
+    "16": {
+      "num_rounds": 16,
+      "total_nodes": 464,
+      "factors_count": 464,
+      "max_factor_arity": 3,
+      "max_intermediate_rank_words": 58,
+      "min_boundary_cut_bits": 256,
+      "kill_gate_triggered": true
+    },
+    "32": {
+      "num_rounds": 32,
+      "total_nodes": 1104,
+      "factors_count": 1104,
+      "max_factor_arity": 3,
+      "max_intermediate_rank_words": 118,
+      "min_boundary_cut_bits": 256,
+      "kill_gate_triggered": true
+    },
+    "64": {
+      "num_rounds": 64,
+      "total_nodes": 2384,
+      "factors_count": 2384,
+      "max_factor_arity": 3,
+      "max_intermediate_rank_words": 214,
+      "min_boundary_cut_bits": 256,
+      "kill_gate_triggered": true
+    }
+  },
+  "conclusion": "Contraction of exact factor graphs requires maintaining intermediate tensors spanning the boundary variables. Because the state boundary is 8 words (256 bits), intermediate tensor dimension is >= 2^256 at the bit level and (2^32)^8 = 2^256 at the word level. Exact contraction is provably intractable compared to direct evaluation (2,072 ops)."
+}

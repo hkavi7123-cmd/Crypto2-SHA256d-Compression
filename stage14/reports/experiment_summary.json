@@ -1,0 +1,12 @@
+{
+  "stage": 14,
+  "objective": "Non-Sequential Candidate Elimination & 10^9x Exact Reduction",
+  "baseline_ops": 3472,
+  "best_exact_gain": 1.0284,
+  "best_track": "Track 04: Exact Target Filters (Hash 2 Round-60 Early Abort)",
+  "operations_saved_per_candidate": 96.0,
+  "total_false_positives": 0,
+  "total_false_negatives": 0,
+  "classification": "MINOR_REDUCTION",
+  "1e9_target_achieved": false
+}

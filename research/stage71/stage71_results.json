@@ -1,0 +1,47 @@
+{
+  "stage": "Stage 71",
+  "title": "Bit-Level Algebraic Decomposition",
+  "description": "Exhaustive reduced-width ANF degree growth and full 32-bit single-bit avalanche diffusion analysis.",
+  "outcome": "PASS",
+  "hypothesis_status": "FALSIFIED",
+  "reduced_width_anf": {
+    "ch_anf_degree": 2,
+    "maj_anf_degree": 2,
+    "modular_add_msb_degrees": {
+      "3_bit_add_msb_deg": 2,
+      "4_bit_add_msb_deg": 3,
+      "5_bit_add_msb_deg": 4,
+      "6_bit_add_msb_deg": 5,
+      "7_bit_add_msb_deg": 6,
+      "8_bit_add_msb_deg": 7
+    }
+  },
+  "full_32bit_avalanche_p1_pct": {
+    "round_3": 0.0,
+    "round_4": 1.51,
+    "round_5": 9.67,
+    "round_6": 21.42,
+    "round_7": 33.26,
+    "round_8": 44.26,
+    "round_9": 48.57,
+    "round_10": 49.44,
+    "round_11": 49.74,
+    "round_12": 49.61
+  },
+  "full_32bit_avalanche_p2_pct": {
+    "round_0": 0.0,
+    "round_1": 12.13,
+    "round_2": 24.82,
+    "round_3": 37.39,
+    "round_4": 50.18,
+    "round_5": 50.28
+  },
+  "aggregate_summary": {
+    "headers_tested": 1,
+    "nonce_bit_flips_tested": 32,
+    "additional_ops_saved": 0,
+    "total_digest_mismatches": 0,
+    "exactness_verified": true
+  },
+  "interpretation": "Reduced-width ANF confirms Ch and Maj have degree 2 and 2, and modular addition MSB reaches maximum degree w for widths 3..8 ({'3_bit_add_msb_deg': 2, '4_bit_add_msb_deg': 3, '5_bit_add_msb_deg': 4, '6_bit_add_msb_deg': 5, '7_bit_add_msb_deg': 6, '8_bit_add_msb_deg': 7}). At full 32-bit width, single-bit nonce flips diffuse to 44.26% Hamming distance by P1 Round 8 and 24.82% by P2 Round 2. Bit-level ANF decomposition yields 0 additional ops saved (FALSIFIED)."
+}

@@ -1,0 +1,15 @@
+{
+  "rapl_power_controls": {
+    "pl1_power_limit_watts": 45.0,
+    "pl2_power_limit_watts": 95.0,
+    "msr_pkg_power_limit_address": "0x610",
+    "lock_bit_63_status": "LOCKED_BY_PLATFORM_FIRMWARE",
+    "firmware_override_allowed": false,
+    "ring3_user_mode_access": "BLOCKED_BY_KERNEL_PATCH_PROTECTION_HVCI",
+    "safe_supported_controls": "Windows PowerCfg Processor Throttling (PROCTHROTTLEMAX)",
+    "thermal_throttling_active": false,
+    "power_headroom_watts": 18.95,
+    "limiting_indicator": "NO_ELECTRICAL_OR_THERMAL_CONSTRAINT_ACTIVE",
+    "observation": "Hardware PL1/PL2 power limits (45W/95W) are locked by OEM firmware and provide ample headroom above the 26W active load. The platform power floor is static uncore consumption, not power-limit clamping."
+  }
+}

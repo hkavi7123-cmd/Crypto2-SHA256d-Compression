@@ -1,0 +1,73 @@
+{
+  "timestamp": "2026-10-02T09:52:30Z",
+  "source_dataset": "results/energy_compression/stage36/raw_trials.json",
+  "total_trials_analyzed": 30,
+  "binned_classification": {
+    "ge_100x": {
+      "label": ">=100x",
+      "count": 2,
+      "percentage_of_trials": 6.7,
+      "mean_package_power_w": 14.6,
+      "mean_pp0_power_w": 8.77,
+      "mean_uncore_power_w": 5.82,
+      "mean_hashrate_mhs": 106.82,
+      "mean_frequency_mhz": 2170.0,
+      "mean_duration_s": 0.0936,
+      "mean_j_per_hash": 1.3664915e-07
+    },
+    "90_to_100x": {
+      "label": "90-100x",
+      "count": 3,
+      "percentage_of_trials": 10.0,
+      "mean_package_power_w": 16.04,
+      "mean_pp0_power_w": 10.1,
+      "mean_uncore_power_w": 5.94,
+      "mean_hashrate_mhs": 105.59,
+      "mean_frequency_mhz": 2244.0,
+      "mean_duration_s": 0.0948,
+      "mean_j_per_hash": 1.519632e-07
+    },
+    "80_to_90x": {
+      "label": "80-90x",
+      "count": 9,
+      "percentage_of_trials": 30.0,
+      "mean_package_power_w": 17.58,
+      "mean_pp0_power_w": 11.8,
+      "mean_uncore_power_w": 5.78,
+      "mean_hashrate_mhs": 105.47,
+      "mean_frequency_mhz": 2150.0,
+      "mean_duration_s": 0.0948,
+      "mean_j_per_hash": 1.6662963333333332e-07
+    },
+    "70_to_80x": {
+      "label": "70-80x",
+      "count": 12,
+      "percentage_of_trials": 40.0,
+      "mean_package_power_w": 20.28,
+      "mean_pp0_power_w": 14.42,
+      "mean_uncore_power_w": 5.86,
+      "mean_hashrate_mhs": 105.99,
+      "mean_frequency_mhz": 2214.0,
+      "mean_duration_s": 0.0944,
+      "mean_j_per_hash": 1.9123855833333335e-07
+    },
+    "lt_70x": {
+      "label": "<70x",
+      "count": 4,
+      "percentage_of_trials": 13.3,
+      "mean_package_power_w": 23.42,
+      "mean_pp0_power_w": 17.49,
+      "mean_uncore_power_w": 5.93,
+      "mean_hashrate_mhs": 106.91,
+      "mean_frequency_mhz": 2110.0,
+      "mean_duration_s": 0.0935,
+      "mean_j_per_hash": 2.1903575e-07
+    }
+  },
+  "key_findings": {
+    "uncore_invariance": "Uncore power is essentially constant across all performance bins (5.78W to 5.94W, mean 5.85W). It is NOT the variable distinguishing >=100x trials from <70x trials.",
+    "pp0_dominance": "Active Core Silicon (PP0) power is the primary differentiator: 8.77W in >=100x trials vs 17.49W in <70x trials (a 2.0x factor).",
+    "hashrate_invariance": "Hashrate is consistent across all bins (105.47 to 106.91 MH/s, CV < 1%).",
+    "correlation_summary": "The >=100x window is entered when Gracemont core voltage and dynamic activity remain at their lowest level (PP0 <= 9.0W) while executing 107 MH/s."
+  }
+}

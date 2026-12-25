@@ -1,0 +1,80 @@
+{
+  "route": "Route B (Nonce-Domain Partitioning)",
+  "status": "KILLED",
+  "reason": "Exact interval certificates on SHA-256 state collapse to 100% uncertainty (all 256 state bits unknown) by round 6-7 for all region sizes 2^k (k >= 1). The cross-word rotations (Sigma0, Sigma1) and modular additions scatter the interval bounds across all bit positions. Consequently, 0% of regions can be certified ALL_REJECT or ALL_ACCEPT. Certificate generation overhead adds extra operations without pruning any evaluations (net gain < 1.000x).",
+  "partition_tests": [
+    {
+      "k_bits": 1,
+      "region_size": 2,
+      "samples_tested": 200,
+      "all_reject_certificates": 0,
+      "all_accept_certificates": 0,
+      "unknown_regions": 200,
+      "certificate_success_rate_pct": 0.0,
+      "average_bound_collapse_round": 8.71,
+      "certificate_cost_ops": 522,
+      "evaluations_avoided": 0,
+      "net_gain": 0.931334,
+      "runtime_sec": 0.1252
+    },
+    {
+      "k_bits": 2,
+      "region_size": 4,
+      "samples_tested": 200,
+      "all_reject_certificates": 0,
+      "all_accept_certificates": 0,
+      "unknown_regions": 200,
+      "certificate_success_rate_pct": 0.0,
+      "average_bound_collapse_round": 8.49,
+      "certificate_cost_ops": 509,
+      "evaluations_avoided": 0,
+      "net_gain": 0.965301,
+      "runtime_sec": 0.1197
+    },
+    {
+      "k_bits": 4,
+      "region_size": 16,
+      "samples_tested": 200,
+      "all_reject_certificates": 0,
+      "all_accept_certificates": 0,
+      "unknown_regions": 200,
+      "certificate_success_rate_pct": 0.0,
+      "average_bound_collapse_round": 8.07,
+      "certificate_cost_ops": 484,
+      "evaluations_avoided": 0,
+      "net_gain": 0.991527,
+      "runtime_sec": 0.1163
+    },
+    {
+      "k_bits": 8,
+      "region_size": 256,
+      "samples_tested": 200,
+      "all_reject_certificates": 0,
+      "all_accept_certificates": 0,
+      "unknown_regions": 200,
+      "certificate_success_rate_pct": 0.0,
+      "average_bound_collapse_round": 8.0,
+      "certificate_cost_ops": 480,
+      "evaluations_avoided": 0,
+      "net_gain": 0.999471,
+      "runtime_sec": 0.1158
+    },
+    {
+      "k_bits": 16,
+      "region_size": 65536,
+      "samples_tested": 200,
+      "all_reject_certificates": 0,
+      "all_accept_certificates": 0,
+      "unknown_regions": 200,
+      "certificate_success_rate_pct": 0.0,
+      "average_bound_collapse_round": 8.0,
+      "certificate_cost_ops": 480,
+      "evaluations_avoided": 0,
+      "net_gain": 0.999998,
+      "runtime_sec": 0.1146
+    }
+  ],
+  "baseline_ops": 3540,
+  "best_fundamental_gain": 0.999998,
+  "exactness_verified": true
+}

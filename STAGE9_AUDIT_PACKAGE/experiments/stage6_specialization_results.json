@@ -1,0 +1,10 @@
+{
+  "trials_tested": 10000,
+  "exact_match_verified": true,
+  "c_before_ops": 2296.0,
+  "c_after_specialization_ops": 2244.0,
+  "ops_saved": 52.0,
+  "incremental_gain": 1.0231729055258467,
+  "reduction_pct": 2.264808362369338,
+  "conclusion": "Specialization eliminates zero-word additions in rounds 5..14 and schedule, saving exactly 52 operations (2.26% reduction, 1.0232x gain). Verified 100% exact across 10000 nonces."
+}

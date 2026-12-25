@@ -1,0 +1,89 @@
+{
+  "track": "Track 04: Exact Target-Specific Filters",
+  "experiments": [
+    {
+      "name": "genesis_target_1024_candidates",
+      "data": {
+        "pipeline_name": "hash2_round60_early_abort",
+        "total_candidates": 1024,
+        "candidates_rejected": 1024,
+        "candidates_passed": 0,
+        "false_negatives": 0,
+        "valid_pow_count": 0,
+        "is_exact": true,
+        "classification": "EXACT",
+        "ledger": {
+          "candidates_evaluated": 1024,
+          "candidates_rejected": 1024,
+          "candidates_passed": 0,
+          "filter_cost_per_candidate": 3376,
+          "full_sha_cost_per_candidate": 3472,
+          "total_filter_ops": 3457024,
+          "total_sha_ops": 0,
+          "total_work_ops": 3457024,
+          "baseline_work_ops": 3555328,
+          "actual_operations_saved": 98304,
+          "rejection_rate": 1.0,
+          "pass_rate": 0.0,
+          "reduction_factor": 1.028436018957346
+        }
+      }
+    },
+    {
+      "name": "winning_nonce_adversarial_test",
+      "data": {
+        "pipeline_name": "hash2_round60_early_abort",
+        "total_candidates": 5,
+        "candidates_rejected": 4,
+        "candidates_passed": 1,
+        "false_negatives": 0,
+        "valid_pow_count": 1,
+        "is_exact": true,
+        "classification": "EXACT",
+        "ledger": {
+          "candidates_evaluated": 5,
+          "candidates_rejected": 4,
+          "candidates_passed": 1,
+          "filter_cost_per_candidate": 3376,
+          "full_sha_cost_per_candidate": 3472,
+          "total_filter_ops": 13504,
+          "total_sha_ops": 3472,
+          "total_work_ops": 16976,
+          "baseline_work_ops": 17360,
+          "actual_operations_saved": 384,
+          "rejection_rate": 0.8,
+          "pass_rate": 0.2,
+          "reduction_factor": 1.0226201696512724
+        }
+      }
+    },
+    {
+      "name": "easy_target_test",
+      "data": {
+        "pipeline_name": "hash2_round60_early_abort",
+        "total_candidates": 1024,
+        "candidates_rejected": 512,
+        "candidates_passed": 512,
+        "false_negatives": 0,
+        "valid_pow_count": 512,
+        "is_exact": true,
+        "classification": "EXACT",
+        "ledger": {
+          "candidates_evaluated": 1024,
+          "candidates_rejected": 512,
+          "candidates_passed": 512,
+          "filter_cost_per_candidate": 3376,
+          "full_sha_cost_per_candidate": 3472,
+          "total_filter_ops": 1728512,
+          "total_sha_ops": 1777664,
+          "total_work_ops": 3506176,
+          "baseline_work_ops": 3555328,
+          "actual_operations_saved": 49152,
+          "rejection_rate": 0.5,
+          "pass_rate": 0.5,
+          "reduction_factor": 1.014018691588785
+        }
+      }
+    }
+  ]
+}

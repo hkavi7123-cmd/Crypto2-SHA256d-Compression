@@ -1,0 +1,22 @@
+{
+  "background_state_analysis": [
+    {
+      "state": "Standard_Foreground",
+      "description": "Standard console redraw",
+      "mhs": 38.84,
+      "package_w": 9.33,
+      "uncore_w": 5.25,
+      "j_per_hash": 2.401631e-07,
+      "ecf": 58.54
+    },
+    {
+      "state": "Quiescent_Console",
+      "description": "Pre-warmed caches, zero console polling",
+      "mhs": 71.77,
+      "package_w": 19.05,
+      "uncore_w": 6.09,
+      "j_per_hash": 2.654049e-07,
+      "ecf": 52.98
+    }
+  ]
+}

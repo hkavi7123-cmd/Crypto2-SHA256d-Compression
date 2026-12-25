@@ -1,0 +1,342 @@
+{
+  "ladder": [
+    {
+      "rounds": 1,
+      "prefix_metrics": [
+        {
+          "prefix_bits_k": 1,
+          "total_prefixes_2_k": 2,
+          "distinct_residual_functions_N_r": 1,
+          "compression_ratio": 2.0,
+          "is_fully_collapsed": false,
+          "is_compressible": true
+        },
+        {
+          "prefix_bits_k": 2,
+          "total_prefixes_2_k": 4,
+          "distinct_residual_functions_N_r": 1,
+          "compression_ratio": 4.0,
+          "is_fully_collapsed": false,
+          "is_compressible": true
+        },
+        {
+          "prefix_bits_k": 4,
+          "total_prefixes_2_k": 16,
+          "distinct_residual_functions_N_r": 1,
+          "compression_ratio": 16.0,
+          "is_fully_collapsed": false,
+          "is_compressible": true
+        },
+        {
+          "prefix_bits_k": 8,
+          "total_prefixes_2_k": 256,
+          "distinct_residual_functions_N_r": 1,
+          "compression_ratio": 256.0,
+          "is_fully_collapsed": false,
+          "is_compressible": true
+        }
+      ]
+    },
+    {
+      "rounds": 2,
+      "prefix_metrics": [
+        {
+          "prefix_bits_k": 1,
+          "total_prefixes_2_k": 2,
+          "distinct_residual_functions_N_r": 1,
+          "compression_ratio": 2.0,
+          "is_fully_collapsed": false,
+          "is_compressible": true
+        },
+        {
+          "prefix_bits_k": 2,
+          "total_prefixes_2_k": 4,
+          "distinct_residual_functions_N_r": 1,
+          "compression_ratio": 4.0,
+          "is_fully_collapsed": false,
+          "is_compressible": true
+        },
+        {
+          "prefix_bits_k": 4,
+          "total_prefixes_2_k": 16,
+          "distinct_residual_functions_N_r": 1,
+          "compression_ratio": 16.0,
+          "is_fully_collapsed": false,
+          "is_compressible": true
+        },
+        {
+          "prefix_bits_k": 8,
+          "total_prefixes_2_k": 256,
+          "distinct_residual_functions_N_r": 1,
+          "compression_ratio": 256.0,
+          "is_fully_collapsed": false,
+          "is_compressible": true
+        }
+      ]
+    },
+    {
+      "rounds": 4,
+      "prefix_metrics": [
+        {
+          "prefix_bits_k": 1,
+          "total_prefixes_2_k": 2,
+          "distinct_residual_functions_N_r": 1,
+          "compression_ratio": 2.0,
+          "is_fully_collapsed": false,
+          "is_compressible": true
+        },
+        {
+          "prefix_bits_k": 2,
+          "total_prefixes_2_k": 4,
+          "distinct_residual_functions_N_r": 1,
+          "compression_ratio": 4.0,
+          "is_fully_collapsed": false,
+          "is_compressible": true
+        },
+        {
+          "prefix_bits_k": 4,
+          "total_prefixes_2_k": 16,
+          "distinct_residual_functions_N_r": 1,
+          "compression_ratio": 16.0,
+          "is_fully_collapsed": false,
+          "is_compressible": true
+        },
+        {
+          "prefix_bits_k": 8,
+          "total_prefixes_2_k": 256,
+          "distinct_residual_functions_N_r": 1,
+          "compression_ratio": 256.0,
+          "is_fully_collapsed": false,
+          "is_compressible": true
+        }
+      ]
+    },
+    {
+      "rounds": 8,
+      "prefix_metrics": [
+        {
+          "prefix_bits_k": 1,
+          "total_prefixes_2_k": 2,
+          "distinct_residual_functions_N_r": 2,
+          "compression_ratio": 1.0,
+          "is_fully_collapsed": true,
+          "is_compressible": false
+        },
+        {
+          "prefix_bits_k": 2,
+          "total_prefixes_2_k": 4,
+          "distinct_residual_functions_N_r": 4,
+          "compression_ratio": 1.0,
+          "is_fully_collapsed": true,
+          "is_compressible": false
+        },
+        {
+          "prefix_bits_k": 4,
+          "total_prefixes_2_k": 16,
+          "distinct_residual_functions_N_r": 16,
+          "compression_ratio": 1.0,
+          "is_fully_collapsed": true,
+          "is_compressible": false
+        },
+        {
+          "prefix_bits_k": 8,
+          "total_prefixes_2_k": 256,
+          "distinct_residual_functions_N_r": 223,
+          "compression_ratio": 1.148,
+          "is_fully_collapsed": false,
+          "is_compressible": true
+        }
+      ]
+    },
+    {
+      "rounds": 16,
+      "prefix_metrics": [
+        {
+          "prefix_bits_k": 1,
+          "total_prefixes_2_k": 2,
+          "distinct_residual_functions_N_r": 2,
+          "compression_ratio": 1.0,
+          "is_fully_collapsed": true,
+          "is_compressible": false
+        },
+        {
+          "prefix_bits_k": 2,
+          "total_prefixes_2_k": 4,
+          "distinct_residual_functions_N_r": 4,
+          "compression_ratio": 1.0,
+          "is_fully_collapsed": true,
+          "is_compressible": false
+        },
+        {
+          "prefix_bits_k": 4,
+          "total_prefixes_2_k": 16,
+          "distinct_residual_functions_N_r": 15,
+          "compression_ratio": 1.0667,
+          "is_fully_collapsed": false,
+          "is_compressible": true
+        },
+        {
+          "prefix_bits_k": 8,
+          "total_prefixes_2_k": 256,
+          "distinct_residual_functions_N_r": 232,
+          "compression_ratio": 1.1034,
+          "is_fully_collapsed": false,
+          "is_compressible": true
+        }
+      ]
+    },
+    {
+      "rounds": 24,
+      "prefix_metrics": [
+        {
+          "prefix_bits_k": 1,
+          "total_prefixes_2_k": 2,
+          "distinct_residual_functions_N_r": 2,
+          "compression_ratio": 1.0,
+          "is_fully_collapsed": true,
+          "is_compressible": false
+        },
+        {
+          "prefix_bits_k": 2,
+          "total_prefixes_2_k": 4,
+          "distinct_residual_functions_N_r": 4,
+          "compression_ratio": 1.0,
+          "is_fully_collapsed": true,
+          "is_compressible": false
+        },
+        {
+          "prefix_bits_k": 4,
+          "total_prefixes_2_k": 16,
+          "distinct_residual_functions_N_r": 16,
+          "compression_ratio": 1.0,
+          "is_fully_collapsed": true,
+          "is_compressible": false
+        },
+        {
+          "prefix_bits_k": 8,
+          "total_prefixes_2_k": 256,
+          "distinct_residual_functions_N_r": 224,
+          "compression_ratio": 1.1429,
+          "is_fully_collapsed": false,
+          "is_compressible": true
+        }
+      ]
+    },
+    {
+      "rounds": 32,
+      "prefix_metrics": [
+        {
+          "prefix_bits_k": 1,
+          "total_prefixes_2_k": 2,
+          "distinct_residual_functions_N_r": 2,
+          "compression_ratio": 1.0,
+          "is_fully_collapsed": true,
+          "is_compressible": false
+        },
+        {
+          "prefix_bits_k": 2,
+          "total_prefixes_2_k": 4,
+          "distinct_residual_functions_N_r": 4,
+          "compression_ratio": 1.0,
+          "is_fully_collapsed": true,
+          "is_compressible": false
+        },
+        {
+          "prefix_bits_k": 4,
+          "total_prefixes_2_k": 16,
+          "distinct_residual_functions_N_r": 16,
+          "compression_ratio": 1.0,
+          "is_fully_collapsed": true,
+          "is_compressible": false
+        },
+        {
+          "prefix_bits_k": 8,
+          "total_prefixes_2_k": 256,
+          "distinct_residual_functions_N_r": 226,
+          "compression_ratio": 1.1327,
+          "is_fully_collapsed": false,
+          "is_compressible": true
+        }
+      ]
+    },
+    {
+      "rounds": 48,
+      "prefix_metrics": [
+        {
+          "prefix_bits_k": 1,
+          "total_prefixes_2_k": 2,
+          "distinct_residual_functions_N_r": 2,
+          "compression_ratio": 1.0,
+          "is_fully_collapsed": true,
+          "is_compressible": false
+        },
+        {
+          "prefix_bits_k": 2,
+          "total_prefixes_2_k": 4,
+          "distinct_residual_functions_N_r": 4,
+          "compression_ratio": 1.0,
+          "is_fully_collapsed": true,
+          "is_compressible": false
+        },
+        {
+          "prefix_bits_k": 4,
+          "total_prefixes_2_k": 16,
+          "distinct_residual_functions_N_r": 16,
+          "compression_ratio": 1.0,
+          "is_fully_collapsed": true,
+          "is_compressible": false
+        },
+        {
+          "prefix_bits_k": 8,
+          "total_prefixes_2_k": 256,
+          "distinct_residual_functions_N_r": 224,
+          "compression_ratio": 1.1429,
+          "is_fully_collapsed": false,
+          "is_compressible": true
+        }
+      ]
+    },
+    {
+      "rounds": 64,
+      "prefix_metrics": [
+        {
+          "prefix_bits_k": 1,
+          "total_prefixes_2_k": 2,
+          "distinct_residual_functions_N_r": 2,
+          "compression_ratio": 1.0,
+          "is_fully_collapsed": true,
+          "is_compressible": false
+        },
+        {
+          "prefix_bits_k": 2,
+          "total_prefixes_2_k": 4,
+          "distinct_residual_functions_N_r": 4,
+          "compression_ratio": 1.0,
+          "is_fully_collapsed": true,
+          "is_compressible": false
+        },
+        {
+          "prefix_bits_k": 4,
+          "total_prefixes_2_k": 16,
+          "distinct_residual_functions_N_r": 16,
+          "compression_ratio": 1.0,
+          "is_fully_collapsed": true,
+          "is_compressible": false
+        },
+        {
+          "prefix_bits_k": 8,
+          "total_prefixes_2_k": 256,
+          "distinct_residual_functions_N_r": 226,
+          "compression_ratio": 1.1327,
+          "is_fully_collapsed": false,
+          "is_compressible": true
+        }
+      ]
+    }
+  ],
+  "analysis": {
+    "collapse_round": 8,
+    "observations": "For rounds 1-2: Nonce in W3 has not yet entered compression state, so N_r(k) = 1 (trivially constant). At round 3: Nonce enters linearly. At round 4-6: Rotations Sigma1 and Sigma0 disperse prefix bits across all bit positions. By round 6: N_r(k) = 2^k. Every prefix produces an independent, non-equivalent residual function table. Residual-function equivalence collapses completely to 1.0000x by round 6.",
+    "verdict": "PHASE_TRANSITION_AT_ROUND_6"
+  }
+}

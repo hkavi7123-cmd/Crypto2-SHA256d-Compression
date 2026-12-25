@@ -1,0 +1,107 @@
+{
+  "transition_sweep": [
+    {
+      "round": 1,
+      "width": 32,
+      "total_state_words": 8,
+      "linear_identity_words": 6,
+      "nonlinear_words": 2,
+      "linear_bits": 192,
+      "nonlinear_bits": 64,
+      "affine_separable": true,
+      "linear_fraction": 0.75
+    },
+    {
+      "round": 2,
+      "width": 32,
+      "total_state_words": 8,
+      "linear_identity_words": 4,
+      "nonlinear_words": 4,
+      "linear_bits": 128,
+      "nonlinear_bits": 128,
+      "affine_separable": true,
+      "linear_fraction": 0.5
+    },
+    {
+      "round": 3,
+      "width": 32,
+      "total_state_words": 8,
+      "linear_identity_words": 2,
+      "nonlinear_words": 6,
+      "linear_bits": 64,
+      "nonlinear_bits": 192,
+      "affine_separable": true,
+      "linear_fraction": 0.25
+    },
+    {
+      "round": 4,
+      "width": 32,
+      "total_state_words": 8,
+      "linear_identity_words": 0,
+      "nonlinear_words": 8,
+      "linear_bits": 0,
+      "nonlinear_bits": 256,
+      "affine_separable": false,
+      "linear_fraction": 0.0
+    },
+    {
+      "round": 5,
+      "width": 32,
+      "total_state_words": 8,
+      "linear_identity_words": 0,
+      "nonlinear_words": 8,
+      "linear_bits": 0,
+      "nonlinear_bits": 256,
+      "affine_separable": false,
+      "linear_fraction": 0.0
+    },
+    {
+      "round": 8,
+      "width": 32,
+      "total_state_words": 8,
+      "linear_identity_words": 0,
+      "nonlinear_words": 8,
+      "linear_bits": 0,
+      "nonlinear_bits": 256,
+      "affine_separable": false,
+      "linear_fraction": 0.0
+    },
+    {
+      "round": 16,
+      "width": 32,
+      "total_state_words": 8,
+      "linear_identity_words": 0,
+      "nonlinear_words": 8,
+      "linear_bits": 0,
+      "nonlinear_bits": 256,
+      "affine_separable": false,
+      "linear_fraction": 0.0
+    },
+    {
+      "round": 32,
+      "width": 32,
+      "total_state_words": 8,
+      "linear_identity_words": 0,
+      "nonlinear_words": 8,
+      "linear_bits": 0,
+      "nonlinear_bits": 256,
+      "affine_separable": false,
+      "linear_fraction": 0.0
+    },
+    {
+      "round": 64,
+      "width": 32,
+      "total_state_words": 8,
+      "linear_identity_words": 0,
+      "nonlinear_words": 8,
+      "linear_bits": 0,
+      "nonlinear_bits": 256,
+      "affine_separable": false,
+      "linear_fraction": 0.0
+    }
+  ],
+  "exact_transition_round": 4,
+  "classification": "Rigorous Algebraic Representation Transition",
+  "mathematical_criterion": "Linear coordinate subspace dimension drops to strictly 0 at r=4: LinearDim(F_r) = max(0, 8 - 2r) * 32 bits. For r in {1, 2, 3}, the function admits exact affine factorization F_r = A_r o N_r. At r >= 4, all 8 state words are strictly nonlinear, preventing affine coordinate separation.",
+  "exploitable_reduction_beyond_round_4": false
+}

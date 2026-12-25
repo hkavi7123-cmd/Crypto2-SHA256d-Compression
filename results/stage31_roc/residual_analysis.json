@@ -1,0 +1,602 @@
+{
+  "avalanche_and_entropy": {
+    "pass_num": 1,
+    "nonces_analyzed": 32,
+    "delta_count": 31,
+    "round_stats": [
+      {
+        "round": 0,
+        "avg_hamming_weight": 0.0,
+        "min_hamming_weight": 0,
+        "max_hamming_weight": 0,
+        "active_bits_ratio": 0.0,
+        "entropy_bits": 8.02305225045803e-06,
+        "is_sparse": true
+      },
+      {
+        "round": 1,
+        "avg_hamming_weight": 0.0,
+        "min_hamming_weight": 0,
+        "max_hamming_weight": 0,
+        "active_bits_ratio": 0.0,
+        "entropy_bits": 8.02305225045803e-06,
+        "is_sparse": true
+      },
+      {
+        "round": 2,
+        "avg_hamming_weight": 0.0,
+        "min_hamming_weight": 0,
+        "max_hamming_weight": 0,
+        "active_bits_ratio": 0.0,
+        "entropy_bits": 8.02305225045803e-06,
+        "is_sparse": true
+      },
+      {
+        "round": 3,
+        "avg_hamming_weight": 0.0,
+        "min_hamming_weight": 0,
+        "max_hamming_weight": 0,
+        "active_bits_ratio": 0.0,
+        "entropy_bits": 8.02305225045803e-06,
+        "is_sparse": true
+      },
+      {
+        "round": 4,
+        "avg_hamming_weight": 4.064516129032258,
+        "min_hamming_weight": 3,
+        "max_hamming_weight": 9,
+        "active_bits_ratio": 0.015877016129032258,
+        "entropy_bits": 30.110331706777217,
+        "is_sparse": true
+      },
+      {
+        "round": 5,
+        "avg_hamming_weight": 24.032258064516128,
+        "min_hamming_weight": 17,
+        "max_hamming_weight": 40,
+        "active_bits_ratio": 0.09387600806451613,
+        "entropy_bits": 115.01485585735796,
+        "is_sparse": true
+      },
+      {
+        "round": 6,
+        "avg_hamming_weight": 54.12903225806452,
+        "min_hamming_weight": 43,
+        "max_hamming_weight": 73,
+        "active_bits_ratio": 0.21144153225806453,
+        "entropy_bits": 190.52266386098484,
+        "is_sparse": false
+      },
+      {
+        "round": 7,
+        "avg_hamming_weight": 86.74193548387096,
+        "min_hamming_weight": 69,
+        "max_hamming_weight": 107,
+        "active_bits_ratio": 0.33883568548387094,
+        "entropy_bits": 236.46724501165383,
+        "is_sparse": false
+      },
+      {
+        "round": 8,
+        "avg_hamming_weight": 114.6774193548387,
+        "min_hamming_weight": 95,
+        "max_hamming_weight": 133,
+        "active_bits_ratio": 0.4479586693548387,
+        "entropy_bits": 253.9958596927355,
+        "is_sparse": false
+      },
+      {
+        "round": 9,
+        "avg_hamming_weight": 126.70967741935483,
+        "min_hamming_weight": 107,
+        "max_hamming_weight": 147,
+        "active_bits_ratio": 0.4949596774193548,
+        "entropy_bits": 255.98123413792683,
+        "is_sparse": false
+      },
+      {
+        "round": 10,
+        "avg_hamming_weight": 128.48387096774192,
+        "min_hamming_weight": 106,
+        "max_hamming_weight": 146,
+        "active_bits_ratio": 0.5018901209677419,
+        "entropy_bits": 255.99736108905665,
+        "is_sparse": false
+      },
+      {
+        "round": 11,
+        "avg_hamming_weight": 126.74193548387096,
+        "min_hamming_weight": 103,
+        "max_hamming_weight": 149,
+        "active_bits_ratio": 0.49508568548387094,
+        "entropy_bits": 255.98216071728564,
+        "is_sparse": false
+      },
+      {
+        "round": 12,
+        "avg_hamming_weight": 126.93548387096774,
+        "min_hamming_weight": 109,
+        "max_hamming_weight": 149,
+        "active_bits_ratio": 0.49584173387096775,
+        "entropy_bits": 255.987227554218,
+        "is_sparse": false
+      },
+      {
+        "round": 13,
+        "avg_hamming_weight": 127.19354838709677,
+        "min_hamming_weight": 113,
+        "max_hamming_weight": 155,
+        "active_bits_ratio": 0.49684979838709675,
+        "entropy_bits": 255.99266966078585,
+        "is_sparse": false
+      },
+      {
+        "round": 14,
+        "avg_hamming_weight": 127.12903225806451,
+        "min_hamming_weight": 112,
+        "max_hamming_weight": 146,
+        "active_bits_ratio": 0.4965977822580645,
+        "entropy_bits": 255.99144988292772,
+        "is_sparse": false
+      },
+      {
+        "round": 15,
+        "avg_hamming_weight": 127.54838709677419,
+        "min_hamming_weight": 115,
+        "max_hamming_weight": 152,
+        "active_bits_ratio": 0.4982358870967742,
+        "entropy_bits": 255.9977012160617,
+        "is_sparse": false
+      },
+      {
+        "round": 16,
+        "avg_hamming_weight": 127.12903225806451,
+        "min_hamming_weight": 109,
+        "max_hamming_weight": 142,
+        "active_bits_ratio": 0.4965977822580645,
+        "entropy_bits": 255.99144988292772,
+        "is_sparse": false
+      },
+      {
+        "round": 17,
+        "avg_hamming_weight": 126.48387096774194,
+        "min_hamming_weight": 114,
+        "max_hamming_weight": 142,
+        "active_bits_ratio": 0.49407762096774194,
+        "entropy_bits": 255.9740912146425,
+        "is_sparse": false
+      },
+      {
+        "round": 18,
+        "avg_hamming_weight": 126.70967741935483,
+        "min_hamming_weight": 109,
+        "max_hamming_weight": 146,
+        "active_bits_ratio": 0.4949596774193548,
+        "entropy_bits": 255.98123413792683,
+        "is_sparse": false
+      },
+      {
+        "round": 19,
+        "avg_hamming_weight": 128.58064516129033,
+        "min_hamming_weight": 110,
+        "max_hamming_weight": 155,
+        "active_bits_ratio": 0.5022681451612904,
+        "entropy_bits": 255.99619996425926,
+        "is_sparse": false
+      },
+      {
+        "round": 20,
+        "avg_hamming_weight": 128.0,
+        "min_hamming_weight": 117,
+        "max_hamming_weight": 149,
+        "active_bits_ratio": 0.5,
+        "entropy_bits": 256.0,
+        "is_sparse": false
+      },
+      {
+        "round": 21,
+        "avg_hamming_weight": 128.51612903225808,
+        "min_hamming_weight": 118,
+        "max_hamming_weight": 145,
+        "active_bits_ratio": 0.5020161290322581,
+        "entropy_bits": 255.99699750478584,
+        "is_sparse": false
+      },
+      {
+        "round": 22,
+        "avg_hamming_weight": 128.51612903225808,
+        "min_hamming_weight": 110,
+        "max_hamming_weight": 152,
+        "active_bits_ratio": 0.5020161290322581,
+        "entropy_bits": 255.99699750478584,
+        "is_sparse": false
+      },
+      {
+        "round": 23,
+        "avg_hamming_weight": 127.74193548387096,
+        "min_hamming_weight": 113,
+        "max_hamming_weight": 143,
+        "active_bits_ratio": 0.49899193548387094,
+        "entropy_bits": 255.999249377722,
+        "is_sparse": false
+      },
+      {
+        "round": 24,
+        "avg_hamming_weight": 127.06451612903226,
+        "min_hamming_weight": 110,
+        "max_hamming_weight": 145,
+        "active_bits_ratio": 0.49634576612903225,
+        "entropy_bits": 255.99013627300002,
+        "is_sparse": false
+      },
+      {
+        "round": 25,
+        "avg_hamming_weight": 127.38709677419355,
+        "min_hamming_weight": 105,
+        "max_hamming_weight": 153,
+        "active_bits_ratio": 0.49760584677419356,
+        "entropy_bits": 255.99576600790215,
+        "is_sparse": false
+      },
+      {
+        "round": 26,
+        "avg_hamming_weight": 127.16129032258064,
+        "min_hamming_weight": 108,
+        "max_hamming_weight": 143,
+        "active_bits_ratio": 0.4967237903225806,
+        "entropy_bits": 255.99207150082563,
+        "is_sparse": false
+      },
+      {
+        "round": 27,
+        "avg_hamming_weight": 126.61290322580645,
+        "min_hamming_weight": 111,
+        "max_hamming_weight": 138,
+        "active_bits_ratio": 0.49458165322580644,
+        "entropy_bits": 255.97831364347792,
+        "is_sparse": false
+      },
+      {
+        "round": 28,
+        "avg_hamming_weight": 127.35483870967742,
+        "min_hamming_weight": 114,
+        "max_hamming_weight": 141,
+        "active_bits_ratio": 0.49747983870967744,
+        "entropy_bits": 255.99530859407673,
+        "is_sparse": false
+      },
+      {
+        "round": 29,
+        "avg_hamming_weight": 127.35483870967742,
+        "min_hamming_weight": 112,
+        "max_hamming_weight": 141,
+        "active_bits_ratio": 0.49747983870967744,
+        "entropy_bits": 255.99530859407673,
+        "is_sparse": false
+      },
+      {
+        "round": 30,
+        "avg_hamming_weight": 128.09677419354838,
+        "min_hamming_weight": 114,
+        "max_hamming_weight": 146,
+        "active_bits_ratio": 0.5003780241935484,
+        "entropy_bits": 255.9998944438036,
+        "is_sparse": false
+      },
+      {
+        "round": 31,
+        "avg_hamming_weight": 127.64516129032258,
+        "min_hamming_weight": 112,
+        "max_hamming_weight": 147,
+        "active_bits_ratio": 0.49861391129032256,
+        "entropy_bits": 255.99858085389945,
+        "is_sparse": false
+      },
+      {
+        "round": 32,
+        "avg_hamming_weight": 128.93548387096774,
+        "min_hamming_weight": 111,
+        "max_hamming_weight": 150,
+        "active_bits_ratio": 0.5036542338709677,
+        "entropy_bits": 255.99013627300002,
+        "is_sparse": false
+      },
+      {
+        "round": 33,
+        "avg_hamming_weight": 128.70967741935485,
+        "min_hamming_weight": 113,
+        "max_hamming_weight": 150,
+        "active_bits_ratio": 0.5027721774193549,
+        "entropy_bits": 255.99432339378527,
+        "is_sparse": false
+      },
+      {
+        "round": 34,
+        "avg_hamming_weight": 129.09677419354838,
+        "min_hamming_weight": 113,
+        "max_hamming_weight": 148,
+        "active_bits_ratio": 0.5042842741935484,
+        "entropy_bits": 255.9864417283783,
+        "is_sparse": false
+      },
+      {
+        "round": 35,
+        "avg_hamming_weight": 130.3548387096774,
+        "min_hamming_weight": 117,
+        "max_hamming_weight": 146,
+        "active_bits_ratio": 0.5091985887096774,
+        "entropy_bits": 255.9374954831098,
+        "is_sparse": false
+      },
+      {
+        "round": 36,
+        "avg_hamming_weight": 130.16129032258064,
+        "min_hamming_weight": 113,
+        "max_hamming_weight": 146,
+        "active_bits_ratio": 0.5084425403225806,
+        "entropy_bits": 255.94734841790563,
+        "is_sparse": false
+      },
+      {
+        "round": 37,
+        "avg_hamming_weight": 130.25806451612902,
+        "min_hamming_weight": 113,
+        "max_hamming_weight": 152,
+        "active_bits_ratio": 0.508820564516129,
+        "entropy_bits": 255.94252753956442,
+        "is_sparse": false
+      },
+      {
+        "round": 38,
+        "avg_hamming_weight": 128.90322580645162,
+        "min_hamming_weight": 115,
+        "max_hamming_weight": 148,
+        "active_bits_ratio": 0.5035282258064516,
+        "entropy_bits": 255.99080480701318,
+        "is_sparse": false
+      },
+      {
+        "round": 39,
+        "avg_hamming_weight": 128.4516129032258,
+        "min_hamming_weight": 115,
+        "max_hamming_weight": 141,
+        "active_bits_ratio": 0.5017641129032258,
+        "entropy_bits": 255.99770121606167,
+        "is_sparse": false
+      },
+      {
+        "round": 40,
+        "avg_hamming_weight": 129.03225806451613,
+        "min_hamming_weight": 113,
+        "max_hamming_weight": 142,
+        "active_bits_ratio": 0.5040322580645161,
+        "entropy_bits": 255.98798992150466,
+        "is_sparse": false
+      },
+      {
+        "round": 41,
+        "avg_hamming_weight": 128.41935483870967,
+        "min_hamming_weight": 115,
+        "max_hamming_weight": 141,
+        "active_bits_ratio": 0.5016381048387096,
+        "entropy_bits": 255.99801788584415,
+        "is_sparse": false
+      },
+      {
+        "round": 42,
+        "avg_hamming_weight": 128.29032258064515,
+        "min_hamming_weight": 116,
+        "max_hamming_weight": 146,
+        "active_bits_ratio": 0.5011340725806451,
+        "entropy_bits": 255.9990499935085,
+        "is_sparse": false
+      },
+      {
+        "round": 43,
+        "avg_hamming_weight": 127.61290322580645,
+        "min_hamming_weight": 113,
+        "max_hamming_weight": 141,
+        "active_bits_ratio": 0.49848790322580644,
+        "entropy_bits": 255.99831109844436,
+        "is_sparse": false
+      },
+      {
+        "round": 44,
+        "avg_hamming_weight": 125.6774193548387,
+        "min_hamming_weight": 110,
+        "max_hamming_weight": 141,
+        "active_bits_ratio": 0.4909274193548387,
+        "entropy_bits": 255.93919629984651,
+        "is_sparse": false
+      },
+      {
+        "round": 45,
+        "avg_hamming_weight": 125.93548387096774,
+        "min_hamming_weight": 114,
+        "max_hamming_weight": 140,
+        "active_bits_ratio": 0.49193548387096775,
+        "entropy_bits": 255.95195812364744,
+        "is_sparse": false
+      },
+      {
+        "round": 46,
+        "avg_hamming_weight": 125.51612903225806,
+        "min_hamming_weight": 108,
+        "max_hamming_weight": 138,
+        "active_bits_ratio": 0.49029737903225806,
+        "entropy_bits": 255.9304575652329,
+        "is_sparse": false
+      },
+      {
+        "round": 47,
+        "avg_hamming_weight": 124.96774193548387,
+        "min_hamming_weight": 106,
+        "max_hamming_weight": 137,
+        "active_bits_ratio": 0.4881552419354839,
+        "entropy_bits": 255.8963575867827,
+        "is_sparse": false
+      },
+      {
+        "round": 48,
+        "avg_hamming_weight": 125.48387096774194,
+        "min_hamming_weight": 112,
+        "max_hamming_weight": 135,
+        "active_bits_ratio": 0.49017137096774194,
+        "entropy_bits": 255.928639421913,
+        "is_sparse": false
+      },
+      {
+        "round": 49,
+        "avg_hamming_weight": 125.64516129032258,
+        "min_hamming_weight": 110,
+        "max_hamming_weight": 142,
+        "active_bits_ratio": 0.49080141129032256,
+        "entropy_bits": 255.93749548310984,
+        "is_sparse": false
+      },
+      {
+        "round": 50,
+        "avg_hamming_weight": 127.0,
+        "min_hamming_weight": 111,
+        "max_hamming_weight": 143,
+        "active_bits_ratio": 0.49609375,
+        "entropy_bits": 255.98872883033516,
+        "is_sparse": false
+      },
+      {
+        "round": 51,
+        "avg_hamming_weight": 128.8709677419355,
+        "min_hamming_weight": 113,
+        "max_hamming_weight": 145,
+        "active_bits_ratio": 0.5034022177419355,
+        "entropy_bits": 255.99144988292772,
+        "is_sparse": false
+      },
+      {
+        "round": 52,
+        "avg_hamming_weight": 128.74193548387098,
+        "min_hamming_weight": 114,
+        "max_hamming_weight": 143,
+        "active_bits_ratio": 0.502898185483871,
+        "entropy_bits": 255.99379560719416,
+        "is_sparse": false
+      },
+      {
+        "round": 53,
+        "avg_hamming_weight": 128.19354838709677,
+        "min_hamming_weight": 108,
+        "max_hamming_weight": 145,
+        "active_bits_ratio": 0.5007560483870968,
+        "entropy_bits": 255.99957777509377,
+        "is_sparse": false
+      },
+      {
+        "round": 54,
+        "avg_hamming_weight": 126.80645161290323,
+        "min_hamming_weight": 116,
+        "max_hamming_weight": 141,
+        "active_bits_ratio": 0.49533770161290325,
+        "entropy_bits": 255.9839434985277,
+        "is_sparse": false
+      },
+      {
+        "round": 55,
+        "avg_hamming_weight": 125.80645161290323,
+        "min_hamming_weight": 109,
+        "max_hamming_weight": 137,
+        "active_bits_ratio": 0.49143145161290325,
+        "entropy_bits": 255.94576492234802,
+        "is_sparse": false
+      },
+      {
+        "round": 56,
+        "avg_hamming_weight": 127.96774193548387,
+        "min_hamming_weight": 114,
+        "max_hamming_weight": 149,
+        "active_bits_ratio": 0.4998739919354839,
+        "entropy_bits": 255.99998827153473,
+        "is_sparse": false
+      },
+      {
+        "round": 57,
+        "avg_hamming_weight": 128.7741935483871,
+        "min_hamming_weight": 111,
+        "max_hamming_weight": 144,
+        "active_bits_ratio": 0.5030241935483871,
+        "entropy_bits": 255.99324436288435,
+        "is_sparse": false
+      },
+      {
+        "round": 58,
+        "avg_hamming_weight": 128.51612903225808,
+        "min_hamming_weight": 108,
+        "max_hamming_weight": 143,
+        "active_bits_ratio": 0.5020161290322581,
+        "entropy_bits": 255.99699750478584,
+        "is_sparse": false
+      },
+      {
+        "round": 59,
+        "avg_hamming_weight": 128.41935483870967,
+        "min_hamming_weight": 104,
+        "max_hamming_weight": 141,
+        "active_bits_ratio": 0.5016381048387096,
+        "entropy_bits": 255.99801788584415,
+        "is_sparse": false
+      },
+      {
+        "round": 60,
+        "avg_hamming_weight": 127.54838709677419,
+        "min_hamming_weight": 109,
+        "max_hamming_weight": 147,
+        "active_bits_ratio": 0.4982358870967742,
+        "entropy_bits": 255.9977012160617,
+        "is_sparse": false
+      },
+      {
+        "round": 61,
+        "avg_hamming_weight": 126.48387096774194,
+        "min_hamming_weight": 108,
+        "max_hamming_weight": 143,
+        "active_bits_ratio": 0.49407762096774194,
+        "entropy_bits": 255.9740912146425,
+        "is_sparse": false
+      },
+      {
+        "round": 62,
+        "avg_hamming_weight": 127.83870967741936,
+        "min_hamming_weight": 111,
+        "max_hamming_weight": 141,
+        "active_bits_ratio": 0.4993699596774194,
+        "entropy_bits": 255.9997067882937,
+        "is_sparse": false
+      },
+      {
+        "round": 63,
+        "avg_hamming_weight": 127.29032258064517,
+        "min_hamming_weight": 107,
+        "max_hamming_weight": 138,
+        "active_bits_ratio": 0.4972278225806452,
+        "entropy_bits": 255.9943233937853,
+        "is_sparse": false
+      },
+      {
+        "round": 64,
+        "avg_hamming_weight": 126.6774193548387,
+        "min_hamming_weight": 107,
+        "max_hamming_weight": 139,
+        "active_bits_ratio": 0.4948336693548387,
+        "entropy_bits": 255.9802840992536,
+        "is_sparse": false
+      }
+    ],
+    "sparse_rounds_count": 6,
+    "critical_avalanche_round": 8
+  },
+  "exact_reconstruction": {
+    "nonces_checked": 16,
+    "total_words_checked": 8320,
+    "mismatches": 0,
+    "exact_reconstruction_passed": true
+  }
+}

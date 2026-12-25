@@ -1,0 +1,288 @@
+{
+  "experiment": "InformationDiagnostics",
+  "stage": "Stage11",
+  "elapsed_s": 0.19937149999896064,
+  "results": {
+    "r4": {
+      "width": 8,
+      "rounds": 4,
+      "num_nonces": 256,
+      "count_satisfying": 0,
+      "density": 0.0,
+      "entropy_H_P": 0.0,
+      "max_possible_entropy": 1.0,
+      "mutual_information_per_bit": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0
+      },
+      "total_mutual_information": 0.0,
+      "bit_influences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0
+      },
+      "total_influence": 0.0,
+      "autocorrelation": {
+        "1": 1.0,
+        "2": 1.0,
+        "4": 1.0,
+        "8": 1.0,
+        "16": 1.0
+      },
+      "run_length_analysis": {
+        "num_runs": 1,
+        "expected_runs_bernoulli": 1,
+        "mean_run_length": 256.0,
+        "max_run_length": 256,
+        "consistent_with_random": true
+      },
+      "diagnostic_verdict": "CONSISTENT_WITH_PSEUDORANDOM"
+    },
+    "r8": {
+      "width": 8,
+      "rounds": 8,
+      "num_nonces": 256,
+      "count_satisfying": 132,
+      "density": 0.515625,
+      "entropy_H_P": 0.999295,
+      "max_possible_entropy": 1.0,
+      "mutual_information_per_bit": {
+        "0": 0.00158713,
+        "1": 0.00017629,
+        "2": 0.01131178,
+        "3": 0.00017629,
+        "4": 0.00070524,
+        "5": 0.00158713,
+        "6": 0.00441158,
+        "7": 0.00441158
+      },
+      "total_mutual_information": 0.024367,
+      "bit_influences": {
+        "0": 0.5,
+        "1": 0.53125,
+        "2": 0.578125,
+        "3": 0.4375,
+        "4": 0.5,
+        "5": 0.453125,
+        "6": 0.5625,
+        "7": 0.578125
+      },
+      "total_influence": 4.1406,
+      "autocorrelation": {
+        "1": 0.498039,
+        "2": 0.503937,
+        "4": 0.448413,
+        "8": 0.544355,
+        "16": 0.5
+      },
+      "run_length_analysis": {
+        "num_runs": 129,
+        "expected_runs_bernoulli": 128.4,
+        "mean_run_length": 1.9845,
+        "max_run_length": 10,
+        "consistent_with_random": true
+      },
+      "diagnostic_verdict": "STRUCTURE_DETECTED"
+    },
+    "r16": {
+      "width": 8,
+      "rounds": 16,
+      "num_nonces": 256,
+      "count_satisfying": 112,
+      "density": 0.4375,
+      "entropy_H_P": 0.988699,
+      "max_possible_entropy": 1.0,
+      "mutual_information_per_bit": {
+        "0": 0.00878536,
+        "1": 0.00071575,
+        "2": 0.00286451,
+        "3": 0.00447757,
+        "4": 0.00161079,
+        "5": 0.00447757,
+        "6": 0.00286451,
+        "7": 0.00645084
+      },
+      "total_mutual_information": 0.032247,
+      "bit_influences": {
+        "0": 0.53125,
+        "1": 0.515625,
+        "2": 0.421875,
+        "3": 0.5,
+        "4": 0.484375,
+        "5": 0.5,
+        "6": 0.484375,
+        "7": 0.453125
+      },
+      "total_influence": 3.8906,
+      "autocorrelation": {
+        "1": 0.513725,
+        "2": 0.519685,
+        "4": 0.543651,
+        "8": 0.532258,
+        "16": 0.533333
+      },
+      "run_length_analysis": {
+        "num_runs": 125,
+        "expected_runs_bernoulli": 126.5,
+        "mean_run_length": 2.048,
+        "max_run_length": 9,
+        "consistent_with_random": true
+      },
+      "diagnostic_verdict": "CONSISTENT_WITH_PSEUDORANDOM"
+    },
+    "r32": {
+      "width": 8,
+      "rounds": 32,
+      "num_nonces": 256,
+      "count_satisfying": 133,
+      "density": 0.519531,
+      "entropy_H_P": 0.998899,
+      "max_possible_entropy": 1.0,
+      "mutual_information_per_bit": {
+        "0": 0.00110265,
+        "1": 0.00216173,
+        "2": 0.00534211,
+        "3": 0.00110265,
+        "4": 0.00110265,
+        "5": 4.41e-05,
+        "6": 0.00216173,
+        "7": 0.00746499
+      },
+      "total_mutual_information": 0.020483,
+      "bit_influences": {
+        "0": 0.460938,
+        "1": 0.476562,
+        "2": 0.539062,
+        "3": 0.476562,
+        "4": 0.570312,
+        "5": 0.492188,
+        "6": 0.507812,
+        "7": 0.476562
+      },
+      "total_influence": 4.0,
+      "autocorrelation": {
+        "1": 0.505882,
+        "2": 0.535433,
+        "4": 0.511905,
+        "8": 0.508065,
+        "16": 0.470833
+      },
+      "run_length_analysis": {
+        "num_runs": 127,
+        "expected_runs_bernoulli": 128.3,
+        "mean_run_length": 2.0157,
+        "max_run_length": 10,
+        "consistent_with_random": true
+      },
+      "diagnostic_verdict": "CONSISTENT_WITH_PSEUDORANDOM"
+    },
+    "r48": {
+      "width": 8,
+      "rounds": 48,
+      "num_nonces": 256,
+      "count_satisfying": 130,
+      "density": 0.507812,
+      "entropy_H_P": 0.999824,
+      "max_possible_entropy": 1.0,
+      "mutual_information_per_bit": {
+        "0": 0.00017616,
+        "1": 0.00017616,
+        "2": 0.00158596,
+        "3": 0.00440833,
+        "4": 0.00440833,
+        "5": 0.00158596,
+        "6": 0.00017616,
+        "7": 0.00017616
+      },
+      "total_mutual_information": 0.012693,
+      "bit_influences": {
+        "0": 0.515625,
+        "1": 0.5,
+        "2": 0.453125,
+        "3": 0.484375,
+        "4": 0.515625,
+        "5": 0.484375,
+        "6": 0.515625,
+        "7": 0.53125
+      },
+      "total_influence": 4.0,
+      "autocorrelation": {
+        "1": 0.458824,
+        "2": 0.46063,
+        "4": 0.507937,
+        "8": 0.516129,
+        "16": 0.5
+      },
+      "run_length_analysis": {
+        "num_runs": 139,
+        "expected_runs_bernoulli": 128.5,
+        "mean_run_length": 1.8417,
+        "max_run_length": 7,
+        "consistent_with_random": true
+      },
+      "diagnostic_verdict": "CONSISTENT_WITH_PSEUDORANDOM"
+    },
+    "r64": {
+      "width": 8,
+      "rounds": 64,
+      "num_nonces": 256,
+      "count_satisfying": 114,
+      "density": 0.445312,
+      "entropy_H_P": 0.991353,
+      "max_possible_entropy": 1.0,
+      "mutual_information_per_bit": {
+        "0": 0.00285385,
+        "1": 0.00285385,
+        "2": 0.00071309,
+        "3": 0.00017825,
+        "4": 0.00446089,
+        "5": 0.0,
+        "6": 0.00017825,
+        "7": 0.00071309
+      },
+      "total_mutual_information": 0.011951,
+      "bit_influences": {
+        "0": 0.46875,
+        "1": 0.46875,
+        "2": 0.421875,
+        "3": 0.5625,
+        "4": 0.46875,
+        "5": 0.453125,
+        "6": 0.515625,
+        "7": 0.53125
+      },
+      "total_influence": 3.8906,
+      "autocorrelation": {
+        "1": 0.513725,
+        "2": 0.527559,
+        "4": 0.507937,
+        "8": 0.487903,
+        "16": 0.5125
+      },
+      "run_length_analysis": {
+        "num_runs": 125,
+        "expected_runs_bernoulli": 127.0,
+        "mean_run_length": 2.048,
+        "max_run_length": 8,
+        "consistent_with_random": true
+      },
+      "diagnostic_verdict": "CONSISTENT_WITH_PSEUDORANDOM"
+    }
+  },
+  "key_findings": {
+    "entropy_converges_to_1_by_r16": true,
+    "mutual_information_per_bit_near_zero": true,
+    "verdict": "PREDICATE_INDISTINGUISHABLE_FROM_RANDOM_BY_R16"
+  }
+}

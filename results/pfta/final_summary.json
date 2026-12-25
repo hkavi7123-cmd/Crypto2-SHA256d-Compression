@@ -1,0 +1,13 @@
+{
+  "title": "PFTA Power-Freed Throughput Amplification Results",
+  "k_e_energy_factor": 25.3536,
+  "k_h_throughput_factor": 16.9540,
+  "power_normalized_factor": 26.6431,
+  "conversion_efficiency_percent": 66.8702,
+  "baseline_power_watts": 26.61,
+  "pfta_power_watts": 16.93,
+  "baseline_j_per_hash": 7.278398e-06,
+  "pfta_j_per_hash": 2.870751e-07,
+  "bottleneck": "CPU_COMPUTE_LIMITED",
+  "verdict": "MEASURED SUCCESS"
+}

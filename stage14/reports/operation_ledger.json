@@ -1,0 +1,39 @@
+{
+  "baseline_cost_ops_per_candidate": 3472,
+  "target_1e9_cost_ops_per_candidate": 3.472e-06,
+  "tracks": {
+    "track01_lattices": {
+      "filter_cost_per_candidate": 0.0,
+      "candidates_rejected": 0,
+      "operations_saved": 0.0,
+      "net_gain": 1.0,
+      "classification": "NO_CONSTRUCTIVE_REDUCTION_FOUND"
+    },
+    "track02_syzygies": {
+      "filter_cost_per_candidate": 0.0,
+      "candidates_rejected": 0,
+      "operations_saved": 0.0,
+      "net_gain": 1.0,
+      "classification": "REPRESENTATIONAL_ONLY"
+    },
+    "track03_sat_smt": {
+      "filter_cost_per_candidate": 0.0,
+      "candidates_rejected": 0,
+      "operations_saved": 0.0,
+      "net_gain": 1.0,
+      "classification": "NO_CONSTRUCTIVE_REDUCTION_FOUND"
+    },
+    "track04_target_early_abort": {
+      "filter_cost_per_candidate": 3376.0,
+      "candidates_rejected": "99.9999999% on typical Bitcoin difficulty",
+      "operations_saved_per_rejected": 96.0,
+      "cost_per_rejected_candidate": 3376.0,
+      "cost_per_winning_candidate": 3472.0,
+      "net_gain": 1.0284,
+      "classification": "MINOR_REDUCTION"
+    }
+  },
+  "overall_best_exact_cost": 3376.0,
+  "overall_best_exact_gain": 1.0284,
+  "overall_target_achieved": false
+}

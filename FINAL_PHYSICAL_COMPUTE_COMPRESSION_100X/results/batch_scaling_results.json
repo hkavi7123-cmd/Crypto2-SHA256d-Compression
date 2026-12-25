@@ -1,0 +1,116 @@
+{
+  "alpha_energy": 0.927594430605412,
+  "a_param": 7.336825849888683e-07,
+  "measurements": [
+    {
+      "batch_size_N": 10000,
+      "elapsed_seconds": 0.0015595000004395843,
+      "throughput_mops": 6.412311636538153,
+      "power_watts": 11.812759983845654,
+      "construction_joules": 1.6500125639140606e-05,
+      "execution_joules": 0.0184219992,
+      "total_joules": 0.01843849932563914,
+      "joules_per_output": 1.8438499325639142e-06,
+      "marginal_joules_mu_e": 1.8438499325639142e-06
+    },
+    {
+      "batch_size_N": 50000,
+      "elapsed_seconds": 0.0009743999689817429,
+      "throughput_mops": 51.31363053331218,
+      "power_watts": 2.879719303493302,
+      "construction_joules": 7.500057108700275e-06,
+      "execution_joules": 0.0028059984,
+      "total_joules": 0.0028134984571087,
+      "joules_per_output": 5.6269969142174004e-08,
+      "marginal_joules_mu_e": -3.906250217132611e-07
+    },
+    {
+      "batch_size_N": 100000,
+      "elapsed_seconds": 0.001770299975760281,
+      "throughput_mops": 56.48760174503959,
+      "power_watts": 28.90978992304422,
+      "construction_joules": 3.00002284348011e-06,
+      "execution_joules": 0.0511790004,
+      "total_joules": 0.05118200042284348,
+      "joules_per_output": 5.118200042284348e-07,
+      "marginal_joules_mu_e": 9.673700393146955e-07
+    },
+    {
+      "batch_size_N": 500000,
+      "elapsed_seconds": 0.007555900025181472,
+      "throughput_mops": 66.17345363671502,
+      "power_watts": 16.566127077229787,
+      "construction_joules": 4.500034265220165e-06,
+      "execution_joules": 0.125172,
+      "total_joules": 0.12517650003426523,
+      "joules_per_output": 2.5035300006853046e-07,
+      "marginal_joules_mu_e": 1.8498624902855434e-07
+    },
+    {
+      "batch_size_N": 1000000,
+      "elapsed_seconds": 0.0105003000353463,
+      "throughput_mops": 95.23537390681999,
+      "power_watts": 18.340142562759524,
+      "construction_joules": 3.00002284348011e-06,
+      "execution_joules": 0.1925769996,
+      "total_joules": 0.19257999962284347,
+      "joules_per_output": 1.9257999962284346e-07,
+      "marginal_joules_mu_e": 1.3480699917715648e-07
+    },
+    {
+      "batch_size_N": 5000000,
+      "elapsed_seconds": 0.048248000035528094,
+      "throughput_mops": 103.63123852425343,
+      "power_watts": 15.516767547851078,
+      "construction_joules": 4.500034265220165e-06,
+      "execution_joules": 0.7486530012,
+      "total_joules": 0.7486575012342652,
+      "joules_per_output": 1.4973150024685305e-07,
+      "marginal_joules_mu_e": 1.3901937540285545e-07
+    },
+    {
+      "batch_size_N": 10000000,
+      "elapsed_seconds": 0.09856759995454922,
+      "throughput_mops": 101.45321591081783,
+      "power_watts": 22.488302482987418,
+      "construction_joules": 4.500034265220165e-06,
+      "execution_joules": 2.2166180027999998,
+      "total_joules": 2.216622502834265,
+      "joules_per_output": 2.2166225028342649e-07,
+      "marginal_joules_mu_e": 2.9359300031999994e-07
+    },
+    {
+      "batch_size_N": 20000000,
+      "elapsed_seconds": 0.1994698999915272,
+      "throughput_mops": 100.2657543862484,
+      "power_watts": 25.968820353446954,
+      "construction_joules": 3.00002284348011e-06,
+      "execution_joules": 5.1799979988,
+      "total_joules": 5.180000998822844,
+      "joules_per_output": 2.5900004994114217e-07,
+      "marginal_joules_mu_e": 2.9633784959885785e-07
+    },
+    {
+      "batch_size_N": 40000000,
+      "elapsed_seconds": 0.39244580001104623,
+      "throughput_mops": 101.92490274803328,
+      "power_watts": 23.472466770546955,
+      "construction_joules": 6.00004568696022e-06,
+      "execution_joules": 9.211670999999999,
+      "total_joules": 9.211677000045686,
+      "joules_per_output": 2.3029192500114215e-07,
+      "marginal_joules_mu_e": 2.0158380006114212e-07
+    },
+    {
+      "batch_size_N": 80000000,
+      "elapsed_seconds": 0.78902950003976,
+      "throughput_mops": 101.39037893509521,
+      "power_watts": 24.486293603758067,
+      "construction_joules": 3.00002284348011e-06,
+      "execution_joules": 19.320408,
+      "total_joules": 19.320411000022844,
+      "joules_per_output": 2.4150513750028554e-07,
+      "marginal_joules_mu_e": 2.5271834999942894e-07
+    }
+  ]
+}

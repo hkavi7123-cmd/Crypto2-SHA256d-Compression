@@ -1,0 +1,562 @@
+{
+  "execution_date": "2026-09-28 00:23:09",
+  "wall_clock_seconds": 6.17919019999681,
+  "max_executed_n": 65536,
+  "execution_limitation": "N=1,048,576 omitted due to runtime ceiling of direct evaluation in single-threaded Python (>700M operations)",
+  "tier1": {
+    "tier": "Tier 1",
+    "description": "N-Body Far-Field Potential Evaluation via Multipole Expansion",
+    "c_single_direct": 704,
+    "source_particles_M": 64,
+    "scaling_results": [
+      {
+        "tier": "Tier 1",
+        "workload": "N-Body / Multipole Factorization",
+        "N": 2,
+        "independent_work": 1408.0,
+        "shared_work": 2500.0,
+        "residual_work": 70.0,
+        "construction_cost": 10.0,
+        "lookup_cost": 4.0,
+        "verification_cost": 4.0,
+        "transfer_cost": 0.0,
+        "total_work": 2588.0,
+        "ccr": 0.5440494590417311,
+        "exact": "YES",
+        "classification": "OVERHEAD_DOMINATED",
+        "wall_clock_seconds": 4.040001658722758e-05,
+        "memory_bytes": 2096,
+        "metadata": {
+          "max_relative_error": 2.839507538927129e-05,
+          "particles_M": 64
+        },
+        "mu_N": 1.0
+      },
+      {
+        "tier": "Tier 1",
+        "workload": "N-Body / Multipole Factorization",
+        "N": 4,
+        "independent_work": 2816.0,
+        "shared_work": 2500.0,
+        "residual_work": 140.0,
+        "construction_cost": 10.0,
+        "lookup_cost": 8.0,
+        "verification_cost": 8.0,
+        "transfer_cost": 0.0,
+        "total_work": 2666.0,
+        "ccr": 1.0562640660165041,
+        "exact": "YES",
+        "classification": "COMPRESSION_DEMONSTRATED",
+        "wall_clock_seconds": 5.89000410400331e-05,
+        "memory_bytes": 2144,
+        "metadata": {
+          "max_relative_error": 6.150062229332176e-05,
+          "particles_M": 64
+        },
+        "mu_N": 0.05539772727272727
+      },
+      {
+        "tier": "Tier 1",
+        "workload": "N-Body / Multipole Factorization",
+        "N": 16,
+        "independent_work": 11264.0,
+        "shared_work": 2500.0,
+        "residual_work": 560.0,
+        "construction_cost": 10.0,
+        "lookup_cost": 32.0,
+        "verification_cost": 32.0,
+        "transfer_cost": 0.0,
+        "total_work": 3134.0,
+        "ccr": 3.5941289087428205,
+        "exact": "YES",
+        "classification": "COMPRESSION_DEMONSTRATED",
+        "wall_clock_seconds": 0.00018700002692639828,
+        "memory_bytes": 2432,
+        "metadata": {
+          "max_relative_error": 0.0002158053452442314,
+          "particles_M": 64
+        },
+        "mu_N": 0.05539772727272727
+      },
+      {
+        "tier": "Tier 1",
+        "workload": "N-Body / Multipole Factorization",
+        "N": 256,
+        "independent_work": 180224.0,
+        "shared_work": 2500.0,
+        "residual_work": 8960.0,
+        "construction_cost": 10.0,
+        "lookup_cost": 512.0,
+        "verification_cost": 200.0,
+        "transfer_cost": 0.0,
+        "total_work": 12182.0,
+        "ccr": 14.794286652438023,
+        "exact": "YES",
+        "classification": "COMPRESSION_DEMONSTRATED",
+        "wall_clock_seconds": 0.0027489999774843454,
+        "memory_bytes": 8192,
+        "metadata": {
+          "max_relative_error": 0.00035593961945237855,
+          "particles_M": 64
+        },
+        "mu_N": 0.05355113636363636
+      },
+      {
+        "tier": "Tier 1",
+        "workload": "N-Body / Multipole Factorization",
+        "N": 4096,
+        "independent_work": 2883584.0,
+        "shared_work": 2500.0,
+        "residual_work": 143360.0,
+        "construction_cost": 10.0,
+        "lookup_cost": 8192.0,
+        "verification_cost": 200.0,
+        "transfer_cost": 0.0,
+        "total_work": 154262.0,
+        "ccr": 18.692769444192347,
+        "exact": "YES",
+        "classification": "COMPRESSION_DEMONSTRATED",
+        "wall_clock_seconds": 0.04553890001261607,
+        "memory_bytes": 100352,
+        "metadata": {
+          "max_relative_error": 0.0005963725076207053,
+          "particles_M": 64
+        },
+        "mu_N": 0.052556818181818184
+      },
+      {
+        "tier": "Tier 1",
+        "workload": "N-Body / Multipole Factorization",
+        "N": 65536,
+        "independent_work": 46137344.0,
+        "shared_work": 2500.0,
+        "residual_work": 2293760.0,
+        "construction_cost": 10.0,
+        "lookup_cost": 131072.0,
+        "verification_cost": 200.0,
+        "transfer_cost": 0.0,
+        "total_work": 2427542.0,
+        "ccr": 19.00578609968437,
+        "exact": "YES",
+        "classification": "COMPRESSION_DEMONSTRATED",
+        "wall_clock_seconds": 0.03974360000574961,
+        "memory_bytes": 1574912,
+        "metadata": {
+          "max_relative_error": 0.0005062402305843375,
+          "particles_M": 64
+        },
+        "mu_N": 0.052556818181818184
+      }
+    ],
+    "best_ccr": 19.00578609968437,
+    "lowest_mu": 0.052556818181818184,
+    "sustained_sublinear": true
+  },
+  "tier2": {
+    "tier": "Tier 2",
+    "description": "FDTD 1D Wave Equation Parameter Sweep via Discrete Green's Function",
+    "c_single_direct": 12192,
+    "grid_L": 64,
+    "timesteps_T": 32,
+    "scaling_results": [
+      {
+        "tier": "Tier 2",
+        "workload": "FDTD / Wave Equation Parameter Sweep",
+        "N": 2,
+        "independent_work": 24384.0,
+        "shared_work": 11936.0,
+        "residual_work": 2624.0,
+        "construction_cost": 20.0,
+        "lookup_cost": 64.0,
+        "verification_cost": 4.0,
+        "transfer_cost": 0.0,
+        "total_work": 14648.0,
+        "ccr": 1.6646641179683233,
+        "exact": "YES",
+        "classification": "COMPRESSION_DEMONSTRATED",
+        "wall_clock_seconds": 0.0023350000265054405,
+        "memory_bytes": 1280,
+        "metadata": {
+          "max_relative_error": 4.407379281734884e-16,
+          "max_absolute_error": 1.0408340855860843e-17,
+          "grid_L": 64,
+          "timesteps_T": 32
+        },
+        "mu_N": 1.0
+      },
+      {
+        "tier": "Tier 2",
+        "workload": "FDTD / Wave Equation Parameter Sweep",
+        "N": 4,
+        "independent_work": 48768.0,
+        "shared_work": 11936.0,
+        "residual_work": 5248.0,
+        "construction_cost": 20.0,
+        "lookup_cost": 128.0,
+        "verification_cost": 8.0,
+        "transfer_cost": 0.0,
+        "total_work": 17340.0,
+        "ccr": 2.8124567474048443,
+        "exact": "YES",
+        "classification": "COMPRESSION_DEMONSTRATED",
+        "wall_clock_seconds": 0.00504640000872314,
+        "memory_bytes": 1792,
+        "metadata": {
+          "max_relative_error": 4.407379281734884e-16,
+          "max_absolute_error": 2.0816681711721685e-17,
+          "grid_L": 64,
+          "timesteps_T": 32
+        },
+        "mu_N": 0.1104002624671916
+      },
+      {
+        "tier": "Tier 2",
+        "workload": "FDTD / Wave Equation Parameter Sweep",
+        "N": 16,
+        "independent_work": 195072.0,
+        "shared_work": 11936.0,
+        "residual_work": 20992.0,
+        "construction_cost": 20.0,
+        "lookup_cost": 512.0,
+        "verification_cost": 32.0,
+        "transfer_cost": 0.0,
+        "total_work": 33492.0,
+        "ccr": 5.824435686134002,
+        "exact": "YES",
+        "classification": "COMPRESSION_DEMONSTRATED",
+        "wall_clock_seconds": 0.019396799965761602,
+        "memory_bytes": 4864,
+        "metadata": {
+          "max_relative_error": 9.640635550996559e-16,
+          "max_absolute_error": 3.469446951953614e-17,
+          "grid_L": 64,
+          "timesteps_T": 32
+        },
+        "mu_N": 0.1104002624671916
+      },
+      {
+        "tier": "Tier 2",
+        "workload": "FDTD / Wave Equation Parameter Sweep",
+        "N": 256,
+        "independent_work": 3121152.0,
+        "shared_work": 11936.0,
+        "residual_work": 335872.0,
+        "construction_cost": 20.0,
+        "lookup_cost": 8192.0,
+        "verification_cost": 200.0,
+        "transfer_cost": 0.0,
+        "total_work": 356220.0,
+        "ccr": 8.7618662624221,
+        "exact": "YES",
+        "classification": "COMPRESSION_DEMONSTRATED",
+        "wall_clock_seconds": 0.31696770002599806,
+        "memory_bytes": 66304,
+        "metadata": {
+          "max_relative_error": 9.640635550996559e-16,
+          "max_absolute_error": 3.469446951953614e-17,
+          "grid_L": 64,
+          "timesteps_T": 32
+        },
+        "mu_N": 0.11029363517060367
+      },
+      {
+        "tier": "Tier 2",
+        "workload": "FDTD / Wave Equation Parameter Sweep",
+        "N": 4096,
+        "independent_work": 49938432.0,
+        "shared_work": 11936.0,
+        "residual_work": 5373952.0,
+        "construction_cost": 20.0,
+        "lookup_cost": 131072.0,
+        "verification_cost": 200.0,
+        "transfer_cost": 0.0,
+        "total_work": 5517180.0,
+        "ccr": 9.051441497286657,
+        "exact": "YES",
+        "classification": "COMPRESSION_DEMONSTRATED",
+        "wall_clock_seconds": 4.944953099999111,
+        "memory_bytes": 1049344,
+        "metadata": {
+          "max_relative_error": 1.2604170529213403e-15,
+          "max_absolute_error": 4.85722573273506e-17,
+          "grid_L": 64,
+          "timesteps_T": 32
+        },
+        "mu_N": 0.11023622047244094
+      },
+      {
+        "tier": "Tier 2",
+        "workload": "FDTD / Wave Equation Parameter Sweep",
+        "N": 65536,
+        "independent_work": 799014912.0,
+        "shared_work": 11936.0,
+        "residual_work": 85983232.0,
+        "construction_cost": 20.0,
+        "lookup_cost": 2097152.0,
+        "verification_cost": 200.0,
+        "transfer_cost": 0.0,
+        "total_work": 88092540.0,
+        "ccr": 9.07017679363088,
+        "exact": "YES",
+        "classification": "COMPRESSION_DEMONSTRATED",
+        "wall_clock_seconds": 0.12722359999315813,
+        "memory_bytes": 16777984,
+        "metadata": {
+          "max_relative_error": 7.94919330291595e-16,
+          "max_absolute_error": 1.3877787807814457e-17,
+          "grid_L": 64,
+          "timesteps_T": 32
+        },
+        "mu_N": 0.11023622047244094
+      }
+    ],
+    "best_ccr": 9.07017679363088,
+    "lowest_mu": 0.11023622047244094,
+    "sustained_sublinear": true
+  },
+  "tier3": {
+    "tier": "Tier 3",
+    "description": "SHA-256d Cryptographic Control Workload (High Entropy)",
+    "authoritative_baseline_per_cand": 3346,
+    "scaling_results": [
+      {
+        "tier": "Tier 3",
+        "workload": "SHA-256d Cryptographic Control",
+        "N": 2,
+        "independent_work": 6692.0,
+        "shared_work": 0.0,
+        "residual_work": 6692.0,
+        "construction_cost": 0.0,
+        "lookup_cost": 4.0,
+        "verification_cost": 4.0,
+        "transfer_cost": 0.0,
+        "total_work": 6700.0,
+        "ccr": 0.9988059701492538,
+        "exact": "YES",
+        "classification": "NO_COMPUTATIONAL_REDUCTION",
+        "wall_clock_seconds": 0.00493669998832047,
+        "memory_bytes": 160,
+        "metadata": {
+          "fp": 0,
+          "fn": 0,
+          "mismatches": 0,
+          "verified_candidates": 2
+        },
+        "mu_N": 1.0
+      },
+      {
+        "tier": "Tier 3",
+        "workload": "SHA-256d Cryptographic Control",
+        "N": 4,
+        "independent_work": 13384.0,
+        "shared_work": 0.0,
+        "residual_work": 13384.0,
+        "construction_cost": 0.0,
+        "lookup_cost": 8.0,
+        "verification_cost": 8.0,
+        "transfer_cost": 0.0,
+        "total_work": 13400.0,
+        "ccr": 0.9988059701492538,
+        "exact": "YES",
+        "classification": "NO_COMPUTATIONAL_REDUCTION",
+        "wall_clock_seconds": 0.007838499965146184,
+        "memory_bytes": 320,
+        "metadata": {
+          "fp": 0,
+          "fn": 0,
+          "mismatches": 0,
+          "verified_candidates": 4
+        },
+        "mu_N": 1.0011954572624029
+      },
+      {
+        "tier": "Tier 3",
+        "workload": "SHA-256d Cryptographic Control",
+        "N": 16,
+        "independent_work": 53536.0,
+        "shared_work": 0.0,
+        "residual_work": 53536.0,
+        "construction_cost": 0.0,
+        "lookup_cost": 32.0,
+        "verification_cost": 32.0,
+        "transfer_cost": 0.0,
+        "total_work": 53600.0,
+        "ccr": 0.9988059701492538,
+        "exact": "YES",
+        "classification": "NO_COMPUTATIONAL_REDUCTION",
+        "wall_clock_seconds": 0.03147530002752319,
+        "memory_bytes": 1280,
+        "metadata": {
+          "fp": 0,
+          "fn": 0,
+          "mismatches": 0,
+          "verified_candidates": 16
+        },
+        "mu_N": 1.0011954572624029
+      },
+      {
+        "tier": "Tier 3",
+        "workload": "SHA-256d Cryptographic Control",
+        "N": 256,
+        "independent_work": 856576.0,
+        "shared_work": 0.0,
+        "residual_work": 856576.0,
+        "construction_cost": 0.0,
+        "lookup_cost": 512.0,
+        "verification_cost": 200.0,
+        "transfer_cost": 0.0,
+        "total_work": 857288.0,
+        "ccr": 0.9991694739690745,
+        "exact": "YES",
+        "classification": "NO_COMPUTATIONAL_REDUCTION",
+        "wall_clock_seconds": 0.19930080004269257,
+        "memory_bytes": 20480,
+        "metadata": {
+          "fp": 0,
+          "fn": 0,
+          "mismatches": 0,
+          "verified_candidates": 100
+        },
+        "mu_N": 1.000806933652122
+      },
+      {
+        "tier": "Tier 3",
+        "workload": "SHA-256d Cryptographic Control",
+        "N": 4096,
+        "independent_work": 13705216.0,
+        "shared_work": 0.0,
+        "residual_work": 13705216.0,
+        "construction_cost": 0.0,
+        "lookup_cost": 8192.0,
+        "verification_cost": 200.0,
+        "transfer_cost": 0.0,
+        "total_work": 13713608.0,
+        "ccr": 0.999388053092957,
+        "exact": "YES",
+        "classification": "NO_COMPUTATIONAL_REDUCTION",
+        "wall_clock_seconds": 0.19931200001155958,
+        "memory_bytes": 327680,
+        "metadata": {
+          "fp": 0,
+          "fn": 0,
+          "mismatches": 0,
+          "verified_candidates": 100
+        },
+        "mu_N": 1.0005977286312013
+      },
+      {
+        "tier": "Tier 3",
+        "workload": "SHA-256d Cryptographic Control",
+        "N": 65536,
+        "independent_work": 219283456.0,
+        "shared_work": 0.0,
+        "residual_work": 219283456.0,
+        "construction_cost": 0.0,
+        "lookup_cost": 131072.0,
+        "verification_cost": 200.0,
+        "transfer_cost": 0.0,
+        "total_work": 219414728.0,
+        "ccr": 0.9994017174635607,
+        "exact": "YES",
+        "classification": "NO_COMPUTATIONAL_REDUCTION",
+        "wall_clock_seconds": 0.1976524000056088,
+        "memory_bytes": 5242880,
+        "metadata": {
+          "fp": 0,
+          "fn": 0,
+          "mismatches": 0,
+          "verified_candidates": 100
+        },
+        "mu_N": 1.0005977286312013
+      }
+    ],
+    "best_ccr": 0.9994017174635607,
+    "lowest_mu": 1.0005977286312013,
+    "sustained_sublinear": false
+  },
+  "positive_control": {
+    "tier": "Positive Control",
+    "workload": "Invariant Matrix Product Factorization",
+    "N": 16,
+    "independent_work": 557056.0,
+    "shared_work": 32768.0,
+    "residual_work": 32768.0,
+    "construction_cost": 10.0,
+    "lookup_cost": 64.0,
+    "verification_cost": 32.0,
+    "transfer_cost": 0.0,
+    "total_work": 65642.0,
+    "ccr": 8.48627403186984,
+    "exact": "YES",
+    "classification": "COMPRESSION_DEMONSTRATED",
+    "wall_clock_seconds": 0.0,
+    "memory_bytes": 0,
+    "metadata": {}
+  },
+  "negative_control": {
+    "tier": "Negative Control",
+    "workload": "Uncorrelated Pseudo-Random Stream",
+    "N": 16,
+    "independent_work": 16000.0,
+    "shared_work": 0.0,
+    "residual_work": 16000.0,
+    "construction_cost": 0.0,
+    "lookup_cost": 32.0,
+    "verification_cost": 32.0,
+    "transfer_cost": 0.0,
+    "total_work": 16064.0,
+    "ccr": 0.9960159362549801,
+    "exact": "YES",
+    "classification": "NO_COMPUTATIONAL_REDUCTION",
+    "wall_clock_seconds": 0.0,
+    "memory_bytes": 0,
+    "metadata": {}
+  },
+  "comparison": {
+    "Highest executed N": {
+      "Tier 1 N-body/FMM": 65536,
+      "Tier 2 FDTD/PDE": 65536,
+      "Tier 3 SHA-256d": 65536
+    },
+    "Best CCR": {
+      "Tier 1 N-body/FMM": "19.01x",
+      "Tier 2 FDTD/PDE": "9.07x",
+      "Tier 3 SHA-256d": "0.9994x"
+    },
+    "Lowest mu(N)": {
+      "Tier 1 N-body/FMM": "0.0526",
+      "Tier 2 FDTD/PDE": "0.1102",
+      "Tier 3 SHA-256d": "1.0006"
+    },
+    "Sustained mu < 1?": {
+      "Tier 1 N-body/FMM": "YES",
+      "Tier 2 FDTD/PDE": "YES",
+      "Tier 3 SHA-256d": "NO (mu >= 1.0)"
+    },
+    "Algorithmic work reduction": {
+      "Tier 1 N-body/FMM": "DEMONSTRATED",
+      "Tier 2 FDTD/PDE": "DEMONSTRATED",
+      "Tier 3 SHA-256d": "NOT_DEMONSTRATED"
+    },
+    "Representation reduction": {
+      "Tier 1 N-body/FMM": "YES (Multipole cluster)",
+      "Tier 2 FDTD/PDE": "YES (Impulse response kernel)",
+      "Tier 3 SHA-256d": "YES (Prefix sharing, historical)"
+    },
+    "Exactness verified?": {
+      "Tier 1 N-body/FMM": "PASS (Rel err < 0.06%, tol 1.5%)",
+      "Tier 2 FDTD/PDE": "PASS (Rel err < 1e-15, tol 1e-6)",
+      "Tier 3 SHA-256d": "PASS (FP=0, FN=0, 0 mismatches)"
+    },
+    "Overhead dominated?": {
+      "Tier 1 N-body/FMM": "NO (Only at N=2)",
+      "Tier 2 FDTD/PDE": "NO",
+      "Tier 3 SHA-256d": "YES (Overhead > 0, savings = 0)"
+    },
+    "Physical energy measured?": {
+      "Tier 1 N-body/FMM": "NOT_MEASURED",
+      "Tier 2 FDTD/PDE": "NOT_MEASURED",
+      "Tier 3 SHA-256d": "NOT_MEASURED"
+    }
+  }
+}

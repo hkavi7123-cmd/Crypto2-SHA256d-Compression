@@ -1,0 +1,42 @@
+{
+  "stage": "Stage 87",
+  "batch_results": [
+    {
+      "batch_size": 16,
+      "elapsed_sec": 0.015344,
+      "throughput_hps": 1042.8,
+      "amortized_setup_ops_per_candidate": 8.5,
+      "checked_samples": 16
+    },
+    {
+      "batch_size": 64,
+      "elapsed_sec": 0.015937,
+      "throughput_hps": 4015.9,
+      "amortized_setup_ops_per_candidate": 2.125,
+      "checked_samples": 64
+    },
+    {
+      "batch_size": 256,
+      "elapsed_sec": 0.019236,
+      "throughput_hps": 13308.4,
+      "amortized_setup_ops_per_candidate": 0.5312,
+      "checked_samples": 14
+    },
+    {
+      "batch_size": 1024,
+      "elapsed_sec": 0.025805,
+      "throughput_hps": 39682.5,
+      "amortized_setup_ops_per_candidate": 0.1328,
+      "checked_samples": 14
+    },
+    {
+      "batch_size": 4096,
+      "elapsed_sec": 0.055999,
+      "throughput_hps": 73144.4,
+      "amortized_setup_ops_per_candidate": 0.0332,
+      "checked_samples": 14
+    }
+  ],
+  "hypothesis_status": "VERIFIED NO-GAIN",
+  "outcome": "PASS"
+}

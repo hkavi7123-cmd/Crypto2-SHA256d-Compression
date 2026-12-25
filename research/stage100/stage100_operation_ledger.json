@@ -1,0 +1,34 @@
+{
+  "stage": "Stage 100",
+  "primitive_model": {
+    "model": "add32=xor=and=or=not=shr=rotr=1 (OpCounter instrumented)",
+    "canonical_fips_180_4_ops": 4592,
+    "stage57_61_64_factorized_ops": 4233,
+    "stage57_61_64_saved": 359,
+    "stage57_61_64_pct": 7.8179,
+    "stage57_61_64_ccf": 1.0848098,
+    "stage70_boolean_min_ops": 3987,
+    "stage70_saved_vs_canonical": 605,
+    "stage70_pct_vs_canonical": 13.1751,
+    "stage70_ccf_vs_canonical": 1.1517432,
+    "header_setup_ops": 136,
+    "add32_canonical": 1200,
+    "add32_optimized": 1092,
+    "add32_eliminated": 108
+  },
+  "legacy_reconciliation": {
+    "historical_claimed_ops": 4264,
+    "historical_claimed_saved": 424,
+    "reconciled_legacy_14_per_word_ops": 4297,
+    "reconciled_legacy_saved": 391,
+    "reconciled_legacy_pct": 8.3404,
+    "reconciled_legacy_ccf": 1.0909937
+  },
+  "outcome_counts": {
+    "PASS": 28,
+    "FAIL": 0,
+    "INCONCLUSIVE": 5,
+    "MISSING": 0
+  },
+  "outcome": "PASS"
+}

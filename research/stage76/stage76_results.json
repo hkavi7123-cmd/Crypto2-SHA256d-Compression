@@ -1,0 +1,114 @@
+{
+  "stage": "Stage 76",
+  "title": "Multi-Round Inter-Block State Reuse Analysis",
+  "description": "Tests whether any Pass 1 digest word or bit entering Pass 2 stays constant across candidate nonces.",
+  "outcome": "PASS",
+  "hypothesis_status": "FALSIFIED",
+  "per_header_entropy": [
+    {
+      "header": "Genesis (Block 0)",
+      "samples": 128,
+      "unique_values_per_p1_word": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "constant_bits_out_of_256": 0,
+      "mean_bit_bias_from_0_5": 0.03693
+    },
+    {
+      "header": "Block 1",
+      "samples": 128,
+      "unique_values_per_p1_word": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "constant_bits_out_of_256": 0,
+      "mean_bit_bias_from_0_5": 0.03476
+    },
+    {
+      "header": "Block 2",
+      "samples": 128,
+      "unique_values_per_p1_word": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "constant_bits_out_of_256": 0,
+      "mean_bit_bias_from_0_5": 0.03397
+    },
+    {
+      "header": "Block 3",
+      "samples": 128,
+      "unique_values_per_p1_word": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "constant_bits_out_of_256": 0,
+      "mean_bit_bias_from_0_5": 0.03497
+    },
+    {
+      "header": "Block 4",
+      "samples": 128,
+      "unique_values_per_p1_word": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "constant_bits_out_of_256": 0,
+      "mean_bit_bias_from_0_5": 0.03555
+    },
+    {
+      "header": "Block 170",
+      "samples": 128,
+      "unique_values_per_p1_word": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "constant_bits_out_of_256": 0,
+      "mean_bit_bias_from_0_5": 0.03122
+    }
+  ],
+  "aggregate_summary": {
+    "headers_tested": 6,
+    "total_candidate_evaluations": 768,
+    "min_unique_word_values_in_128": 128,
+    "total_constant_bits_found": 0,
+    "additional_ops_saved": 0,
+    "exactness_verified": true
+  },
+  "interpretation": "Across 6 headers x 128 nonces, 0/1,536 Pass 1 digest bits remained constant, and every 32-bit word took 128..128 unique values in 128 samples. No inter-block state reuse exists across distinct nonces (additional ops saved: 0, FALSIFIED)."
+}

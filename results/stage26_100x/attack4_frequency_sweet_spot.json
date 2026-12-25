@@ -1,0 +1,102 @@
+{
+  "experiment": "Attack 4: E-Core Frequency / Power Sweet Spot Sweep",
+  "hardware": "12th Gen Intel Core i5-12450HX (4 Gracemont E-cores)",
+  "kernel": "Variant B (Pipelined Dual-Lane MASM)",
+  "operating_points": {
+    "throttle_100_pct": {
+      "throttle_percent": 100,
+      "turbo_enabled": true,
+      "throughput_mhs": 108.41,
+      "package_power_watts": 25.72,
+      "pp0_power_watts": 16.78,
+      "uncore_power_watts": 8.93,
+      "j_per_hash_pkg": 2.37229e-07,
+      "j_per_hash_pp0": 1.547692e-07,
+      "ecf_pkg": 59.27,
+      "ecf_pp0": 90.84,
+      "temperature_c": 0.0,
+      "peak_working_set_mb": 10.09
+    },
+    "throttle_95_pct": {
+      "throttle_percent": 95,
+      "turbo_enabled": false,
+      "throughput_mhs": 59.57,
+      "package_power_watts": 16.37,
+      "pp0_power_watts": 7.69,
+      "uncore_power_watts": 8.67,
+      "j_per_hash_pkg": 2.748091e-07,
+      "j_per_hash_pp0": 1.290557e-07,
+      "ecf_pkg": 51.16,
+      "ecf_pp0": 108.94,
+      "temperature_c": 0.0,
+      "peak_working_set_mb": 10.36
+    },
+    "throttle_90_pct": {
+      "throttle_percent": 90,
+      "turbo_enabled": false,
+      "throughput_mhs": 54.49,
+      "package_power_watts": 23.24,
+      "pp0_power_watts": 14.37,
+      "uncore_power_watts": 8.84,
+      "j_per_hash_pkg": 4.264632e-07,
+      "j_per_hash_pp0": 2.637518e-07,
+      "ecf_pkg": 32.97,
+      "ecf_pp0": 53.31,
+      "temperature_c": 0.0,
+      "peak_working_set_mb": 9.96
+    },
+    "throttle_85_pct": {
+      "throttle_percent": 85,
+      "turbo_enabled": false,
+      "throughput_mhs": 52.03,
+      "package_power_watts": 26.9,
+      "pp0_power_watts": 17.25,
+      "uncore_power_watts": 9.58,
+      "j_per_hash_pkg": 5.169262e-07,
+      "j_per_hash_pp0": 3.315879e-07,
+      "ecf_pkg": 27.2,
+      "ecf_pp0": 42.4,
+      "temperature_c": 0.0,
+      "peak_working_set_mb": 9.96
+    },
+    "throttle_80_pct": {
+      "throttle_percent": 80,
+      "turbo_enabled": false,
+      "throughput_mhs": 48.73,
+      "package_power_watts": 16.06,
+      "pp0_power_watts": 7.23,
+      "uncore_power_watts": 8.83,
+      "j_per_hash_pkg": 3.296359e-07,
+      "j_per_hash_pp0": 1.483276e-07,
+      "ecf_pkg": 42.65,
+      "ecf_pp0": 94.79,
+      "temperature_c": 0.0,
+      "peak_working_set_mb": 10.2
+    },
+    "throttle_70_pct": {
+      "throttle_percent": 70,
+      "turbo_enabled": false,
+      "throughput_mhs": 45.07,
+      "package_power_watts": 19.91,
+      "pp0_power_watts": 10.98,
+      "uncore_power_watts": 8.89,
+      "j_per_hash_pkg": 4.416603e-07,
+      "j_per_hash_pp0": 2.435974e-07,
+      "ecf_pkg": 31.83,
+      "ecf_pp0": 57.72,
+      "temperature_c": 0.0,
+      "peak_working_set_mb": 9.96
+    }
+  },
+  "sweet_spot": {
+    "setting": "throttle_100_pct",
+    "throttle_percent": 100,
+    "throughput_mhs": 108.41,
+    "package_power_watts": 25.72,
+    "pp0_power_watts": 16.78,
+    "uncore_power_watts": 8.93,
+    "j_per_hash_pkg": 2.37229e-07,
+    "ecf_pkg": 59.27
+  },
+  "analysis": "The minimum whole-package J/hash occurs at 100% processor state (2.372290e-07 J/hash, 59.27x ECF). Although lowering throttle reduces core PP0 power, static uncore power remains locked at ~8.5-9.0 W, so any severe drop in hashrate causes uncore energy overhead per hash to increase."
+}

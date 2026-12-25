@@ -1,0 +1,51 @@
+{
+  "stage": "Stage 78",
+  "title": "High-Order Differential Bit-Invariance Elimination",
+  "description": "Evaluates 3rd-order XOR cube sums over 8 independent nonce cubes on Rounds 3..10.",
+  "outcome": "PASS",
+  "hypothesis_status": "FALSIFIED",
+  "cube_dimension": 3,
+  "cubes_tested": 8,
+  "per_round_differential": {
+    "round_3": {
+      "bits_identically_zero_across_8_cubes": 256,
+      "mean_cube_sum_weight_of_256": 0.0
+    },
+    "round_4": {
+      "bits_identically_zero_across_8_cubes": 253,
+      "mean_cube_sum_weight_of_256": 2.25
+    },
+    "round_5": {
+      "bits_identically_zero_across_8_cubes": 227,
+      "mean_cube_sum_weight_of_256": 14.62
+    },
+    "round_6": {
+      "bits_identically_zero_across_8_cubes": 171,
+      "mean_cube_sum_weight_of_256": 39.88
+    },
+    "round_7": {
+      "bits_identically_zero_across_8_cubes": 107,
+      "mean_cube_sum_weight_of_256": 73.25
+    },
+    "round_8": {
+      "bits_identically_zero_across_8_cubes": 46,
+      "mean_cube_sum_weight_of_256": 104.38
+    },
+    "round_9": {
+      "bits_identically_zero_across_8_cubes": 8,
+      "mean_cube_sum_weight_of_256": 121.12
+    },
+    "round_10": {
+      "bits_identically_zero_across_8_cubes": 0,
+      "mean_cube_sum_weight_of_256": 130.0
+    }
+  },
+  "aggregate_summary": {
+    "headers_tested": 1,
+    "total_candidate_evaluations": 64,
+    "zero_sum_bits_round_10": 0,
+    "additional_ops_saved": 0,
+    "exactness_verified": true
+  },
+  "interpretation": "3rd-order cube sums (8 cubes x 8 nonces) yield 253 zero-sum bits at Round 4, 171 at Round 6, 46 at Round 8, and 0 at Round 10 (mean cube-sum weight converges to ~128/256 bits). No exploitable high-order differential invariant survives past early rounds (0 ops saved, FALSIFIED)."
+}

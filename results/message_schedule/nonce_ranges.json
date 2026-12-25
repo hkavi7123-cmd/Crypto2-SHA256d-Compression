@@ -1,0 +1,69 @@
+{
+  "ranges": [
+    {
+      "range_power_p": 4,
+      "range_size_m": 16,
+      "logical_words_expanded": 768,
+      "physical_operations_executed": 9568,
+      "construction_cost_ops": 0,
+      "memory_footprint_bytes": 3072,
+      "scf_schedule": 1.0,
+      "compact_range_transformation_survived": false,
+      "failure_round": 18,
+      "barrier": "ROTATION_AND_XOR_SHATTER_INTERVAL_STRUCTURE"
+    },
+    {
+      "range_power_p": 8,
+      "range_size_m": 256,
+      "logical_words_expanded": 12288,
+      "physical_operations_executed": 153088,
+      "construction_cost_ops": 0,
+      "memory_footprint_bytes": 49152,
+      "scf_schedule": 1.0,
+      "compact_range_transformation_survived": false,
+      "failure_round": 18,
+      "barrier": "ROTATION_AND_XOR_SHATTER_INTERVAL_STRUCTURE"
+    },
+    {
+      "range_power_p": 12,
+      "range_size_m": 4096,
+      "logical_words_expanded": 196608,
+      "physical_operations_executed": 2449408,
+      "construction_cost_ops": 0,
+      "memory_footprint_bytes": 786432,
+      "scf_schedule": 1.0,
+      "compact_range_transformation_survived": false,
+      "failure_round": 18,
+      "barrier": "ROTATION_AND_XOR_SHATTER_INTERVAL_STRUCTURE"
+    },
+    {
+      "range_power_p": 16,
+      "range_size_m": 65536,
+      "logical_words_expanded": 3145728,
+      "physical_operations_executed": 39190528,
+      "construction_cost_ops": 0,
+      "memory_footprint_bytes": 12582912,
+      "scf_schedule": 1.0,
+      "compact_range_transformation_survived": false,
+      "failure_round": 18,
+      "barrier": "ROTATION_AND_XOR_SHATTER_INTERVAL_STRUCTURE"
+    },
+    {
+      "range_power_p": 20,
+      "range_size_m": 1048576,
+      "logical_words_expanded": 50331648,
+      "physical_operations_executed": 627048448,
+      "construction_cost_ops": 0,
+      "memory_footprint_bytes": 201326592,
+      "scf_schedule": 1.0,
+      "compact_range_transformation_survived": false,
+      "failure_round": 18,
+      "barrier": "ROTATION_AND_XOR_SHATTER_INTERVAL_STRUCTURE"
+    }
+  ],
+  "barrier": {
+    "interval_shattering_theorem": "Let I = [n, n + M] be a contiguous interval of nonces. In SHA-256 message expansion, word W_18 evaluates sigma0(x) = ROTR7(x) ^ ROTR18(x) ^ SHR3(x). Bitwise cyclic rotation by r in {7, 18} maps the contiguous interval I into at least two disjoint intervals modulo 2^32 whenever the interval crosses a boundary 2^{32-r}. The bitwise XOR of two rotated intervals yields a set of cardinality M whose affine dimension spans min(32, 2 * log2(M)) dimensions. By W_22, the image of [n, n+M] covers all 32 dimensions of GF(2)^32. No one-dimensional interval [L, R] or low-dimensional affine subspace can bound the set without incurring 100% over-approximation. Evaluating the schedule over the range requires explicitly computing all M instances.",
+    "max_exact_scf": 1.0,
+    "verdict": "RANGE_TRANSFORMER_CANNOT_COMPRESS_MESSAGE_SCHEDULE"
+  }
+}

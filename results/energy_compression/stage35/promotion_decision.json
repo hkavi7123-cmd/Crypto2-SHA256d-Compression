@@ -1,0 +1,32 @@
+{
+  "stage": "STAGE_35",
+  "timestamp": "2026-10-02T09:06:27Z",
+  "final_decision": "RECORD IMPROVEMENT",
+  "criteria": {
+    "target_100x_sustained_threshold_ecf": 100.0,
+    "target_100x_threshold_j_per_hash": 1.405988e-07,
+    "frozen_stage33_sustained_ecf": 75.47,
+    "frozen_stage34_peak_ecf": 121.16,
+    "exactness_audit_passed": true
+  },
+  "achieved_metrics": {
+    "trials_evaluated": 30,
+    "hits_100x": 0,
+    "median_ecf": 78.41,
+    "mean_ecf": 81.1,
+    "peak_ecf": 97.64,
+    "median_j_per_hash": 1.7930645000000002e-07,
+    "min_j_per_hash": 1.439905e-07,
+    "min_package_power_watts": 15.24,
+    "min_uncore_power_watts": 5.46,
+    "median_package_power_watts": 18.955,
+    "median_throughput_mhs": 106.47999999999999
+  },
+  "promotion_flags": {
+    "promote_sustained_100x": false,
+    "promote_sustained_record": true,
+    "preserve_stage33_sustained": false,
+    "preserve_stage34_peak": true
+  },
+  "notes": "Stage 35 30-Trial Sustained Protocol completed. Decision: RECORD IMPROVEMENT."
+}

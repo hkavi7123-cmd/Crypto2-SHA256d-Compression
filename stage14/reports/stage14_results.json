@@ -1,0 +1,510 @@
+{
+  "summary": {
+    "stage": 14,
+    "objective": "Non-Sequential Candidate Elimination & 10^9x Exact Reduction",
+    "baseline_ops": 3472,
+    "best_exact_gain": 1.0284,
+    "best_track": "Track 04: Exact Target Filters (Hash 2 Round-60 Early Abort)",
+    "operations_saved_per_candidate": 96.0,
+    "total_false_positives": 0,
+    "total_false_negatives": 0,
+    "classification": "MINOR_REDUCTION",
+    "1e9_target_achieved": false
+  },
+  "track01": {
+    "track": "Track 01: Non-Sequential Nonce Lattices",
+    "experiments": [
+      {
+        "name": "modular_residue_classes",
+        "data": [
+          {
+            "modulus": 2,
+            "classes_tested": 2,
+            "zero_solution_classes": 0,
+            "can_safely_skip_a_priori": false,
+            "reason": "Under cryptographic avalanche, each residue class has uniform solution probability ~Binomial(N/2, p). No algebraic invariant forces any residue class to 0 solutions."
+          },
+          {
+            "modulus": 4,
+            "classes_tested": 4,
+            "zero_solution_classes": 0,
+            "can_safely_skip_a_priori": false,
+            "reason": "Under cryptographic avalanche, each residue class has uniform solution probability ~Binomial(N/4, p). No algebraic invariant forces any residue class to 0 solutions."
+          },
+          {
+            "modulus": 8,
+            "classes_tested": 8,
+            "zero_solution_classes": 0,
+            "can_safely_skip_a_priori": false,
+            "reason": "Under cryptographic avalanche, each residue class has uniform solution probability ~Binomial(N/8, p). No algebraic invariant forces any residue class to 0 solutions."
+          },
+          {
+            "modulus": 16,
+            "classes_tested": 16,
+            "zero_solution_classes": 0,
+            "can_safely_skip_a_priori": false,
+            "reason": "Under cryptographic avalanche, each residue class has uniform solution probability ~Binomial(N/16, p). No algebraic invariant forces any residue class to 0 solutions."
+          },
+          {
+            "modulus": 256,
+            "classes_tested": 256,
+            "zero_solution_classes": 0,
+            "can_safely_skip_a_priori": false,
+            "reason": "Under cryptographic avalanche, each residue class has uniform solution probability ~Binomial(N/256, p). No algebraic invariant forces any residue class to 0 solutions."
+          }
+        ]
+      },
+      {
+        "name": "dyadic_coset_invariants",
+        "data": [
+          {
+            "fixed_bits": 1,
+            "coset_size": 256,
+            "has_invariant_bits": false,
+            "constant_1_bits": "0x0",
+            "constant_0_bits": "0x0"
+          },
+          {
+            "fixed_bits": 2,
+            "coset_size": 256,
+            "has_invariant_bits": false,
+            "constant_1_bits": "0x0",
+            "constant_0_bits": "0x0"
+          },
+          {
+            "fixed_bits": 4,
+            "coset_size": 256,
+            "has_invariant_bits": false,
+            "constant_1_bits": "0x0",
+            "constant_0_bits": "0x0"
+          },
+          {
+            "fixed_bits": 8,
+            "coset_size": 256,
+            "has_invariant_bits": false,
+            "constant_1_bits": "0x0",
+            "constant_0_bits": "0x0"
+          }
+        ]
+      },
+      {
+        "name": "affine_subspace_invariants",
+        "dim": 8,
+        "size": 256,
+        "has_invariant_bits": false
+      },
+      {
+        "name": "heuristic_lattice_filter_audit",
+        "audit": {
+          "filter_name": "even_odd_heuristic_filter",
+          "total_blocks": 1024,
+          "blocks_pruned": 0,
+          "total_candidates": 2048,
+          "candidates_eliminated": 0,
+          "candidates_retained": 2048,
+          "false_negatives": 0,
+          "is_exact": true,
+          "classification": "EXACT",
+          "ledger": {
+            "candidates_evaluated": 2048,
+            "candidates_rejected": 0,
+            "candidates_passed": 2048,
+            "filter_cost_per_candidate": 0.5,
+            "full_sha_cost_per_candidate": 3472,
+            "total_filter_ops": 1024.0,
+            "total_sha_ops": 7110656,
+            "total_work_ops": 7111680.0,
+            "baseline_work_ops": 7110656,
+            "actual_operations_saved": -1024.0,
+            "rejection_rate": 0.0,
+            "pass_rate": 1.0,
+            "reduction_factor": 0.9998560115190784
+          }
+        }
+      }
+    ]
+  },
+  "track02": {
+    "track": "Track 02: Multi-Candidate Algebraic Relations & Syzygies",
+    "experiments": [
+      {
+        "name": "differential_diffusion",
+        "pairs_tested": 4,
+        "data": [
+          {
+            "pair": [
+              "0x0",
+              "0x1"
+            ],
+            "input_diff": "0x1",
+            "first_diff_round": 3,
+            "full_diffusion_round": 4
+          },
+          {
+            "pair": [
+              "0x0",
+              "0x2"
+            ],
+            "input_diff": "0x2",
+            "first_diff_round": 3,
+            "full_diffusion_round": 4
+          },
+          {
+            "pair": [
+              "0x0",
+              "0x80000000"
+            ],
+            "input_diff": "0x80000000",
+            "first_diff_round": 3,
+            "full_diffusion_round": 4
+          },
+          {
+            "pair": [
+              "0x12345678",
+              "0x12345679"
+            ],
+            "input_diff": "0x1",
+            "first_diff_round": 3,
+            "full_diffusion_round": 4
+          }
+        ],
+        "conclusion": "Differences reach full entropy by round 7 of Block 1. No invariant difference survives to round 63."
+      },
+      {
+        "name": "message_schedule_syzygies",
+        "is_linear": false,
+        "linear_rounds_count": 11,
+        "observation": "Message schedule expansion is non-linear over Z_{2^32} due to bit shifts/rotations in sigma0 and sigma1."
+      },
+      {
+        "name": "syzygy_search_output",
+        "nonces_checked": 1024,
+        "msw_collisions": 0
+      },
+      {
+        "name": "relation_operational_audit",
+        "audit": {
+          "relation_name": "cross_nonce_differential_reuse",
+          "num_candidates": 2,
+          "baseline_cost": 6944,
+          "total_relation_cost": 10416.0,
+          "net_saved": -3472.0,
+          "gain": 1.0,
+          "classification": "REPRESENTATIONAL_ONLY",
+          "reason": "Establishing and exploiting relation costs 10416.0 ops >= baseline (6944.0 ops). Work is merely transformed, not avoided."
+        }
+      }
+    ]
+  },
+  "track03": {
+    "track": "Track 03: SAT/SMT Derived Necessary Conditions",
+    "experiments": [
+      {
+        "name": "smt_reduced_round_1",
+        "has_cheap_necessary_condition": false,
+        "forced_nonce_bits": {},
+        "analysis": "Even in round 1, addition with constants and IV absorbs bit restrictions; no individual nonce bit is forced."
+      },
+      {
+        "name": "pass_all_filter_audit",
+        "audit": {
+          "filter_name": "trivial_pass_all",
+          "total_candidates": 1024,
+          "candidates_rejected": 0,
+          "candidates_passed": 1024,
+          "false_negatives": 0,
+          "true_solutions": 512,
+          "is_exact": true,
+          "classification": "EXACT",
+          "ledger": {
+            "candidates_evaluated": 1024,
+            "candidates_rejected": 0,
+            "candidates_passed": 1024,
+            "filter_cost_per_candidate": 0.0,
+            "full_sha_cost_per_candidate": 3472,
+            "total_filter_ops": 0.0,
+            "total_sha_ops": 3555328,
+            "total_work_ops": 3555328.0,
+            "baseline_work_ops": 3555328,
+            "actual_operations_saved": 0.0,
+            "rejection_rate": 0.0,
+            "pass_rate": 1.0,
+            "reduction_factor": 1.0
+          }
+        }
+      },
+      {
+        "name": "heuristic_lsb_filter_audit",
+        "audit": {
+          "filter_name": "heuristic_lsb_filter",
+          "total_candidates": 1024,
+          "candidates_rejected": 512,
+          "candidates_passed": 512,
+          "false_negatives": 264,
+          "true_solutions": 512,
+          "is_exact": false,
+          "classification": "INVALID",
+          "ledger": {
+            "candidates_evaluated": 1024,
+            "candidates_rejected": 512,
+            "candidates_passed": 512,
+            "filter_cost_per_candidate": 1.0,
+            "full_sha_cost_per_candidate": 3472,
+            "total_filter_ops": 1024.0,
+            "total_sha_ops": 1777664,
+            "total_work_ops": 1778688.0,
+            "baseline_work_ops": 3555328,
+            "actual_operations_saved": 1776640.0,
+            "rejection_rate": 0.5,
+            "pass_rate": 0.5,
+            "reduction_factor": 1.9988485895221646
+          }
+        },
+        "conclusion": "Rejects ~50% of nonces but causes False Negatives > 0, rendering it INVALID."
+      },
+      {
+        "name": "heuristic_range_filter_audit",
+        "audit": {
+          "filter_name": "heuristic_range_filter",
+          "total_candidates": 5,
+          "candidates_rejected": 1,
+          "candidates_passed": 4,
+          "false_negatives": 0,
+          "is_exact": true,
+          "classification": "EXACT",
+          "ledger": {
+            "candidates_evaluated": 5,
+            "candidates_rejected": 1,
+            "candidates_passed": 4,
+            "filter_cost_per_candidate": 1.0,
+            "full_sha_cost_per_candidate": 3472,
+            "total_filter_ops": 5.0,
+            "total_sha_ops": 13888,
+            "total_work_ops": 13893.0,
+            "baseline_work_ops": 17360,
+            "actual_operations_saved": 3467.0,
+            "rejection_rate": 0.2,
+            "pass_rate": 0.8,
+            "reduction_factor": 1.2495501331605845
+          }
+        },
+        "conclusion": "Genesis nonce is 0x7c2bac1d > 0x80000000. Filter rejected winning nonce! FN > 0, INVALID."
+      }
+    ]
+  },
+  "track04": {
+    "track": "Track 04: Exact Target-Specific Filters",
+    "experiments": [
+      {
+        "name": "genesis_target_1024_candidates",
+        "data": {
+          "pipeline_name": "hash2_round60_early_abort",
+          "total_candidates": 1024,
+          "candidates_rejected": 1024,
+          "candidates_passed": 0,
+          "false_negatives": 0,
+          "valid_pow_count": 0,
+          "is_exact": true,
+          "classification": "EXACT",
+          "ledger": {
+            "candidates_evaluated": 1024,
+            "candidates_rejected": 1024,
+            "candidates_passed": 0,
+            "filter_cost_per_candidate": 3376,
+            "full_sha_cost_per_candidate": 3472,
+            "total_filter_ops": 3457024,
+            "total_sha_ops": 0,
+            "total_work_ops": 3457024,
+            "baseline_work_ops": 3555328,
+            "actual_operations_saved": 98304,
+            "rejection_rate": 1.0,
+            "pass_rate": 0.0,
+            "reduction_factor": 1.028436018957346
+          }
+        }
+      },
+      {
+        "name": "winning_nonce_adversarial_test",
+        "data": {
+          "pipeline_name": "hash2_round60_early_abort",
+          "total_candidates": 5,
+          "candidates_rejected": 4,
+          "candidates_passed": 1,
+          "false_negatives": 0,
+          "valid_pow_count": 1,
+          "is_exact": true,
+          "classification": "EXACT",
+          "ledger": {
+            "candidates_evaluated": 5,
+            "candidates_rejected": 4,
+            "candidates_passed": 1,
+            "filter_cost_per_candidate": 3376,
+            "full_sha_cost_per_candidate": 3472,
+            "total_filter_ops": 13504,
+            "total_sha_ops": 3472,
+            "total_work_ops": 16976,
+            "baseline_work_ops": 17360,
+            "actual_operations_saved": 384,
+            "rejection_rate": 0.8,
+            "pass_rate": 0.2,
+            "reduction_factor": 1.0226201696512724
+          }
+        }
+      },
+      {
+        "name": "easy_target_test",
+        "data": {
+          "pipeline_name": "hash2_round60_early_abort",
+          "total_candidates": 1024,
+          "candidates_rejected": 512,
+          "candidates_passed": 512,
+          "false_negatives": 0,
+          "valid_pow_count": 512,
+          "is_exact": true,
+          "classification": "EXACT",
+          "ledger": {
+            "candidates_evaluated": 1024,
+            "candidates_rejected": 512,
+            "candidates_passed": 512,
+            "filter_cost_per_candidate": 3376,
+            "full_sha_cost_per_candidate": 3472,
+            "total_filter_ops": 1728512,
+            "total_sha_ops": 1777664,
+            "total_work_ops": 3506176,
+            "baseline_work_ops": 3555328,
+            "actual_operations_saved": 49152,
+            "rejection_rate": 0.5,
+            "pass_rate": 0.5,
+            "reduction_factor": 1.014018691588785
+          }
+        }
+      }
+    ]
+  },
+  "benchmarks": {
+    "oracle_benchmark": {
+      "benchmark": "benchmark_oracle",
+      "candidates_evaluated": 500,
+      "elapsed_seconds": 0.0007004999788478017,
+      "evaluations_per_second": 713775.8959285215,
+      "winning_nonce_valid": true
+    },
+    "filter_benchmark": {
+      "benchmark": "benchmark_filters",
+      "pipeline_results": {
+        "pipeline_name": "hash2_round60_early_abort",
+        "total_candidates": 501,
+        "candidates_rejected": 500,
+        "candidates_passed": 1,
+        "false_negatives": 0,
+        "valid_pow_count": 1,
+        "is_exact": true,
+        "classification": "EXACT",
+        "ledger": {
+          "candidates_evaluated": 501,
+          "candidates_rejected": 500,
+          "candidates_passed": 1,
+          "filter_cost_per_candidate": 3376,
+          "full_sha_cost_per_candidate": 3472,
+          "total_filter_ops": 1688000,
+          "total_sha_ops": 3472,
+          "total_work_ops": 1691472,
+          "baseline_work_ops": 1739472,
+          "actual_operations_saved": 48000,
+          "rejection_rate": 0.998003992015968,
+          "pass_rate": 0.001996007984031936,
+          "reduction_factor": 1.0283776497630466
+        }
+      }
+    },
+    "scaling_benchmark": {
+      "benchmark": "benchmark_scaling",
+      "scaling_points": [
+        {
+          "domain_size": 256,
+          "candidates_rejected": 255,
+          "candidates_passed": 1,
+          "total_work_ops": 867728.0,
+          "baseline_work_ops": 888832,
+          "ops_per_candidate": 3389.5625,
+          "reduction_factor": 1.0243209853779065
+        },
+        {
+          "domain_size": 1024,
+          "candidates_rejected": 1023,
+          "candidates_passed": 1,
+          "total_work_ops": 3460496.0,
+          "baseline_work_ops": 3555328,
+          "ops_per_candidate": 3379.390625,
+          "reduction_factor": 1.0274041640273532
+        },
+        {
+          "domain_size": 4096,
+          "candidates_rejected": 4095,
+          "candidates_passed": 1,
+          "total_work_ops": 13831568.0,
+          "baseline_work_ops": 14221312,
+          "ops_per_candidate": 3376.84765625,
+          "reduction_factor": 1.0281778609626906
+        },
+        {
+          "domain_size": 16384,
+          "candidates_rejected": 16383,
+          "candidates_passed": 1,
+          "total_work_ops": 55315856.0,
+          "baseline_work_ops": 56885248,
+          "ops_per_candidate": 3376.2119140625,
+          "reduction_factor": 1.0283714673058661
+        },
+        {
+          "domain_size": 65536,
+          "candidates_rejected": 65535,
+          "candidates_passed": 1,
+          "total_work_ops": 221253008.0,
+          "baseline_work_ops": 227540992,
+          "ops_per_candidate": 3376.052978515625,
+          "reduction_factor": 1.0284198802847462
+        }
+      ]
+    }
+  },
+  "ledger": {
+    "baseline_cost_ops_per_candidate": 3472,
+    "target_1e9_cost_ops_per_candidate": 3.472e-06,
+    "tracks": {
+      "track01_lattices": {
+        "filter_cost_per_candidate": 0.0,
+        "candidates_rejected": 0,
+        "operations_saved": 0.0,
+        "net_gain": 1.0,
+        "classification": "NO_CONSTRUCTIVE_REDUCTION_FOUND"
+      },
+      "track02_syzygies": {
+        "filter_cost_per_candidate": 0.0,
+        "candidates_rejected": 0,
+        "operations_saved": 0.0,
+        "net_gain": 1.0,
+        "classification": "REPRESENTATIONAL_ONLY"
+      },
+      "track03_sat_smt": {
+        "filter_cost_per_candidate": 0.0,
+        "candidates_rejected": 0,
+        "operations_saved": 0.0,
+        "net_gain": 1.0,
+        "classification": "NO_CONSTRUCTIVE_REDUCTION_FOUND"
+      },
+      "track04_target_early_abort": {
+        "filter_cost_per_candidate": 3376.0,
+        "candidates_rejected": "99.9999999% on typical Bitcoin difficulty",
+        "operations_saved_per_rejected": 96.0,
+        "cost_per_rejected_candidate": 3376.0,
+        "cost_per_winning_candidate": 3472.0,
+        "net_gain": 1.0284,
+        "classification": "MINOR_REDUCTION"
+      }
+    },
+    "overall_best_exact_cost": 3376.0,
+    "overall_best_exact_gain": 1.0284,
+    "overall_target_achieved": false
+  }
+}

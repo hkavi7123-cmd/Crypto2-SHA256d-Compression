@@ -1,0 +1,149 @@
+{
+  "tier": "Tier 1",
+  "description": "N-Body Far-Field Potential Evaluation via Multipole Expansion",
+  "c_single_direct": 704,
+  "source_particles_M": 64,
+  "scaling_results": [
+    {
+      "tier": "Tier 1",
+      "workload": "N-Body / Multipole Factorization",
+      "N": 2,
+      "independent_work": 1408.0,
+      "shared_work": 2500.0,
+      "residual_work": 70.0,
+      "construction_cost": 10.0,
+      "lookup_cost": 4.0,
+      "verification_cost": 4.0,
+      "transfer_cost": 0.0,
+      "total_work": 2588.0,
+      "ccr": 0.5440494590417311,
+      "exact": "YES",
+      "classification": "OVERHEAD_DOMINATED",
+      "wall_clock_seconds": 4.040001658722758e-05,
+      "memory_bytes": 2096,
+      "metadata": {
+        "max_relative_error": 2.839507538927129e-05,
+        "particles_M": 64
+      },
+      "mu_N": 1.0
+    },
+    {
+      "tier": "Tier 1",
+      "workload": "N-Body / Multipole Factorization",
+      "N": 4,
+      "independent_work": 2816.0,
+      "shared_work": 2500.0,
+      "residual_work": 140.0,
+      "construction_cost": 10.0,
+      "lookup_cost": 8.0,
+      "verification_cost": 8.0,
+      "transfer_cost": 0.0,
+      "total_work": 2666.0,
+      "ccr": 1.0562640660165041,
+      "exact": "YES",
+      "classification": "COMPRESSION_DEMONSTRATED",
+      "wall_clock_seconds": 5.89000410400331e-05,
+      "memory_bytes": 2144,
+      "metadata": {
+        "max_relative_error": 6.150062229332176e-05,
+        "particles_M": 64
+      },
+      "mu_N": 0.05539772727272727
+    },
+    {
+      "tier": "Tier 1",
+      "workload": "N-Body / Multipole Factorization",
+      "N": 16,
+      "independent_work": 11264.0,
+      "shared_work": 2500.0,
+      "residual_work": 560.0,
+      "construction_cost": 10.0,
+      "lookup_cost": 32.0,
+      "verification_cost": 32.0,
+      "transfer_cost": 0.0,
+      "total_work": 3134.0,
+      "ccr": 3.5941289087428205,
+      "exact": "YES",
+      "classification": "COMPRESSION_DEMONSTRATED",
+      "wall_clock_seconds": 0.00018700002692639828,
+      "memory_bytes": 2432,
+      "metadata": {
+        "max_relative_error": 0.0002158053452442314,
+        "particles_M": 64
+      },
+      "mu_N": 0.05539772727272727
+    },
+    {
+      "tier": "Tier 1",
+      "workload": "N-Body / Multipole Factorization",
+      "N": 256,
+      "independent_work": 180224.0,
+      "shared_work": 2500.0,
+      "residual_work": 8960.0,
+      "construction_cost": 10.0,
+      "lookup_cost": 512.0,
+      "verification_cost": 200.0,
+      "transfer_cost": 0.0,
+      "total_work": 12182.0,
+      "ccr": 14.794286652438023,
+      "exact": "YES",
+      "classification": "COMPRESSION_DEMONSTRATED",
+      "wall_clock_seconds": 0.0027489999774843454,
+      "memory_bytes": 8192,
+      "metadata": {
+        "max_relative_error": 0.00035593961945237855,
+        "particles_M": 64
+      },
+      "mu_N": 0.05355113636363636
+    },
+    {
+      "tier": "Tier 1",
+      "workload": "N-Body / Multipole Factorization",
+      "N": 4096,
+      "independent_work": 2883584.0,
+      "shared_work": 2500.0,
+      "residual_work": 143360.0,
+      "construction_cost": 10.0,
+      "lookup_cost": 8192.0,
+      "verification_cost": 200.0,
+      "transfer_cost": 0.0,
+      "total_work": 154262.0,
+      "ccr": 18.692769444192347,
+      "exact": "YES",
+      "classification": "COMPRESSION_DEMONSTRATED",
+      "wall_clock_seconds": 0.04553890001261607,
+      "memory_bytes": 100352,
+      "metadata": {
+        "max_relative_error": 0.0005963725076207053,
+        "particles_M": 64
+      },
+      "mu_N": 0.052556818181818184
+    },
+    {
+      "tier": "Tier 1",
+      "workload": "N-Body / Multipole Factorization",
+      "N": 65536,
+      "independent_work": 46137344.0,
+      "shared_work": 2500.0,
+      "residual_work": 2293760.0,
+      "construction_cost": 10.0,
+      "lookup_cost": 131072.0,
+      "verification_cost": 200.0,
+      "transfer_cost": 0.0,
+      "total_work": 2427542.0,
+      "ccr": 19.00578609968437,
+      "exact": "YES",
+      "classification": "COMPRESSION_DEMONSTRATED",
+      "wall_clock_seconds": 0.03974360000574961,
+      "memory_bytes": 1574912,
+      "metadata": {
+        "max_relative_error": 0.0005062402305843375,
+        "particles_M": 64
+      },
+      "mu_N": 0.052556818181818184
+    }
+  ],
+  "best_ccr": 19.00578609968437,
+  "lowest_mu": 0.052556818181818184,
+  "sustained_sublinear": true
+}

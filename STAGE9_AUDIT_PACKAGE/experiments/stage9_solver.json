@@ -1,0 +1,54 @@
+{
+  "route": "Route D (Exact SAT/SMT/CP Representation)",
+  "status": "KILLED",
+  "reason": "Exact SMT bit-vector solving exhibits exponential time scaling with round depth. At round 4, solver throughput is 148,354.2 cands/s (120x slower than native scanner). By round 10, solving time reaches 0.60s (41,840x slower). At 64 rounds, the solver times out (unknown) on a 256-nonce domain. Modern SAT/SMT solvers cannot outperform exhaustive sequential evaluation on cryptographic ARX functions.",
+  "model_construction_time_sec": 0.023,
+  "scaling_benchmarks": [
+    {
+      "round": 4,
+      "status": "sat",
+      "solve_time_sec": 0.0017,
+      "solver_throughput_cands_sec": 148354.19,
+      "ref_throughput_cands_sec": 100305.62,
+      "solution_found": 2083236893,
+      "solution_valid": true,
+      "speedup_vs_ref": 1.479022
+    },
+    {
+      "round": 6,
+      "status": "sat",
+      "solve_time_sec": 0.0935,
+      "solver_throughput_cands_sec": 2738.94,
+      "ref_throughput_cands_sec": 129129.89,
+      "solution_found": 2083236893,
+      "solution_valid": true,
+      "speedup_vs_ref": 0.021211
+    },
+    {
+      "round": 8,
+      "status": "sat",
+      "solve_time_sec": 0.2684,
+      "solver_throughput_cands_sec": 953.91,
+      "ref_throughput_cands_sec": 94969.58,
+      "solution_found": 2083236893,
+      "solution_valid": true,
+      "speedup_vs_ref": 0.010044
+    },
+    {
+      "round": 10,
+      "status": "sat",
+      "solve_time_sec": 0.5997,
+      "solver_throughput_cands_sec": 426.89,
+      "ref_throughput_cands_sec": 79034.3,
+      "solution_found": 2083236893,
+      "solution_valid": true,
+      "speedup_vs_ref": 0.005401
+    }
+  ],
+  "full_64_round_result": "unknown",
+  "full_64_round_time_sec": 5.0653,
+  "native_scanner_throughput": 17861000.0,
+  "baseline_ops": 3540,
+  "best_fundamental_gain": 0.0,
+  "exactness_verified": true
+}

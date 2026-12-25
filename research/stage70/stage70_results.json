@@ -1,0 +1,45 @@
+{
+  "stage": "Stage 70",
+  "title": "Boolean Circuit Minimization",
+  "description": "Applies exact Boolean simplifications Ch=g^(e&(f^g)) (3 ops), Maj=(a&b)^(c&(a^b)) (4 ops), and constant-pair Ch (2 ops).",
+  "outcome": "PASS",
+  "hypothesis_status": "VERIFIED IMPROVEMENT",
+  "truth_table_mismatches": 0,
+  "random_32bit_mismatches": 0,
+  "op_model": "strict_primitive_32bit (add32=xor=and=or=not=shr=rotr=1)",
+  "stage57_61_64_op_breakdown": {
+    "add32": 1092,
+    "xor": 1183,
+    "and": 611,
+    "or": 0,
+    "not": 123,
+    "shr": 162,
+    "rotr": 1062,
+    "total": 4233
+  },
+  "stage70_op_breakdown": {
+    "add32": 1092,
+    "xor": 1304,
+    "and": 367,
+    "or": 0,
+    "not": 0,
+    "shr": 162,
+    "rotr": 1062,
+    "total": 3987
+  },
+  "isa_caveat": "add32 operations remain 1,092/candidate (unchanged by Boolean rewriting). On x86-64 with BMI1 (ANDN) or ARM (BIC), Ch requires 3 instructions either way, and SHA-NI executes 2 rounds per instruction. Gate count reduction != hardware cycle speedup.",
+  "aggregate_summary": {
+    "headers_tested": 6,
+    "total_candidate_evaluations": 96,
+    "canonical_baseline_candidate_ops_primitive": 4592,
+    "stage57_61_64_candidate_ops_primitive": 4233,
+    "stage70_candidate_ops_primitive": 3987,
+    "additional_ops_saved_over_stage64": 246,
+    "total_gross_ops_saved_vs_canonical": 605,
+    "compression_pct_vs_canonical": 13.1751,
+    "ccf_vs_canonical_primitive": 1.1517432,
+    "total_digest_mismatches": 0,
+    "exactness_verified": true
+  },
+  "interpretation": "Exact Boolean rewriting of Ch (4->3 ops), Maj (5->4 ops), and constant-pair Ch (4->2 ops on P1R4/P2R1) genuinely eliminated 246 primitive 32-bit Boolean ops/candidate beyond Stage 57/61/64 (4233 -> 3987 ops, total 605 saved vs canonical 4592, CCF = 1.1517432x, 13.1751%), with 0 mismatches. This refutes Stage 66's blanket '4,264-op floor' claim under the abstract Boolean-gate model, while preserving the ISA caveat that add32 (1,092 ops) is unchanged."
+}

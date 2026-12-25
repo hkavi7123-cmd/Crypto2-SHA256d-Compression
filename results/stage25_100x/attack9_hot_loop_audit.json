@@ -1,0 +1,14 @@
+{
+  "experiment": "Attack 9: Hot Loop Assembly Audit",
+  "kernel_file": "FINAL_PHYSICAL_COMPUTE_COMPRESSION_100X\\engine\\kernel_energy_opt.asm",
+  "audit_metrics": {
+    "stack_pushes_in_loop": 0,
+    "stack_pops_in_loop": 0,
+    "function_calls_in_loop": 0,
+    "stack_spill_references": 0,
+    "sha_ni_instructions_in_loop": 226,
+    "register_residency": "100% Zero-Spill (All state variables in xmm0-xmm15)",
+    "loop_stride": "2 nonces per iteration (2-way vector interleaved)"
+  },
+  "hot_loop_verdict": "ZERO_STACK_SPILLS_ZERO_CALLS_MAXIMAL_RESIDENCY"
+}

@@ -1,0 +1,158 @@
+{
+  "schedule_dependencies": {
+    "total_words": 64,
+    "constant_words": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "constant_word_count": 17,
+    "nonce_dependent_words": [
+      3,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "nonce_dependent_word_count": 47,
+    "zero_elimination_opportunities": 15,
+    "zero_elimination_details": [
+      {
+        "round": 16,
+        "w_t_16_zero": false,
+        "w_t_15_zero": false,
+        "w_t_7_zero": true,
+        "w_t_2_zero": true
+      },
+      {
+        "round": 17,
+        "w_t_16_zero": false,
+        "w_t_15_zero": false,
+        "w_t_7_zero": true,
+        "w_t_2_zero": false
+      },
+      {
+        "round": 18,
+        "w_t_16_zero": false,
+        "w_t_15_zero": false,
+        "w_t_7_zero": true,
+        "w_t_2_zero": false
+      },
+      {
+        "round": 19,
+        "w_t_16_zero": false,
+        "w_t_15_zero": false,
+        "w_t_7_zero": true,
+        "w_t_2_zero": false
+      },
+      {
+        "round": 20,
+        "w_t_16_zero": false,
+        "w_t_15_zero": true,
+        "w_t_7_zero": true,
+        "w_t_2_zero": false
+      },
+      {
+        "round": 21,
+        "w_t_16_zero": true,
+        "w_t_15_zero": true,
+        "w_t_7_zero": true,
+        "w_t_2_zero": false
+      },
+      {
+        "round": 22,
+        "w_t_16_zero": true,
+        "w_t_15_zero": true,
+        "w_t_7_zero": false,
+        "w_t_2_zero": false
+      },
+      {
+        "round": 23,
+        "w_t_16_zero": true,
+        "w_t_15_zero": true,
+        "w_t_7_zero": false,
+        "w_t_2_zero": false
+      },
+      {
+        "round": 24,
+        "w_t_16_zero": true,
+        "w_t_15_zero": true,
+        "w_t_7_zero": false,
+        "w_t_2_zero": false
+      },
+      {
+        "round": 25,
+        "w_t_16_zero": true,
+        "w_t_15_zero": true,
+        "w_t_7_zero": false,
+        "w_t_2_zero": false
+      }
+    ]
+  },
+  "round_dependencies": {
+    "hash1_constant_rounds": [
+      0,
+      1,
+      2
+    ],
+    "hash1_constant_round_count": 3,
+    "precomputable_shani_vector_rounds": 2,
+    "instructions_saved_per_pair": 2
+  }
+}

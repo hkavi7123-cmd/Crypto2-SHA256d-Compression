@@ -1,0 +1,27 @@
+{
+  "batch_size_m": 16,
+  "configuration_1_single_extranonce_multi_nonce": {
+    "independent_ops": 1610016,
+    "shared_ops": 150816,
+    "ops_saved": 1459200,
+    "effective_ops_per_candidate": 9426.0,
+    "speedup_vs_independent": 10.68
+  },
+  "configuration_2_multi_extranonce_single_nonce": {
+    "independent_ops": 1610016,
+    "shared_ops": 1606416,
+    "ops_saved": 3375,
+    "effective_ops_per_candidate": 100401.0,
+    "speedup_vs_independent": 1.0022
+  },
+  "configuration_3_2d_grid_k4_k4": {
+    "shared_ops": 442656,
+    "effective_ops_per_candidate": 27666.0
+  },
+  "canonical_baseline_comparison": {
+    "canonical_baseline_ops_per_candidate": 3346,
+    "is_configuration_1_cheaper_than_baseline": false,
+    "is_configuration_2_cheaper_than_baseline": false,
+    "verdict": "SWEEPING_NONCES_WITH_FIXED_EXTRANONCE_IS_THE_MINIMAL_ENERGY_TOPOLOGY"
+  }
+}

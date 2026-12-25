@@ -1,0 +1,107 @@
+{
+  "resource_table": [
+    {
+      "ALU": 2,
+      "Construction": 0,
+      "Lookup": 0,
+      "Memory": 0,
+      "Total": 2,
+      "Transfer": 0,
+      "Verification": 0,
+      "Workload": "Workload 1"
+    },
+    {
+      "ALU": 3,
+      "Construction": 0,
+      "Lookup": 0,
+      "Memory": 0,
+      "Total": 3,
+      "Transfer": 0,
+      "Verification": 0,
+      "Workload": "Workload 2"
+    },
+    {
+      "ALU": 4,
+      "Construction": 0,
+      "Lookup": 0,
+      "Memory": 0,
+      "Total": 4,
+      "Transfer": 0,
+      "Verification": 0,
+      "Workload": "Workload 3"
+    },
+    {
+      "ALU": 4,
+      "Construction": 0,
+      "Lookup": 0,
+      "Memory": 0,
+      "Total": 4,
+      "Transfer": 0,
+      "Verification": 0,
+      "Workload": "Workload 4 & 5"
+    },
+    {
+      "ALU": 0,
+      "Construction": 0,
+      "Lookup": 0,
+      "Memory": 2,
+      "Total": 2,
+      "Transfer": 0,
+      "Verification": 0,
+      "Workload": "Workload 6"
+    },
+    {
+      "ALU": 3,
+      "Construction": 1,
+      "Lookup": 1,
+      "Memory": 0,
+      "Total": 6,
+      "Transfer": 0,
+      "Verification": 1,
+      "Workload": "Synthetic (N=2)"
+    },
+    {
+      "ALU": 17,
+      "Construction": 1,
+      "Lookup": 2,
+      "Memory": 0,
+      "Total": 22,
+      "Transfer": 0,
+      "Verification": 2,
+      "Workload": "Synthetic (N=16)"
+    },
+    {
+      "ALU": 100,
+      "Construction": 0,
+      "Lookup": 0,
+      "Memory": 0,
+      "Total": 100,
+      "Transfer": 0,
+      "Verification": 0,
+      "Workload": "Negative Control"
+    },
+    {
+      "ALU": 13384,
+      "Construction": 0,
+      "Lookup": 0,
+      "Memory": 0,
+      "Total": 13384,
+      "Transfer": 0,
+      "Verification": 0,
+      "Workload": "SHA-256d Control"
+    }
+  ],
+  "sample_mode_b_energy": {
+    "alu_energy_pj": 5.0,
+    "dram_pj": 10240.0,
+    "measured_physical_energy": "NOT_MEASURED",
+    "mode": "Mode B \u2014 Reference Model",
+    "overhead_pj": 25.1,
+    "reference_model": true,
+    "sram_l1_pj": 10.0,
+    "sram_l2_pj": 0.0,
+    "sram_l3_pj": 0.0,
+    "total_reference_energy_joules": 1.02801e-08,
+    "total_reference_energy_pj": 10280.1
+  }
+}

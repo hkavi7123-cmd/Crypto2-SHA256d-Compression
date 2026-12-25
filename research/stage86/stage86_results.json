@@ -1,0 +1,40 @@
+{
+  "stage": "Stage 86",
+  "title": "Multi-Lane Vectorized SHA-256d Execution (NumPy uint32)",
+  "description": "Real multi-lane SoA uint32 vectorized SHA-256d benchmarked across L=4, 8, 16, 32 lanes.",
+  "outcome": "PASS",
+  "hypothesis_status": "VERIFIED NO-GAIN",
+  "lane_benchmarks": [
+    {
+      "lanes": 4,
+      "mean_sec": 0.015284,
+      "std_sec": 0.000257,
+      "throughput_hps": 261.7
+    },
+    {
+      "lanes": 8,
+      "mean_sec": 0.015476,
+      "std_sec": 4e-05,
+      "throughput_hps": 516.9
+    },
+    {
+      "lanes": 16,
+      "mean_sec": 0.015553,
+      "std_sec": 3.1e-05,
+      "throughput_hps": 1028.8
+    },
+    {
+      "lanes": 32,
+      "mean_sec": 0.015251,
+      "std_sec": 0.00075,
+      "throughput_hps": 2098.2
+    }
+  ],
+  "aggregate_summary": {
+    "total_digest_mismatches": 0,
+    "additional_per_candidate_ops_saved": 0,
+    "note": "Vectorization scales throughput per dispatch without reducing per-candidate arithmetic ops.",
+    "exactness_verified": true
+  },
+  "interpretation": "Real NumPy uint32 multi-lane SHA-256d verified with 0 mismatches across L=[4, 8, 16, 32]. Throughput rose from 262 H/s (L=4) to 2098 H/s (L=32). Per-candidate arithmetic operations unchanged (VERIFIED NO-GAIN on algorithmic compression)."
+}

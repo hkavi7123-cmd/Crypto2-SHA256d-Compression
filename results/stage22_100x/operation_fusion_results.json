@@ -1,0 +1,19 @@
+{
+  "scalar_fusion": {
+    "iterations": 1000000,
+    "ch_unfused_time_sec": 0.1069881001021713,
+    "ch_fused_time_sec": 0.07577680004760623,
+    "ch_speedup": 1.4118846406150272,
+    "maj_unfused_time_sec": 0.09100370004307479,
+    "maj_fused_time_sec": 0.08724389993585646,
+    "maj_speedup": 1.0430952778358442
+  },
+  "hardware_fusion": {
+    "shani_rnds2_logical_ops_fused": 36,
+    "shani_rnds2_instruction_count": 1,
+    "shani_fusion_factor": 36.0,
+    "constant_kw_table_fusion_savings_ops_per_pair": 8,
+    "hash1_initial_round_fusion_savings_instructions": 4,
+    "fused_exactness_preserved": true
+  }
+}

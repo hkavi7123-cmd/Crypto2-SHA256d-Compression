@@ -1,0 +1,32 @@
+{
+  "session_timestamp": "20261002_172312",
+  "pool_hostname": "public-pool.io",
+  "pool_port": 3333,
+  "protocol": "stratum+tcp",
+  "worker": "bc1qkx3p6w46w8xame3rl2p9n7ve4cgga8md4p0km5.worker1",
+  "duration_seconds": 60.5067982673645,
+  "hashes_computed": 3730000000,
+  "hashrate_mhs": 61.64596552470116,
+  "jobs_received": 2,
+  "clean_jobs_received": 0,
+  "final_pool_difficulty": 100000.0,
+  "shares_submitted": 0,
+  "shares_accepted": 0,
+  "shares_rejected": 0,
+  "shares_stale": 0,
+  "shares_duplicate": 0,
+  "package_energy_joules": null,
+  "mean_package_power_watts": null,
+  "joules_per_hash": null,
+  "whole_package_ecf": null,
+  "algorithmic_cost_ops_per_hash": 2466.14,
+  "algorithmic_ccf": 1.4081,
+  "oracle_exactness": {
+    "fp": 0,
+    "fn": 0,
+    "mismatches": 0,
+    "status": "PASS"
+  },
+  "mainnet_block_found": false,
+  "winning_block_info": null
+}

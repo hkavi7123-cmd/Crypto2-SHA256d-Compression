@@ -1,0 +1,14 @@
+{
+  "stage": "Stage 95",
+  "physical_energy_measured": false,
+  "analytical_op_ratio": {
+    "canonical_primitive_ops": 4592,
+    "stage57_61_64_primitive_ops": 4233,
+    "stage70_primitive_ops": 3987,
+    "stage64_op_ratio_vs_canonical": 0.921821,
+    "stage70_op_ratio_vs_canonical": 0.868249,
+    "warning": "Operation ratios DO NOT equal physical Joules/hash reduction due to static leakage, memory/uncore power, and ISA instruction fusion."
+  },
+  "hypothesis_status": "HARDWARE-LIMITED",
+  "outcome": "INCONCLUSIVE"
+}

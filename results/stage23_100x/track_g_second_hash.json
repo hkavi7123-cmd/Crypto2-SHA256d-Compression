@@ -1,0 +1,11 @@
+{
+  "hash2_message_words": 64,
+  "input_digest_words": 8,
+  "fixed_padding_words": 8,
+  "algebraic_zero_words": 6,
+  "shani_vector_instructions_per_4_words": 4,
+  "scalar_zero_eliminated_instructions_per_4_words": 24,
+  "hardware_vector_speedup": 6.0,
+  "second_hash_verdict": "HARDWARE_VECTOR_FASTER_THAN_SCALAR_SIMPLIFICATION",
+  "scientific_conclusion": "Although Hash 2 message expansion contains 6 identical zero words (W9..W14) allowing theoretical algebraic pruning, executing the simplified recurrence in scalar ALU instructions requires 24 instructions per 4 words (6 ops/word) due to sigma rotations. In contrast, Intel SHA-NI generates 4 words in exactly 4 vector instructions (1 op/word). Hardware vector acceleration is 6x faster than algebraic zero-elimination."
+}

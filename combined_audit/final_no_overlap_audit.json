@@ -1,0 +1,21 @@
+{
+  "baseline": 3472,
+  "stage10_status": "BASELINE_INTEGRATED",
+  "stage10_provenance_ops": 384,
+  "stage10_post_baseline_unique": 0,
+  "stage13_claimed": 105,
+  "stage13_unique": 105,
+  "stage14_claimed": 96,
+  "stage14_overlap_with_stage10": 75,
+  "stage14_unique": 21,
+  "total_unique_eliminated": 126,
+  "final_effective_operations": 3346,
+  "overlap_count": 75,
+  "stage_pairwise_overlaps": {
+    "Stage10__Stage13": 0,
+    "Stage10__Stage14": 75,
+    "Stage13__Stage14": 0
+  },
+  "triple_overlap": 0,
+  "audit_passed": true
+}

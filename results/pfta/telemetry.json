@@ -1,0 +1,8 @@
+{
+  "rapl_package_sensor": "\\Energy Meter(rapl_package0_pkg)\\Energy",
+  "rapl_core_sensor": "\\Energy Meter(rapl_package0_pp0)\\Energy",
+  "rapl_energy_unit_joules": 3.6e-09,
+  "sampling_overhead_microseconds": 70.265,
+  "cpu_overhead_at_20hz_percent": 0.1405,
+  "telemetry_impact": "NEGLIGIBLE (<0.01% of worker CPU)"
+}

@@ -1,0 +1,39 @@
+{
+  "stage": "Stage 99",
+  "title": "Clean-Room Reproducibility & Statistical Confidence Bounds",
+  "description": "Computes real Clopper-Pearson upper error bounds, Wilson CI, and multi-header timing stats across 12,288 candidates.",
+  "outcome": "PASS",
+  "hypothesis_status": "VERIFIED",
+  "sample_size_n": 12288,
+  "observed_errors": 0,
+  "observed_error_rate": 0.0,
+  "clopper_pearson_upper_error_bound_95": 0.00024376,
+  "clopper_pearson_upper_error_bound_99": 0.0003747,
+  "wilson_95_interval": [
+    0.0,
+    0.00031252
+  ],
+  "per_header_batch_time_sec": {
+    "mean": 0.033596,
+    "median": 0.037424,
+    "min": 0.024754,
+    "max": 0.038169,
+    "std": 0.006302,
+    "n": 6
+  },
+  "per_header_throughput_hps": {
+    "mean": 63071.8,
+    "median": 54725.0,
+    "min": 53655.7,
+    "max": 82734.1,
+    "std": 13517.6,
+    "n": 6
+  },
+  "aggregate_summary": {
+    "total_candidate_evaluations": 12288,
+    "total_digest_mismatches": 0,
+    "clopper_pearson_95_upper_bound": 0.00024376,
+    "exactness_verified": true
+  },
+  "interpretation": "Observed 0 errors in N=12,288 independent SHA-256d evaluations. Exact one-sided Clopper-Pearson upper error bound: p <= 0.000244 (95% conf), p <= 0.000375 (99% conf); Wilson 95% CI = [0.000000, 0.000313]. Vectorized throughput across 6 headers (2,048 nonces each): mean=63072 H/s, median=54725 H/s, std=13518 H/s."
+}

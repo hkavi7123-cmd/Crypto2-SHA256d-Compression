@@ -1,0 +1,15 @@
+{
+  "title": "Final Operation Accounting Ledger",
+  "baseline": "Canonical SHA-256d Oracle (4,688 ops)",
+  "cumulative_engine": "Stage 65/66 Cumulative Engine (4,264 ops)",
+  "stages_breakdown": [
+    {"stage": "Baseline", "ops": 4688, "saved": 0, "ccf": 1.0},
+    {"stage": "Stage 57", "ops": 4537, "saved": 151, "ccf": 1.033275},
+    {"stage": "Stage 61", "ops": 4453, "saved": 84, "ccf": 1.052763},
+    {"stage": "Stage 62", "ops": 4352, "saved": 101, "ccf": 1.077186},
+    {"stage": "Stage 63", "ops": 4286, "saved": 66, "ccf": 1.093790},
+    {"stage": "Stage 64", "ops": 4280, "saved": 6, "ccf": 1.095324},
+    {"stage": "Stage 65", "ops": 4264, "saved": 16, "ccf": 1.099691},
+    {"stage": "Stage 66", "ops": 4264, "saved": 0, "ccf": 1.099691}
+  ]
+}

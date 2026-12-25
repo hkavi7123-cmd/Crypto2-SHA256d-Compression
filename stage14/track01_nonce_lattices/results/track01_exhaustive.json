@@ -1,0 +1,113 @@
+{
+  "track": "Track 01: Non-Sequential Nonce Lattices",
+  "experiments": [
+    {
+      "name": "modular_residue_classes",
+      "data": [
+        {
+          "modulus": 2,
+          "classes_tested": 2,
+          "zero_solution_classes": 0,
+          "can_safely_skip_a_priori": false,
+          "reason": "Under cryptographic avalanche, each residue class has uniform solution probability ~Binomial(N/2, p). No algebraic invariant forces any residue class to 0 solutions."
+        },
+        {
+          "modulus": 4,
+          "classes_tested": 4,
+          "zero_solution_classes": 0,
+          "can_safely_skip_a_priori": false,
+          "reason": "Under cryptographic avalanche, each residue class has uniform solution probability ~Binomial(N/4, p). No algebraic invariant forces any residue class to 0 solutions."
+        },
+        {
+          "modulus": 8,
+          "classes_tested": 8,
+          "zero_solution_classes": 0,
+          "can_safely_skip_a_priori": false,
+          "reason": "Under cryptographic avalanche, each residue class has uniform solution probability ~Binomial(N/8, p). No algebraic invariant forces any residue class to 0 solutions."
+        },
+        {
+          "modulus": 16,
+          "classes_tested": 16,
+          "zero_solution_classes": 0,
+          "can_safely_skip_a_priori": false,
+          "reason": "Under cryptographic avalanche, each residue class has uniform solution probability ~Binomial(N/16, p). No algebraic invariant forces any residue class to 0 solutions."
+        },
+        {
+          "modulus": 256,
+          "classes_tested": 256,
+          "zero_solution_classes": 0,
+          "can_safely_skip_a_priori": false,
+          "reason": "Under cryptographic avalanche, each residue class has uniform solution probability ~Binomial(N/256, p). No algebraic invariant forces any residue class to 0 solutions."
+        }
+      ]
+    },
+    {
+      "name": "dyadic_coset_invariants",
+      "data": [
+        {
+          "fixed_bits": 1,
+          "coset_size": 256,
+          "has_invariant_bits": false,
+          "constant_1_bits": "0x0",
+          "constant_0_bits": "0x0"
+        },
+        {
+          "fixed_bits": 2,
+          "coset_size": 256,
+          "has_invariant_bits": false,
+          "constant_1_bits": "0x0",
+          "constant_0_bits": "0x0"
+        },
+        {
+          "fixed_bits": 4,
+          "coset_size": 256,
+          "has_invariant_bits": false,
+          "constant_1_bits": "0x0",
+          "constant_0_bits": "0x0"
+        },
+        {
+          "fixed_bits": 8,
+          "coset_size": 256,
+          "has_invariant_bits": false,
+          "constant_1_bits": "0x0",
+          "constant_0_bits": "0x0"
+        }
+      ]
+    },
+    {
+      "name": "affine_subspace_invariants",
+      "dim": 8,
+      "size": 256,
+      "has_invariant_bits": false
+    },
+    {
+      "name": "heuristic_lattice_filter_audit",
+      "audit": {
+        "filter_name": "even_odd_heuristic_filter",
+        "total_blocks": 1024,
+        "blocks_pruned": 0,
+        "total_candidates": 2048,
+        "candidates_eliminated": 0,
+        "candidates_retained": 2048,
+        "false_negatives": 0,
+        "is_exact": true,
+        "classification": "EXACT",
+        "ledger": {
+          "candidates_evaluated": 2048,
+          "candidates_rejected": 0,
+          "candidates_passed": 2048,
+          "filter_cost_per_candidate": 0.5,
+          "full_sha_cost_per_candidate": 3472,
+          "total_filter_ops": 1024.0,
+          "total_sha_ops": 7110656,
+          "total_work_ops": 7111680.0,
+          "baseline_work_ops": 7110656,
+          "actual_operations_saved": -1024.0,
+          "rejection_rate": 0.0,
+          "pass_rate": 1.0,
+          "reduction_factor": 0.9998560115190784
+        }
+      }
+    }
+  ]
+}

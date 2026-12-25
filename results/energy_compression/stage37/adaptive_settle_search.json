@@ -1,0 +1,49 @@
+{
+  "settle_search": [
+    {
+      "settle_s": 5.0,
+      "mean_temp_c": 27.9,
+      "mean_mhs": 106.01,
+      "mean_package_w": 19.12,
+      "mean_uncore_w": 5.12,
+      "mean_j_per_hash": 1.8026110000000002e-07,
+      "mean_ecf": 78.05
+    },
+    {
+      "settle_s": 10.0,
+      "mean_temp_c": 27.9,
+      "mean_mhs": 106.82,
+      "mean_package_w": 17.75,
+      "mean_uncore_w": 6.05,
+      "mean_j_per_hash": 1.661274e-07,
+      "mean_ecf": 84.83
+    },
+    {
+      "settle_s": 15.0,
+      "mean_temp_c": 27.9,
+      "mean_mhs": 106.22,
+      "mean_package_w": 18.62,
+      "mean_uncore_w": 6.37,
+      "mean_j_per_hash": 1.752774e-07,
+      "mean_ecf": 80.22
+    },
+    {
+      "settle_s": 20.0,
+      "mean_temp_c": 27.9,
+      "mean_mhs": 106.87,
+      "mean_package_w": 20.59,
+      "mean_uncore_w": 5.4,
+      "mean_j_per_hash": 1.9256785e-07,
+      "mean_ecf": 73.28
+    },
+    {
+      "settle_s": 30.0,
+      "mean_temp_c": 27.9,
+      "mean_mhs": 38.49,
+      "mean_package_w": 8.23,
+      "mean_uncore_w": 5.26,
+      "mean_j_per_hash": 2.1399715e-07,
+      "mean_ecf": 65.74
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "region_evaluations": [
+    {
+      "region_exponent": 4,
+      "region_size_candidates": 16,
+      "total_regions": 268435456,
+      "test_cost_per_region_ops": 45,
+      "interval_covers_full_domain": true,
+      "can_prove_region_impossible": false,
+      "candidates_eliminated": 0,
+      "false_negatives": 0,
+      "elimination_rate": 0.0,
+      "status": "INTERVAL_WRAPS_FULL_DOMAIN"
+    },
+    {
+      "region_exponent": 8,
+      "region_size_candidates": 256,
+      "total_regions": 16777216,
+      "test_cost_per_region_ops": 45,
+      "interval_covers_full_domain": true,
+      "can_prove_region_impossible": false,
+      "candidates_eliminated": 0,
+      "false_negatives": 0,
+      "elimination_rate": 0.0,
+      "status": "INTERVAL_WRAPS_FULL_DOMAIN"
+    },
+    {
+      "region_exponent": 12,
+      "region_size_candidates": 4096,
+      "total_regions": 1048576,
+      "test_cost_per_region_ops": 45,
+      "interval_covers_full_domain": true,
+      "can_prove_region_impossible": false,
+      "candidates_eliminated": 0,
+      "false_negatives": 0,
+      "elimination_rate": 0.0,
+      "status": "INTERVAL_WRAPS_FULL_DOMAIN"
+    },
+    {
+      "region_exponent": 16,
+      "region_size_candidates": 65536,
+      "total_regions": 65536,
+      "test_cost_per_region_ops": 45,
+      "interval_covers_full_domain": true,
+      "can_prove_region_impossible": false,
+      "candidates_eliminated": 0,
+      "false_negatives": 0,
+      "elimination_rate": 0.0,
+      "status": "INTERVAL_WRAPS_FULL_DOMAIN"
+    },
+    {
+      "region_exponent": 20,
+      "region_size_candidates": 1048576,
+      "total_regions": 4096,
+      "test_cost_per_region_ops": 45,
+      "interval_covers_full_domain": true,
+      "can_prove_region_impossible": false,
+      "candidates_eliminated": 0,
+      "false_negatives": 0,
+      "elimination_rate": 0.0,
+      "status": "INTERVAL_WRAPS_FULL_DOMAIN"
+    },
+    {
+      "region_exponent": 24,
+      "region_size_candidates": 16777216,
+      "total_regions": 256,
+      "test_cost_per_region_ops": 45,
+      "interval_covers_full_domain": true,
+      "can_prove_region_impossible": false,
+      "candidates_eliminated": 0,
+      "false_negatives": 0,
+      "elimination_rate": 0.0,
+      "status": "INTERVAL_WRAPS_FULL_DOMAIN"
+    }
+  ],
+  "theorem": {
+    "theorem": "Interval Wrap Theorem for Non-Linear Rotational Hash Rounds",
+    "statement": "For any non-singleton interval [a, b] in W_3 with b - a >= 1, the set of reachable intermediate states in round r >= 6 under the operations {modular addition, XOR, ROTR, Ch, Maj} contains every element in {0, 1}^32 for at least one state variable. Consequently, the bounding interval wraps modulo 2^32, yielding [0, 2^32-1]. Hence, the intersection with [0, Target] is non-empty for all regions.",
+    "soundness": "PROVEN_EXACT",
+    "verdict": "No region of size >= 2^4 can be proven impossible without evaluating individual candidates."
+  }
+}

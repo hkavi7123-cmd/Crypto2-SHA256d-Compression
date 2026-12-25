@@ -1,0 +1,119 @@
+{
+  "scaling_exponent_alpha": 0.9999508397761608,
+  "alpha_95_confidence_interval": [
+    0.9998995195504302,
+    1.0000021600018913
+  ],
+  "fit_equation": "C_total(N) = 2454.00 * N^0.999951 + 1704.00",
+  "asymptotic_scf": 1.414832925835371,
+  "asymptotic_ser": 0.00040749796251018743,
+  "asymptotic_eac": 1.414832925835371,
+  "breakthrough_condition_alpha_less_than_1": false,
+  "scientific_statement": "Linear scaling was measured for the tested representation and domain.",
+  "sweep_table": [
+    {
+      "N": 1024,
+      "log2_N": 10,
+      "C_total_ops": 2514600.0,
+      "C_total_per_N": 2455.6640625,
+      "C_baseline_ops": 3555328.0,
+      "scf": 1.4138741748190566,
+      "ser": 0.0004068241469816273,
+      "eac": 1.4138741748190569,
+      "eliminated_candidates": 1023,
+      "surviving_candidates": 1,
+      "certificate_size_bytes": 32
+    },
+    {
+      "N": 4096,
+      "log2_N": 12,
+      "C_total_ops": 10053288.0,
+      "C_total_per_N": 2454.416015625,
+      "C_baseline_ops": 14221312.0,
+      "scf": 1.4145931162023808,
+      "ser": 0.0004073294229708728,
+      "eac": 1.4145931162023808,
+      "eliminated_candidates": 4095,
+      "surviving_candidates": 1,
+      "certificate_size_bytes": 32
+    },
+    {
+      "N": 16384,
+      "log2_N": 14,
+      "C_total_ops": 40208040.0,
+      "C_total_per_N": 2454.10400390625,
+      "C_baseline_ops": 56885248.0,
+      "scf": 1.414772965804849,
+      "ser": 0.00040745582226838216,
+      "eac": 1.4147729658048491,
+      "eliminated_candidates": 16383,
+      "surviving_candidates": 1,
+      "certificate_size_bytes": 32
+    },
+    {
+      "N": 65536,
+      "log2_N": 16,
+      "C_total_ops": 160827048.0,
+      "C_total_per_N": 2454.0260009765625,
+      "C_baseline_ops": 227540992.0,
+      "scf": 1.4148179353512724,
+      "ser": 0.0004074874271148719,
+      "eac": 1.4148179353512724,
+      "eliminated_candidates": 65535,
+      "surviving_candidates": 1,
+      "certificate_size_bytes": 32
+    },
+    {
+      "N": 262144,
+      "log2_N": 18,
+      "C_total_ops": 643303080.0,
+      "C_total_per_N": 2454.0065002441406,
+      "C_baseline_ops": 910163968.0,
+      "scf": 1.4148291781845659,
+      "ser": 0.0004074953286404287,
+      "eac": 1.4148291781845657,
+      "eliminated_candidates": 262143,
+      "surviving_candidates": 1,
+      "certificate_size_bytes": 32
+    },
+    {
+      "N": 1048576,
+      "log2_N": 20,
+      "C_total_ops": 2573207208.0,
+      "C_total_per_N": 2454.001625061035,
+      "C_baseline_ops": 3640655872.0,
+      "scf": 1.4148319889208083,
+      "ser": 0.00040749730404143964,
+      "eac": 1.4148319889208083,
+      "eliminated_candidates": 1048575,
+      "surviving_candidates": 1,
+      "certificate_size_bytes": 32
+    },
+    {
+      "N": 4194304,
+      "log2_N": 22,
+      "C_total_ops": 10292823720.0,
+      "C_total_per_N": 2454.000406265259,
+      "C_baseline_ops": 14562623488.0,
+      "scf": 1.4148326916066138,
+      "ser": 0.0004074977978929187,
+      "eac": 1.4148326916066138,
+      "eliminated_candidates": 4194303,
+      "surviving_candidates": 1,
+      "certificate_size_bytes": 32
+    },
+    {
+      "N": 16777216,
+      "log2_N": 24,
+      "C_total_ops": 41171289768.0,
+      "C_total_per_N": 2454.0001015663147,
+      "C_baseline_ops": 58250493952.0,
+      "scf": 1.4148328672781743,
+      "ser": 0.0004074979213558652,
+      "eac": 1.4148328672781743,
+      "eliminated_candidates": 16777215,
+      "surviving_candidates": 1,
+      "certificate_size_bytes": 32
+    }
+  ]
+}

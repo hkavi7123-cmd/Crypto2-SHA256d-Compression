@@ -1,0 +1,31 @@
+{
+  "power_mode_sweep": [
+    {
+      "mode": "Standard_100pct_Maximum",
+      "throttle_pct": 100,
+      "mean_mhs": 107.15,
+      "mean_package_w": 18.22,
+      "mean_uncore_w": 6.11,
+      "mean_j_per_hash": 1.700314e-07,
+      "mean_ecf": 82.83
+    },
+    {
+      "mode": "Throttled_98pct_Scale",
+      "throttle_pct": 98,
+      "mean_mhs": 105.93,
+      "mean_package_w": 19.53,
+      "mean_uncore_w": 6.02,
+      "mean_j_per_hash": 1.8433895e-07,
+      "mean_ecf": 76.82
+    },
+    {
+      "mode": "Throttled_95pct_Scale",
+      "throttle_pct": 95,
+      "mean_mhs": 106.87,
+      "mean_package_w": 18.85,
+      "mean_uncore_w": 5.44,
+      "mean_j_per_hash": 1.763266e-07,
+      "mean_ecf": 80.94
+    }
+  ]
+}

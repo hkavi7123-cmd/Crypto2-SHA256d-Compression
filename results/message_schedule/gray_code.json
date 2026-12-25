@@ -1,0 +1,26 @@
+{
+  "comparison": {
+    "num_transitions_measured": 500,
+    "sequential_ordering": {
+      "avg_nonce_bits_flipped": 2.0,
+      "avg_schedule_bits_flipped": 672.67,
+      "avg_schedule_words_changed": 46.0,
+      "operations_per_candidate": 598
+    },
+    "gray_code_ordering": {
+      "avg_nonce_bits_flipped": 1.0,
+      "avg_schedule_bits_flipped": 674.2,
+      "avg_schedule_words_changed": 46.0,
+      "operations_per_candidate": 598
+    },
+    "bits_reduction_ratio_in_schedule": 1.0023,
+    "computational_savings_ops": 0,
+    "resulting_scf_schedule": 1.0,
+    "verdict": "GRAY_CODE_FLIPS_FEWER_NONCE_BITS_BUT_AVALANCHE_CHANGES_ALL_46_WORDS"
+  },
+  "barrier": {
+    "gray_code_avalanche_theorem": "While Gray-code ordering guarantees that exactly 1 bit changes in the nonce W_3, the injection into W_18 through sigma0(x) = ROTR7(x) ^ ROTR18(x) ^ SHR3(x) expands that single bit flip into 2 to 3 active bit flips in W_18. In word W_20, sigma1(W_18) rotates these bits again by 17, 19, and shifts by 10, generating 4 to 9 active bit differences. By W_22, the bit avalanche saturates: exactly 50% of the bits (16 of 32 bits) flip in every word from W_22 to W_63. All 46 variable schedule words differ from their previous values. Because every word changes, no word calculation can be skipped. Gray-code ordering requires exactly 598 schedule ops per candidate, yielding SCF = 1.0000x.",
+    "max_exact_scf": 1.0,
+    "verdict": "GRAY_CODE_OFFERS_ZERO_COMPUTATIONAL_WORK_REDUCTION"
+  }
+}

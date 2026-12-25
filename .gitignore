@@ -1,0 +1,57 @@
+﻿# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Cache and temporary files
+cache/
+*.log
+*.tmp
+*.bak
+
+# Compiled binaries
+*.exe
+*.obj
+*.dll
+*.pdb
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated archives and large external documents
+*.zip
+*.7z
+*.rar
+*.pdf
+
+# Compiled export and library files
+*.exp
+*.lib

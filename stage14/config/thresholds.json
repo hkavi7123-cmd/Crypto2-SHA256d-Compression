@@ -1,0 +1,36 @@
+{
+  "diff1_target_hex": "00000000ffff0000000000000000000000000000000000000000000000000000",
+  "genesis_bits": "1d00ffff",
+  "targets": {
+    "mid_50pct": {
+      "value_int": "57896044618658097711785492504343953926634992332820282019728792003956564819968",
+      "msw": 2147483648,
+      "description": "2^255 threshold (50% solution density)"
+    },
+    "high_sparse": {
+      "value_int": "7237005577332262213973186563042994240829374041602535252466099000494570602496",
+      "msw": 268435456,
+      "description": "2^252 threshold (6.25% solution density)"
+    },
+    "very_sparse_240": {
+      "value_int": "1766847064778384329583297500742918515827483896875618958121606201292619776",
+      "msw": 0,
+      "description": "2^240 threshold (MSW must be strictly 0)"
+    },
+    "bitcoin_genesis": {
+      "value_int": "26959535291011309493156476344723991336010898738574164086137773096960",
+      "msw": 0,
+      "description": "Bitcoin Difficulty 1 target"
+    },
+    "all_accept": {
+      "value_int": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "msw": 4294967295,
+      "description": "2^256 - 1 (All candidates accepted)"
+    },
+    "all_reject": {
+      "value_int": "0",
+      "msw": 0,
+      "description": "0 (All candidates rejected)"
+    }
+  }
+}

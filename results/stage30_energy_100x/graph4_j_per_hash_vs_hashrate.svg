@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+<rect width="800" height="450" fill="#1e1e2e" rx="8"/>
+<text x="400.0" y="36" fill="#cdd6f4" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Graph 4: Energy per Hash across Core Topologies</text>
+<text x="20" y="225.0" fill="#a6adc8" font-family="sans-serif" font-size="12" transform="rotate(-90 20 225.0)" text-anchor="middle">Energy per Hash (x 10^-7 J/hash)</text>
+<line x1="80" y1="370.0" x2="760" y2="370.0" stroke="#313244" stroke-dasharray="4"/>
+<text x="70" y="374.0" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">0.0</text>
+<line x1="80" y1="292.5" x2="760" y2="292.5" stroke="#313244" stroke-dasharray="4"/>
+<text x="70" y="296.5" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">3.3</text>
+<line x1="80" y1="215.0" x2="760" y2="215.0" stroke="#313244" stroke-dasharray="4"/>
+<text x="70" y="219.0" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">6.6</text>
+<line x1="80" y1="137.5" x2="760" y2="137.5" stroke="#313244" stroke-dasharray="4"/>
+<text x="70" y="141.5" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">9.9</text>
+<line x1="80" y1="60.0" x2="760" y2="60.0" stroke="#313244" stroke-dasharray="4"/>
+<text x="70" y="64.0" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">13.2</text>
+<rect x="89.3" y="100.4" width="43.3" height="269.6" fill="#89b4fa" rx="4"/>
+<text x="110.9" y="94.4" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">11.5</text>
+<text x="110.9" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 110.9 390.0)">A1</text>
+<rect x="151.1" y="197.0" width="43.3" height="173.0" fill="#89b4fa" rx="4"/>
+<text x="172.7" y="191.0" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">7.4</text>
+<text x="172.7" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 172.7 390.0)">A2</text>
+<rect x="212.9" y="241.2" width="43.3" height="128.8" fill="#89b4fa" rx="4"/>
+<text x="234.5" y="235.2" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">5.5</text>
+<text x="234.5" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 234.5 390.0)">A3</text>
+<rect x="274.7" y="233.7" width="43.3" height="136.3" fill="#89b4fa" rx="4"/>
+<text x="296.4" y="227.7" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">5.8</text>
+<text x="296.4" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 296.4 390.0)">A4</text>
+<rect x="336.5" y="274.5" width="43.3" height="95.5" fill="#89b4fa" rx="4"/>
+<text x="358.2" y="268.5" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">4.1</text>
+<text x="358.2" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 358.2 390.0)">A5</text>
+<rect x="398.4" y="312.8" width="43.3" height="57.2" fill="#89b4fa" rx="4"/>
+<text x="420.0" y="306.8" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">2.4</text>
+<text x="420.0" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 420.0 390.0)">A6</text>
+<rect x="460.2" y="187.5" width="43.3" height="182.5" fill="#89b4fa" rx="4"/>
+<text x="481.8" y="181.5" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">7.8</text>
+<text x="481.8" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 481.8 390.0)">A7</text>
+<rect x="522.0" y="262.0" width="43.3" height="108.0" fill="#89b4fa" rx="4"/>
+<text x="543.6" y="256.0" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">4.6</text>
+<text x="543.6" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 543.6 390.0)">A8</text>
+<rect x="583.8" y="290.2" width="43.3" height="79.8" fill="#89b4fa" rx="4"/>
+<text x="605.5" y="284.2" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">3.4</text>
+<text x="605.5" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 605.5 390.0)">A9</text>
+<rect x="645.6" y="316.0" width="43.3" height="54.0" fill="#89b4fa" rx="4"/>
+<text x="667.3" y="310.0" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">2.3</text>
+<text x="667.3" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 667.3 390.0)">A10</text>
+<rect x="707.5" y="283.7" width="43.3" height="86.3" fill="#89b4fa" rx="4"/>
+<text x="729.1" y="277.7" fill="#cdd6f4" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">3.7</text>
+<text x="729.1" y="390.0" fill="#bac2de" font-family="sans-serif" font-size="10" text-anchor="end" transform="rotate(-35 729.1 390.0)">A11</text>
+</svg>

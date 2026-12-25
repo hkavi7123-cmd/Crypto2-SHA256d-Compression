@@ -1,0 +1,11 @@
+{
+  "platform_limits": {
+    "pl1_power_limit_watts": 45.0,
+    "pl2_power_limit_watts": 95.0,
+    "current_measured_max_pkg_watts": 22.71666666666667,
+    "thermal_throttling_triggered": false,
+    "power_headroom_watts": 22.28333333333333,
+    "limiting_reason": "NO_THERMAL_OR_ELECTRICAL_THROTTLING_ACTIVE",
+    "observation": "System is not throttled by PL1/PL2 or VRM. The power floor is inherent static uncore consumption."
+  }
+}

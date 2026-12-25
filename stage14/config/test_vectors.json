@@ -1,0 +1,26 @@
+{
+  "genesis_header_76_hex": "0100000000000000000000000000000000000000000000000000000000000000000000003ba3edfd7a7b12b27ac72c3e67768f617fc81bc3888a51323a9fb8aa4b1e5e4a29ab5f49ffff001d",
+  "genesis_winning_nonce": 2083236893,
+  "genesis_winning_nonce_hex": "1dac2b7c",
+  "genesis_expected_hash_hex": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+  "boundary_nonces": [
+    0,
+    1,
+    255,
+    256,
+    65535,
+    65536,
+    16777215,
+    16777216,
+    2147483647,
+    2147483648,
+    4294967294,
+    4294967295
+  ],
+  "random_seed": 1400014,
+  "domains": {
+    "level_a_tiny": [256, 1024, 4096],
+    "level_b_medium": [16384, 65536],
+    "level_c_large": [262144, 1048576]
+  }
+}

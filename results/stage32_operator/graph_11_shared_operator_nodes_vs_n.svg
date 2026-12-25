@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+<rect width="800" height="450" fill="#1e1e2e" rx="8"/>
+<text x="400.0" y="36" fill="#cdd6f4" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Graph 11: Candidate Count N vs DAG Operator Sharing Ratio (%)</text>
+<text x="25" y="225.0" fill="#a6adc8" font-family="sans-serif" font-size="13" transform="rotate(-90 25 225.0)" text-anchor="middle">Shared Subexpression Nodes (%)</text>
+<text x="400.0" y="430" fill="#a6adc8" font-family="sans-serif" font-size="13" text-anchor="middle">Candidate Count N</text>
+<line x1="90" y1="370.0" x2="750" y2="370.0" stroke="#313244" stroke-dasharray="4"/>
+<text x="80" y="374.0" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">0.0</text>
+<line x1="90" y1="292.5" x2="750" y2="292.5" stroke="#313244" stroke-dasharray="4"/>
+<text x="80" y="296.5" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">4.9</text>
+<line x1="90" y1="215.0" x2="750" y2="215.0" stroke="#313244" stroke-dasharray="4"/>
+<text x="80" y="219.0" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">9.8</text>
+<line x1="90" y1="137.5" x2="750" y2="137.5" stroke="#313244" stroke-dasharray="4"/>
+<text x="80" y="141.5" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">14.7</text>
+<line x1="90" y1="60.0" x2="750" y2="60.0" stroke="#313244" stroke-dasharray="4"/>
+<text x="80" y="64.0" fill="#a6adc8" font-family="sans-serif" font-size="11" text-anchor="end">19.7</text>
+<path d="M 90.0,100.4 L 172.5,222.6 L 255.0,292.7 L 337.5,330.4 L 420.0,349.9 L 502.5,359.9 L 585.0,364.9 L 667.5,367.5 L 750.0,369.4" fill="none" stroke="#89dceb" stroke-width="3"/>
+<circle cx="90.0" cy="100.4" r="5" fill="#89dceb" stroke="#1e1e2e" stroke-width="2"/>
+<text x="90.0" y="394" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">N=2</text>
+<circle cx="172.5" cy="222.6" r="5" fill="#89dceb" stroke="#1e1e2e" stroke-width="2"/>
+<text x="172.5" y="394" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">N=4</text>
+<circle cx="255.0" cy="292.7" r="5" fill="#89dceb" stroke="#1e1e2e" stroke-width="2"/>
+<text x="255.0" y="394" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">N=8</text>
+<circle cx="337.5" cy="330.4" r="5" fill="#89dceb" stroke="#1e1e2e" stroke-width="2"/>
+<text x="337.5" y="394" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">N=16</text>
+<circle cx="420.0" cy="349.9" r="5" fill="#89dceb" stroke="#1e1e2e" stroke-width="2"/>
+<text x="420.0" y="394" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">N=32</text>
+<circle cx="502.5" cy="359.9" r="5" fill="#89dceb" stroke="#1e1e2e" stroke-width="2"/>
+<text x="502.5" y="394" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">N=64</text>
+<circle cx="585.0" cy="364.9" r="5" fill="#89dceb" stroke="#1e1e2e" stroke-width="2"/>
+<text x="585.0" y="394" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">N=128</text>
+<circle cx="667.5" cy="367.5" r="5" fill="#89dceb" stroke="#1e1e2e" stroke-width="2"/>
+<text x="667.5" y="394" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">N=256</text>
+<circle cx="750.0" cy="369.4" r="5" fill="#89dceb" stroke="#1e1e2e" stroke-width="2"/>
+<text x="750.0" y="394" fill="#cdd6f4" font-family="sans-serif" font-size="11" text-anchor="middle">N=1024</text>
+</svg>

@@ -1,0 +1,1 @@
+"""Stage 52 Part 1: exact nonce-domain subspace partitioning."""

@@ -1,0 +1,23 @@
+{
+  "genesis": {
+    "test_case": "Bitcoin Genesis Block (Block 0)",
+    "computed_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+    "expected_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+    "matches_reference": true,
+    "exactness_verified": true,
+    "metrics": {
+      "model_a_logical_ops": 3346,
+      "model_b_naive_instructions": 4120,
+      "model_b_fused_instructions": 3524,
+      "instruction_reduction_ratio": 1.1691,
+      "logical_compression_ratio": 1.0
+    }
+  },
+  "battery": {
+    "nonces_tested": 250,
+    "digest_mismatches": 0,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "status": "PROVEN_EXACT"
+  }
+}

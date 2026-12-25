@@ -1,0 +1,71 @@
+{
+  "experiment": "Stage 25 Authoritative 30-Trial Energy Validation",
+  "configuration": "4 Gracemont E-cores (Affinity 0x0F00)",
+  "trials_count": 30,
+  "total_hashes_evaluated": 750000000,
+  "energy_per_hash_stats": {
+    "min": 1.980377e-07,
+    "max": 3.02133e-07,
+    "median": 2.4776495e-07,
+    "mean": 2.4910619333333334e-07,
+    "stddev": 2.503397598659061e-08,
+    "cv_percent": 10.049519705474449,
+    "ci95_low": 2.4014790007675976e-07,
+    "ci95_high": 2.5806448658990693e-07
+  },
+  "throughput_mhs_stats": {
+    "min": 86.15,
+    "max": 98.75,
+    "median": 91.66,
+    "mean": 91.96766666666667,
+    "stddev": 3.242023296873614,
+    "cv_percent": 3.525177287170071,
+    "ci95_low": 90.80752352945211,
+    "ci95_high": 93.12780980388123
+  },
+  "package_power_watts_stats": {
+    "min": 18.1,
+    "max": 26.71,
+    "median": 23.125,
+    "mean": 22.878666666666668,
+    "stddev": 2.0845337415211658,
+    "cv_percent": 9.111255353697036,
+    "ci95_low": 22.132725847286967,
+    "ci95_high": 23.62460748604637
+  },
+  "pp0_power_watts_stats": {
+    "min": 9.47,
+    "max": 17.72,
+    "median": 14.58,
+    "mean": 14.243666666666666,
+    "stddev": 2.048347497683039,
+    "cv_percent": 14.380759853617086,
+    "ci95_low": 13.510674928341029,
+    "ci95_high": 14.976658404992303
+  },
+  "uncore_power_watts_stats": {
+    "min": 8.35,
+    "max": 8.99,
+    "median": 8.635000000000002,
+    "mean": 8.634333333333332,
+    "stddev": 0.1438313987429998,
+    "cv_percent": 1.665807806929697,
+    "ci95_low": 8.582863928308212,
+    "ci95_high": 8.685802738358452
+  },
+  "compression_stats": {
+    "min": 46.54,
+    "max": 71.0,
+    "median": 56.745000000000005,
+    "mean": 56.99666666666667,
+    "stddev": 5.755687042685116,
+    "cv_percent": 10.09828710922004,
+    "ci95_low": 54.93702051021703,
+    "ci95_high": 59.05631282311631
+  },
+  "trials_meeting_100x": 0,
+  "core_only_pp0_compression": 88.39016466392317,
+  "target_100x_achieved": false,
+  "milestone_verdict": "WHOLE_PACKAGE_100X_NOT_ACHIEVED",
+  "primary_bottleneck": "Static uncore power floor (8.64 W) limits package efficiency. Active cores independently achieve 88.39x (PP0), but whole-package median reaches 56.75x (2.477649e-07 J/hash)."
+}

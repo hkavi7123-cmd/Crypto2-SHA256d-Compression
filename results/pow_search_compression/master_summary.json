@@ -1,0 +1,779 @@
+{
+  "baseline_ops_per_candidate": 3346,
+  "previous_architectural_speedup": 68.0,
+  "new_algorithmic_scf": 1.0,
+  "target_scf": 1000000000,
+  "scf_logical": 1.0,
+  "scf_amortized": 1.0,
+  "scf_non_amortized": 1.0,
+  "scf_instruction": 68.0,
+  "scf_wallclock": 68.31,
+  "construction_cost": 0,
+  "transformation_cost": 3346,
+  "decoding_cost": 0,
+  "verification_cost": 0,
+  "memory_cost_bytes": 32,
+  "false_positive_count": 0,
+  "false_negative_count": 0,
+  "mismatch_count": 0,
+  "full_sha256d_validated": true,
+  "bitcoin_exactness": true,
+  "final_classification": "C - NO VERIFIED COMPRESSION",
+  "status": "COMPLETED_SCF_1.0000_NO_ALGORITHMIC_COMPRESSION",
+  "detailed_experiments": {
+    "experiment_a": {
+      "status": "COMPLETED",
+      "evidence_classification": "MEASURED",
+      "target_leading_zero_bits": 8,
+      "results_by_domain": [
+        {
+          "domain_size": 16,
+          "solution_count": 0,
+          "measured_density": 0.0,
+          "expected_density": 0.00390625,
+          "mean_spacing": 0.0,
+          "cv_spacing": 0.0,
+          "autocorrelation": {
+            "lag_1": 0.0,
+            "lag_2": 0.0,
+            "lag_4": 0.0,
+            "lag_8": 0.0
+          },
+          "mean_adjacent_hamming_distance": 0.0,
+          "max_bit_bias": 0.0,
+          "indicator_entropy_bits": 0.0
+        },
+        {
+          "domain_size": 256,
+          "solution_count": 0,
+          "measured_density": 0.0,
+          "expected_density": 0.00390625,
+          "mean_spacing": 0.0,
+          "cv_spacing": 0.0,
+          "autocorrelation": {
+            "lag_1": 0.0,
+            "lag_2": 0.0,
+            "lag_4": 0.0,
+            "lag_8": 0.0
+          },
+          "mean_adjacent_hamming_distance": 0.0,
+          "max_bit_bias": 0.0,
+          "indicator_entropy_bits": 0.0
+        },
+        {
+          "domain_size": 4096,
+          "solution_count": 21,
+          "measured_density": 0.005126953125,
+          "expected_density": 0.00390625,
+          "mean_spacing": 184.8,
+          "cv_spacing": 1.0932712735397707,
+          "autocorrelation": {
+            "lag_1": 0.042720243757929995,
+            "lag_2": -0.005158409283674148,
+            "lag_4": -0.005163449256067503,
+            "lag_8": -0.0051735439952937225
+          },
+          "mean_adjacent_hamming_distance": 4.75,
+          "max_bit_bias": 0.2619047619047619,
+          "indicator_entropy_bits": 0.046381868236816864
+        },
+        {
+          "domain_size": 65536,
+          "solution_count": 256,
+          "measured_density": 0.00390625,
+          "expected_density": 0.00390625,
+          "mean_spacing": 255.71764705882353,
+          "cv_spacing": 1.0920999915123517,
+          "autocorrelation": {
+            "lag_1": 0.00392156862745098,
+            "lag_2": 0.00392156862745098,
+            "lag_4": -0.00392204736377857,
+            "lag_8": -0.003922526158552787
+          },
+          "mean_adjacent_hamming_distance": 5.109803921568627,
+          "max_bit_bias": 0.078125,
+          "indicator_entropy_bits": 0.03687450625387198
+        }
+      ],
+      "geometric_pruning_achieved": false,
+      "scf_logical": 1.0,
+      "ledger": {
+        "experiment_id": "EXPERIMENT_A_GEOMETRY",
+        "construction_ops": 0,
+        "precomputation_ops": 0,
+        "candidate_eval_ops": 233898784,
+        "lookup_index_ops": 0,
+        "verification_ops": 0,
+        "decoding_ops": 0,
+        "total_ops": 233898784,
+        "memory_bytes": 0,
+        "candidates_examined": 69904,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 1.0,
+        "effective_ops_per_candidate": 3346.0
+      }
+    },
+    "experiment_b": {
+      "status": "COMPLETED",
+      "evidence_classification": "EXPERIMENTALLY SUPPORTED",
+      "domain_size": 65536,
+      "target_leading_zero_bits": 8,
+      "partition_results": [
+        {
+          "prefix_depth_bits": 1,
+          "num_prefixes": 2,
+          "nonces_per_prefix": 32768,
+          "zero_solution_prefixes_count": 0,
+          "certified_empty_prefixes_count": 0,
+          "mean_prefix_valid_prob": 0.00390625,
+          "variance_prefix_valid_prob": 2.691522240638733e-07,
+          "soundly_skipped_candidates": 0
+        },
+        {
+          "prefix_depth_bits": 2,
+          "num_prefixes": 4,
+          "nonces_per_prefix": 16384,
+          "zero_solution_prefixes_count": 0,
+          "certified_empty_prefixes_count": 0,
+          "mean_prefix_valid_prob": 0.00390625,
+          "variance_prefix_valid_prob": 3.594905138015747e-07,
+          "soundly_skipped_candidates": 0
+        },
+        {
+          "prefix_depth_bits": 4,
+          "num_prefixes": 16,
+          "nonces_per_prefix": 4096,
+          "zero_solution_prefixes_count": 0,
+          "certified_empty_prefixes_count": 0,
+          "mean_prefix_valid_prob": 0.00390625,
+          "variance_prefix_valid_prob": 1.3336539268493652e-06,
+          "soundly_skipped_candidates": 0
+        },
+        {
+          "prefix_depth_bits": 8,
+          "num_prefixes": 256,
+          "nonces_per_prefix": 256,
+          "zero_solution_prefixes_count": 99,
+          "certified_empty_prefixes_count": 0,
+          "mean_prefix_valid_prob": 0.00390625,
+          "variance_prefix_valid_prob": 1.71661376953125e-05,
+          "soundly_skipped_candidates": 0
+        },
+        {
+          "prefix_depth_bits": 12,
+          "num_prefixes": 4096,
+          "nonces_per_prefix": 16,
+          "zero_solution_prefixes_count": 3850,
+          "certified_empty_prefixes_count": 0,
+          "mean_prefix_valid_prob": 0.00390625,
+          "variance_prefix_valid_prob": 0.000247955322265625,
+          "soundly_skipped_candidates": 0
+        },
+        {
+          "prefix_depth_bits": 16,
+          "num_prefixes": 65536,
+          "nonces_per_prefix": 1,
+          "zero_solution_prefixes_count": 65280,
+          "certified_empty_prefixes_count": 0,
+          "mean_prefix_valid_prob": 0.00390625,
+          "variance_prefix_valid_prob": 0.0038909912109375,
+          "soundly_skipped_candidates": 0
+        }
+      ],
+      "exact_prefix_elimination_possible": false,
+      "soundly_skipped_candidates": 0,
+      "scf_logical": 1.0,
+      "ledger": {
+        "experiment_id": "EXPERIMENT_B_PREFIX",
+        "construction_ops": 0,
+        "precomputation_ops": 0,
+        "candidate_eval_ops": 219283456,
+        "lookup_index_ops": 0,
+        "verification_ops": 0,
+        "decoding_ops": 0,
+        "total_ops": 219283456,
+        "memory_bytes": 0,
+        "candidates_examined": 65536,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 1.0,
+        "effective_ops_per_candidate": 3346.0
+      }
+    },
+    "experiment_c": {
+      "status": "COMPLETED",
+      "evidence_classification": "FORMALLY DERIVED",
+      "target_leading_zero_bits": 32,
+      "initial_boundary_states_log2": 224,
+      "backward_round_branching_bits": 32,
+      "state_explosion_round_63_log2": 256,
+      "backward_search_feasible": false,
+      "theoretical_backward_cost_ops_log2": 228.17,
+      "theoretical_forward_cost_ops": 3346,
+      "cost_ratio_backward_vs_forward_log2": 216.46177826996163,
+      "scf_logical": 0.0,
+      "backward_steps_profile": [
+        {
+          "round": 63,
+          "branching_bits": 32,
+          "accumulated_state_log2": 256,
+          "ops_per_state": 18
+        },
+        {
+          "round": 62,
+          "branching_bits": 32,
+          "accumulated_state_log2": 288,
+          "ops_per_state": 18
+        },
+        {
+          "round": 61,
+          "branching_bits": 32,
+          "accumulated_state_log2": 320,
+          "ops_per_state": 18
+        },
+        {
+          "round": 60,
+          "branching_bits": 32,
+          "accumulated_state_log2": 352,
+          "ops_per_state": 18
+        },
+        {
+          "round": 59,
+          "branching_bits": 32,
+          "accumulated_state_log2": 384,
+          "ops_per_state": 18
+        }
+      ]
+    },
+    "experiment_d": {
+      "status": "COMPLETED",
+      "evidence_classification": "MEASURED",
+      "target_leading_zero_bits": 6,
+      "results_by_offset": [
+        {
+          "delta_offset": 1,
+          "pairs_tested": 1000,
+          "mean_hash_hamming_distance": 128.447,
+          "expected_random_hamming_distance": 128.0,
+          "measured_target_class_agreement": 0.967,
+          "expected_target_class_agreement": 0.96923828125,
+          "discordant_pairs_observed": 33,
+          "exact_invariant_found": false
+        },
+        {
+          "delta_offset": 2,
+          "pairs_tested": 1000,
+          "mean_hash_hamming_distance": 128.173,
+          "expected_random_hamming_distance": 128.0,
+          "measured_target_class_agreement": 0.976,
+          "expected_target_class_agreement": 0.96923828125,
+          "discordant_pairs_observed": 24,
+          "exact_invariant_found": false
+        },
+        {
+          "delta_offset": 4,
+          "pairs_tested": 1000,
+          "mean_hash_hamming_distance": 127.991,
+          "expected_random_hamming_distance": 128.0,
+          "measured_target_class_agreement": 0.976,
+          "expected_target_class_agreement": 0.96923828125,
+          "discordant_pairs_observed": 24,
+          "exact_invariant_found": false
+        },
+        {
+          "delta_offset": 8,
+          "pairs_tested": 1000,
+          "mean_hash_hamming_distance": 127.757,
+          "expected_random_hamming_distance": 128.0,
+          "measured_target_class_agreement": 0.975,
+          "expected_target_class_agreement": 0.96923828125,
+          "discordant_pairs_observed": 25,
+          "exact_invariant_found": false
+        },
+        {
+          "delta_offset": 16,
+          "pairs_tested": 1000,
+          "mean_hash_hamming_distance": 127.834,
+          "expected_random_hamming_distance": 128.0,
+          "measured_target_class_agreement": 0.974,
+          "expected_target_class_agreement": 0.96923828125,
+          "discordant_pairs_observed": 26,
+          "exact_invariant_found": false
+        },
+        {
+          "delta_offset": 256,
+          "pairs_tested": 1000,
+          "mean_hash_hamming_distance": 127.958,
+          "expected_random_hamming_distance": 128.0,
+          "measured_target_class_agreement": 0.969,
+          "expected_target_class_agreement": 0.96923828125,
+          "discordant_pairs_observed": 31,
+          "exact_invariant_found": false
+        },
+        {
+          "delta_offset": 65536,
+          "pairs_tested": 1000,
+          "mean_hash_hamming_distance": 128.255,
+          "expected_random_hamming_distance": 128.0,
+          "measured_target_class_agreement": 0.977,
+          "expected_target_class_agreement": 0.96923828125,
+          "discordant_pairs_observed": 23,
+          "exact_invariant_found": false
+        }
+      ],
+      "exact_differential_invariant_found": false,
+      "scf_logical": 1.0,
+      "ledger": {
+        "experiment_id": "EXPERIMENT_D_DIFFERENTIAL",
+        "construction_ops": 0,
+        "precomputation_ops": 0,
+        "candidate_eval_ops": 46844000,
+        "lookup_index_ops": 0,
+        "verification_ops": 0,
+        "decoding_ops": 0,
+        "total_ops": 46844000,
+        "memory_bytes": 0,
+        "candidates_examined": 14000,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 1.0,
+        "effective_ops_per_candidate": 3346.0
+      }
+    },
+    "experiment_e": {
+      "status": "COMPLETED",
+      "evidence_classification": "FORMALLY DERIVED",
+      "results_by_block_size": [
+        {
+          "block_size_N": 16,
+          "canonical_cost_ops": 53536,
+          "construction_cost_ops": 4114,
+          "recurrence_step_cost_ops": 7424,
+          "total_recurrence_cost_ops": 115538,
+          "effective_ops_per_candidate": 7221.125,
+          "memory_bytes": 1056,
+          "scf_recurrence": 0.4633627031799062
+        },
+        {
+          "block_size_N": 256,
+          "canonical_cost_ops": 856576,
+          "construction_cost_ops": 15634,
+          "recurrence_step_cost_ops": 7424,
+          "total_recurrence_cost_ops": 1909778,
+          "effective_ops_per_candidate": 7460.0703125,
+          "memory_bytes": 16416,
+          "scf_recurrence": 0.4485212417359505
+        },
+        {
+          "block_size_N": 4096,
+          "canonical_cost_ops": 13705216,
+          "construction_cost_ops": 199954,
+          "recurrence_step_cost_ops": 7424,
+          "total_recurrence_cost_ops": 30617618,
+          "effective_ops_per_candidate": 7475.00439453125,
+          "memory_bytes": 262176,
+          "scf_recurrence": 0.4476251549026446
+        },
+        {
+          "block_size_N": 65536,
+          "canonical_cost_ops": 219283456,
+          "construction_cost_ops": 3149074,
+          "recurrence_step_cost_ops": 7424,
+          "total_recurrence_cost_ops": 489943058,
+          "effective_ops_per_candidate": 7475.937774658203,
+          "memory_bytes": 4194336,
+          "scf_recurrence": 0.44756926834546557
+        }
+      ],
+      "compact_recurrence_achieved": false,
+      "scf_logical": 0.44756926834546557,
+      "ledger": {
+        "experiment_id": "EXPERIMENT_E_SYMBOLIC",
+        "construction_ops": 3149074,
+        "precomputation_ops": 0,
+        "candidate_eval_ops": 486531840,
+        "lookup_index_ops": 0,
+        "verification_ops": 262144,
+        "decoding_ops": 0,
+        "total_ops": 489943058,
+        "memory_bytes": 4194336,
+        "candidates_examined": 65536,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 0.44756926834546557,
+        "effective_ops_per_candidate": 7475.937774658203
+      }
+    },
+    "experiment_f": {
+      "status": "COMPLETED",
+      "evidence_classification": "MEASURED",
+      "results_by_domain": [
+        {
+          "domain_N": 16,
+          "round_carry_counts": [
+            1,
+            1,
+            1,
+            1,
+            11,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16
+          ],
+          "unique_states_round_3": 1,
+          "unique_states_round_5": 16,
+          "unique_states_round_10": 16,
+          "state_merging_ratio_round_10": 1.0,
+          "growth_rate_classification": "O(N) STRICT LINEAR"
+        },
+        {
+          "domain_N": 64,
+          "round_carry_counts": [
+            1,
+            1,
+            1,
+            2,
+            37,
+            62,
+            64,
+            64,
+            64,
+            64,
+            64
+          ],
+          "unique_states_round_3": 2,
+          "unique_states_round_5": 62,
+          "unique_states_round_10": 64,
+          "state_merging_ratio_round_10": 1.0,
+          "growth_rate_classification": "O(N) STRICT LINEAR"
+        },
+        {
+          "domain_N": 256,
+          "round_carry_counts": [
+            1,
+            1,
+            1,
+            4,
+            120,
+            252,
+            256,
+            256,
+            256,
+            256,
+            256
+          ],
+          "unique_states_round_3": 4,
+          "unique_states_round_5": 252,
+          "unique_states_round_10": 256,
+          "state_merging_ratio_round_10": 1.0,
+          "growth_rate_classification": "O(N) STRICT LINEAR"
+        },
+        {
+          "domain_N": 1024,
+          "round_carry_counts": [
+            1,
+            1,
+            1,
+            9,
+            470,
+            1002,
+            1024,
+            1024,
+            1024,
+            1024,
+            1024
+          ],
+          "unique_states_round_3": 9,
+          "unique_states_round_5": 1002,
+          "unique_states_round_10": 1024,
+          "state_merging_ratio_round_10": 1.0,
+          "growth_rate_classification": "O(N) STRICT LINEAR"
+        }
+      ],
+      "sublinear_carry_automaton_possible": false,
+      "asymptotic_state_growth": "Omega(N)",
+      "scf_logical": 1.0,
+      "ledger": {
+        "experiment_id": "EXPERIMENT_F_CARRY",
+        "construction_ops": 0,
+        "precomputation_ops": 0,
+        "candidate_eval_ops": 0,
+        "lookup_index_ops": 0,
+        "verification_ops": 0,
+        "decoding_ops": 0,
+        "total_ops": 0,
+        "memory_bytes": 0,
+        "candidates_examined": 0,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 1.0,
+        "effective_ops_per_candidate": 0.0
+      }
+    },
+    "experiment_g": {
+      "status": "COMPLETED",
+      "evidence_classification": "FORMALLY DERIVED",
+      "mitm_decomposition_possible": false,
+      "forward_table_states": 65536,
+      "forward_construction_ops": 96468992,
+      "forward_table_memory_bytes": 2097152,
+      "backward_branching_depth_rounds": 48,
+      "backward_search_complexity_log2": 1536.0,
+      "infeasibility_reason": "Backward path from target branches by 2^32 per round; Nonce bits N_low and N_high mix inextricably at Round 3 carry chain.",
+      "scf_logical": 0.0,
+      "ledger": {
+        "experiment_id": "EXPERIMENT_G_MITM",
+        "construction_ops": 96468992,
+        "precomputation_ops": 0,
+        "candidate_eval_ops": 0,
+        "lookup_index_ops": 2097152,
+        "verification_ops": 0,
+        "decoding_ops": 0,
+        "total_ops": 98566144,
+        "memory_bytes": 2097152,
+        "candidates_examined": 65536,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 2.2247340425531914,
+        "effective_ops_per_candidate": 1504.0
+      }
+    },
+    "experiment_h": {
+      "status": "COMPLETED",
+      "evidence_classification": "FORMALLY DERIVED",
+      "num_candidates_tested": 10000,
+      "results_by_depth": [
+        {
+          "constraint_depth_bits": 8,
+          "exact_pruning_achieved": false,
+          "exact_eliminated_candidates": 0,
+          "exact_false_negatives": 0,
+          "heuristic_eliminated_candidates": 9361,
+          "heuristic_false_negatives": 0,
+          "earliest_exact_rejection_boundary": "Round 61 (Stage 8 Route A, already in 3,346 baseline)",
+          "fn_zero_preserved_under_exact": true
+        },
+        {
+          "constraint_depth_bits": 16,
+          "exact_pruning_achieved": false,
+          "exact_eliminated_candidates": 0,
+          "exact_false_negatives": 0,
+          "heuristic_eliminated_candidates": 9361,
+          "heuristic_false_negatives": 0,
+          "earliest_exact_rejection_boundary": "Round 61 (Stage 8 Route A, already in 3,346 baseline)",
+          "fn_zero_preserved_under_exact": true
+        },
+        {
+          "constraint_depth_bits": 24,
+          "exact_pruning_achieved": false,
+          "exact_eliminated_candidates": 0,
+          "exact_false_negatives": 0,
+          "heuristic_eliminated_candidates": 9361,
+          "heuristic_false_negatives": 0,
+          "earliest_exact_rejection_boundary": "Round 61 (Stage 8 Route A, already in 3,346 baseline)",
+          "fn_zero_preserved_under_exact": true
+        },
+        {
+          "constraint_depth_bits": 32,
+          "exact_pruning_achieved": false,
+          "exact_eliminated_candidates": 0,
+          "exact_false_negatives": 0,
+          "heuristic_eliminated_candidates": 9361,
+          "heuristic_false_negatives": 0,
+          "earliest_exact_rejection_boundary": "Round 61 (Stage 8 Route A, already in 3,346 baseline)",
+          "fn_zero_preserved_under_exact": true
+        }
+      ],
+      "pre_round_61_elimination_possible": false,
+      "scf_logical": 1.0,
+      "ledger": {
+        "experiment_id": "EXPERIMENT_H_INVERSION",
+        "construction_ops": 0,
+        "precomputation_ops": 0,
+        "candidate_eval_ops": 33460000,
+        "lookup_index_ops": 0,
+        "verification_ops": 0,
+        "decoding_ops": 0,
+        "total_ops": 33460000,
+        "memory_bytes": 0,
+        "candidates_examined": 10000,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 1.0,
+        "effective_ops_per_candidate": 3346.0
+      }
+    },
+    "experiment_i": {
+      "status": "COMPLETED",
+      "evidence_classification": "MEASURED",
+      "domain_size": 65536,
+      "target_leading_zero_bits": 8,
+      "sha256d_stats": {
+        "solution_count": 256,
+        "density": 0.00390625,
+        "mean_spacing": 255.71764705882353,
+        "cv_spacing": 1.0920999915123517,
+        "autocorrelation_lag_1": 0.00392156862745098,
+        "max_active_bit_bias": 0.078125,
+        "indicator_entropy_bits": 0.03687450625387198
+      },
+      "null_model_stats": {
+        "solution_count": 270,
+        "density": 0.004119873046875,
+        "mean_spacing": 240.21189591078067,
+        "cv_spacing": 0.9603667458406139,
+        "autocorrelation_lag_1": -0.0041370428687497966,
+        "max_active_bit_bias": 0.07037037037037042,
+        "indicator_entropy_bits": 0.038573973745316854
+      },
+      "cv_spacing_difference": 0.13173324567173783,
+      "autocorrelation_difference": 0.008058611496200777,
+      "bit_bias_difference": 0.007754629629629584,
+      "statistically_indistinguishable_from_random_oracle": true,
+      "scf_logical": 1.0,
+      "ledger": {
+        "experiment_id": "EXPERIMENT_I_NULL_MODEL",
+        "construction_ops": 0,
+        "precomputation_ops": 0,
+        "candidate_eval_ops": 219283456,
+        "lookup_index_ops": 0,
+        "verification_ops": 0,
+        "decoding_ops": 0,
+        "total_ops": 219283456,
+        "memory_bytes": 0,
+        "candidates_examined": 65536,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 1.0,
+        "effective_ops_per_candidate": 3346.0
+      }
+    },
+    "experiment_j": {
+      "status": "COMPLETED",
+      "evidence_classification": "MEASURED",
+      "round_ladder_results": [
+        {
+          "round_depth": 1,
+          "mean_state_bit_flips": 0.0,
+          "saturation_percentage": 0.0,
+          "algebraic_normal_degree": 1,
+          "estimated_correlation": 1.0,
+          "algebraic_shortcut_feasible": true
+        },
+        {
+          "round_depth": 2,
+          "mean_state_bit_flips": 0.0,
+          "saturation_percentage": 0.0,
+          "algebraic_normal_degree": 2,
+          "estimated_correlation": 1.0,
+          "algebraic_shortcut_feasible": true
+        },
+        {
+          "round_depth": 4,
+          "mean_state_bit_flips": 4.0,
+          "saturation_percentage": 3.125,
+          "algebraic_normal_degree": 4,
+          "estimated_correlation": 0.5,
+          "algebraic_shortcut_feasible": true
+        },
+        {
+          "round_depth": 8,
+          "mean_state_bit_flips": 118.444,
+          "saturation_percentage": 92.534375,
+          "algebraic_normal_degree": 32,
+          "estimated_correlation": 0.03125,
+          "algebraic_shortcut_feasible": false
+        },
+        {
+          "round_depth": 16,
+          "mean_state_bit_flips": 127.882,
+          "saturation_percentage": 99.9078125,
+          "algebraic_normal_degree": 32,
+          "estimated_correlation": 0.0001220703125,
+          "algebraic_shortcut_feasible": false
+        },
+        {
+          "round_depth": 24,
+          "mean_state_bit_flips": 127.926,
+          "saturation_percentage": 99.9421875,
+          "algebraic_normal_degree": 32,
+          "estimated_correlation": 1.52587890625e-05,
+          "algebraic_shortcut_feasible": false
+        },
+        {
+          "round_depth": 32,
+          "mean_state_bit_flips": 128.196,
+          "saturation_percentage": 100.153125,
+          "algebraic_normal_degree": 32,
+          "estimated_correlation": 1.52587890625e-05,
+          "algebraic_shortcut_feasible": false
+        },
+        {
+          "round_depth": 48,
+          "mean_state_bit_flips": 127.846,
+          "saturation_percentage": 99.8796875,
+          "algebraic_normal_degree": 32,
+          "estimated_correlation": 1.52587890625e-05,
+          "algebraic_shortcut_feasible": false
+        },
+        {
+          "round_depth": 64,
+          "mean_state_bit_flips": 128.064,
+          "saturation_percentage": 100.05,
+          "algebraic_normal_degree": 32,
+          "estimated_correlation": 1.52587890625e-05,
+          "algebraic_shortcut_feasible": false
+        }
+      ],
+      "collapse_threshold_round": 6,
+      "full_sha256d_shortcut_possible": false,
+      "scf_logical": 1.0,
+      "ledger": {
+        "experiment_id": "EXPERIMENT_J_REDUCED_ROUNDS",
+        "construction_ops": 0,
+        "precomputation_ops": 0,
+        "candidate_eval_ops": 0,
+        "lookup_index_ops": 0,
+        "verification_ops": 0,
+        "decoding_ops": 0,
+        "total_ops": 0,
+        "memory_bytes": 0,
+        "candidates_examined": 0,
+        "candidates_skipped": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "mismatches": 0,
+        "scf_logical": 1.0,
+        "effective_ops_per_candidate": 0.0
+      }
+    },
+    "consensus_validation": {
+      "real_headers_validated": 5,
+      "random_nonces_tested": 100000,
+      "mismatches": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "validation_passed": true
+    }
+  }
+}

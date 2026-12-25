@@ -1,0 +1,96 @@
+{
+  "track": "Track 03: SAT/SMT Derived Necessary Conditions",
+  "experiments": [
+    {
+      "name": "smt_reduced_round_1",
+      "has_cheap_necessary_condition": false,
+      "forced_nonce_bits": {},
+      "analysis": "Even in round 1, addition with constants and IV absorbs bit restrictions; no individual nonce bit is forced."
+    },
+    {
+      "name": "pass_all_filter_audit",
+      "audit": {
+        "filter_name": "trivial_pass_all",
+        "total_candidates": 1024,
+        "candidates_rejected": 0,
+        "candidates_passed": 1024,
+        "false_negatives": 0,
+        "true_solutions": 512,
+        "is_exact": true,
+        "classification": "EXACT",
+        "ledger": {
+          "candidates_evaluated": 1024,
+          "candidates_rejected": 0,
+          "candidates_passed": 1024,
+          "filter_cost_per_candidate": 0.0,
+          "full_sha_cost_per_candidate": 3472,
+          "total_filter_ops": 0.0,
+          "total_sha_ops": 3555328,
+          "total_work_ops": 3555328.0,
+          "baseline_work_ops": 3555328,
+          "actual_operations_saved": 0.0,
+          "rejection_rate": 0.0,
+          "pass_rate": 1.0,
+          "reduction_factor": 1.0
+        }
+      }
+    },
+    {
+      "name": "heuristic_lsb_filter_audit",
+      "audit": {
+        "filter_name": "heuristic_lsb_filter",
+        "total_candidates": 1024,
+        "candidates_rejected": 512,
+        "candidates_passed": 512,
+        "false_negatives": 264,
+        "true_solutions": 512,
+        "is_exact": false,
+        "classification": "INVALID",
+        "ledger": {
+          "candidates_evaluated": 1024,
+          "candidates_rejected": 512,
+          "candidates_passed": 512,
+          "filter_cost_per_candidate": 1.0,
+          "full_sha_cost_per_candidate": 3472,
+          "total_filter_ops": 1024.0,
+          "total_sha_ops": 1777664,
+          "total_work_ops": 1778688.0,
+          "baseline_work_ops": 3555328,
+          "actual_operations_saved": 1776640.0,
+          "rejection_rate": 0.5,
+          "pass_rate": 0.5,
+          "reduction_factor": 1.9988485895221646
+        }
+      },
+      "conclusion": "Rejects ~50% of nonces but causes False Negatives > 0, rendering it INVALID."
+    },
+    {
+      "name": "heuristic_range_filter_audit",
+      "audit": {
+        "filter_name": "heuristic_range_filter",
+        "total_candidates": 5,
+        "candidates_rejected": 1,
+        "candidates_passed": 4,
+        "false_negatives": 0,
+        "is_exact": true,
+        "classification": "EXACT",
+        "ledger": {
+          "candidates_evaluated": 5,
+          "candidates_rejected": 1,
+          "candidates_passed": 4,
+          "filter_cost_per_candidate": 1.0,
+          "full_sha_cost_per_candidate": 3472,
+          "total_filter_ops": 5.0,
+          "total_sha_ops": 13888,
+          "total_work_ops": 13893.0,
+          "baseline_work_ops": 17360,
+          "actual_operations_saved": 3467.0,
+          "rejection_rate": 0.2,
+          "pass_rate": 0.8,
+          "reduction_factor": 1.2495501331605845
+        }
+      },
+      "conclusion": "Genesis nonce is 0x7c2bac1d > 0x80000000. Filter rejected winning nonce! FN > 0, INVALID."
+    }
+  ]
+}

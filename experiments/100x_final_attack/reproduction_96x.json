@@ -1,0 +1,141 @@
+{
+  "configuration": "miner.exe --energy-test --threads 4 --count 10000000",
+  "frozen_baseline": 1.405988e-05,
+  "target_100x": 1.405988e-07,
+  "statistics": {
+    "mean_j_per_hash": 2.0558708e-07,
+    "median_j_per_hash": 2.040511e-07,
+    "min_j_per_hash": 1.864221e-07,
+    "max_j_per_hash": 2.499048e-07,
+    "std_dev_j": 1.8503033648855164e-08,
+    "cv_pct": 9.000095555058794,
+    "ci95_margin": 1.1468299070811225e-08,
+    "median_compression": 68.90372068565178,
+    "mean_compression": 68.841,
+    "peak_compression": 75.41959885657333,
+    "mean_mhs": 100.841,
+    "mean_power_w": 20.714
+  },
+  "trials": [
+    {
+      "count": 10000000,
+      "elapsed_s": 0.0956,
+      "raw_counts_delta": 544221667,
+      "joules": 1.9592,
+      "power_w": 20.5,
+      "mhs": 104.62,
+      "j_per_hash": 1.959198e-07,
+      "compression": 71.76,
+      "is_100x": false,
+      "trial_id": 1
+    },
+    {
+      "count": 10000000,
+      "elapsed_s": 0.0964,
+      "raw_counts_delta": 566808611,
+      "joules": 2.0405,
+      "power_w": 21.16,
+      "mhs": 103.7,
+      "j_per_hash": 2.040511e-07,
+      "compression": 68.9,
+      "is_100x": false,
+      "trial_id": 2
+    },
+    {
+      "count": 10000000,
+      "elapsed_s": 0.0976,
+      "raw_counts_delta": 517839167,
+      "joules": 1.8642,
+      "power_w": 19.11,
+      "mhs": 102.51,
+      "j_per_hash": 1.864221e-07,
+      "compression": 75.42,
+      "is_100x": false,
+      "trial_id": 3
+    },
+    {
+      "count": 10000000,
+      "elapsed_s": 0.1092,
+      "raw_counts_delta": 594461945,
+      "joules": 2.1401,
+      "power_w": 19.6,
+      "mhs": 91.57,
+      "j_per_hash": 2.140063e-07,
+      "compression": 65.7,
+      "is_100x": false,
+      "trial_id": 4
+    },
+    {
+      "count": 10000000,
+      "elapsed_s": 0.0966,
+      "raw_counts_delta": 540781944,
+      "joules": 1.9468,
+      "power_w": 20.16,
+      "mhs": 103.57,
+      "j_per_hash": 1.946815e-07,
+      "compression": 72.22,
+      "is_100x": false,
+      "trial_id": 5
+    },
+    {
+      "count": 10000000,
+      "elapsed_s": 0.0988,
+      "raw_counts_delta": 550474166,
+      "joules": 1.9817,
+      "power_w": 20.06,
+      "mhs": 101.21,
+      "j_per_hash": 1.981707e-07,
+      "compression": 70.95,
+      "is_100x": false,
+      "trial_id": 6
+    },
+    {
+      "count": 10000000,
+      "elapsed_s": 0.0967,
+      "raw_counts_delta": 527090833,
+      "joules": 1.8975,
+      "power_w": 19.63,
+      "mhs": 103.46,
+      "j_per_hash": 1.897527e-07,
+      "compression": 74.1,
+      "is_100x": false,
+      "trial_id": 7
+    },
+    {
+      "count": 10000000,
+      "elapsed_s": 0.1026,
+      "raw_counts_delta": 605984166,
+      "joules": 2.1815,
+      "power_w": 21.27,
+      "mhs": 97.51,
+      "j_per_hash": 2.181543e-07,
+      "compression": 64.45,
+      "is_100x": false,
+      "trial_id": 8
+    },
+    {
+      "count": 10000000,
+      "elapsed_s": 0.0974,
+      "raw_counts_delta": 694180000,
+      "joules": 2.499,
+      "power_w": 25.66,
+      "mhs": 102.67,
+      "j_per_hash": 2.499048e-07,
+      "compression": 56.26,
+      "is_100x": false,
+      "trial_id": 9
+    },
+    {
+      "count": 10000000,
+      "elapsed_s": 0.1025,
+      "raw_counts_delta": 568909722,
+      "joules": 2.0481,
+      "power_w": 19.99,
+      "mhs": 97.59,
+      "j_per_hash": 2.048075e-07,
+      "compression": 68.65,
+      "is_100x": false,
+      "trial_id": 10
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "experiment": "Attack 2 & 3: Frequency & Power Capping Sweep",
+  "hardware": "12th Gen Intel Core i5-12450HX (4 E-cores)",
+  "results": {
+    "throttle_100_pct": {
+      "throttle_percent": 100,
+      "turbo_enabled": true,
+      "throughput_mhs": 91.98,
+      "package_power_watts": 26.62,
+      "pp0_power_watts": 18.03,
+      "uncore_power_watts": 8.59,
+      "j_per_hash_pkg": 2.894389e-07,
+      "compression_pkg": 48.58
+    },
+    "throttle_99_pct": {
+      "throttle_percent": 99,
+      "turbo_enabled": false,
+      "throughput_mhs": 94.8,
+      "package_power_watts": 22.41,
+      "pp0_power_watts": 13.9,
+      "uncore_power_watts": 8.51,
+      "j_per_hash_pkg": 2.363414e-07,
+      "compression_pkg": 59.49
+    },
+    "throttle_90_pct": {
+      "throttle_percent": 90,
+      "turbo_enabled": false,
+      "throughput_mhs": 89.18,
+      "package_power_watts": 21.61,
+      "pp0_power_watts": 13.04,
+      "uncore_power_watts": 8.57,
+      "j_per_hash_pkg": 2.42295e-07,
+      "compression_pkg": 58.03
+    },
+    "throttle_80_pct": {
+      "throttle_percent": 80,
+      "turbo_enabled": false,
+      "throughput_mhs": 89.15,
+      "package_power_watts": 23.18,
+      "pp0_power_watts": 14.72,
+      "uncore_power_watts": 8.46,
+      "j_per_hash_pkg": 2.600247e-07,
+      "compression_pkg": 54.07
+    },
+    "throttle_70_pct": {
+      "throttle_percent": 70,
+      "turbo_enabled": false,
+      "throughput_mhs": 91.68,
+      "package_power_watts": 20.62,
+      "pp0_power_watts": 12.23,
+      "uncore_power_watts": 8.39,
+      "j_per_hash_pkg": 2.248704e-07,
+      "compression_pkg": 62.52
+    }
+  },
+  "analysis": "Reducing processor throttle percentage or disabling Turbo reduces active core power (PP0), but hashrate decreases proportionally while uncore static power remains fixed at ~8.5 W. Consequently, uncore energy overhead per hash (8.5 W / hashrate) increases at lower frequencies, making maximum unthrottled E-core execution the most energy-efficient operating point."
+}

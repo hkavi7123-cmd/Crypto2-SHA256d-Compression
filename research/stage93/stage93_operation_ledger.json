@@ -1,0 +1,37 @@
+{
+  "stage": "Stage 93",
+  "dynamic_op_mix": {
+    "canonical": {
+      "add32": 1200,
+      "xor": 1280,
+      "and": 640,
+      "or": 0,
+      "not": 128,
+      "shr": 192,
+      "rotr": 1152,
+      "total": 4592
+    },
+    "stage57_61_64": {
+      "add32": 1092,
+      "xor": 1183,
+      "and": 611,
+      "or": 0,
+      "not": 123,
+      "shr": 162,
+      "rotr": 1062,
+      "total": 4233
+    },
+    "stage70_boolean_min": {
+      "add32": 1092,
+      "xor": 1304,
+      "and": 367,
+      "or": 0,
+      "not": 0,
+      "shr": 162,
+      "rotr": 1062,
+      "total": 3987
+    }
+  },
+  "hypothesis_status": "VERIFIED NO-GAIN",
+  "outcome": "INCONCLUSIVE"
+}

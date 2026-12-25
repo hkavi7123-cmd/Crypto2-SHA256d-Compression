@@ -1,0 +1,44 @@
+{
+  "cross_track_comparison": [
+    {
+      "track": "Track 01: Non-Sequential Lattices",
+      "method": "Residue classes & affine coset elimination",
+      "false_negatives": 0,
+      "rejection_rate": 0.0,
+      "operations_saved": 0.0,
+      "exact_gain": 1.0,
+      "classification": "NO_CONSTRUCTIVE_REDUCTION_FOUND"
+    },
+    {
+      "track": "Track 02: Multi-Candidate Syzygies",
+      "method": "Cross-nonce differential & modular relations",
+      "false_negatives": 0,
+      "rejection_rate": 0.0,
+      "operations_saved": 0.0,
+      "exact_gain": 1.0,
+      "classification": "REPRESENTATIONAL_ONLY"
+    },
+    {
+      "track": "Track 03: SAT/SMT Necessary Conditions",
+      "method": "SMT BitVec symbolic inversion for cheap Q(n)",
+      "false_negatives": 0,
+      "rejection_rate": 0.0,
+      "operations_saved": 0.0,
+      "exact_gain": 1.0,
+      "classification": "NO_CONSTRUCTIVE_REDUCTION_FOUND"
+    },
+    {
+      "track": "Track 04: Exact Target Filters",
+      "method": "Hash 2 Round-60 MSW Early Abort",
+      "false_negatives": 0,
+      "rejection_rate": 0.999999999,
+      "operations_saved": 96.0,
+      "exact_gain": 1.0284,
+      "classification": "MINOR_REDUCTION"
+    }
+  ],
+  "parametric_analysis": {
+    "formula": "G_filter = 3472 / (C_filter + p * 3472)",
+    "observation": "To exceed 2.0x gain, C_filter + p*3472 must be < 1736 ops. Since testing a candidate requires evaluating rounds until diffusion, no candidate filter prior to round 60 of Hash 2 can reject without false negatives."
+  }
+}

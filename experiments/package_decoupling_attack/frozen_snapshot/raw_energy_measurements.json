@@ -1,0 +1,185 @@
+{
+  "summary": {
+    "minimal_mean_j_per_hash": 2.1513742999999997e-07,
+    "telemetry_mean_j_per_hash": 2.3346976000000001e-07,
+    "telemetry_energy_penalty_pct": 8.521218274291016,
+    "minimal_mean_power_w": 21.881,
+    "telemetry_mean_power_w": 23.585,
+    "minimal_mean_mhs": 101.654,
+    "telemetry_mean_mhs": 101.619
+  },
+  "minimal_trials": [
+    {
+      "mode": "MINIMAL_TWO_PHASE",
+      "mhs": 99.39,
+      "pkg_power_w": 19.08,
+      "pkg_j_per_hash": 1.919324e-07,
+      "compression": 73.25,
+      "trial_idx": 1
+    },
+    {
+      "mode": "MINIMAL_TWO_PHASE",
+      "mhs": 107.39,
+      "pkg_power_w": 25.14,
+      "pkg_j_per_hash": 2.341343e-07,
+      "compression": 60.05,
+      "trial_idx": 2
+    },
+    {
+      "mode": "MINIMAL_TWO_PHASE",
+      "mhs": 108.41,
+      "pkg_power_w": 24.77,
+      "pkg_j_per_hash": 2.284511e-07,
+      "compression": 61.54,
+      "trial_idx": 3
+    },
+    {
+      "mode": "MINIMAL_TWO_PHASE",
+      "mhs": 107.37,
+      "pkg_power_w": 21.59,
+      "pkg_j_per_hash": 2.010743e-07,
+      "compression": 69.92,
+      "trial_idx": 4
+    },
+    {
+      "mode": "MINIMAL_TWO_PHASE",
+      "mhs": 107.83,
+      "pkg_power_w": 23.53,
+      "pkg_j_per_hash": 2.181848e-07,
+      "compression": 64.44,
+      "trial_idx": 5
+    },
+    {
+      "mode": "MINIMAL_TWO_PHASE",
+      "mhs": 90.89,
+      "pkg_power_w": 23.1,
+      "pkg_j_per_hash": 2.541219e-07,
+      "compression": 55.33,
+      "trial_idx": 6
+    },
+    {
+      "mode": "MINIMAL_TWO_PHASE",
+      "mhs": 92.81,
+      "pkg_power_w": 18.35,
+      "pkg_j_per_hash": 1.977559e-07,
+      "compression": 71.1,
+      "trial_idx": 7
+    },
+    {
+      "mode": "MINIMAL_TWO_PHASE",
+      "mhs": 91.97,
+      "pkg_power_w": 18.88,
+      "pkg_j_per_hash": 2.053097e-07,
+      "compression": 68.48,
+      "trial_idx": 8
+    },
+    {
+      "mode": "MINIMAL_TWO_PHASE",
+      "mhs": 108.0,
+      "pkg_power_w": 25.11,
+      "pkg_j_per_hash": 2.325096e-07,
+      "compression": 60.47,
+      "trial_idx": 9
+    },
+    {
+      "mode": "MINIMAL_TWO_PHASE",
+      "mhs": 102.48,
+      "pkg_power_w": 19.26,
+      "pkg_j_per_hash": 1.879003e-07,
+      "compression": 74.83,
+      "trial_idx": 10
+    }
+  ],
+  "telemetry_trials": [
+    {
+      "mode": "FULL_TELEMETRY",
+      "mhs": 102.85,
+      "pkg_power_w": 21.64,
+      "pkg_j_per_hash": 2.103646e-07,
+      "compression": 66.84,
+      "poll_samples": 22,
+      "trial_idx": 1
+    },
+    {
+      "mode": "FULL_TELEMETRY",
+      "mhs": 107.05,
+      "pkg_power_w": 26.14,
+      "pkg_j_per_hash": 2.441789e-07,
+      "compression": 57.58,
+      "poll_samples": 32,
+      "trial_idx": 2
+    },
+    {
+      "mode": "FULL_TELEMETRY",
+      "mhs": 94.98,
+      "pkg_power_w": 24.12,
+      "pkg_j_per_hash": 2.539938e-07,
+      "compression": 55.36,
+      "poll_samples": 27,
+      "trial_idx": 3
+    },
+    {
+      "mode": "FULL_TELEMETRY",
+      "mhs": 107.1,
+      "pkg_power_w": 26.8,
+      "pkg_j_per_hash": 2.502057e-07,
+      "compression": 56.19,
+      "poll_samples": 10,
+      "trial_idx": 4
+    },
+    {
+      "mode": "FULL_TELEMETRY",
+      "mhs": 104.16,
+      "pkg_power_w": 21.22,
+      "pkg_j_per_hash": 2.036973e-07,
+      "compression": 69.02,
+      "poll_samples": 11,
+      "trial_idx": 5
+    },
+    {
+      "mode": "FULL_TELEMETRY",
+      "mhs": 107.81,
+      "pkg_power_w": 24.44,
+      "pkg_j_per_hash": 2.26676e-07,
+      "compression": 62.03,
+      "poll_samples": 10,
+      "trial_idx": 6
+    },
+    {
+      "mode": "FULL_TELEMETRY",
+      "mhs": 106.37,
+      "pkg_power_w": 22.2,
+      "pkg_j_per_hash": 2.086729e-07,
+      "compression": 67.38,
+      "poll_samples": 10,
+      "trial_idx": 7
+    },
+    {
+      "mode": "FULL_TELEMETRY",
+      "mhs": 106.66,
+      "pkg_power_w": 25.88,
+      "pkg_j_per_hash": 2.426295e-07,
+      "compression": 57.95,
+      "poll_samples": 10,
+      "trial_idx": 8
+    },
+    {
+      "mode": "FULL_TELEMETRY",
+      "mhs": 80.72,
+      "pkg_power_w": 23.98,
+      "pkg_j_per_hash": 2.970395e-07,
+      "compression": 47.33,
+      "poll_samples": 14,
+      "trial_idx": 9
+    },
+    {
+      "mode": "FULL_TELEMETRY",
+      "mhs": 98.49,
+      "pkg_power_w": 19.43,
+      "pkg_j_per_hash": 1.972394e-07,
+      "compression": 71.28,
+      "poll_samples": 10,
+      "trial_idx": 10
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "negative_control": {
+    "ccr": 1.0,
+    "classification": "NO_COMPUTATIONAL_REDUCTION",
+    "experiment": "Negative Control \u2014 Independent Random Workload",
+    "genuinely_new_count": 100,
+    "no_false_compression": true,
+    "num_candidates": 20,
+    "ops_per_candidate": 5,
+    "overlap_count": 0,
+    "residual_work": 100.0,
+    "shared_work": 0.0,
+    "total_independent_work": 100.0
+  },
+  "results_table": [
+    {
+      "CCR": 1.0,
+      "Classification": "NO_COMPUTATIONAL_REDUCTION",
+      "Exact": "YES",
+      "Independent_Work": 2,
+      "Overhead": 0,
+      "Residual_Work": 2,
+      "Shared_Work": 0,
+      "Total_Work": 2,
+      "Workload": "Workload 1 (Scalar)",
+      "mu_N": 1.0
+    },
+    {
+      "CCR": 1.333,
+      "Classification": "COMPRESSION_DEMONSTRATED",
+      "Exact": "YES",
+      "Independent_Work": 4,
+      "Overhead": 0,
+      "Residual_Work": 2,
+      "Shared_Work": 1,
+      "Total_Work": 3,
+      "Workload": "Workload 2 (Repeated Subexpr)",
+      "mu_N": 1.0
+    },
+    {
+      "CCR": 1.0,
+      "Classification": "NO_COMPUTATIONAL_REDUCTION",
+      "Exact": "YES",
+      "Independent_Work": 4,
+      "Overhead": 0,
+      "Residual_Work": 4,
+      "Shared_Work": 0,
+      "Total_Work": 4,
+      "Workload": "Workload 3 (Independent)",
+      "mu_N": 1.0
+    },
+    {
+      "CCR": 1.333,
+      "Classification": "COMPRESSION_DEMONSTRATED",
+      "Exact": "YES",
+      "Independent_Work": 4,
+      "Overhead": 0,
+      "Residual_Work": 2,
+      "Shared_Work": 1,
+      "Total_Work": 3,
+      "Workload": "Workload 4 & 5 (Commutativity)",
+      "mu_N": 1.0
+    },
+    {
+      "CCR": 1.0,
+      "Classification": "NO_COMPUTATIONAL_REDUCTION",
+      "Exact": "YES",
+      "Independent_Work": 2,
+      "Overhead": 0,
+      "Residual_Work": 2,
+      "Shared_Work": 0,
+      "Total_Work": 2,
+      "Workload": "Workload 6 (Memory Ops)",
+      "mu_N": 1.0
+    },
+    {
+      "CCR": 0.667,
+      "Classification": "OVERHEAD_DOMINATED",
+      "Exact": "YES",
+      "Independent_Work": 4,
+      "Overhead": 3,
+      "Residual_Work": 2,
+      "Shared_Work": 1,
+      "Total_Work": 6,
+      "Workload": "Synthetic (N=2)",
+      "mu_N": 1.0
+    },
+    {
+      "CCR": 1.455,
+      "Classification": "COMPRESSION_DEMONSTRATED",
+      "Exact": "YES",
+      "Independent_Work": 32,
+      "Overhead": 5,
+      "Residual_Work": 16,
+      "Shared_Work": 1,
+      "Total_Work": 22,
+      "Workload": "Synthetic (N=16)",
+      "mu_N": 0.5
+    },
+    {
+      "CCR": 1.0,
+      "Classification": "NO_COMPUTATIONAL_REDUCTION",
+      "Exact": "YES",
+      "Independent_Work": 100,
+      "Overhead": 0,
+      "Residual_Work": 100,
+      "Shared_Work": 0,
+      "Total_Work": 100,
+      "Workload": "Negative Control",
+      "mu_N": 1.0
+    },
+    {
+      "CCR": 1.0,
+      "Classification": "NO_COMPUTATIONAL_REDUCTION",
+      "Exact": "YES",
+      "Independent_Work": 13384,
+      "Overhead": 0,
+      "Residual_Work": 13384,
+      "Shared_Work": 0,
+      "Total_Work": 13384,
+      "Workload": "SHA-256d Control (N=4)",
+      "mu_N": 1.0
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "precomputation": {
+    "coinbase_length_bytes": 132,
+    "canonical_coinbase_ops": 13504,
+    "precomputed_prefix_rounds": 10,
+    "ops_saved_via_precomputation": 250,
+    "optimized_coinbase_ops": 13254,
+    "coinbase_local_speedup": 1.0189,
+    "amortized_cost_per_nonce_in_standard_mining": 3.14e-06,
+    "single_candidate_overhead_if_extranonce_swept": 13504,
+    "verdict": "COINBASE_PRECOMPUTATION_SAVES_250_OPS_BUT_SWEEPING_EXTRANONCE_ADDS_13504_OPS_PER_CANDIDATE"
+  },
+  "barrier": {
+    "coinbase_amortization_theorem": "In standard Bitcoin mining, a single coinbase transaction is generated per extranonce block, and its txid is computed once before sweeping up to 2^32 candidate nonces in the block header. The computational cost of coinbase hashing (~13,504 operations) is already amortized over 2^32 nonces, contributing less than 0.000004 operations per candidate. Attempting to compress coinbase hashing saves at most 250 operations per extranonce block. Conversely, if a mining architecture alternates extranonces frequently to seek multi-stream sharing, it must execute the ~13,504 operations of coinbase hashing for each extranonce, increasing candidate evaluation cost by over 400% compared to standard nonce sweeping.",
+    "max_exact_scf": 1.0,
+    "verdict": "COINBASE_PRECOMPUTATION_OFFERS_ZERO_ALGORITHMIC_COMPRESSION_ON_MINING_WORK"
+  }
+}

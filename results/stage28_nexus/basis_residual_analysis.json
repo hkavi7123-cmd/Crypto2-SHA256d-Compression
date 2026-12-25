@@ -1,0 +1,8 @@
+{
+  "base_nonce": 2083236893,
+  "construction_ops": 3475,
+  "memory_bytes": 4768,
+  "reuse_count": 0,
+  "invariant_prefix_rounds": 3,
+  "base_trace_rounds": 64
+}

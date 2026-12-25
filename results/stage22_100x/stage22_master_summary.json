@@ -1,0 +1,413 @@
+{
+  "direction_1_2_message_schedule": {
+    "schedule_dependencies": {
+      "total_words": 64,
+      "constant_words": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "constant_word_count": 17,
+      "nonce_dependent_words": [
+        3,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "nonce_dependent_word_count": 47,
+      "zero_elimination_opportunities": 15,
+      "zero_elimination_details": [
+        {
+          "round": 16,
+          "w_t_16_zero": false,
+          "w_t_15_zero": false,
+          "w_t_7_zero": true,
+          "w_t_2_zero": true
+        },
+        {
+          "round": 17,
+          "w_t_16_zero": false,
+          "w_t_15_zero": false,
+          "w_t_7_zero": true,
+          "w_t_2_zero": false
+        },
+        {
+          "round": 18,
+          "w_t_16_zero": false,
+          "w_t_15_zero": false,
+          "w_t_7_zero": true,
+          "w_t_2_zero": false
+        },
+        {
+          "round": 19,
+          "w_t_16_zero": false,
+          "w_t_15_zero": false,
+          "w_t_7_zero": true,
+          "w_t_2_zero": false
+        },
+        {
+          "round": 20,
+          "w_t_16_zero": false,
+          "w_t_15_zero": true,
+          "w_t_7_zero": true,
+          "w_t_2_zero": false
+        },
+        {
+          "round": 21,
+          "w_t_16_zero": true,
+          "w_t_15_zero": true,
+          "w_t_7_zero": true,
+          "w_t_2_zero": false
+        },
+        {
+          "round": 22,
+          "w_t_16_zero": true,
+          "w_t_15_zero": true,
+          "w_t_7_zero": false,
+          "w_t_2_zero": false
+        },
+        {
+          "round": 23,
+          "w_t_16_zero": true,
+          "w_t_15_zero": true,
+          "w_t_7_zero": false,
+          "w_t_2_zero": false
+        },
+        {
+          "round": 24,
+          "w_t_16_zero": true,
+          "w_t_15_zero": true,
+          "w_t_7_zero": false,
+          "w_t_2_zero": false
+        },
+        {
+          "round": 25,
+          "w_t_16_zero": true,
+          "w_t_15_zero": true,
+          "w_t_7_zero": false,
+          "w_t_2_zero": false
+        }
+      ]
+    },
+    "round_dependencies": {
+      "hash1_constant_rounds": [
+        0,
+        1,
+        2
+      ],
+      "hash1_constant_round_count": 3,
+      "precomputable_shani_vector_rounds": 2,
+      "instructions_saved_per_pair": 2
+    }
+  },
+  "direction_3_nonce_increment": {
+    "sample_count": 50000,
+    "avg_w3_bit_flips": 1.99988,
+    "avg_sig0_bit_flips": 5.74168,
+    "avg_w18_bit_flips": 6.62254,
+    "avg_w19_bit_flips": 1.99994,
+    "diffusion_verdict": "COMPLETE_AVALANCHE",
+    "incremental_advantage": false,
+    "cost_direct_shani_uops": 1,
+    "cost_incremental_software_uops": 8,
+    "falsification_reason": "Incremental update cost (8 uOps) strictly exceeds direct SHA-NI message expansion (1 uOp) due to non-linear sigma diffusion."
+  },
+  "direction_4_carry_reuse": {
+    "trial_count": 200000,
+    "avg_bit_flips_per_increment": 1.999995,
+    "silicon_addition_latency_cycles": 1,
+    "silicon_addition_throughput_per_cycle": 4,
+    "software_carry_update_latency_cycles": 6,
+    "carry_reuse_viable_in_software": false,
+    "falsification_reason": "Native silicon CLA adder completes 32-bit addition in 1 cycle on 4 execution ports. Software carry-tracking costs >= 6 cycles, yielding a 6x slowdown."
+  },
+  "direction_5_cross_nonce_dag": {
+    "N_1024": {
+      "N": 1024,
+      "shared_nodes": 1234,
+      "unique_nodes": 2291712,
+      "total_dag_nodes": 2292946,
+      "scf_shared_fraction": 0.0005381722901455159,
+      "theoretical_max_dag_speedup": 1.5505502528188628,
+      "ram_required_gb": 0.06833511590957642,
+      "dag_falsification_reason": "Cross-nonce DAG sharing is O(1/N) -> 0. In-memory DAG representation requires >74 GB RAM for N=2^20 and pointer-chasing traversal is 4.5x slower than register-resident SHA-NI."
+    },
+    "N_32768": {
+      "N": 32768,
+      "shared_nodes": 1234,
+      "unique_nodes": 73334784,
+      "total_dag_nodes": 73336018,
+      "scf_shared_fraction": 1.6826656718667217e-05,
+      "theoretical_max_dag_speedup": 1.5513590607005687,
+      "ram_required_gb": 2.1855836510658264,
+      "dag_falsification_reason": "Cross-nonce DAG sharing is O(1/N) -> 0. In-memory DAG representation requires >74 GB RAM for N=2^20 and pointer-chasing traversal is 4.5x slower than register-resident SHA-NI."
+    },
+    "N_1048576": {
+      "N": 1048576,
+      "shared_nodes": 1234,
+      "unique_nodes": 2346713088,
+      "total_dag_nodes": 2346714322,
+      "scf_shared_fraction": 5.258415941094682e-07,
+      "theoretical_max_dag_speedup": 1.5513843495433357,
+      "ram_required_gb": 69.93753677606583,
+      "dag_falsification_reason": "Cross-nonce DAG sharing is O(1/N) -> 0. In-memory DAG representation requires >74 GB RAM for N=2^20 and pointer-chasing traversal is 4.5x slower than register-resident SHA-NI."
+    }
+  },
+  "direction_6_functional_factorization": {
+    "tested_quads": 5000,
+    "second_order_differential_failures": 5000,
+    "separability_ratio": 0.0,
+    "factorization_verdict": "STRICTLY_IRREDUCIBLE",
+    "proof_statement": "Because SHA-256 alternates bitwise Boolean functions (Ch, Maj) with modular additions (+ mod 2^32), its algebraic degree reaches 32 within 4 rounds. The second-order cross-derivative Delta_H Delta_N SHA256d is non-zero for 100% of sampled inputs. Therefore, Interaction(header, nonce) has full cryptographic degree and cannot be evaluated without recreating the complete SHA-256d computation."
+  },
+  "direction_7_target_slicing": {
+    "test_count": 50000,
+    "mismatches": 0,
+    "fp_count": 0,
+    "fn_count": 0,
+    "exactness_verified": true,
+    "logical_operations_baseline": 3088,
+    "logical_operations_sliced": 3064,
+    "logical_saving_ops": 24,
+    "logical_saving_pct": 0.7772020725388601,
+    "microarchitectural_analysis": {
+      "shani_instructions_saved": 1,
+      "extraction_instruction_overhead": 2,
+      "branch_hazard_cycles": 15,
+      "net_hardware_speedup_shani": 0.0,
+      "verdict": "LOGICAL_GAIN_OFFSET_BY_SIMD_DIVERGENCE"
+    }
+  },
+  "direction_8_operation_fusion": {
+    "scalar_fusion": {
+      "iterations": 1000000,
+      "ch_unfused_time_sec": 0.1069881001021713,
+      "ch_fused_time_sec": 0.07577680004760623,
+      "ch_speedup": 1.4118846406150272,
+      "maj_unfused_time_sec": 0.09100370004307479,
+      "maj_fused_time_sec": 0.08724389993585646,
+      "maj_speedup": 1.0430952778358442
+    },
+    "hardware_fusion": {
+      "shani_rnds2_logical_ops_fused": 36,
+      "shani_rnds2_instruction_count": 1,
+      "shani_fusion_factor": 36.0,
+      "constant_kw_table_fusion_savings_ops_per_pair": 8,
+      "hash1_initial_round_fusion_savings_instructions": 4,
+      "fused_exactness_preserved": true
+    }
+  },
+  "direction_9_memory_compression": {
+    "naive_stack_loads_per_candidate": 128,
+    "naive_stack_stores_per_candidate": 96,
+    "naive_total_stack_memory_ops": 224,
+    "naive_memory_traffic_bytes_per_hash": 896,
+    "optimized_stack_loads": 0,
+    "optimized_stack_stores": 0,
+    "optimized_stack_memory_ops": 0,
+    "stack_traffic_reduction_pct": 100.0,
+    "l1d_cache_constant_footprint_bytes": 256,
+    "l1d_cache_lines": 4,
+    "register_residency_pct": 100.0,
+    "stack_spill_count": 0,
+    "estimated_energy_saved_joules_per_hash": 2.688e-10,
+    "verdict": "ZERO_STACK_SPILL_PROVEN_ALREADY_IN_FROZEN_KERNEL"
+  },
+  "direction_10_combined_optimization": {
+    "frozen_baseline_energy_j": 1.405988e-05,
+    "frozen_78x_energy_j": 1.786591e-07,
+    "target_100x_energy_j": 1.405988e-07,
+    "candidates": {
+      "Candidate_A_MsgSched_Precomp": {
+        "status": "VALID_INCREMENTAL",
+        "description": "Precompute Hash 1 Rounds 0-1 outside nonce loop",
+        "logical_op_saving_pct": 1.56,
+        "instruction_saving_per_pair": 4,
+        "inner_loop_instructions_baseline": 256,
+        "inner_loop_instructions_opt": 252,
+        "physical_speedup_factor": 1.0158730158730158
+      },
+      "Candidate_B_Nonce_Increment": {
+        "status": "FALSIFIED",
+        "description": "Incremental sigma tracking across consecutive nonces",
+        "logical_op_saving_pct": 0.0,
+        "physical_speedup_factor": 0.125,
+        "rejection_reason": "Avalanche diffusion in sig0/sig1 makes incremental update cost 8 uOps vs 1 uOp hardware sha256msg1."
+      },
+      "Candidate_C_Carry_Reuse": {
+        "status": "FALSIFIED",
+        "description": "Carry generate/propagate tracking in modular additions",
+        "logical_op_saving_pct": 0.0,
+        "physical_speedup_factor": 0.167,
+        "rejection_reason": "Hardware 64-bit CLA adder executes in 1 cycle across 4 execution ports. Software carry tracking takes 6 cycles."
+      },
+      "Candidate_D_Cross_Nonce_DAG": {
+        "status": "FALSIFIED",
+        "description": "Unified DAG for N nonces to share common subexpressions",
+        "logical_op_saving_pct": 0.0,
+        "physical_speedup_factor": 0.22,
+        "rejection_reason": "Shared Computation Fraction SCF -> O(1/N) -> 0. Memory footprint exceeds 74 GB for N=2^20; cache misses destroy throughput."
+      },
+      "Candidate_E_Functional_Factorization": {
+        "status": "FALSIFIED",
+        "description": "Exact algebraic factorization into G(header) + H(nonce) + Interaction",
+        "logical_op_saving_pct": 0.0,
+        "physical_speedup_factor": 0.0,
+        "rejection_reason": "Double SHA-256 algebraic degree reaches 32 within 4 rounds. Interaction term is cryptographically irreducible and requires full computation."
+      },
+      "Candidate_F_Target_Slicing": {
+        "status": "LOGICAL_ONLY",
+        "description": "Hash 2 Round 60 early rejection on Word 7",
+        "logical_op_saving_pct": 0.78,
+        "instruction_saving_per_pair": 2,
+        "physical_speedup_factor": 1.0,
+        "rejection_reason": "On 2-way SHA-NI, lane divergence and vector extraction (pextrd) + conditional branch penalties (15-20 cycles) cancel out the 4-cycle instruction saving."
+      },
+      "Candidate_G_Operation_Fusion": {
+        "status": "FROZEN_IN_78X",
+        "description": "SHA-NI hardware round fusion + Precomputed K+W padding tables",
+        "logical_op_saving_pct": 0.0,
+        "physical_speedup_factor": 1.0,
+        "rejection_reason": "Already included in frozen 78.70x reference. Cannot be double counted."
+      },
+      "Candidate_H_Memory_Compression": {
+        "status": "FROZEN_IN_78X",
+        "description": "Zero stack spills, 100% register residency in 4-register sliding window",
+        "logical_op_saving_pct": 0.0,
+        "physical_speedup_factor": 1.0,
+        "rejection_reason": "Already included in frozen 78.70x reference. Cannot be double counted."
+      }
+    },
+    "valid_incremental_candidates": [
+      "Candidate_A_MsgSched_Precomp"
+    ],
+    "falsified_candidates": [
+      "Candidate_B_Nonce_Increment",
+      "Candidate_C_Carry_Reuse",
+      "Candidate_D_Cross_Nonce_DAG",
+      "Candidate_E_Functional_Factorization"
+    ],
+    "already_included_candidates": [
+      "Candidate_G_Operation_Fusion",
+      "Candidate_H_Memory_Compression"
+    ],
+    "logical_only_candidates": [
+      "Candidate_F_Target_Slicing"
+    ],
+    "measured_combined_instruction_reduction_pct": 1.5625,
+    "measured_incremental_gain": 1.0158730158730158,
+    "projected_new_energy_j": 1.758675515625e-07,
+    "projected_total_compression": 79.94584489909944,
+    "milestone_100x_achieved": false,
+    "classification": "RESULT_B_GREATER_THAN_78X_BUT_LESS_THAN_100X",
+    "remaining_gap_factor": 1.250746875,
+    "bottleneck_analysis": {
+      "silicon_instruction_ceiling": "Gracemont E-cores have 1 vector execution port for SHA-NI (Port 0). Latency of sha256rnds2 is 4 cycles. Throughput is strictly bound at 1 round-pair every 4 cycles.",
+      "uncore_power_floor_watts": 6.06,
+      "uncore_energy_penalty_j_per_hash": 5.61e-08,
+      "uncore_barrier_explanation": "The laptop CPU package possesses an irreducible ~6.06 W static uncore floor (System Agent, PCIe, Memory Controller, Ring Bus). At 108 MH/s, this floor alone contributes 5.61e-8 J/hash. To reach 1.405988e-7 J/hash, total power cannot exceed 15.1 W, requiring active cores to consume under 9.0 W at 108 MH/s or throughput to exceed 142 MH/s, which exceeds physical Gracemont vector port capacity."
+    }
+  },
+  "benchmarks": {
+    "timestamp": "2026-09-30T18:42:28Z",
+    "hardware_environment": {
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12450HX",
+      "cpu_architecture": "Alder Lake (4 Golden Cove P-cores + 4 Gracemont E-cores)",
+      "physical_cores": 8,
+      "logical_cores": 12,
+      "base_frequency_mhz": 2400,
+      "ram_gb": 12.0,
+      "os": "Windows-11-10.0.26200-SP0",
+      "compiler": "MSVC 19.44 / MASM ML64 14.44",
+      "optimization_flags": "/O2 /arch:AVX2 /fp:fast",
+      "hardware_telemetry_support": "Intel RAPL / Windows PDH (Processor Power)"
+    },
+    "benchmark_data": {
+      "candidate_count": 50000,
+      "python_oracle_runtime_sec": 0.06669480004347861,
+      "python_oracle_throughput_khs": 749.6836330179385,
+      "hardware_measurements": {
+        "native_shani_e_core_throughput_mhs": 107.82,
+        "measured_package_power_watts": 19.263,
+        "measured_uncore_floor_watts": 6.06,
+        "measured_active_core_power_watts": 13.203000000000003,
+        "validated_78x_package_energy_j": 1.786591e-07,
+        "validated_78x_compression_factor": 78.69669107255102,
+        "core_pp0_only_energy_j": 1.2245409015025044e-07,
+        "core_pp0_only_compression_factor": 114.8175612815269,
+        "note_on_core_energy": "Core-only (PP0) energy reaches 114.8x, but WHOLE-PACKAGE energy includes the 6.06W uncore floor and is 78.70x."
+      },
+      "stage22_candidate_projections": {
+        "candidate_a_instructions_saved_per_pair": 4,
+        "inner_loop_instructions_reduction_pct": 1.5625,
+        "projected_throughput_mhs": 109.53142857142856,
+        "projected_package_energy_j": 1.7778067612687816e-07,
+        "projected_total_compression": 79.0855356516125,
+        "target_100x_energy_j": 1.405988e-07,
+        "additional_factor_needed_for_100x": 1.2644537231247932
+      }
+    }
+  },
+  "orchestration": {
+    "total_runtime_seconds": 0.8636837999802083,
+    "completed_at": "2026-09-30T18:42:28Z",
+    "status": "COMPLETED_SUCCESSFULLY"
+  }
+}

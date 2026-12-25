@@ -1,0 +1,30 @@
+{
+  "stage": "STAGE_32_OPERATOR",
+  "primary_objective": "Exact Operator-Family Computational Compression",
+  "hardware_platform": "Intel Core i5-12450HX (Single 16GB Laptop)",
+  "total_runtime_sec": 22.999097108840942,
+  "largest_validated_N": 16777216,
+  "power_law_alpha": 0.9999987923268807,
+  "power_law_r_squared": 0.9999999999985572,
+  "max_ccf": 1.025,
+  "max_ocf": 1.025,
+  "exactness_audit": {
+    "total_candidates": 1000000,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "mismatches": 0,
+    "verdict": "PASSED_BIT_FOR_BIT_IDENTITY"
+  },
+  "stage30_physical_energy_reference": {
+    "cores": "4 E-cores",
+    "hashrate_mhs": 103.76,
+    "package_watts_median": 20.44,
+    "joules_per_hash_median": 1.964786e-07,
+    "package_ecf_median": 71.56,
+    "package_ecf_peak": 83.78,
+    "pp0_ecf_median": 103.83
+  },
+  "stage32_classification": "CASE_F_STRUCTURAL_BARRIER",
+  "barriers_verdict": "Exact operator-family computational compression is strictly bounded by four structural barriers: non-commutativity, non-linear degree explosion under powering, Shannon information conservation, and candidate-specific round branching. The scaling exponent is strictly alpha = 1.0.",
+  "next_hypothesis": "Because operator-family computational compression is strictly bounded by non-commutativity and candidate-specific round branching (alpha = 1.0), the 100x whole-package energy objective must be solved by hardware-level SoC uncore power decoupling: eliminating the 6.42 W uncore floor via Package C-state micro-bursts, DMI/PCIe link power management, and SoC undervolting."
+}

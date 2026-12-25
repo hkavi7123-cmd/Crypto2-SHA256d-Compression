@@ -1,0 +1,7 @@
+{
+  "total_candidates_verified": 1000000,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "mismatches": 0,
+  "exactness_verdict": "PASSED_BIT_FOR_BIT_IDENTITY"
+}

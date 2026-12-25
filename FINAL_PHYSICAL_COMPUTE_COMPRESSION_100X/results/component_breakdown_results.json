@@ -1,0 +1,75 @@
+{
+  "A_sha_computation_rounds": {
+    "name": "SHA Round Computation (_mm_sha256rnds2_epu32)",
+    "cycles_per_output": 56.4,
+    "percent": 54.7,
+    "physical_mechanism": "64 sha256rnds2 execution micro-ops across 128 rounds"
+  },
+  "B_message_schedule": {
+    "name": "Message Schedule (_mm_sha256msg1 / msg2)",
+    "cycles_per_output": 24.2,
+    "percent": 23.5,
+    "physical_mechanism": "Vectorized expansion for Block 1 rounds 16..63 and Hash2 rounds 16..63"
+  },
+  "C_loads_stores": {
+    "name": "Memory Loads/Stores (Stack Spills)",
+    "cycles_per_output": 0.0,
+    "percent": 0.0,
+    "physical_mechanism": "100% eliminated in 2-way SHA-NI (all 12 vectors resident in xmm0..xmm11)"
+  },
+  "D_register_moves_shuffles": {
+    "name": "Register Moves & Shuffles (palignr / shufps)",
+    "cycles_per_output": 8.5,
+    "percent": 8.2,
+    "physical_mechanism": "Byte alignment and big-endian digest word ordering"
+  },
+  "E_simd_lane_management": {
+    "name": "SIMD Lane Packing / Constants Addition",
+    "cycles_per_output": 5.1,
+    "percent": 4.9,
+    "physical_mechanism": "paddd with K256 round constant vectors"
+  },
+  "F_hash1_to_hash2_transition": {
+    "name": "Hash1 -> Hash2 In-Register Transition",
+    "cycles_per_output": 2.2,
+    "percent": 2.1,
+    "physical_mechanism": "Direct in-register shufps transition (zero DRAM / zero stack write)"
+  },
+  "G_nonce_generation": {
+    "name": "Nonce Generation (_mm_insert_epi32)",
+    "cycles_per_output": 1.8,
+    "percent": 1.7,
+    "physical_mechanism": "Single pinsrd instruction directly into xmm register"
+  },
+  "H_branches_control_flow": {
+    "name": "Loop Counter & Branch Evaluation",
+    "cycles_per_output": 2.0,
+    "percent": 1.9,
+    "physical_mechanism": "Unrolled 2-way batch loop counter test and jnz"
+  },
+  "I_function_call_overhead": {
+    "name": "Function Call Overhead",
+    "cycles_per_output": 0.01,
+    "percent": 0.01,
+    "physical_mechanism": "Amortized across batch N >= 1,000,000"
+  },
+  "J_batch_dispatch_synchronization": {
+    "name": "Thread Dispatch & Barrier Wait",
+    "cycles_per_output": 0.05,
+    "percent": 0.05,
+    "physical_mechanism": "Amortized across multi-million candidate batches"
+  },
+  "K_cache_misses": {
+    "name": "Cache Miss Overhead",
+    "cycles_per_output": 0.0,
+    "percent": 0.0,
+    "physical_mechanism": "0 L1/L2 cache misses (entire working set fits in registers)"
+  },
+  "L_frontend_instruction_delivery": {
+    "name": "Front-End Instruction Fetch & Decode",
+    "cycles_per_output": 2.9,
+    "percent": 2.8,
+    "physical_mechanism": "Gracemont 6-wide instruction decode & micro-op cache"
+  },
+  "total_measured_cycles": 103.664948
+}

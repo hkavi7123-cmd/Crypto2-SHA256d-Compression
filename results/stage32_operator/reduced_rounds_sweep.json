@@ -1,0 +1,92 @@
+[
+  {
+    "rounds": 1,
+    "base_ops_per_candidate": 96,
+    "shared_ops": 48,
+    "c_total": 1072,
+    "ops_per_candidate": 67.0,
+    "ocf": 1.4328358208955223,
+    "ccf": 1.4328358208955223,
+    "is_compression": true
+  },
+  {
+    "rounds": 2,
+    "base_ops_per_candidate": 192,
+    "shared_ops": 96,
+    "c_total": 1888,
+    "ops_per_candidate": 118.0,
+    "ocf": 1.6271186440677967,
+    "ccf": 1.6271186440677967,
+    "is_compression": true
+  },
+  {
+    "rounds": 4,
+    "base_ops_per_candidate": 384,
+    "shared_ops": 144,
+    "c_total": 4240,
+    "ops_per_candidate": 265.0,
+    "ocf": 1.4490566037735848,
+    "ccf": 1.4490566037735848,
+    "is_compression": true
+  },
+  {
+    "rounds": 8,
+    "base_ops_per_candidate": 768,
+    "shared_ops": 144,
+    "c_total": 10384,
+    "ops_per_candidate": 649.0,
+    "ocf": 1.1833590138674885,
+    "ccf": 1.1833590138674885,
+    "is_compression": true
+  },
+  {
+    "rounds": 16,
+    "base_ops_per_candidate": 1536,
+    "shared_ops": 144,
+    "c_total": 22672,
+    "ops_per_candidate": 1417.0,
+    "ocf": 1.0839802399435428,
+    "ccf": 1.0839802399435428,
+    "is_compression": true
+  },
+  {
+    "rounds": 24,
+    "base_ops_per_candidate": 2304,
+    "shared_ops": 144,
+    "c_total": 34960,
+    "ops_per_candidate": 2185.0,
+    "ocf": 1.054462242562929,
+    "ccf": 1.054462242562929,
+    "is_compression": true
+  },
+  {
+    "rounds": 32,
+    "base_ops_per_candidate": 3072,
+    "shared_ops": 144,
+    "c_total": 47248,
+    "ops_per_candidate": 2953.0,
+    "ocf": 1.040298002031832,
+    "ccf": 1.040298002031832,
+    "is_compression": true
+  },
+  {
+    "rounds": 48,
+    "base_ops_per_candidate": 4608,
+    "shared_ops": 144,
+    "c_total": 71824,
+    "ops_per_candidate": 4489.0,
+    "ocf": 1.0265092448206727,
+    "ccf": 1.0265092448206727,
+    "is_compression": true
+  },
+  {
+    "rounds": 64,
+    "base_ops_per_candidate": 6144,
+    "shared_ops": 144,
+    "c_total": 96400,
+    "ops_per_candidate": 6025.0,
+    "ocf": 1.0197510373443983,
+    "ccf": 1.0197510373443983,
+    "is_compression": true
+  }
+]

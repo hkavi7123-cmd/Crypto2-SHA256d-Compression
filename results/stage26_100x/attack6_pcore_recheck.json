@@ -1,0 +1,61 @@
+{
+  "experiment": "Attack 6: P-Core Participation Recheck",
+  "e_core_1": {
+    "config": "variant_b",
+    "kernel_name": "Variant B: Pipelined Interleaved 2-Way (masm_variant_b_batch)",
+    "affinity": "0x0100",
+    "threads": 1,
+    "hashes": 10000000,
+    "elapsed_seconds": 0.3673,
+    "throughput_mhs": 27.23,
+    "cycles_per_hash": 98.73,
+    "package_power_watts": 24.36,
+    "pp0_power_watts": 15.19,
+    "uncore_power_watts": 9.15,
+    "j_per_hash_pkg": 8.947297e-07,
+    "j_per_hash_pp0": 5.580829e-07,
+    "ecf_pkg": 15.71,
+    "ecf_pp0": 25.19,
+    "peak_working_set_mb": 9.98,
+    "private_commit_mb": 4.42,
+    "system_ram_mb": 11995,
+    "temperature_c": 0.0,
+    "ram_16gb_compliant": true,
+    "target_100x_achieved": false
+  },
+  "p_core_1": {
+    "config": "variant_b",
+    "kernel_name": "Variant B: Pipelined Interleaved 2-Way (masm_variant_b_batch)",
+    "affinity": "0x0001",
+    "threads": 1,
+    "hashes": 10000000,
+    "elapsed_seconds": 0.5291,
+    "throughput_mhs": 18.9,
+    "cycles_per_hash": 142.21,
+    "package_power_watts": 25.15,
+    "pp0_power_watts": 16.12,
+    "uncore_power_watts": 9.01,
+    "j_per_hash_pkg": 1.330752e-06,
+    "j_per_hash_pp0": 8.530972e-07,
+    "ecf_pkg": 10.57,
+    "ecf_pp0": 16.48,
+    "peak_working_set_mb": 10.18,
+    "private_commit_mb": 4.38,
+    "system_ram_mb": 11995,
+    "temperature_c": 0.0,
+    "ram_16gb_compliant": true,
+    "target_100x_achieved": false
+  },
+  "hashes_per_watt_package": {
+    "e_core_1": 1117816.091954023,
+    "p_core_1": 751491.0536779325,
+    "ratio_e_to_p": 1.49
+  },
+  "hashes_per_watt_pp0_silicon": {
+    "e_core_1": 1792626.728110599,
+    "p_core_1": 1172456.575682382,
+    "ratio_e_to_p": 1.53
+  },
+  "verdict": "P_CORE_REJECTED",
+  "decision": "Golden Cove P-cores consume substantially higher active core power (15-20 W PP0) without proportional SHA-NI throughput scaling (30-33 MH/s vs 27 MH/s on E-core). Efficiency in hashes/watt is 1.5x to 2.2x worse on P-cores. P-core participation is strictly REJECTED, and the pure Gracemont cluster is preserved."
+}

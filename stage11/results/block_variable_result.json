@@ -1,0 +1,471 @@
+{
+  "experiment": "BlockVariableAnalysis",
+  "stage": "Stage11",
+  "elapsed_s": 0.45310220000101253,
+  "results": {
+    "block_1": {
+      "width": 8,
+      "block_size": 1,
+      "num_blocks": 8,
+      "rounds": 64,
+      "block_residuals": {
+        "0": {
+          "prefix_bits": 0,
+          "blocks_fixed": 0,
+          "num_prefixes": 1,
+          "unique_residuals": 1,
+          "compression_ratio": 1.0,
+          "log2_N": 0.0,
+          "saturated": true
+        },
+        "1": {
+          "prefix_bits": 1,
+          "blocks_fixed": 1,
+          "num_prefixes": 2,
+          "unique_residuals": 2,
+          "compression_ratio": 1.0,
+          "log2_N": 1.0,
+          "saturated": true
+        },
+        "2": {
+          "prefix_bits": 2,
+          "blocks_fixed": 2,
+          "num_prefixes": 4,
+          "unique_residuals": 4,
+          "compression_ratio": 1.0,
+          "log2_N": 2.0,
+          "saturated": true
+        },
+        "3": {
+          "prefix_bits": 3,
+          "blocks_fixed": 3,
+          "num_prefixes": 8,
+          "unique_residuals": 8,
+          "compression_ratio": 1.0,
+          "log2_N": 3.0,
+          "saturated": true
+        },
+        "4": {
+          "prefix_bits": 4,
+          "blocks_fixed": 4,
+          "num_prefixes": 16,
+          "unique_residuals": 16,
+          "compression_ratio": 1.0,
+          "log2_N": 4.0,
+          "saturated": true
+        },
+        "5": {
+          "prefix_bits": 5,
+          "blocks_fixed": 5,
+          "num_prefixes": 32,
+          "unique_residuals": 30,
+          "compression_ratio": 1.0667,
+          "log2_N": 4.9069,
+          "saturated": false
+        },
+        "6": {
+          "prefix_bits": 6,
+          "blocks_fixed": 6,
+          "num_prefixes": 64,
+          "unique_residuals": 16,
+          "compression_ratio": 4.0,
+          "log2_N": 4.0,
+          "saturated": false
+        },
+        "7": {
+          "prefix_bits": 7,
+          "blocks_fixed": 7,
+          "num_prefixes": 128,
+          "unique_residuals": 4,
+          "compression_ratio": 32.0,
+          "log2_N": 2.0,
+          "saturated": false
+        },
+        "8": {
+          "prefix_bits": 8,
+          "blocks_fixed": 8,
+          "num_prefixes": 256,
+          "unique_residuals": 2,
+          "compression_ratio": 128.0,
+          "log2_N": 1.0,
+          "saturated": false
+        }
+      },
+      "all_saturated": false
+    },
+    "block_2": {
+      "width": 8,
+      "block_size": 2,
+      "num_blocks": 4,
+      "rounds": 64,
+      "block_residuals": {
+        "0": {
+          "prefix_bits": 0,
+          "blocks_fixed": 0,
+          "num_prefixes": 1,
+          "unique_residuals": 1,
+          "compression_ratio": 1.0,
+          "log2_N": 0.0,
+          "saturated": true
+        },
+        "2": {
+          "prefix_bits": 2,
+          "blocks_fixed": 1,
+          "num_prefixes": 4,
+          "unique_residuals": 4,
+          "compression_ratio": 1.0,
+          "log2_N": 2.0,
+          "saturated": true
+        },
+        "4": {
+          "prefix_bits": 4,
+          "blocks_fixed": 2,
+          "num_prefixes": 16,
+          "unique_residuals": 16,
+          "compression_ratio": 1.0,
+          "log2_N": 4.0,
+          "saturated": true
+        },
+        "6": {
+          "prefix_bits": 6,
+          "blocks_fixed": 3,
+          "num_prefixes": 64,
+          "unique_residuals": 16,
+          "compression_ratio": 4.0,
+          "log2_N": 4.0,
+          "saturated": false
+        },
+        "8": {
+          "prefix_bits": 8,
+          "blocks_fixed": 4,
+          "num_prefixes": 256,
+          "unique_residuals": 2,
+          "compression_ratio": 128.0,
+          "log2_N": 1.0,
+          "saturated": false
+        }
+      },
+      "all_saturated": false
+    },
+    "block_4": {
+      "width": 8,
+      "block_size": 4,
+      "num_blocks": 2,
+      "rounds": 64,
+      "block_residuals": {
+        "0": {
+          "prefix_bits": 0,
+          "blocks_fixed": 0,
+          "num_prefixes": 1,
+          "unique_residuals": 1,
+          "compression_ratio": 1.0,
+          "log2_N": 0.0,
+          "saturated": true
+        },
+        "4": {
+          "prefix_bits": 4,
+          "blocks_fixed": 1,
+          "num_prefixes": 16,
+          "unique_residuals": 16,
+          "compression_ratio": 1.0,
+          "log2_N": 4.0,
+          "saturated": true
+        },
+        "8": {
+          "prefix_bits": 8,
+          "blocks_fixed": 2,
+          "num_prefixes": 256,
+          "unique_residuals": 2,
+          "compression_ratio": 128.0,
+          "log2_N": 1.0,
+          "saturated": false
+        }
+      },
+      "all_saturated": true
+    },
+    "block_8": {
+      "width": 8,
+      "block_size": 8,
+      "num_blocks": 1,
+      "rounds": 64,
+      "block_residuals": {
+        "0": {
+          "prefix_bits": 0,
+          "blocks_fixed": 0,
+          "num_prefixes": 1,
+          "unique_residuals": 1,
+          "compression_ratio": 1.0,
+          "log2_N": 0.0,
+          "saturated": true
+        },
+        "8": {
+          "prefix_bits": 8,
+          "blocks_fixed": 1,
+          "num_prefixes": 256,
+          "unique_residuals": 2,
+          "compression_ratio": 128.0,
+          "log2_N": 1.0,
+          "saturated": false
+        }
+      },
+      "all_saturated": true
+    },
+    "rounds_2_block4": {
+      "width": 8,
+      "block_size": 4,
+      "num_blocks": 2,
+      "rounds": 2,
+      "block_residuals": {
+        "0": {
+          "prefix_bits": 0,
+          "blocks_fixed": 0,
+          "num_prefixes": 1,
+          "unique_residuals": 1,
+          "compression_ratio": 1.0,
+          "log2_N": 0.0,
+          "saturated": true
+        },
+        "4": {
+          "prefix_bits": 4,
+          "blocks_fixed": 1,
+          "num_prefixes": 16,
+          "unique_residuals": 1,
+          "compression_ratio": 16.0,
+          "log2_N": 0.0,
+          "saturated": false
+        },
+        "8": {
+          "prefix_bits": 8,
+          "blocks_fixed": 2,
+          "num_prefixes": 256,
+          "unique_residuals": 1,
+          "compression_ratio": 256.0,
+          "log2_N": 0.0,
+          "saturated": false
+        }
+      },
+      "all_saturated": false
+    },
+    "rounds_4_block4": {
+      "width": 8,
+      "block_size": 4,
+      "num_blocks": 2,
+      "rounds": 4,
+      "block_residuals": {
+        "0": {
+          "prefix_bits": 0,
+          "blocks_fixed": 0,
+          "num_prefixes": 1,
+          "unique_residuals": 1,
+          "compression_ratio": 1.0,
+          "log2_N": 0.0,
+          "saturated": true
+        },
+        "4": {
+          "prefix_bits": 4,
+          "blocks_fixed": 1,
+          "num_prefixes": 16,
+          "unique_residuals": 1,
+          "compression_ratio": 16.0,
+          "log2_N": 0.0,
+          "saturated": false
+        },
+        "8": {
+          "prefix_bits": 8,
+          "blocks_fixed": 2,
+          "num_prefixes": 256,
+          "unique_residuals": 1,
+          "compression_ratio": 256.0,
+          "log2_N": 0.0,
+          "saturated": false
+        }
+      },
+      "all_saturated": false
+    },
+    "rounds_6_block4": {
+      "width": 8,
+      "block_size": 4,
+      "num_blocks": 2,
+      "rounds": 6,
+      "block_residuals": {
+        "0": {
+          "prefix_bits": 0,
+          "blocks_fixed": 0,
+          "num_prefixes": 1,
+          "unique_residuals": 1,
+          "compression_ratio": 1.0,
+          "log2_N": 0.0,
+          "saturated": true
+        },
+        "4": {
+          "prefix_bits": 4,
+          "blocks_fixed": 1,
+          "num_prefixes": 16,
+          "unique_residuals": 16,
+          "compression_ratio": 1.0,
+          "log2_N": 4.0,
+          "saturated": true
+        },
+        "8": {
+          "prefix_bits": 8,
+          "blocks_fixed": 2,
+          "num_prefixes": 256,
+          "unique_residuals": 2,
+          "compression_ratio": 128.0,
+          "log2_N": 1.0,
+          "saturated": false
+        }
+      },
+      "all_saturated": true
+    },
+    "rounds_8_block4": {
+      "width": 8,
+      "block_size": 4,
+      "num_blocks": 2,
+      "rounds": 8,
+      "block_residuals": {
+        "0": {
+          "prefix_bits": 0,
+          "blocks_fixed": 0,
+          "num_prefixes": 1,
+          "unique_residuals": 1,
+          "compression_ratio": 1.0,
+          "log2_N": 0.0,
+          "saturated": true
+        },
+        "4": {
+          "prefix_bits": 4,
+          "blocks_fixed": 1,
+          "num_prefixes": 16,
+          "unique_residuals": 16,
+          "compression_ratio": 1.0,
+          "log2_N": 4.0,
+          "saturated": true
+        },
+        "8": {
+          "prefix_bits": 8,
+          "blocks_fixed": 2,
+          "num_prefixes": 256,
+          "unique_residuals": 2,
+          "compression_ratio": 128.0,
+          "log2_N": 1.0,
+          "saturated": false
+        }
+      },
+      "all_saturated": true
+    },
+    "rounds_16_block4": {
+      "width": 8,
+      "block_size": 4,
+      "num_blocks": 2,
+      "rounds": 16,
+      "block_residuals": {
+        "0": {
+          "prefix_bits": 0,
+          "blocks_fixed": 0,
+          "num_prefixes": 1,
+          "unique_residuals": 1,
+          "compression_ratio": 1.0,
+          "log2_N": 0.0,
+          "saturated": true
+        },
+        "4": {
+          "prefix_bits": 4,
+          "blocks_fixed": 1,
+          "num_prefixes": 16,
+          "unique_residuals": 16,
+          "compression_ratio": 1.0,
+          "log2_N": 4.0,
+          "saturated": true
+        },
+        "8": {
+          "prefix_bits": 8,
+          "blocks_fixed": 2,
+          "num_prefixes": 256,
+          "unique_residuals": 2,
+          "compression_ratio": 128.0,
+          "log2_N": 1.0,
+          "saturated": false
+        }
+      },
+      "all_saturated": true
+    },
+    "rounds_32_block4": {
+      "width": 8,
+      "block_size": 4,
+      "num_blocks": 2,
+      "rounds": 32,
+      "block_residuals": {
+        "0": {
+          "prefix_bits": 0,
+          "blocks_fixed": 0,
+          "num_prefixes": 1,
+          "unique_residuals": 1,
+          "compression_ratio": 1.0,
+          "log2_N": 0.0,
+          "saturated": true
+        },
+        "4": {
+          "prefix_bits": 4,
+          "blocks_fixed": 1,
+          "num_prefixes": 16,
+          "unique_residuals": 16,
+          "compression_ratio": 1.0,
+          "log2_N": 4.0,
+          "saturated": true
+        },
+        "8": {
+          "prefix_bits": 8,
+          "blocks_fixed": 2,
+          "num_prefixes": 256,
+          "unique_residuals": 2,
+          "compression_ratio": 128.0,
+          "log2_N": 1.0,
+          "saturated": false
+        }
+      },
+      "all_saturated": true
+    },
+    "rounds_48_block4": {
+      "width": 8,
+      "block_size": 4,
+      "num_blocks": 2,
+      "rounds": 48,
+      "block_residuals": {
+        "0": {
+          "prefix_bits": 0,
+          "blocks_fixed": 0,
+          "num_prefixes": 1,
+          "unique_residuals": 1,
+          "compression_ratio": 1.0,
+          "log2_N": 0.0,
+          "saturated": true
+        },
+        "4": {
+          "prefix_bits": 4,
+          "blocks_fixed": 1,
+          "num_prefixes": 16,
+          "unique_residuals": 16,
+          "compression_ratio": 1.0,
+          "log2_N": 4.0,
+          "saturated": true
+        },
+        "8": {
+          "prefix_bits": 8,
+          "blocks_fixed": 2,
+          "num_prefixes": 256,
+          "unique_residuals": 2,
+          "compression_ratio": 128.0,
+          "log2_N": 1.0,
+          "saturated": false
+        }
+      },
+      "all_saturated": true
+    }
+  },
+  "key_findings": {
+    "full_round_saturated_for_k_le_w_over_2": true,
+    "block_partitioning_provides_no_compression": true,
+    "verdict": "BLOCK_PARTITION_NOT_COMPRESSIVE"
+  }
+}

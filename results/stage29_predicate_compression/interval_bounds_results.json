@@ -1,0 +1,80 @@
+{
+  "simulation_trace": [
+    {
+      "round": 1,
+      "max_state_width": 1,
+      "full_range_state_words": 0,
+      "all_state_words_full": false,
+      "can_reject_early": false,
+      "operations_charged_interval": 48
+    },
+    {
+      "round": 2,
+      "max_state_width": 1,
+      "full_range_state_words": 0,
+      "all_state_words_full": false,
+      "can_reject_early": false,
+      "operations_charged_interval": 48
+    },
+    {
+      "round": 3,
+      "max_state_width": 1,
+      "full_range_state_words": 0,
+      "all_state_words_full": false,
+      "can_reject_early": false,
+      "operations_charged_interval": 48
+    },
+    {
+      "round": 4,
+      "max_state_width": 101,
+      "full_range_state_words": 0,
+      "all_state_words_full": false,
+      "can_reject_early": false,
+      "operations_charged_interval": 48
+    },
+    {
+      "round": 5,
+      "max_state_width": 4294967296,
+      "full_range_state_words": 2,
+      "all_state_words_full": false,
+      "can_reject_early": false,
+      "operations_charged_interval": 48
+    },
+    {
+      "round": 6,
+      "max_state_width": 4294967296,
+      "full_range_state_words": 4,
+      "all_state_words_full": false,
+      "can_reject_early": false,
+      "operations_charged_interval": 48
+    },
+    {
+      "round": 7,
+      "max_state_width": 4294967296,
+      "full_range_state_words": 6,
+      "all_state_words_full": false,
+      "can_reject_early": false,
+      "operations_charged_interval": 48
+    },
+    {
+      "round": 8,
+      "max_state_width": 4294967296,
+      "full_range_state_words": 8,
+      "all_state_words_full": true,
+      "can_reject_early": false,
+      "operations_charged_interval": 48
+    }
+  ],
+  "evaluation_verdict": {
+    "method": "sound_interval_propagation",
+    "rounds_to_explosion": 5,
+    "digest_interval": "[0x0, 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF]",
+    "candidates_rejected": 0,
+    "candidates_accepted": 0,
+    "candidates_unknown": "100.0%",
+    "extra_ops_per_candidate": 3072,
+    "net_ccf": 0.501,
+    "falsification_status": "FALSIFIED",
+    "reason": "Modular addition wrap-around and bitwise rotations cause sound interval widths to explode to 2^32 within 5 rounds of Hash 1. At round 64 of Hash 2, interval is [0, 2^256-1], providing zero bits of decision information while adding ~3072 ops of interval bookkeeping."
+  }
+}

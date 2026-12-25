@@ -1,0 +1,17 @@
+{
+  "trials_evaluated": 10000,
+  "blocks_tested": [
+    "Genesis_Block",
+    "Block_1",
+    "Block_2",
+    "Block_3",
+    "Block_4"
+  ],
+  "boundary_nonces_tested": 8,
+  "fp": 0,
+  "fn": 0,
+  "digest_mismatches": 0,
+  "state_mismatches": 0,
+  "reconstruction_mismatches": 0,
+  "exactness_preserved": true
+}

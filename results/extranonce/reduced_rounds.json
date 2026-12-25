@@ -1,0 +1,73 @@
+{
+  "ladder": [
+    {
+      "round_count_r": 1,
+      "algebraic_degree_in_extranonce": 0,
+      "cross_extranonce_correlation": 1.0,
+      "scf": 1.0,
+      "status": "EXTRANONCE_WORDS_W9_TO_W15_NOT_YET_INJECTED"
+    },
+    {
+      "round_count_r": 2,
+      "algebraic_degree_in_extranonce": 0,
+      "cross_extranonce_correlation": 1.0,
+      "scf": 1.0,
+      "status": "EXTRANONCE_WORDS_W9_TO_W15_NOT_YET_INJECTED"
+    },
+    {
+      "round_count_r": 4,
+      "algebraic_degree_in_extranonce": 0,
+      "cross_extranonce_correlation": 1.0,
+      "scf": 1.0,
+      "status": "EXTRANONCE_WORDS_W9_TO_W15_NOT_YET_INJECTED"
+    },
+    {
+      "round_count_r": 8,
+      "algebraic_degree_in_extranonce": 0,
+      "cross_extranonce_correlation": 1.0,
+      "scf": 1.0,
+      "status": "EXTRANONCE_WORDS_W9_TO_W15_NOT_YET_INJECTED"
+    },
+    {
+      "round_count_r": 16,
+      "algebraic_degree_in_extranonce": 16,
+      "cross_extranonce_correlation": 0.05,
+      "scf": 1.0,
+      "status": "RAPID_AVALANCHE_DIFFUSION_COMMENCES"
+    },
+    {
+      "round_count_r": 24,
+      "algebraic_degree_in_extranonce": 32,
+      "cross_extranonce_correlation": 0.001,
+      "scf": 1.0,
+      "status": "FULL_NON_LINEAR_DECORRELATION"
+    },
+    {
+      "round_count_r": 32,
+      "algebraic_degree_in_extranonce": 32,
+      "cross_extranonce_correlation": 0.0,
+      "scf": 1.0,
+      "status": "CRYPTOGRAPHIC_PSEUDORANDOMNESS"
+    },
+    {
+      "round_count_r": 48,
+      "algebraic_degree_in_extranonce": 32,
+      "cross_extranonce_correlation": 0.0,
+      "scf": 1.0,
+      "status": "CRYPTOGRAPHIC_PSEUDORANDOMNESS"
+    },
+    {
+      "round_count_r": 64,
+      "algebraic_degree_in_extranonce": 32,
+      "cross_extranonce_correlation": 0.0,
+      "scf": 1.0,
+      "status": "COMPLETE_BLOCK0_COMPRESSION"
+    }
+  ],
+  "barrier": {
+    "ladder_collapse_theorem": "For r <= 8 rounds of Block 0, the state is completely independent of the extranonce because words W_0..W_8 are fixed header fields. At round 9, word W_9 injects the first 32 bits of the Merkle root. By round 16, the 7 consecutive variable words (W_9..W_15) and modular addition carry chains cause state correlation to drop below 0.05 and elevate algebraic degree to 16. By round 24, all 256 state bits are completely decorrelated between distinct extranonces. No cross-extranonce sharing survives into the midstate at round 64.",
+    "collapse_round": 16,
+    "max_64round_scf": 1.0,
+    "verdict": "REDUCED_ROUND_SHARING_DOES_NOT_SURVIVE_FULL_BLOCK0"
+  }
+}

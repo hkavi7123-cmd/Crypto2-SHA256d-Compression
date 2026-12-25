@@ -1,0 +1,58 @@
+{
+  "stage": "ECHO-OMEGA / Phase 9: Output Compression",
+  "measurements": {
+    "256": {
+      "N": 256,
+      "baseline_ops": 888832,
+      "average_bit_entropy": 0.9972777147147999,
+      "total_entropy_bits_per_hash": 255.30309496698877,
+      "max_possible_entropy": 256.0,
+      "entropy_deficiency_bits": 0.6969050330112339,
+      "generator_cost_accounting": {
+        "C_z_construction": 0,
+        "C_G_generation": 888832,
+        "C_verify_verification": 888832,
+        "C_total_ECHO": 1777664,
+        "compression_ratio": 0.5
+      },
+      "elapsed_seconds": 0.009924300014972687
+    },
+    "1024": {
+      "N": 1024,
+      "baseline_ops": 3555328,
+      "average_bit_entropy": 0.9992876364387329,
+      "total_entropy_bits_per_hash": 255.8176349283156,
+      "max_possible_entropy": 256.0,
+      "entropy_deficiency_bits": 0.1823650716843872,
+      "generator_cost_accounting": {
+        "C_z_construction": 0,
+        "C_G_generation": 3555328,
+        "C_verify_verification": 3555328,
+        "C_total_ECHO": 7110656,
+        "compression_ratio": 0.5
+      },
+      "elapsed_seconds": 0.04181389999575913
+    },
+    "4096": {
+      "N": 4096,
+      "baseline_ops": 14221312,
+      "average_bit_entropy": 0.9998254474633733,
+      "total_entropy_bits_per_hash": 255.95531455062357,
+      "max_possible_entropy": 256.0,
+      "entropy_deficiency_bits": 0.0446854493764306,
+      "generator_cost_accounting": {
+        "C_z_construction": 0,
+        "C_G_generation": 14221312,
+        "C_verify_verification": 14221312,
+        "C_total_ECHO": 28442624,
+        "compression_ratio": 0.5
+      },
+      "elapsed_seconds": 0.12065180006902665
+    }
+  },
+  "verdict": {
+    "output_compression_achieved": false,
+    "entropy_summary": "Full entropy (255.99+ bits per 256-bit hash; incompressible white noise).",
+    "authoritative_finding": "OUTPUT COMPRESSION FAILED. The outputs of SHA-256d exhibit maximal Shannon entropy (H >= 0.9999 bits/bit). By Shannon's source coding theorem and Kolmogorov complexity, a sequence of pseudo-random digests cannot be compressed below its entropy without information loss. Any exact generator G(z, i) strictly requires either O(N) storage or O(N) evaluation per output."
+  }
+}

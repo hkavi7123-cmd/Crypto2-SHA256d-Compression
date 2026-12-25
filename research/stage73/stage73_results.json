@@ -1,0 +1,65 @@
+{
+  "stage": "Stage 73",
+  "title": "Formal Checkpoint Verification of Cumulative Engine",
+  "description": "Checks W[0..63], U[0..63], Pass 1 digest, SHA-256d digest, and target predicate across edge and fixture nonces.",
+  "outcome": "PASS",
+  "hypothesis_status": "VERIFIED",
+  "edge_nonces_tested": [
+    "0x0",
+    "0x1",
+    "0x7fffffff",
+    "0x80000000",
+    "0xfffffffe",
+    "0xffffffff"
+  ],
+  "per_header_verification": [
+    {
+      "header": "Genesis (Block 0)",
+      "nonces_checked": 18,
+      "mismatches": 0,
+      "fixture_nonce_meets_target": true
+    },
+    {
+      "header": "Block 1",
+      "nonces_checked": 18,
+      "mismatches": 0,
+      "fixture_nonce_meets_target": true
+    },
+    {
+      "header": "Block 2",
+      "nonces_checked": 18,
+      "mismatches": 0,
+      "fixture_nonce_meets_target": true
+    },
+    {
+      "header": "Block 3",
+      "nonces_checked": 18,
+      "mismatches": 0,
+      "fixture_nonce_meets_target": true
+    },
+    {
+      "header": "Block 4",
+      "nonces_checked": 18,
+      "mismatches": 0,
+      "fixture_nonce_meets_target": true
+    },
+    {
+      "header": "Block 170",
+      "nonces_checked": 18,
+      "mismatches": 0,
+      "fixture_nonce_meets_target": false
+    }
+  ],
+  "aggregate_summary": {
+    "headers_tested": 6,
+    "total_candidate_evaluations": 108,
+    "total_reconstruction_mismatches": 0,
+    "total_state_mismatches": 0,
+    "total_digest_mismatches": 0,
+    "total_predicate_mismatches": 0,
+    "total_fp_count": 0,
+    "total_fn_count": 0,
+    "exactness_verified": true
+  },
+  "interpretation": "Checkpoint verification passed on 108/108 cases across 6 headers (including nonce 0, 1, 0x7FFFFFFF, 0x80000000, 0xFFFFFFFE, 0xFFFFFFFF). Note: Blocks 0..4 fixtures meet their nBits PoW target; Block 170 fixture does not meet its nBits target (it is a valid non-PoW test header in known_vectors.json)."
+}

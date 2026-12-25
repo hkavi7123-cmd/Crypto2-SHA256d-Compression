@@ -1,0 +1,100 @@
+{
+  "stage": 10,
+  "title": "CANONICAL OPERATION ACCOUNTING & COST LEDGER",
+  "baselines": {
+    "C_BASELINE_NAIVE": {
+      "operations": 5144,
+      "ledger": {
+        "xor_ops": 1728,
+        "and_ops": 672,
+        "or_ops": 192,
+        "not_ops": 192,
+        "rot_ops": 768,
+        "add_ops": 1584,
+        "cmp_ops": 8,
+        "lookup_ops": 0,
+        "mem_ops": 0,
+        "branch_ops": 0,
+        "precompute_ops": 0,
+        "table_build_ops": 0,
+        "total_per_candidate": 5144
+      }
+    },
+    "C_BASELINE_MIDSTATE": {
+      "operations": 3856,
+      "ledger": {
+        "xor_ops": 1312,
+        "and_ops": 512,
+        "or_ops": 144,
+        "not_ops": 144,
+        "rot_ops": 576,
+        "add_ops": 1160,
+        "cmp_ops": 8,
+        "lookup_ops": 0,
+        "mem_ops": 0,
+        "branch_ops": 0,
+        "precompute_ops": 1288,
+        "table_build_ops": 0,
+        "total_per_candidate": 3856
+      }
+    },
+    "C_CURRENT_BEST_STAGE8": {
+      "operations": 3540,
+      "ledger": {
+        "xor_ops": 1214,
+        "and_ops": 470,
+        "or_ops": 131,
+        "not_ops": 131,
+        "rot_ops": 528,
+        "add_ops": 1065,
+        "cmp_ops": 1,
+        "lookup_ops": 0,
+        "mem_ops": 0,
+        "branch_ops": 0,
+        "precompute_ops": 1288,
+        "table_build_ops": 0,
+        "total_per_candidate": 3540
+      }
+    },
+    "C_STAGE10_SINGLE_CANDIDATE": {
+      "operations": 3472.0,
+      "gain_vs_midstate": 1.1105990783410138,
+      "gain_vs_stage8": 1.0195852534562213
+    },
+    "C_STAGE10_BATCH_ASYMPTOTIC": {
+      "operations": 3390,
+      "ledger": {
+        "xor_ops": 1152,
+        "and_ops": 454,
+        "or_ops": 128,
+        "not_ops": 126,
+        "rot_ops": 502,
+        "add_ops": 1027,
+        "cmp_ops": 1,
+        "lookup_ops": 0,
+        "mem_ops": 0,
+        "branch_ops": 0,
+        "precompute_ops": 1370,
+        "table_build_ops": 12,
+        "total_per_candidate": 3390
+      },
+      "gain_vs_naive": 1.5174041297935104,
+      "gain_vs_midstate": 1.137463126843658,
+      "gain_vs_stage8": 1.0442477876106195
+    }
+  },
+  "itemized_savings_breakdown": {
+    "block1_rounds0_to_2_precompute": 60,
+    "block1_round3_constant_folding": 17,
+    "block1_round4_specialization": 6,
+    "block1_rounds5_to_14_zero_bypass": 10,
+    "block1_schedule_padding_pruning": 104,
+    "hash2_schedule_zero_pruning": 61,
+    "hash2_compression_zero_bypass": 6,
+    "hash2_constant_folding": 2,
+    "hash2_round61_early_exit": 75,
+    "target_compare_bypass": 32,
+    "batch_recurrence_shared_overhead": 82,
+    "total_operations_removed_vs_midstate": 466
+  }
+}

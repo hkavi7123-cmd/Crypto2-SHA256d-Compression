@@ -1,0 +1,53 @@
+{
+  "primitive_evaluations": {
+    "SHA-256_Single": {
+      "applicable_mechanisms": [
+        "Fixed message prefix midstate hoisting",
+        "2-way zero-spill register residency",
+        "Padding constant table pre-addition"
+      ],
+      "computational_saving_pct": 33.3,
+      "scope": "HASH_FAMILY_GENERAL"
+    },
+    "SHA-256d_Bitcoin": {
+      "applicable_mechanisms": [
+        "Block 0 midstate caching",
+        "Block 1 Rounds 0-1 invariant precomputation",
+        "Hash 2 fixed padding fusion",
+        "2-way interleaved SHA-NI port saturation"
+      ],
+      "computational_saving_pct": 36.4,
+      "scope": "BITCOIN_AND_POW_SPECIFIC"
+    },
+    "HMAC-SHA256": {
+      "applicable_mechanisms": [
+        "K ^ ipad midstate caching",
+        "K ^ opad midstate caching"
+      ],
+      "computational_saving_pct": 50.0,
+      "scope": "CRYPTOGRAPHIC_MAC_GENERAL"
+    },
+    "Repeated_Modular_Addition": {
+      "applicable_mechanisms": [
+        "Constant folding (+ K_1 + K_2 = + K_fused)"
+      ],
+      "computational_saving_pct": 50.0,
+      "scope": "GENERAL_ALGEBRAIC"
+    },
+    "Boolean_Transformations": {
+      "applicable_mechanisms": [
+        "Ch(e,f,g) = g ^ (e & (f ^ g)) [3 ops vs 4 ops]",
+        "Maj(a,b,c) = (a & b) ^ (c & (a ^ b)) [3 ops vs 5 ops]"
+      ],
+      "computational_saving_pct": 25.0,
+      "scope": "GENERAL_BOOLEAN_LOGIC"
+    }
+  },
+  "taxonomy": {
+    "prefix_invariant_hoisting": "Broadly applicable to any Merkle-Damgard hash, HMAC, or PoW algorithm with fixed prefix",
+    "register_residency_interleaving": "General compiler and architecture optimization for any vector arithmetic kernel",
+    "algebraic_shortcut_search": "Falsified across all cryptographically secure permutations (SHA-2, SHA-3, ChaCha, AES)",
+    "overall_classification": "HYBRID_HASH_AND_COMPUTE_OPTIMIZATION"
+  },
+  "conclusion": "The discovered valid compute-compression mechanisms are not limited to Bitcoin. Prefix midstate hoisting and invariant round precomputation generalize directly to HMAC, PBKDF2, and any Merkle-Damgard hashing workflow with fixed headers. However, true algebraic shortcut compression (evaluating multiple nonces sublinearly without enumeration) is cryptographically impossible for all secure hash functions due to non-linear diffusion."
+}

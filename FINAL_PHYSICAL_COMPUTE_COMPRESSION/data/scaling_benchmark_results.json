@@ -1,0 +1,96 @@
+{
+  "impl_name": "Stage10+Compressor",
+  "scaling_points": [
+    {
+      "N": 1024,
+      "energy_joules": 0.0015250002965331078,
+      "joules_per_output": 1.4892581020831131e-06,
+      "outputs_per_joule": 671475.2792690811,
+      "runtime_sec": 0.0001641599927097559,
+      "mops": 6.237817041150151
+    },
+    {
+      "N": 4096,
+      "energy_joules": 0.01934919864870608,
+      "joules_per_output": 4.723925451344258e-06,
+      "outputs_per_joule": 211688.3533196817,
+      "runtime_sec": 0.0013139599934220314,
+      "mops": 3.1172943015810706
+    },
+    {
+      "N": 16384,
+      "energy_joules": 0.03444060022011399,
+      "joules_per_output": 2.102087415778442e-06,
+      "outputs_per_joule": 475717.6093124945,
+      "runtime_sec": 0.004203800007235259,
+      "mops": 3.897426131547912
+    },
+    {
+      "N": 65536,
+      "energy_joules": 0.0768233987968415,
+      "joules_per_output": 1.1722320373053207e-06,
+      "outputs_per_joule": 853073.425888239,
+      "runtime_sec": 0.010561180009972304,
+      "mops": 6.205367197426631
+    },
+    {
+      "N": 262144,
+      "energy_joules": 0.36235220045782623,
+      "joules_per_output": 1.3822639482796716e-06,
+      "outputs_per_joule": 723450.8295210715,
+      "runtime_sec": 0.023505459993612022,
+      "mops": 11.152472662574642
+    },
+    {
+      "N": 1048576,
+      "energy_joules": 1.2642372014932335,
+      "joules_per_output": 1.20567054890941e-06,
+      "outputs_per_joule": 829413.9729170216,
+      "runtime_sec": 0.07900303999194876,
+      "mops": 13.272603182192242
+    }
+  ],
+  "marginal_energy_steps": [
+    {
+      "N_from": 1024,
+      "N_to": 4096,
+      "delta_N": 3072,
+      "delta_E_joules": 0.01782419835217297,
+      "marginal_joules_per_cand": 5.802147901097972e-06
+    },
+    {
+      "N_from": 4096,
+      "N_to": 16384,
+      "delta_N": 12288,
+      "delta_E_joules": 0.015091401571407911,
+      "marginal_joules_per_cand": 1.2281414039231699e-06
+    },
+    {
+      "N_from": 16384,
+      "N_to": 65536,
+      "delta_N": 49152,
+      "delta_E_joules": 0.042382798576727505,
+      "marginal_joules_per_cand": 8.62280244480947e-07
+    },
+    {
+      "N_from": 65536,
+      "N_to": 262144,
+      "delta_N": 196608,
+      "delta_E_joules": 0.2855288016609847,
+      "marginal_joules_per_cand": 1.4522745852711218e-06
+    },
+    {
+      "N_from": 262144,
+      "N_to": 1048576,
+      "delta_N": 786432,
+      "delta_E_joules": 0.9018850010354073,
+      "marginal_joules_per_cand": 1.1468060824526561e-06
+    }
+  ],
+  "power_law_fit": {
+    "alpha_energy": 0.8902112282538595,
+    "a_coefficient": 5.485360844329985e-06,
+    "equation": "E(N) = 5.4854e-06 * N^0.8902",
+    "is_sublinear": true
+  }
+}

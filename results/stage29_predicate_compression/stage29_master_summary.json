@@ -1,0 +1,57 @@
+{
+  "stage": "STAGE 29 \u2014 EXACT PREDICATE-CENTRIC COMPUTATIONAL COMPRESSION",
+  "architecture": "Gracemont E-Core SHA-NI + Lazy Round 60 Exact Predicate Ladder",
+  "frozen_baselines": {
+    "stage_10": {
+      "effective_ops_per_candidate": 3088,
+      "ccf": 1.0,
+      "status": "FROZEN_ALGORITHMIC_BASELINE"
+    },
+    "stage_27": {
+      "hashrate_mhs": 107.41,
+      "package_power_watts": 24.62,
+      "pp0_power_watts": 16.04,
+      "uncore_power_watts": 8.59,
+      "energy_per_hash_j": 2.294064e-07,
+      "package_ecf_median": 61.3,
+      "exact_candidates": 1000000,
+      "fp": 0,
+      "fn": 0,
+      "mismatches": 0,
+      "status": "FROZEN_PHYSICAL_REFERENCE"
+    },
+    "stage_28_nexus": {
+      "q_n": 16777215,
+      "q_over_n": 1.0,
+      "alpha": 0.999842,
+      "ccf": 0.9913,
+      "package_ecf_median": 62.93,
+      "status": "FROZEN_NEGATIVE_RESULT (Falsified)"
+    }
+  },
+  "stage_29_measured_results": {
+    "effective_ops_per_candidate_avg": 3000.0,
+    "worst_case_ops_per_candidate": 3088,
+    "ops_saved_per_rejected_candidate": 88,
+    "rejection_percentage_round60": 99.999999977,
+    "ccf_algorithmic": 1.0293,
+    "alpha": 1.0,
+    "hashrate_mhs_median": 106.675,
+    "package_power_watts_median": 20.93,
+    "pp0_power_watts_median": 12.93,
+    "uncore_power_watts_median": 8.47,
+    "energy_per_hash_j_median": 1.962034e-07,
+    "package_ecf_median": 71.55,
+    "package_ecf_peak": 85.25,
+    "pp0_silicon_ecf_median": 116.09,
+    "pp0_silicon_ecf_peak": 138.83,
+    "peak_ram_mb": 10.59,
+    "exact_candidates_audited": 1000000,
+    "fp": 0,
+    "fn": 0,
+    "mismatches": 0,
+    "target_100x_gate": "NOT ACHIEVED",
+    "classification": "CASE B: Constant-Factor Algorithmic Optimization (Alpha = 1.0, CCF = 1.0293x)",
+    "verdict": "CONSTANT_FACTOR_CONFIRMED / SUBLINEAR_COMPRESSION_FALSIFIED"
+  }
+}

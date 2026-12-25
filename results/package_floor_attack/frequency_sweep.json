@@ -1,0 +1,50 @@
+[
+  {
+    "pkg_watts": 23.85,
+    "pp0_watts": 17.72,
+    "uncore_watts": 6.12,
+    "j_per_hash": 2.321752e-07,
+    "compression": 60.56,
+    "throttle_pct": 100
+  },
+  {
+    "pkg_watts": 14.1,
+    "pp0_watts": 7.95,
+    "uncore_watts": 6.15,
+    "j_per_hash": 3.018982e-07,
+    "compression": 46.57,
+    "throttle_pct": 90
+  },
+  {
+    "pkg_watts": 11.17,
+    "pp0_watts": 6.53,
+    "uncore_watts": 4.64,
+    "j_per_hash": 2.680584e-07,
+    "compression": 52.45,
+    "throttle_pct": 80
+  },
+  {
+    "pkg_watts": 12.94,
+    "pp0_watts": 6.67,
+    "uncore_watts": 6.27,
+    "j_per_hash": 3.26774e-07,
+    "compression": 43.03,
+    "throttle_pct": 70
+  },
+  {
+    "pkg_watts": 10.64,
+    "pp0_watts": 5.47,
+    "uncore_watts": 5.16,
+    "j_per_hash": 3.491365e-07,
+    "compression": 40.27,
+    "throttle_pct": 60
+  },
+  {
+    "pkg_watts": 11.1,
+    "pp0_watts": 5.2,
+    "uncore_watts": 5.9,
+    "j_per_hash": 4.662962e-07,
+    "compression": 30.15,
+    "throttle_pct": 50
+  }
+]

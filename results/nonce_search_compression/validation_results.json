@@ -1,0 +1,85 @@
+{
+  "small_domain_exhaustive": [
+    {
+      "domain_exponent": 4,
+      "total_candidates": 16,
+      "valid_canonical": 0,
+      "valid_optimized": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "soundness": "PROVEN_EXACT"
+    },
+    {
+      "domain_exponent": 8,
+      "total_candidates": 256,
+      "valid_canonical": 0,
+      "valid_optimized": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "soundness": "PROVEN_EXACT"
+    },
+    {
+      "domain_exponent": 12,
+      "total_candidates": 4096,
+      "valid_canonical": 0,
+      "valid_optimized": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "soundness": "PROVEN_EXACT"
+    },
+    {
+      "domain_exponent": 16,
+      "total_candidates": 65536,
+      "valid_canonical": 1,
+      "valid_optimized": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "soundness": "PROVEN_EXACT"
+    }
+  ],
+  "randomized_large_domain": {
+    "total_candidates_tested": 10000,
+    "digest_mismatches": 0,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "headers_tested": [
+      "Genesis Block 0",
+      "Mainnet Block 100,000"
+    ],
+    "soundness": "100.0% PROVEN EXACT (FP=0, FN=0, 0 mismatches)"
+  },
+  "target_difficulty_tests": [
+    {
+      "target_name": "Very Easy Target (Testnet)",
+      "compact_bits": "0x207fffff",
+      "target_value_hex": "0x7fffff0000000000000000000000000000000000000000000000000000000000",
+      "false_positives": 0,
+      "false_negatives": 0,
+      "filter_exactness": "EXACT"
+    },
+    {
+      "target_name": "Intermediate Target",
+      "compact_bits": "0x1f00ffff",
+      "target_value_hex": "0xffff00000000000000000000000000000000000000000000000000000000",
+      "false_positives": 0,
+      "false_negatives": 0,
+      "filter_exactness": "EXACT"
+    },
+    {
+      "target_name": "Difficult Target (Genesis)",
+      "compact_bits": "0x1d00ffff",
+      "target_value_hex": "0xffff0000000000000000000000000000000000000000000000000000",
+      "false_positives": 0,
+      "false_negatives": 0,
+      "filter_exactness": "EXACT"
+    },
+    {
+      "target_name": "Compact Target (Block 100k)",
+      "compact_bits": "0x1b022b18",
+      "target_value_hex": "0x22b18000000000000000000000000000000000000000000000000",
+      "false_positives": 0,
+      "false_negatives": 0,
+      "filter_exactness": "EXACT"
+    }
+  ]
+}

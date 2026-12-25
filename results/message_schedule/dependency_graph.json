@@ -1,0 +1,1713 @@
+{
+  "total_words": 64,
+  "input_words_count": 16,
+  "expanded_words_count": 48,
+  "total_constant_words": 17,
+  "total_variable_words": 47,
+  "constant_expanded_words": [
+    16,
+    17
+  ],
+  "variable_expanded_words_count": 46,
+  "total_schedule_ops": 624,
+  "constant_precomputable_schedule_ops": 26,
+  "nonce_dependent_schedule_ops": 598,
+  "nodes": {
+    "0": {
+      "word_index": 0,
+      "is_input_word": true,
+      "is_variable": false,
+      "is_constant": true,
+      "constant_value_desc": "Header word W_0",
+      "parents": [],
+      "rotr_ops": 0,
+      "xor_ops": 0,
+      "shr_ops": 0,
+      "add_ops": 0,
+      "total_ops": 0,
+      "depends_on_w3": false,
+      "derivation_path": "INPUT"
+    },
+    "1": {
+      "word_index": 1,
+      "is_input_word": true,
+      "is_variable": false,
+      "is_constant": true,
+      "constant_value_desc": "Header word W_1",
+      "parents": [],
+      "rotr_ops": 0,
+      "xor_ops": 0,
+      "shr_ops": 0,
+      "add_ops": 0,
+      "total_ops": 0,
+      "depends_on_w3": false,
+      "derivation_path": "INPUT"
+    },
+    "2": {
+      "word_index": 2,
+      "is_input_word": true,
+      "is_variable": false,
+      "is_constant": true,
+      "constant_value_desc": "Header word W_2",
+      "parents": [],
+      "rotr_ops": 0,
+      "xor_ops": 0,
+      "shr_ops": 0,
+      "add_ops": 0,
+      "total_ops": 0,
+      "depends_on_w3": false,
+      "derivation_path": "INPUT"
+    },
+    "3": {
+      "word_index": 3,
+      "is_input_word": true,
+      "is_variable": true,
+      "is_constant": false,
+      "constant_value_desc": "Nonce W_3",
+      "parents": [],
+      "rotr_ops": 0,
+      "xor_ops": 0,
+      "shr_ops": 0,
+      "add_ops": 0,
+      "total_ops": 0,
+      "depends_on_w3": true,
+      "derivation_path": "INPUT"
+    },
+    "4": {
+      "word_index": 4,
+      "is_input_word": true,
+      "is_variable": false,
+      "is_constant": true,
+      "constant_value_desc": "Padding 0x80000000",
+      "parents": [],
+      "rotr_ops": 0,
+      "xor_ops": 0,
+      "shr_ops": 0,
+      "add_ops": 0,
+      "total_ops": 0,
+      "depends_on_w3": false,
+      "derivation_path": "INPUT"
+    },
+    "5": {
+      "word_index": 5,
+      "is_input_word": true,
+      "is_variable": false,
+      "is_constant": true,
+      "constant_value_desc": "Padding 0x0",
+      "parents": [],
+      "rotr_ops": 0,
+      "xor_ops": 0,
+      "shr_ops": 0,
+      "add_ops": 0,
+      "total_ops": 0,
+      "depends_on_w3": false,
+      "derivation_path": "INPUT"
+    },
+    "6": {
+      "word_index": 6,
+      "is_input_word": true,
+      "is_variable": false,
+      "is_constant": true,
+      "constant_value_desc": "Padding 0x0",
+      "parents": [],
+      "rotr_ops": 0,
+      "xor_ops": 0,
+      "shr_ops": 0,
+      "add_ops": 0,
+      "total_ops": 0,
+      "depends_on_w3": false,
+      "derivation_path": "INPUT"
+    },
+    "7": {
+      "word_index": 7,
+      "is_input_word": true,
+      "is_variable": false,
+      "is_constant": true,
+      "constant_value_desc": "Padding 0x0",
+      "parents": [],
+      "rotr_ops": 0,
+      "xor_ops": 0,
+      "shr_ops": 0,
+      "add_ops": 0,
+      "total_ops": 0,
+      "depends_on_w3": false,
+      "derivation_path": "INPUT"
+    },
+    "8": {
+      "word_index": 8,
+      "is_input_word": true,
+      "is_variable": false,
+      "is_constant": true,
+      "constant_value_desc": "Padding 0x0",
+      "parents": [],
+      "rotr_ops": 0,
+      "xor_ops": 0,
+      "shr_ops": 0,
+      "add_ops": 0,
+      "total_ops": 0,
+      "depends_on_w3": false,
+      "derivation_path": "INPUT"
+    },
+    "9": {
+      "word_index": 9,
+      "is_input_word": true,
+      "is_variable": false,
+      "is_constant": true,
+      "constant_value_desc": "Padding 0x0",
+      "parents": [],
+      "rotr_ops": 0,
+      "xor_ops": 0,
+      "shr_ops": 0,
+      "add_ops": 0,
+      "total_ops": 0,
+      "depends_on_w3": false,
+      "derivation_path": "INPUT"
+    },
+    "10": {
+      "word_index": 10,
+      "is_input_word": true,
+      "is_variable": false,
+      "is_constant": true,
+      "constant_value_desc": "Padding 0x0",
+      "parents": [],
+      "rotr_ops": 0,
+      "xor_ops": 0,
+      "shr_ops": 0,
+      "add_ops": 0,
+      "total_ops": 0,
+      "depends_on_w3": false,
+      "derivation_path": "INPUT"
+    },
+    "11": {
+      "word_index": 11,
+      "is_input_word": true,
+      "is_variable": false,
+      "is_constant": true,
+      "constant_value_desc": "Padding 0x0",
+      "parents": [],
+      "rotr_ops": 0,
+      "xor_ops": 0,
+      "shr_ops": 0,
+      "add_ops": 0,
+      "total_ops": 0,
+      "depends_on_w3": false,
+      "derivation_path": "INPUT"
+    },
+    "12": {
+      "word_index": 12,
+      "is_input_word": true,
+      "is_variable": false,
+      "is_constant": true,
+      "constant_value_desc": "Padding 0x0",
+      "parents": [],
+      "rotr_ops": 0,
+      "xor_ops": 0,
+      "shr_ops": 0,
+      "add_ops": 0,
+      "total_ops": 0,
+      "depends_on_w3": false,
+      "derivation_path": "INPUT"
+    },
+    "13": {
+      "word_index": 13,
+      "is_input_word": true,
+      "is_variable": false,
+      "is_constant": true,
+      "constant_value_desc": "Padding 0x0",
+      "parents": [],
+      "rotr_ops": 0,
+      "xor_ops": 0,
+      "shr_ops": 0,
+      "add_ops": 0,
+      "total_ops": 0,
+      "depends_on_w3": false,
+      "derivation_path": "INPUT"
+    },
+    "14": {
+      "word_index": 14,
+      "is_input_word": true,
+      "is_variable": false,
+      "is_constant": true,
+      "constant_value_desc": "Padding 0x0",
+      "parents": [],
+      "rotr_ops": 0,
+      "xor_ops": 0,
+      "shr_ops": 0,
+      "add_ops": 0,
+      "total_ops": 0,
+      "depends_on_w3": false,
+      "derivation_path": "INPUT"
+    },
+    "15": {
+      "word_index": 15,
+      "is_input_word": true,
+      "is_variable": false,
+      "is_constant": true,
+      "constant_value_desc": "Length 640",
+      "parents": [],
+      "rotr_ops": 0,
+      "xor_ops": 0,
+      "shr_ops": 0,
+      "add_ops": 0,
+      "total_ops": 0,
+      "depends_on_w3": false,
+      "derivation_path": "INPUT"
+    },
+    "16": {
+      "word_index": 16,
+      "is_input_word": false,
+      "is_variable": false,
+      "is_constant": true,
+      "parents": [
+        14,
+        9,
+        1,
+        0
+      ],
+      "parent_t_minus_2": 14,
+      "parent_t_minus_7": 9,
+      "parent_t_minus_15": 1,
+      "parent_t_minus_16": 0,
+      "variable_parents": [],
+      "constant_parents": [
+        14,
+        9,
+        1,
+        0
+      ],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": false,
+      "derivation_path": "sigma1(W_14) + W_9 + sigma0(W_1) + W_0"
+    },
+    "17": {
+      "word_index": 17,
+      "is_input_word": false,
+      "is_variable": false,
+      "is_constant": true,
+      "parents": [
+        15,
+        10,
+        2,
+        1
+      ],
+      "parent_t_minus_2": 15,
+      "parent_t_minus_7": 10,
+      "parent_t_minus_15": 2,
+      "parent_t_minus_16": 1,
+      "variable_parents": [],
+      "constant_parents": [
+        15,
+        10,
+        2,
+        1
+      ],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": false,
+      "derivation_path": "sigma1(W_15) + W_10 + sigma0(W_2) + W_1"
+    },
+    "18": {
+      "word_index": 18,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        16,
+        11,
+        3,
+        2
+      ],
+      "parent_t_minus_2": 16,
+      "parent_t_minus_7": 11,
+      "parent_t_minus_15": 3,
+      "parent_t_minus_16": 2,
+      "variable_parents": [
+        3
+      ],
+      "constant_parents": [
+        16,
+        11,
+        2
+      ],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_16) + W_11 + sigma0(W_3) + W_2"
+    },
+    "19": {
+      "word_index": 19,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        17,
+        12,
+        4,
+        3
+      ],
+      "parent_t_minus_2": 17,
+      "parent_t_minus_7": 12,
+      "parent_t_minus_15": 4,
+      "parent_t_minus_16": 3,
+      "variable_parents": [
+        3
+      ],
+      "constant_parents": [
+        17,
+        12,
+        4
+      ],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_17) + W_12 + sigma0(W_4) + W_3"
+    },
+    "20": {
+      "word_index": 20,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        18,
+        13,
+        5,
+        4
+      ],
+      "parent_t_minus_2": 18,
+      "parent_t_minus_7": 13,
+      "parent_t_minus_15": 5,
+      "parent_t_minus_16": 4,
+      "variable_parents": [
+        18
+      ],
+      "constant_parents": [
+        13,
+        5,
+        4
+      ],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_18) + W_13 + sigma0(W_5) + W_4"
+    },
+    "21": {
+      "word_index": 21,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        19,
+        14,
+        6,
+        5
+      ],
+      "parent_t_minus_2": 19,
+      "parent_t_minus_7": 14,
+      "parent_t_minus_15": 6,
+      "parent_t_minus_16": 5,
+      "variable_parents": [
+        19
+      ],
+      "constant_parents": [
+        14,
+        6,
+        5
+      ],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_19) + W_14 + sigma0(W_6) + W_5"
+    },
+    "22": {
+      "word_index": 22,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        20,
+        15,
+        7,
+        6
+      ],
+      "parent_t_minus_2": 20,
+      "parent_t_minus_7": 15,
+      "parent_t_minus_15": 7,
+      "parent_t_minus_16": 6,
+      "variable_parents": [
+        20
+      ],
+      "constant_parents": [
+        15,
+        7,
+        6
+      ],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_20) + W_15 + sigma0(W_7) + W_6"
+    },
+    "23": {
+      "word_index": 23,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        21,
+        16,
+        8,
+        7
+      ],
+      "parent_t_minus_2": 21,
+      "parent_t_minus_7": 16,
+      "parent_t_minus_15": 8,
+      "parent_t_minus_16": 7,
+      "variable_parents": [
+        21
+      ],
+      "constant_parents": [
+        16,
+        8,
+        7
+      ],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_21) + W_16 + sigma0(W_8) + W_7"
+    },
+    "24": {
+      "word_index": 24,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        22,
+        17,
+        9,
+        8
+      ],
+      "parent_t_minus_2": 22,
+      "parent_t_minus_7": 17,
+      "parent_t_minus_15": 9,
+      "parent_t_minus_16": 8,
+      "variable_parents": [
+        22
+      ],
+      "constant_parents": [
+        17,
+        9,
+        8
+      ],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_22) + W_17 + sigma0(W_9) + W_8"
+    },
+    "25": {
+      "word_index": 25,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        23,
+        18,
+        10,
+        9
+      ],
+      "parent_t_minus_2": 23,
+      "parent_t_minus_7": 18,
+      "parent_t_minus_15": 10,
+      "parent_t_minus_16": 9,
+      "variable_parents": [
+        23,
+        18
+      ],
+      "constant_parents": [
+        10,
+        9
+      ],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_23) + W_18 + sigma0(W_10) + W_9"
+    },
+    "26": {
+      "word_index": 26,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        24,
+        19,
+        11,
+        10
+      ],
+      "parent_t_minus_2": 24,
+      "parent_t_minus_7": 19,
+      "parent_t_minus_15": 11,
+      "parent_t_minus_16": 10,
+      "variable_parents": [
+        24,
+        19
+      ],
+      "constant_parents": [
+        11,
+        10
+      ],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_24) + W_19 + sigma0(W_11) + W_10"
+    },
+    "27": {
+      "word_index": 27,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        25,
+        20,
+        12,
+        11
+      ],
+      "parent_t_minus_2": 25,
+      "parent_t_minus_7": 20,
+      "parent_t_minus_15": 12,
+      "parent_t_minus_16": 11,
+      "variable_parents": [
+        25,
+        20
+      ],
+      "constant_parents": [
+        12,
+        11
+      ],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_25) + W_20 + sigma0(W_12) + W_11"
+    },
+    "28": {
+      "word_index": 28,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        26,
+        21,
+        13,
+        12
+      ],
+      "parent_t_minus_2": 26,
+      "parent_t_minus_7": 21,
+      "parent_t_minus_15": 13,
+      "parent_t_minus_16": 12,
+      "variable_parents": [
+        26,
+        21
+      ],
+      "constant_parents": [
+        13,
+        12
+      ],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_26) + W_21 + sigma0(W_13) + W_12"
+    },
+    "29": {
+      "word_index": 29,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        27,
+        22,
+        14,
+        13
+      ],
+      "parent_t_minus_2": 27,
+      "parent_t_minus_7": 22,
+      "parent_t_minus_15": 14,
+      "parent_t_minus_16": 13,
+      "variable_parents": [
+        27,
+        22
+      ],
+      "constant_parents": [
+        14,
+        13
+      ],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_27) + W_22 + sigma0(W_14) + W_13"
+    },
+    "30": {
+      "word_index": 30,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        28,
+        23,
+        15,
+        14
+      ],
+      "parent_t_minus_2": 28,
+      "parent_t_minus_7": 23,
+      "parent_t_minus_15": 15,
+      "parent_t_minus_16": 14,
+      "variable_parents": [
+        28,
+        23
+      ],
+      "constant_parents": [
+        15,
+        14
+      ],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_28) + W_23 + sigma0(W_15) + W_14"
+    },
+    "31": {
+      "word_index": 31,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        29,
+        24,
+        16,
+        15
+      ],
+      "parent_t_minus_2": 29,
+      "parent_t_minus_7": 24,
+      "parent_t_minus_15": 16,
+      "parent_t_minus_16": 15,
+      "variable_parents": [
+        29,
+        24
+      ],
+      "constant_parents": [
+        16,
+        15
+      ],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_29) + W_24 + sigma0(W_16) + W_15"
+    },
+    "32": {
+      "word_index": 32,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        30,
+        25,
+        17,
+        16
+      ],
+      "parent_t_minus_2": 30,
+      "parent_t_minus_7": 25,
+      "parent_t_minus_15": 17,
+      "parent_t_minus_16": 16,
+      "variable_parents": [
+        30,
+        25
+      ],
+      "constant_parents": [
+        17,
+        16
+      ],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_30) + W_25 + sigma0(W_17) + W_16"
+    },
+    "33": {
+      "word_index": 33,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        31,
+        26,
+        18,
+        17
+      ],
+      "parent_t_minus_2": 31,
+      "parent_t_minus_7": 26,
+      "parent_t_minus_15": 18,
+      "parent_t_minus_16": 17,
+      "variable_parents": [
+        31,
+        26,
+        18
+      ],
+      "constant_parents": [
+        17
+      ],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_31) + W_26 + sigma0(W_18) + W_17"
+    },
+    "34": {
+      "word_index": 34,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        32,
+        27,
+        19,
+        18
+      ],
+      "parent_t_minus_2": 32,
+      "parent_t_minus_7": 27,
+      "parent_t_minus_15": 19,
+      "parent_t_minus_16": 18,
+      "variable_parents": [
+        32,
+        27,
+        19,
+        18
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_32) + W_27 + sigma0(W_19) + W_18"
+    },
+    "35": {
+      "word_index": 35,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        33,
+        28,
+        20,
+        19
+      ],
+      "parent_t_minus_2": 33,
+      "parent_t_minus_7": 28,
+      "parent_t_minus_15": 20,
+      "parent_t_minus_16": 19,
+      "variable_parents": [
+        33,
+        28,
+        20,
+        19
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_33) + W_28 + sigma0(W_20) + W_19"
+    },
+    "36": {
+      "word_index": 36,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        34,
+        29,
+        21,
+        20
+      ],
+      "parent_t_minus_2": 34,
+      "parent_t_minus_7": 29,
+      "parent_t_minus_15": 21,
+      "parent_t_minus_16": 20,
+      "variable_parents": [
+        34,
+        29,
+        21,
+        20
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_34) + W_29 + sigma0(W_21) + W_20"
+    },
+    "37": {
+      "word_index": 37,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        35,
+        30,
+        22,
+        21
+      ],
+      "parent_t_minus_2": 35,
+      "parent_t_minus_7": 30,
+      "parent_t_minus_15": 22,
+      "parent_t_minus_16": 21,
+      "variable_parents": [
+        35,
+        30,
+        22,
+        21
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_35) + W_30 + sigma0(W_22) + W_21"
+    },
+    "38": {
+      "word_index": 38,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        36,
+        31,
+        23,
+        22
+      ],
+      "parent_t_minus_2": 36,
+      "parent_t_minus_7": 31,
+      "parent_t_minus_15": 23,
+      "parent_t_minus_16": 22,
+      "variable_parents": [
+        36,
+        31,
+        23,
+        22
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_36) + W_31 + sigma0(W_23) + W_22"
+    },
+    "39": {
+      "word_index": 39,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        37,
+        32,
+        24,
+        23
+      ],
+      "parent_t_minus_2": 37,
+      "parent_t_minus_7": 32,
+      "parent_t_minus_15": 24,
+      "parent_t_minus_16": 23,
+      "variable_parents": [
+        37,
+        32,
+        24,
+        23
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_37) + W_32 + sigma0(W_24) + W_23"
+    },
+    "40": {
+      "word_index": 40,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        38,
+        33,
+        25,
+        24
+      ],
+      "parent_t_minus_2": 38,
+      "parent_t_minus_7": 33,
+      "parent_t_minus_15": 25,
+      "parent_t_minus_16": 24,
+      "variable_parents": [
+        38,
+        33,
+        25,
+        24
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_38) + W_33 + sigma0(W_25) + W_24"
+    },
+    "41": {
+      "word_index": 41,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        39,
+        34,
+        26,
+        25
+      ],
+      "parent_t_minus_2": 39,
+      "parent_t_minus_7": 34,
+      "parent_t_minus_15": 26,
+      "parent_t_minus_16": 25,
+      "variable_parents": [
+        39,
+        34,
+        26,
+        25
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_39) + W_34 + sigma0(W_26) + W_25"
+    },
+    "42": {
+      "word_index": 42,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        40,
+        35,
+        27,
+        26
+      ],
+      "parent_t_minus_2": 40,
+      "parent_t_minus_7": 35,
+      "parent_t_minus_15": 27,
+      "parent_t_minus_16": 26,
+      "variable_parents": [
+        40,
+        35,
+        27,
+        26
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_40) + W_35 + sigma0(W_27) + W_26"
+    },
+    "43": {
+      "word_index": 43,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        41,
+        36,
+        28,
+        27
+      ],
+      "parent_t_minus_2": 41,
+      "parent_t_minus_7": 36,
+      "parent_t_minus_15": 28,
+      "parent_t_minus_16": 27,
+      "variable_parents": [
+        41,
+        36,
+        28,
+        27
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_41) + W_36 + sigma0(W_28) + W_27"
+    },
+    "44": {
+      "word_index": 44,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        42,
+        37,
+        29,
+        28
+      ],
+      "parent_t_minus_2": 42,
+      "parent_t_minus_7": 37,
+      "parent_t_minus_15": 29,
+      "parent_t_minus_16": 28,
+      "variable_parents": [
+        42,
+        37,
+        29,
+        28
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_42) + W_37 + sigma0(W_29) + W_28"
+    },
+    "45": {
+      "word_index": 45,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        43,
+        38,
+        30,
+        29
+      ],
+      "parent_t_minus_2": 43,
+      "parent_t_minus_7": 38,
+      "parent_t_minus_15": 30,
+      "parent_t_minus_16": 29,
+      "variable_parents": [
+        43,
+        38,
+        30,
+        29
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_43) + W_38 + sigma0(W_30) + W_29"
+    },
+    "46": {
+      "word_index": 46,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        44,
+        39,
+        31,
+        30
+      ],
+      "parent_t_minus_2": 44,
+      "parent_t_minus_7": 39,
+      "parent_t_minus_15": 31,
+      "parent_t_minus_16": 30,
+      "variable_parents": [
+        44,
+        39,
+        31,
+        30
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_44) + W_39 + sigma0(W_31) + W_30"
+    },
+    "47": {
+      "word_index": 47,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        45,
+        40,
+        32,
+        31
+      ],
+      "parent_t_minus_2": 45,
+      "parent_t_minus_7": 40,
+      "parent_t_minus_15": 32,
+      "parent_t_minus_16": 31,
+      "variable_parents": [
+        45,
+        40,
+        32,
+        31
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_45) + W_40 + sigma0(W_32) + W_31"
+    },
+    "48": {
+      "word_index": 48,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        46,
+        41,
+        33,
+        32
+      ],
+      "parent_t_minus_2": 46,
+      "parent_t_minus_7": 41,
+      "parent_t_minus_15": 33,
+      "parent_t_minus_16": 32,
+      "variable_parents": [
+        46,
+        41,
+        33,
+        32
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_46) + W_41 + sigma0(W_33) + W_32"
+    },
+    "49": {
+      "word_index": 49,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        47,
+        42,
+        34,
+        33
+      ],
+      "parent_t_minus_2": 47,
+      "parent_t_minus_7": 42,
+      "parent_t_minus_15": 34,
+      "parent_t_minus_16": 33,
+      "variable_parents": [
+        47,
+        42,
+        34,
+        33
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_47) + W_42 + sigma0(W_34) + W_33"
+    },
+    "50": {
+      "word_index": 50,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        48,
+        43,
+        35,
+        34
+      ],
+      "parent_t_minus_2": 48,
+      "parent_t_minus_7": 43,
+      "parent_t_minus_15": 35,
+      "parent_t_minus_16": 34,
+      "variable_parents": [
+        48,
+        43,
+        35,
+        34
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_48) + W_43 + sigma0(W_35) + W_34"
+    },
+    "51": {
+      "word_index": 51,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        49,
+        44,
+        36,
+        35
+      ],
+      "parent_t_minus_2": 49,
+      "parent_t_minus_7": 44,
+      "parent_t_minus_15": 36,
+      "parent_t_minus_16": 35,
+      "variable_parents": [
+        49,
+        44,
+        36,
+        35
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_49) + W_44 + sigma0(W_36) + W_35"
+    },
+    "52": {
+      "word_index": 52,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        50,
+        45,
+        37,
+        36
+      ],
+      "parent_t_minus_2": 50,
+      "parent_t_minus_7": 45,
+      "parent_t_minus_15": 37,
+      "parent_t_minus_16": 36,
+      "variable_parents": [
+        50,
+        45,
+        37,
+        36
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_50) + W_45 + sigma0(W_37) + W_36"
+    },
+    "53": {
+      "word_index": 53,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        51,
+        46,
+        38,
+        37
+      ],
+      "parent_t_minus_2": 51,
+      "parent_t_minus_7": 46,
+      "parent_t_minus_15": 38,
+      "parent_t_minus_16": 37,
+      "variable_parents": [
+        51,
+        46,
+        38,
+        37
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_51) + W_46 + sigma0(W_38) + W_37"
+    },
+    "54": {
+      "word_index": 54,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        52,
+        47,
+        39,
+        38
+      ],
+      "parent_t_minus_2": 52,
+      "parent_t_minus_7": 47,
+      "parent_t_minus_15": 39,
+      "parent_t_minus_16": 38,
+      "variable_parents": [
+        52,
+        47,
+        39,
+        38
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_52) + W_47 + sigma0(W_39) + W_38"
+    },
+    "55": {
+      "word_index": 55,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        53,
+        48,
+        40,
+        39
+      ],
+      "parent_t_minus_2": 53,
+      "parent_t_minus_7": 48,
+      "parent_t_minus_15": 40,
+      "parent_t_minus_16": 39,
+      "variable_parents": [
+        53,
+        48,
+        40,
+        39
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_53) + W_48 + sigma0(W_40) + W_39"
+    },
+    "56": {
+      "word_index": 56,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        54,
+        49,
+        41,
+        40
+      ],
+      "parent_t_minus_2": 54,
+      "parent_t_minus_7": 49,
+      "parent_t_minus_15": 41,
+      "parent_t_minus_16": 40,
+      "variable_parents": [
+        54,
+        49,
+        41,
+        40
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_54) + W_49 + sigma0(W_41) + W_40"
+    },
+    "57": {
+      "word_index": 57,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        55,
+        50,
+        42,
+        41
+      ],
+      "parent_t_minus_2": 55,
+      "parent_t_minus_7": 50,
+      "parent_t_minus_15": 42,
+      "parent_t_minus_16": 41,
+      "variable_parents": [
+        55,
+        50,
+        42,
+        41
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_55) + W_50 + sigma0(W_42) + W_41"
+    },
+    "58": {
+      "word_index": 58,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        56,
+        51,
+        43,
+        42
+      ],
+      "parent_t_minus_2": 56,
+      "parent_t_minus_7": 51,
+      "parent_t_minus_15": 43,
+      "parent_t_minus_16": 42,
+      "variable_parents": [
+        56,
+        51,
+        43,
+        42
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_56) + W_51 + sigma0(W_43) + W_42"
+    },
+    "59": {
+      "word_index": 59,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        57,
+        52,
+        44,
+        43
+      ],
+      "parent_t_minus_2": 57,
+      "parent_t_minus_7": 52,
+      "parent_t_minus_15": 44,
+      "parent_t_minus_16": 43,
+      "variable_parents": [
+        57,
+        52,
+        44,
+        43
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_57) + W_52 + sigma0(W_44) + W_43"
+    },
+    "60": {
+      "word_index": 60,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        58,
+        53,
+        45,
+        44
+      ],
+      "parent_t_minus_2": 58,
+      "parent_t_minus_7": 53,
+      "parent_t_minus_15": 45,
+      "parent_t_minus_16": 44,
+      "variable_parents": [
+        58,
+        53,
+        45,
+        44
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_58) + W_53 + sigma0(W_45) + W_44"
+    },
+    "61": {
+      "word_index": 61,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        59,
+        54,
+        46,
+        45
+      ],
+      "parent_t_minus_2": 59,
+      "parent_t_minus_7": 54,
+      "parent_t_minus_15": 46,
+      "parent_t_minus_16": 45,
+      "variable_parents": [
+        59,
+        54,
+        46,
+        45
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_59) + W_54 + sigma0(W_46) + W_45"
+    },
+    "62": {
+      "word_index": 62,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        60,
+        55,
+        47,
+        46
+      ],
+      "parent_t_minus_2": 60,
+      "parent_t_minus_7": 55,
+      "parent_t_minus_15": 47,
+      "parent_t_minus_16": 46,
+      "variable_parents": [
+        60,
+        55,
+        47,
+        46
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_60) + W_55 + sigma0(W_47) + W_46"
+    },
+    "63": {
+      "word_index": 63,
+      "is_input_word": false,
+      "is_variable": true,
+      "is_constant": false,
+      "parents": [
+        61,
+        56,
+        48,
+        47
+      ],
+      "parent_t_minus_2": 61,
+      "parent_t_minus_7": 56,
+      "parent_t_minus_15": 48,
+      "parent_t_minus_16": 47,
+      "variable_parents": [
+        61,
+        56,
+        48,
+        47
+      ],
+      "constant_parents": [],
+      "rotr_ops": 4,
+      "xor_ops": 4,
+      "shr_ops": 2,
+      "add_ops": 3,
+      "total_ops": 13,
+      "depends_on_w3": true,
+      "derivation_path": "sigma1(W_61) + W_56 + sigma0(W_48) + W_47"
+    }
+  }
+}

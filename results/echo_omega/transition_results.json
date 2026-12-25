@@ -1,0 +1,228 @@
+{
+  "stage": "ECHO-OMEGA / Phases 5 & 6: Transition Reuse & Composition",
+  "phase5_transition_reuse": {
+    "results": {
+      "1": {
+        "delta": 1,
+        "sample_size": 500,
+        "constant_xor_delta_exists": false,
+        "average_hamming_distance": 128.08,
+        "min_hamming_distance": 107,
+        "max_hamming_distance": 158,
+        "expected_random_hamming_distance": 128.0,
+        "state_independent_mapping_possible": false,
+        "representation_size_bytes": "O(2^256) (infinite for practical storage)",
+        "construction_cost_ops": "O(N) or O(2^256)",
+        "application_cost_ops": 3472,
+        "exact_shortcut_found": false,
+        "speedup": 1.0,
+        "elapsed_seconds": 0.004249999998137355
+      },
+      "2": {
+        "delta": 2,
+        "sample_size": 500,
+        "constant_xor_delta_exists": false,
+        "average_hamming_distance": 127.652,
+        "min_hamming_distance": 103,
+        "max_hamming_distance": 151,
+        "expected_random_hamming_distance": 128.0,
+        "state_independent_mapping_possible": false,
+        "representation_size_bytes": "O(2^256) (infinite for practical storage)",
+        "construction_cost_ops": "O(N) or O(2^256)",
+        "application_cost_ops": 3472,
+        "exact_shortcut_found": false,
+        "speedup": 1.0,
+        "elapsed_seconds": 0.003314899979159236
+      },
+      "4": {
+        "delta": 4,
+        "sample_size": 500,
+        "constant_xor_delta_exists": false,
+        "average_hamming_distance": 127.756,
+        "min_hamming_distance": 107,
+        "max_hamming_distance": 152,
+        "expected_random_hamming_distance": 128.0,
+        "state_independent_mapping_possible": false,
+        "representation_size_bytes": "O(2^256) (infinite for practical storage)",
+        "construction_cost_ops": "O(N) or O(2^256)",
+        "application_cost_ops": 3472,
+        "exact_shortcut_found": false,
+        "speedup": 1.0,
+        "elapsed_seconds": 0.0035297999856993556
+      },
+      "8": {
+        "delta": 8,
+        "sample_size": 500,
+        "constant_xor_delta_exists": false,
+        "average_hamming_distance": 128.016,
+        "min_hamming_distance": 107,
+        "max_hamming_distance": 153,
+        "expected_random_hamming_distance": 128.0,
+        "state_independent_mapping_possible": false,
+        "representation_size_bytes": "O(2^256) (infinite for practical storage)",
+        "construction_cost_ops": "O(N) or O(2^256)",
+        "application_cost_ops": 3472,
+        "exact_shortcut_found": false,
+        "speedup": 1.0,
+        "elapsed_seconds": 0.00348019995726645
+      },
+      "16": {
+        "delta": 16,
+        "sample_size": 500,
+        "constant_xor_delta_exists": false,
+        "average_hamming_distance": 128.274,
+        "min_hamming_distance": 105,
+        "max_hamming_distance": 151,
+        "expected_random_hamming_distance": 128.0,
+        "state_independent_mapping_possible": false,
+        "representation_size_bytes": "O(2^256) (infinite for practical storage)",
+        "construction_cost_ops": "O(N) or O(2^256)",
+        "application_cost_ops": 3472,
+        "exact_shortcut_found": false,
+        "speedup": 1.0,
+        "elapsed_seconds": 0.0034455000422894955
+      },
+      "256": {
+        "delta": 256,
+        "sample_size": 500,
+        "constant_xor_delta_exists": false,
+        "average_hamming_distance": 128.118,
+        "min_hamming_distance": 102,
+        "max_hamming_distance": 152,
+        "expected_random_hamming_distance": 128.0,
+        "state_independent_mapping_possible": false,
+        "representation_size_bytes": "O(2^256) (infinite for practical storage)",
+        "construction_cost_ops": "O(N) or O(2^256)",
+        "application_cost_ops": 3472,
+        "exact_shortcut_found": false,
+        "speedup": 1.0,
+        "elapsed_seconds": 0.004487000056542456
+      }
+    },
+    "verdict": {
+      "state_independent_transition_exists": false,
+      "exact_shortcut_found": false,
+      "cause": "Cryptographic avalanche effect: every bit of output is non-linearly coupled to input bits with 50% flip probability.",
+      "authoritative_finding": "No state-independent or shortcut transition operator T_Delta exists. Any exact transition evaluation requires C_apply >= 3472 operations, exactly matching full recomputation. Fails Gate C: transition application cost is strictly O(N)."
+    }
+  },
+  "phase6_transition_composition": {
+    "results": {
+      "pair_1_1": {
+        "a": 1,
+        "b": 1,
+        "a_plus_b": 2,
+        "xor_homomorphism_exact": false,
+        "xor_hamming_distance_to_exact": 127,
+        "modular_homomorphism_exact": false,
+        "repeated_squaring_applicable": false,
+        "composition_speedup": 1.0,
+        "status": "NON_COMPOSABLE_NONLINEAR"
+      },
+      "pair_1_2": {
+        "a": 1,
+        "b": 2,
+        "a_plus_b": 3,
+        "xor_homomorphism_exact": false,
+        "xor_hamming_distance_to_exact": 137,
+        "modular_homomorphism_exact": false,
+        "repeated_squaring_applicable": false,
+        "composition_speedup": 1.0,
+        "status": "NON_COMPOSABLE_NONLINEAR"
+      },
+      "pair_2_2": {
+        "a": 2,
+        "b": 2,
+        "a_plus_b": 4,
+        "xor_homomorphism_exact": false,
+        "xor_hamming_distance_to_exact": 120,
+        "modular_homomorphism_exact": false,
+        "repeated_squaring_applicable": false,
+        "composition_speedup": 1.0,
+        "status": "NON_COMPOSABLE_NONLINEAR"
+      },
+      "pair_4_4": {
+        "a": 4,
+        "b": 4,
+        "a_plus_b": 8,
+        "xor_homomorphism_exact": false,
+        "xor_hamming_distance_to_exact": 127,
+        "modular_homomorphism_exact": false,
+        "repeated_squaring_applicable": false,
+        "composition_speedup": 1.0,
+        "status": "NON_COMPOSABLE_NONLINEAR"
+      },
+      "pair_8_8": {
+        "a": 8,
+        "b": 8,
+        "a_plus_b": 16,
+        "xor_homomorphism_exact": false,
+        "xor_hamming_distance_to_exact": 124,
+        "modular_homomorphism_exact": false,
+        "repeated_squaring_applicable": false,
+        "composition_speedup": 1.0,
+        "status": "NON_COMPOSABLE_NONLINEAR"
+      },
+      "pair_16_16": {
+        "a": 16,
+        "b": 16,
+        "a_plus_b": 32,
+        "xor_homomorphism_exact": false,
+        "xor_hamming_distance_to_exact": 139,
+        "modular_homomorphism_exact": false,
+        "repeated_squaring_applicable": false,
+        "composition_speedup": 1.0,
+        "status": "NON_COMPOSABLE_NONLINEAR"
+      },
+      "pair_1_16": {
+        "a": 1,
+        "b": 16,
+        "a_plus_b": 17,
+        "xor_homomorphism_exact": false,
+        "xor_hamming_distance_to_exact": 141,
+        "modular_homomorphism_exact": false,
+        "repeated_squaring_applicable": false,
+        "composition_speedup": 1.0,
+        "status": "NON_COMPOSABLE_NONLINEAR"
+      },
+      "pair_16_32": {
+        "a": 16,
+        "b": 32,
+        "a_plus_b": 48,
+        "xor_homomorphism_exact": false,
+        "xor_hamming_distance_to_exact": 116,
+        "modular_homomorphism_exact": false,
+        "repeated_squaring_applicable": false,
+        "composition_speedup": 1.0,
+        "status": "NON_COMPOSABLE_NONLINEAR"
+      },
+      "pair_32_32": {
+        "a": 32,
+        "b": 32,
+        "a_plus_b": 64,
+        "xor_homomorphism_exact": false,
+        "xor_hamming_distance_to_exact": 117,
+        "modular_homomorphism_exact": false,
+        "repeated_squaring_applicable": false,
+        "composition_speedup": 1.0,
+        "status": "NON_COMPOSABLE_NONLINEAR"
+      },
+      "pair_256_256": {
+        "a": 256,
+        "b": 256,
+        "a_plus_b": 512,
+        "xor_homomorphism_exact": false,
+        "xor_hamming_distance_to_exact": 121,
+        "modular_homomorphism_exact": false,
+        "repeated_squaring_applicable": false,
+        "composition_speedup": 1.0,
+        "status": "NON_COMPOSABLE_NONLINEAR"
+      }
+    },
+    "verdict": {
+      "algebraic_homomorphism_holds": false,
+      "repeated_squaring_possible": false,
+      "authoritative_finding": "T_a o T_b != T_{a+b} algebraically. Neither XOR-linear nor modular-linear homomorphism holds for SHA-256d. Transition operators cannot be composed via repeated squaring or algebraic factorizations. Evaluating T_Delta^N strictly requires N sequential non-linear steps (cost = O(N))."
+    }
+  }
+}

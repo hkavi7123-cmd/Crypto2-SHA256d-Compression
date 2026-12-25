@@ -1,0 +1,82 @@
+{
+  "prefix_costs": [
+    {
+      "prefix_bits_k": 1,
+      "operations_required": 3346,
+      "rejection_coverage": 0.5,
+      "cost_relative_to_baseline": 1.0,
+      "status": "REQUIRES_FULL_ROUND_61_STATE",
+      "is_cheaper_than_baseline": false
+    },
+    {
+      "prefix_bits_k": 2,
+      "operations_required": 3346,
+      "rejection_coverage": 0.75,
+      "cost_relative_to_baseline": 1.0,
+      "status": "REQUIRES_FULL_ROUND_61_STATE",
+      "is_cheaper_than_baseline": false
+    },
+    {
+      "prefix_bits_k": 4,
+      "operations_required": 3346,
+      "rejection_coverage": 0.9375,
+      "cost_relative_to_baseline": 1.0,
+      "status": "REQUIRES_FULL_ROUND_61_STATE",
+      "is_cheaper_than_baseline": false
+    },
+    {
+      "prefix_bits_k": 8,
+      "operations_required": 3346,
+      "rejection_coverage": 0.99609375,
+      "cost_relative_to_baseline": 1.0,
+      "status": "REQUIRES_FULL_ROUND_61_STATE",
+      "is_cheaper_than_baseline": false
+    },
+    {
+      "prefix_bits_k": 16,
+      "operations_required": 3346,
+      "rejection_coverage": 0.9999847412109375,
+      "cost_relative_to_baseline": 1.0,
+      "status": "REQUIRES_FULL_ROUND_61_STATE",
+      "is_cheaper_than_baseline": false
+    },
+    {
+      "prefix_bits_k": 32,
+      "operations_required": 3346,
+      "rejection_coverage": 0.9999999997671694,
+      "cost_relative_to_baseline": 1.0,
+      "status": "REQUIRES_FULL_ROUND_61_STATE",
+      "is_cheaper_than_baseline": false
+    },
+    {
+      "prefix_bits_k": 64,
+      "operations_required": 3364,
+      "rejection_coverage": 1.0,
+      "cost_relative_to_baseline": 1.0053795576808129,
+      "status": "REQUIRES_ROUND_62_STATE",
+      "is_cheaper_than_baseline": false
+    },
+    {
+      "prefix_bits_k": 128,
+      "operations_required": 3382,
+      "rejection_coverage": 1.0,
+      "cost_relative_to_baseline": 1.0107591153616258,
+      "status": "REQUIRES_ROUND_63_STATE",
+      "is_cheaper_than_baseline": false
+    },
+    {
+      "prefix_bits_k": 256,
+      "operations_required": 3400,
+      "rejection_coverage": 1.0,
+      "cost_relative_to_baseline": 1.0161386730424387,
+      "status": "REQUIRES_FULL_ROUNDS",
+      "is_cheaper_than_baseline": false
+    }
+  ],
+  "circular_carry_barrier": {
+    "carry_ripple_law": "Bit i of (A + B mod 2^32) is given by A[i] ^ B[i] ^ C[i], where C[i] = (A[i-1]&B[i-1]) | (C[i-1]&(A[i-1]^B[i-1])). Carry propagates strictly from bit 0 to bit 31.",
+    "rotation_diffusion_law": "Rotations in Sigma0 (2, 13, 22) and Sigma1 (6, 11, 25) continuously rotate high-order bits into low-order bits every round.",
+    "consequence": "Even computing exactly 1 bit (k=1) of the digest requires evaluating all 32 bits across rounds 0..61. Computing a target prefix is NOT cheaper than evaluating to round 61.",
+    "soundness": "PROVEN_EXACT"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "is_deterministic": true,
+  "run1_alu": 2.0,
+  "run1_nodes": 6,
+  "run2_alu": 2.0,
+  "run2_nodes": 6,
+  "workload_tested": "Scalar Arithmetic (x=42)"
+}

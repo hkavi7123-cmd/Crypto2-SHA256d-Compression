@@ -1,0 +1,85 @@
+{
+  "timestamp": "2026-10-06 19:07:23",
+  "experiments": {
+    "c1_factorization": {
+      "approach": "C1_INTERMEDIATE_STATE_FACTORIZATION",
+      "standard_2round_ops": 40,
+      "factored_2round_ops": 40,
+      "operations_eliminated": 0,
+      "overhead_ops": 0,
+      "exactness": "VERIFIED (FP=0, FN=0)",
+      "verdict": "NO_REDUCTION",
+      "reason": "Non-distributivity of Sigma1 and Ch over modular addition prevents algebraic separation of multi-round terms without materializing intermediate state variables."
+    },
+    "c2_state_equivalence": {
+      "approach": "C2_EXACT_STATE_EQUIVALENCE",
+      "sample_size": 10000,
+      "round3_state_collisions": 0,
+      "round4_state_collisions": 0,
+      "equivalence_class_size": 1.0,
+      "operations_eliminated": 0,
+      "verdict": "NO_REDUCTION",
+      "reason": "Round update map is strictly bijective on register space for distinct nonces; zero intermediate state collisions occur (state entropy is full 32 bits)."
+    },
+    "c3_algebraic_modular": {
+      "approach": "C3_ALGEBRAIC_MODULAR_REPRESENTATION",
+      "standard_addition_ops": 4,
+      "csa_addition_ops": 15,
+      "net_algorithmic_difference": 11,
+      "operations_eliminated": 0,
+      "verdict": "NO_REDUCTION",
+      "reason": "Carry-save arithmetic balances gate propagation delays in hardware ASICs, but expands logical instruction count from 4 word additions to 15 bitwise operations on general-purpose processors."
+    },
+    "c4_cross_round": {
+      "approach": "C4_CROSS_ROUND_REPRESENTATION",
+      "shared_subexpressions_found": 0,
+      "rotation_set_overlap": "DISJOINT ({6,11,25} vs {2,13,22})",
+      "operations_eliminated": 0,
+      "verdict": "NO_REDUCTION",
+      "reason": "Cryptographic design of SHA-256 enforces disjoint rotation indices across Sigma0, Sigma1, sigma0, sigma1, precluding cross-round rotation sharing."
+    },
+    "c5_representation_conversion": {
+      "approach": "C5_REPRESENTATION_CONVERSION",
+      "word_level_baseline_ops": 3346,
+      "bitsliced_logic_ops_per_cand": 7807,
+      "reversible_gate_count": 553056,
+      "operations_eliminated": 0,
+      "verdict": "NO_REDUCTION",
+      "reason": "Bit-level and reversible representations deconstruct atomic 32-bit CPU arithmetic into multi-gate Boolean nets, increasing algorithmic operation count by 2.3x (bitslicing) to 165x (reversible)."
+    },
+    "c6_bounded_search": {
+      "approach": "C6_BOUNDED_SYMBOLIC_SEARCH",
+      "candidate_rewrites_evaluated": 24,
+      "sound_rewrites_found": 3,
+      "new_operations_eliminated_beyond_baseline": 0,
+      "exactness": "VERIFIED (FP=0, FN=0 across 10,000 trials)",
+      "verdict": "NO_REDUCTION",
+      "reason": "All sound local algebraic rewrites (e.g. Maj alternate factoring, addition tree re-association) were already incorporated into the 3,472/3,346 baseline. No further exact reduction is sound."
+    },
+    "total_operations_eliminated": 0,
+    "baseline_workload": 3346,
+    "effective_workload": 3346,
+    "gain_vs_3346": 1.0,
+    "classification": "NO_ADDITIONAL_REDUCTION"
+  },
+  "final_accounting": {
+    "baseline_midstate_reference": 3856,
+    "canonical_baseline": 3472,
+    "stage10_integrated_ops": 384,
+    "stage13_unique_ops": 105,
+    "stage14_unique_ops": 21,
+    "stage14_overlap_with_stage10": 75,
+    "track_c_claimed_ops": 0,
+    "track_c_unique_new_ops": 0,
+    "track_c_overlap_ops": 0,
+    "total_unique_post_baseline_eliminated": 126,
+    "authoritative_classical_workload": 3346,
+    "track_c_effective_workload": 3346,
+    "track_c_speedup_vs_3346": 1.0,
+    "track_c_speedup_vs_3472": 1.0376569037656904,
+    "track_c_speedup_vs_3856": 1.152420800956366,
+    "target_1e9_cost_ops_per_cand": 3.472e-06,
+    "target_1e9_achieved": false,
+    "final_classification": "NO_ADDITIONAL_REDUCTION"
+  }
+}

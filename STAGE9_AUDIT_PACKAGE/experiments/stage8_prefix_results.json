@@ -1,0 +1,16 @@
+{
+  "num_samples": 10000,
+  "target_hex": "0x00000000ffff0000000000000000000000000000000000000000000000000000",
+  "mismatches": 0,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "exactness": true,
+  "hits_ref": 0,
+  "hits_certified": 0,
+  "early_rejection_rate": 0.046875,
+  "average_rounds_evaluated": 61.0,
+  "rounds_saved_percentage": 4.6875,
+  "theoretical_max_rounds_saved_pct": 4.6875,
+  "runtime_seconds": 1.4474493999732658,
+  "samples_per_sec": 6908.704373489462
+}

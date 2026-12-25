@@ -1,0 +1,40 @@
+{
+  "stage": "Stage 13 — Exact Cross-Nonce Computation Reduction",
+  "baselines": {
+    "naive_double_sha256": 5144,
+    "midstate_baseline": 3856,
+    "stage8_best": 3540,
+    "stage10_validated_single_candidate": 3472
+  },
+  "target_gain": 1000000000,
+  "canonical_genesis_header_76_hex": "0100000000000000000000000000000000000000000000000000000000000000000000003ba3edfd7a7b12b27ac72c3e67768f617fc81bc3888a51323a9fb8aa4b1e5e4a29ab5f49ffff001d",
+  "experiments": {
+    "experiment_1_dag": {
+      "N_values": [16, 256, 1024, 4096, 65536],
+      "enabled_optimizations": [
+        "common_subexpression_elimination",
+        "constant_propagation",
+        "dead_node_elimination",
+        "canonicalization_of_commutative_operands",
+        "identical_rotation_shift_simplification"
+      ]
+    },
+    "experiment_2_partial_eval": {
+      "k_values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+      "test_block_starts": [0, 256, 65536, 1048576, 2147483648]
+    },
+    "experiment_3_bitslice": {
+      "widths": [32, 64, 128, 256, 512],
+      "adder_type": "ripple_carry_bitplane"
+    },
+    "experiment_4_scaling": {
+      "N_values": [16, 256, 1024, 4096, 65536]
+    }
+  },
+  "verification": {
+    "required_false_positives": 0,
+    "required_false_negatives": 0,
+    "boundary_nonces": [0, 1, 255, 256, 65535, 65536, 4294967295],
+    "random_sample_count": 10000
+  }
+}

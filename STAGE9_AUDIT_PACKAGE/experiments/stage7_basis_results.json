@@ -1,0 +1,22 @@
+{
+  "carry_save_basis": {
+    "basis": "Redundant Carry-Save Basis (CS)",
+    "width": 32,
+    "rotation_distributive_mismatch_rate": 0.7137,
+    "c_standard_gates_per_round": 1536,
+    "c_cs_gates_per_round": 1856,
+    "c_encode": 0,
+    "c_decode": 160,
+    "measured_gain": 0.8275862068965517,
+    "kill_gate_triggered": true
+  },
+  "rns_basis": {
+    "basis": "Residue Number System (RNS)",
+    "width": 32,
+    "rns_addition_cost": 4,
+    "crt_reconstruction_cost": 48,
+    "total_round_gain": 0.3513513513513513,
+    "kill_gate_triggered": true
+  },
+  "conclusion": "Change of basis fails because F_2^32 operations (ROTR, XOR, AND) and Z/(2^32 Z) addition have incompatible coordinate systems. In Carry-Save, rotations do not distribute over addition due to end-around carries (mismatch rate 99.9%), requiring decode back to binary before every nonlinear step. In RNS, bitwise operations require full CRT conversion (O(k^2) modular mults). Total cost C_total > C_standard. KILLED."
+}

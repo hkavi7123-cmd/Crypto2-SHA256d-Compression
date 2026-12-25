@@ -1,0 +1,18 @@
+{
+  "status": "PROMOTED_NEW_ALGORITHMIC_RECORD",
+  "configuration": "Multi-Header Schedule Sharing (G=65536) + Stage 29 Predicate",
+  "group_size_G": 65536,
+  "effective_ops_per_candidate": 2466.144,
+  "worst_case_ops_per_candidate": 3088,
+  "algorithmic_ccf": 1.25216,
+  "previous_best_ccf": 1.0293,
+  "relative_improvement_pct": 21.65,
+  "exactness": {
+    "total_candidates_verified": 1000000,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "mismatches": 0,
+    "exactness_verdict": "PASSED_BIT_FOR_BIT_IDENTITY"
+  },
+  "timestamp": "2026-10-01T18:57:36Z"
+}

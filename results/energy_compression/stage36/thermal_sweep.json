@@ -1,0 +1,37 @@
+{
+  "thermal_sweep": [
+    {
+      "state_name": "Settled_Deep",
+      "settle_seconds": 15.0,
+      "mean_temp_c": 27.9,
+      "mean_freq_mhz": 2283.0,
+      "mean_mhs": 105.24,
+      "mean_package_w": 17.05,
+      "mean_uncore_w": 4.97,
+      "mean_j_per_hash": 1.620465e-07,
+      "mean_ecf": 86.78
+    },
+    {
+      "state_name": "Settled_Standard",
+      "settle_seconds": 5.0,
+      "mean_temp_c": 27.9,
+      "mean_freq_mhz": 2054.0,
+      "mean_mhs": 107.09,
+      "mean_package_w": 19.48,
+      "mean_uncore_w": 5.88,
+      "mean_j_per_hash": 1.8188675e-07,
+      "mean_ecf": 77.31
+    },
+    {
+      "state_name": "Warm_Continuous",
+      "settle_seconds": 1.0,
+      "mean_temp_c": 27.9,
+      "mean_freq_mhz": 2322.0,
+      "mean_mhs": 105.06,
+      "mean_package_w": 17.26,
+      "mean_uncore_w": 5.73,
+      "mean_j_per_hash": 1.642608e-07,
+      "mean_ecf": 85.59
+    }
+  ]
+}

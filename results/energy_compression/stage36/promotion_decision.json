@@ -1,0 +1,32 @@
+{
+  "stage": "STAGE_36",
+  "timestamp": "2026-10-02T09:35:09Z",
+  "final_decision": "RECORD IMPROVEMENT",
+  "criteria": {
+    "frozen_stage35_sustained_ecf": 78.41,
+    "frozen_stage34_peak_ecf": 121.16,
+    "target_100x_sustained_threshold_ecf": 100.0,
+    "target_100x_threshold_j_per_hash": 1.405988e-07,
+    "exactness_audit_passed": true
+  },
+  "achieved_metrics": {
+    "trials_evaluated": 30,
+    "hits_100x": 2,
+    "median_ecf": 79.53,
+    "mean_ecf": 79.5,
+    "peak_ecf": 105.2,
+    "median_j_per_hash": 1.767902e-07,
+    "min_j_per_hash": 1.336449e-07,
+    "min_package_power_watts": 14.37,
+    "min_uncore_power_watts": 4.06,
+    "median_package_power_watts": 18.485,
+    "median_throughput_mhs": 106.86500000000001
+  },
+  "promotion_flags": {
+    "promote_sustained_100x": false,
+    "promote_sustained_record": true,
+    "preserve_stage35_sustained": false,
+    "preserve_stage34_peak": true
+  },
+  "notes": "Stage 36 Pareto search completed. Decision: RECORD IMPROVEMENT."
+}

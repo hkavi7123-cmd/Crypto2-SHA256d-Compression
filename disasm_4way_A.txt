@@ -1,0 +1,2132 @@
+Microsoft (R) COFF/PE Dumper Version 14.50.35726.0
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+
+Dump of file kernel_sha_4way_A.obj
+
+File Type: COFF OBJECT
+
+bswap32:
+  0000000000000000: 0F C9              bswap       ecx
+  0000000000000002: 8B C1              mov         eax,ecx
+  0000000000000004: C3                 ret
+
+masm_sha_4way_A_batch:
+  0000000000000000: 48 89 5C 24 20     mov         qword ptr [rsp+20h],rbx
+  0000000000000005: 57                 push        rdi
+  0000000000000006: 48 81 EC 80 02 00  sub         rsp,280h
+                    00
+  000000000000000D: 4C 8B 94 24 C0 02  mov         r10,qword ptr [rsp+2C0h]
+                    00 00
+  0000000000000015: 41 8B D8           mov         ebx,r8d
+  0000000000000018: 44 8B 84 24 B8 02  mov         r8d,dword ptr [rsp+2B8h]
+                    00 00
+  0000000000000020: B8 00 00 00 00     mov         eax,0
+  0000000000000025: 44 8B 9C 24 B0 02  mov         r11d,dword ptr [rsp+2B0h]
+                    00 00
+  000000000000002D: C5 78 29 94 24 30  vmovaps     xmmword ptr [rsp+230h],xmm10
+                    02 00 00
+  0000000000000036: C5 79 6E 51 14     vmovd       xmm10,dword ptr [rcx+14h]
+  000000000000003B: C4 63 29 22 51 10  vpinsrd     xmm10,xmm10,dword ptr [rcx+10h],1
+                    01
+  0000000000000042: C4 63 29 22 51 04  vpinsrd     xmm10,xmm10,dword ptr [rcx+4],2
+                    02
+  0000000000000049: C4 63 29 22 11 03  vpinsrd     xmm10,xmm10,dword ptr [rcx],3
+  000000000000004F: C5 78 29 AC 24 00  vmovaps     xmmword ptr [rsp+200h],xmm13
+                    02 00 00
+  0000000000000058: C5 79 6E 69 1C     vmovd       xmm13,dword ptr [rcx+1Ch]
+  000000000000005D: C4 63 11 22 69 18  vpinsrd     xmm13,xmm13,dword ptr [rcx+18h],1
+                    01
+  0000000000000064: C4 63 11 22 69 0C  vpinsrd     xmm13,xmm13,dword ptr [rcx+0Ch],2
+                    02
+  000000000000006B: C4 63 11 22 69 08  vpinsrd     xmm13,xmm13,dword ptr [rcx+8],3
+                    03
+  0000000000000072: C5 7A 7F AC 24 80  vmovdqu     xmmword ptr [rsp+180h],xmm13
+                    01 00 00
+  000000000000007B: C5 7A 7F 94 24 70  vmovdqu     xmmword ptr [rsp+170h],xmm10
+                    01 00 00
+  0000000000000084: 41 83 E0 FC        and         r8d,0FFFFFFFCh
+  0000000000000088: 0F 86 F4 26 00 00  jbe         0000000000002782
+  000000000000008E: C5 FA 6F 05 00 00  vmovdqu     xmm0,xmmword ptr [__xmm@00000000000000000000000080000000]
+                    00 00
+  0000000000000096: C5 FA 6F 0D 00 00  vmovdqu     xmm1,xmmword ptr [__xmm@00000100000000000000000000000000]
+                    00 00
+  000000000000009E: 48 89 B4 24 90 02  mov         qword ptr [rsp+290h],rsi
+                    00 00
+  00000000000000A6: 41 8D 73 01        lea         esi,[r11+1]
+  00000000000000AA: 4C 89 B4 24 98 02  mov         qword ptr [rsp+298h],r14
+                    00 00
+  00000000000000B2: 45 8D 73 02        lea         r14d,[r11+2]
+  00000000000000B6: 4C 89 BC 24 A0 02  mov         qword ptr [rsp+2A0h],r15
+                    00 00
+  00000000000000BE: 45 8D 7B 03        lea         r15d,[r11+3]
+  00000000000000C2: C5 F8 29 B4 24 70  vmovaps     xmmword ptr [rsp+270h],xmm6
+                    02 00 00
+  00000000000000CB: C5 F8 29 BC 24 60  vmovaps     xmmword ptr [rsp+260h],xmm7
+                    02 00 00
+  00000000000000D4: C5 78 29 84 24 50  vmovaps     xmmword ptr [rsp+250h],xmm8
+                    02 00 00
+  00000000000000DD: C5 78 29 8C 24 40  vmovaps     xmmword ptr [rsp+240h],xmm9
+                    02 00 00
+  00000000000000E6: C4 E3 71 0F D0 04  vpalignr    xmm2,xmm1,xmm0,4
+  00000000000000EC: C5 FA 7F 94 24 90  vmovdqu     xmmword ptr [rsp+190h],xmm2
+                    01 00 00
+  00000000000000F5: C5 78 29 9C 24 20  vmovaps     xmmword ptr [rsp+220h],xmm11
+                    02 00 00
+  00000000000000FE: C5 FA 6F D0        vmovdqu     xmm2,xmm0
+  0000000000000102: 0F 38 CC D1        sha256msg1  xmm2,xmm1
+  0000000000000106: C5 FA 7F 94 24 A0  vmovdqu     xmmword ptr [rsp+1A0h],xmm2
+                    01 00 00
+  000000000000010F: C5 FA 6F D0        vmovdqu     xmm2,xmm0
+  0000000000000113: 0F 38 CC D1        sha256msg1  xmm2,xmm1
+  0000000000000117: C5 FA 7F 94 24 B0  vmovdqu     xmmword ptr [rsp+1B0h],xmm2
+                    01 00 00
+  0000000000000120: C5 FA 6F D0        vmovdqu     xmm2,xmm0
+  0000000000000124: C5 78 29 A4 24 10  vmovaps     xmmword ptr [rsp+210h],xmm12
+                    02 00 00
+  000000000000012D: 0F 38 CC D1        sha256msg1  xmm2,xmm1
+  0000000000000131: 0F 38 CC C1        sha256msg1  xmm0,xmm1
+  0000000000000135: C5 78 29 B4 24 F0  vmovaps     xmmword ptr [rsp+1F0h],xmm14
+                    01 00 00
+  000000000000013E: C5 FA 7F 94 24 C0  vmovdqu     xmmword ptr [rsp+1C0h],xmm2
+                    01 00 00
+  0000000000000147: C5 78 29 BC 24 E0  vmovaps     xmmword ptr [rsp+1E0h],xmm15
+                    01 00 00
+  0000000000000150: C5 FA 7F 84 24 D0  vmovdqu     xmmword ptr [rsp+1D0h],xmm0
+                    01 00 00
+  0000000000000159: 0F 1F 80 00 00 00  nop         dword ptr [rax]
+                    00
+  0000000000000160: C5 FA 6F 05 00 00  vmovdqu     xmm0,xmmword ptr [K256]
+                    00 00
+  0000000000000168: C4 41 7A 6F DD     vmovdqu     xmm11,xmm13
+  000000000000016D: C4 41 7A 6F E5     vmovdqu     xmm12,xmm13
+  0000000000000172: C4 41 7A 6F CD     vmovdqu     xmm9,xmm13
+  0000000000000177: C4 41 7A 6F F2     vmovdqu     xmm14,xmm10
+  000000000000017C: C5 F9 6E EA        vmovd       xmm5,edx
+  0000000000000180: C4 E3 51 22 EB 01  vpinsrd     xmm5,xmm5,ebx,1
+  0000000000000186: 42 8D 0C 18        lea         ecx,[rax+r11]
+  000000000000018A: 0F C9              bswap       ecx
+  000000000000018C: C4 C3 51 22 E9 02  vpinsrd     xmm5,xmm5,r9d,2
+  0000000000000192: C4 E3 51 22 E9 03  vpinsrd     xmm5,xmm5,ecx,3
+  0000000000000198: C5 F9 FE CD        vpaddd      xmm1,xmm0,xmm5
+  000000000000019C: C5 F9 6E F2        vmovd       xmm6,edx
+  00000000000001A0: C4 E3 49 22 F3 01  vpinsrd     xmm6,xmm6,ebx,1
+  00000000000001A6: 8D 0C 06           lea         ecx,[rsi+rax]
+  00000000000001A9: 0F C9              bswap       ecx
+  00000000000001AB: C4 C3 49 22 F1 02  vpinsrd     xmm6,xmm6,r9d,2
+  00000000000001B1: C4 E3 49 22 F1 03  vpinsrd     xmm6,xmm6,ecx,3
+  00000000000001B7: C5 F9 FE D6        vpaddd      xmm2,xmm0,xmm6
+  00000000000001BB: C5 F9 6E FA        vmovd       xmm7,edx
+  00000000000001BF: C4 E3 41 22 FB 01  vpinsrd     xmm7,xmm7,ebx,1
+  00000000000001C5: 41 8D 0C 06        lea         ecx,[r14+rax]
+  00000000000001C9: 0F C9              bswap       ecx
+  00000000000001CB: C4 C3 41 22 F9 02  vpinsrd     xmm7,xmm7,r9d,2
+  00000000000001D1: C4 E3 41 22 F9 03  vpinsrd     xmm7,xmm7,ecx,3
+  00000000000001D7: C5 F9 FE DF        vpaddd      xmm3,xmm0,xmm7
+  00000000000001DB: C5 79 6E C2        vmovd       xmm8,edx
+  00000000000001DF: C4 63 39 22 C3 01  vpinsrd     xmm8,xmm8,ebx,1
+  00000000000001E5: 41 8D 0C 07        lea         ecx,[r15+rax]
+  00000000000001E9: 0F C9              bswap       ecx
+  00000000000001EB: C4 43 39 22 C1 02  vpinsrd     xmm8,xmm8,r9d,2
+  00000000000001F1: C4 63 39 22 C1 03  vpinsrd     xmm8,xmm8,ecx,3
+  00000000000001F7: C4 C1 79 FE E0     vpaddd      xmm4,xmm0,xmm8
+  00000000000001FC: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  0000000000000200: 45 0F 38 CB DA     sha256rnds2 xmm11,xmm10,xmm0
+  0000000000000205: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  0000000000000209: 45 0F 38 CB E2     sha256rnds2 xmm12,xmm10,xmm0
+  000000000000020E: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  0000000000000212: 45 0F 38 CB CA     sha256rnds2 xmm9,xmm10,xmm0
+  0000000000000217: C5 7A 7F 4C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm9
+  000000000000021D: C4 41 7A 6F CD     vmovdqu     xmm9,xmm13
+  0000000000000222: C4 41 7A 6F EA     vmovdqu     xmm13,xmm10
+  0000000000000227: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  000000000000022B: 45 0F 38 CB CA     sha256rnds2 xmm9,xmm10,xmm0
+  0000000000000230: C5 F9 70 C1 0E     vpshufd     xmm0,xmm1,0Eh
+  0000000000000235: C5 FA 6F 4C 24 40  vmovdqu     xmm1,xmmword ptr [rsp+40h]
+  000000000000023B: 45 0F 38 CB EB     sha256rnds2 xmm13,xmm11,xmm0
+  0000000000000240: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  0000000000000245: 45 0F 38 CB F4     sha256rnds2 xmm14,xmm12,xmm0
+  000000000000024A: C5 7A 7F 4C 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm9
+  0000000000000250: C5 FA 6F 54 24 20  vmovdqu     xmm2,xmmword ptr [rsp+20h]
+  0000000000000256: C4 41 7A 6F CA     vmovdqu     xmm9,xmm10
+  000000000000025B: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  0000000000000260: C5 FA 6F 1D 00 00  vmovdqu     xmm3,xmmword ptr [__xmm@00000000000000000000000080000000]
+                    00 00
+  0000000000000268: 44 0F 38 CB C9     sha256rnds2 xmm9,xmm1,xmm0
+  000000000000026D: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  0000000000000272: C5 FA 6F 25 00 00  vmovdqu     xmm4,xmmword ptr [__xmm@00000280000000000000000000000000]
+                    00 00
+  000000000000027A: 44 0F 38 CB D2     sha256rnds2 xmm10,xmm2,xmm0
+  000000000000027F: C5 E1 FE 05 10 00  vpaddd      xmm0,xmm3,xmmword ptr [K256+10h]
+                    00 00
+  0000000000000287: 45 0F 38 CB DD     sha256rnds2 xmm11,xmm13,xmm0
+  000000000000028C: 45 0F 38 CB E6     sha256rnds2 xmm12,xmm14,xmm0
+  0000000000000291: 41 0F 38 CB C9     sha256rnds2 xmm1,xmm9,xmm0
+  0000000000000296: 41 0F 38 CB D2     sha256rnds2 xmm2,xmm10,xmm0
+  000000000000029B: C5 F9 70 C0 0E     vpshufd     xmm0,xmm0,0Eh
+  00000000000002A0: 45 0F 38 CB EB     sha256rnds2 xmm13,xmm11,xmm0
+  00000000000002A5: 45 0F 38 CB F4     sha256rnds2 xmm14,xmm12,xmm0
+  00000000000002AA: 44 0F 38 CB C9     sha256rnds2 xmm9,xmm1,xmm0
+  00000000000002AF: 44 0F 38 CB D2     sha256rnds2 xmm10,xmm2,xmm0
+  00000000000002B4: C5 FA 6F 05 20 00  vmovdqu     xmm0,xmmword ptr [K256+20h]
+                    00 00
+  00000000000002BC: 45 0F 38 CB DD     sha256rnds2 xmm11,xmm13,xmm0
+  00000000000002C1: 45 0F 38 CB E6     sha256rnds2 xmm12,xmm14,xmm0
+  00000000000002C6: 41 0F 38 CB C9     sha256rnds2 xmm1,xmm9,xmm0
+  00000000000002CB: 41 0F 38 CB D2     sha256rnds2 xmm2,xmm10,xmm0
+  00000000000002D0: C5 F9 70 C0 0E     vpshufd     xmm0,xmm0,0Eh
+  00000000000002D5: 45 0F 38 CB EB     sha256rnds2 xmm13,xmm11,xmm0
+  00000000000002DA: 45 0F 38 CB F4     sha256rnds2 xmm14,xmm12,xmm0
+  00000000000002DF: 44 0F 38 CB C9     sha256rnds2 xmm9,xmm1,xmm0
+  00000000000002E4: 44 0F 38 CB D2     sha256rnds2 xmm10,xmm2,xmm0
+  00000000000002E9: C5 D9 FE 05 30 00  vpaddd      xmm0,xmm4,xmmword ptr [K256+30h]
+                    00 00
+  00000000000002F1: 45 0F 38 CB DD     sha256rnds2 xmm11,xmm13,xmm0
+  00000000000002F6: C4 41 01 EF FF     vpxor       xmm15,xmm15,xmm15
+  00000000000002FB: 41 0F 38 CB C9     sha256rnds2 xmm1,xmm9,xmm0
+  0000000000000300: 41 0F 38 CB D2     sha256rnds2 xmm2,xmm10,xmm0
+  0000000000000305: 45 0F 38 CB E6     sha256rnds2 xmm12,xmm14,xmm0
+  000000000000030A: C5 F9 70 C0 0E     vpshufd     xmm0,xmm0,0Eh
+  000000000000030F: 44 0F 38 CB C9     sha256rnds2 xmm9,xmm1,xmm0
+  0000000000000314: 44 0F 38 CB D2     sha256rnds2 xmm10,xmm2,xmm0
+  0000000000000319: 45 0F 38 CB EB     sha256rnds2 xmm13,xmm11,xmm0
+  000000000000031E: 45 0F 38 CB F4     sha256rnds2 xmm14,xmm12,xmm0
+  0000000000000323: 0F 38 CC EB        sha256msg1  xmm5,xmm3
+  0000000000000327: 0F 38 CC F3        sha256msg1  xmm6,xmm3
+  000000000000032B: 0F 38 CC FB        sha256msg1  xmm7,xmm3
+  000000000000032F: 44 0F 38 CC C3     sha256msg1  xmm8,xmm3
+  0000000000000334: C5 FA 7F 4C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm1
+  000000000000033A: C4 C3 59 0F C7 04  vpalignr    xmm0,xmm4,xmm15,4
+  0000000000000340: C5 D1 FE E8        vpaddd      xmm5,xmm5,xmm0
+  0000000000000344: C5 C9 FE F0        vpaddd      xmm6,xmm6,xmm0
+  0000000000000348: C5 C1 FE F8        vpaddd      xmm7,xmm7,xmm0
+  000000000000034C: C5 39 FE C0        vpaddd      xmm8,xmm8,xmm0
+  0000000000000350: C5 FA 6F 05 40 00  vmovdqu     xmm0,xmmword ptr [K256+40h]
+                    00 00
+  0000000000000358: 0F 38 CD EC        sha256msg2  xmm5,xmm4
+  000000000000035C: C5 F9 FE CD        vpaddd      xmm1,xmm0,xmm5
+  0000000000000360: 0F 38 CD F4        sha256msg2  xmm6,xmm4
+  0000000000000364: 0F 38 CD FC        sha256msg2  xmm7,xmm4
+  0000000000000368: C5 F9 FE DF        vpaddd      xmm3,xmm0,xmm7
+  000000000000036C: C5 FA 7F 9C 24 80  vmovdqu     xmmword ptr [rsp+80h],xmm3
+                    00 00 00
+  0000000000000375: C5 FA 7F 54 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm2
+  000000000000037B: C5 F9 FE D6        vpaddd      xmm2,xmm0,xmm6
+  000000000000037F: 44 0F 38 CD C4     sha256msg2  xmm8,xmm4
+  0000000000000384: C4 C1 79 FE E0     vpaddd      xmm4,xmm0,xmm8
+  0000000000000389: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  000000000000038D: 45 0F 38 CB DD     sha256rnds2 xmm11,xmm13,xmm0
+  0000000000000392: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  0000000000000396: 45 0F 38 CB E6     sha256rnds2 xmm12,xmm14,xmm0
+  000000000000039B: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  000000000000039F: C5 FA 6F 5C 24 40  vmovdqu     xmm3,xmmword ptr [rsp+40h]
+  00000000000003A5: 41 0F 38 CB D9     sha256rnds2 xmm3,xmm9,xmm0
+  00000000000003AA: C5 FA 7F 5C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm3
+  00000000000003B0: C5 FA 6F 5C 24 20  vmovdqu     xmm3,xmmword ptr [rsp+20h]
+  00000000000003B6: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  00000000000003BA: 41 0F 38 CB DA     sha256rnds2 xmm3,xmm10,xmm0
+  00000000000003BF: C5 F9 70 C1 0E     vpshufd     xmm0,xmm1,0Eh
+  00000000000003C4: 45 0F 38 CB EB     sha256rnds2 xmm13,xmm11,xmm0
+  00000000000003C9: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  00000000000003CE: C5 FA 6F 15 00 00  vmovdqu     xmm2,xmmword ptr [__xmm@00000000000000000000000080000000]
+                    00 00
+  00000000000003D6: 45 0F 38 CB F4     sha256rnds2 xmm14,xmm12,xmm0
+  00000000000003DB: C5 F9 70 84 24 80  vpshufd     xmm0,xmmword ptr [rsp+80h],0Eh
+                    00 00 00 0E
+  00000000000003E5: 44 0F 38 CB 4C 24  sha256rnds2 xmm9,xmmword ptr [rsp+40h],xmm0
+                    40
+  00000000000003EC: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  00000000000003F1: 44 0F 38 CB D3     sha256rnds2 xmm10,xmm3,xmm0
+  00000000000003F6: C5 FA 7F 5C 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm3
+  00000000000003FC: C5 FA 6F 1D 00 00  vmovdqu     xmm3,xmmword ptr [__xmm@00000280000000000000000000000000]
+                    00 00
+  0000000000000404: C4 E3 51 0F CB 04  vpalignr    xmm1,xmm5,xmm3,4
+  000000000000040A: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  000000000000040E: 41 0F 38 CC C7     sha256msg1  xmm0,xmm15
+  0000000000000413: C5 7A 7F 4C 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm9
+  0000000000000419: C5 71 FE C8        vpaddd      xmm9,xmm1,xmm0
+  000000000000041D: C4 E3 49 0F CB 04  vpalignr    xmm1,xmm6,xmm3,4
+  0000000000000423: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  0000000000000427: 41 0F 38 CC C7     sha256msg1  xmm0,xmm15
+  000000000000042C: C5 7A 7F 54 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm10
+  0000000000000432: C5 71 FE D0        vpaddd      xmm10,xmm1,xmm0
+  0000000000000436: C4 E3 41 0F CB 04  vpalignr    xmm1,xmm7,xmm3,4
+  000000000000043C: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  0000000000000440: 41 0F 38 CC C7     sha256msg1  xmm0,xmm15
+  0000000000000445: C5 7A 7F 1C 24     vmovdqu     xmmword ptr [rsp],xmm11
+  000000000000044A: C5 71 FE D8        vpaddd      xmm11,xmm1,xmm0
+  000000000000044E: C4 E3 39 0F CB 04  vpalignr    xmm1,xmm8,xmm3,4
+  0000000000000454: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  0000000000000458: 41 0F 38 CC C7     sha256msg1  xmm0,xmm15
+  000000000000045D: C5 7A 7F 64 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm12
+  0000000000000463: C5 71 FE E0        vpaddd      xmm12,xmm1,xmm0
+  0000000000000467: C5 FA 6F 05 50 00  vmovdqu     xmm0,xmmword ptr [K256+50h]
+                    00 00
+  000000000000046F: 44 0F 38 CD CD     sha256msg2  xmm9,xmm5
+  0000000000000474: C4 C1 79 FE C9     vpaddd      xmm1,xmm0,xmm9
+  0000000000000479: 44 0F 38 CD D6     sha256msg2  xmm10,xmm6
+  000000000000047E: 44 0F 38 CD DF     sha256msg2  xmm11,xmm7
+  0000000000000483: 45 0F 38 CD E0     sha256msg2  xmm12,xmm8
+  0000000000000488: C5 FA 7F 8C 24 80  vmovdqu     xmmword ptr [rsp+80h],xmm1
+                    00 00 00
+  0000000000000491: C4 C1 79 FE D2     vpaddd      xmm2,xmm0,xmm10
+  0000000000000496: C4 C1 79 FE DB     vpaddd      xmm3,xmm0,xmm11
+  000000000000049B: C4 C1 79 FE E4     vpaddd      xmm4,xmm0,xmm12
+  00000000000004A0: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  00000000000004A4: C5 FA 6F 0C 24     vmovdqu     xmm1,xmmword ptr [rsp]
+  00000000000004A9: 41 0F 38 CB CD     sha256rnds2 xmm1,xmm13,xmm0
+  00000000000004AE: C5 FA 7F 0C 24     vmovdqu     xmmword ptr [rsp],xmm1
+  00000000000004B3: C5 FA 6F 4C 24 30  vmovdqu     xmm1,xmmword ptr [rsp+30h]
+  00000000000004B9: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  00000000000004BD: 41 0F 38 CB CE     sha256rnds2 xmm1,xmm14,xmm0
+  00000000000004C2: C5 FA 7F 4C 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm1
+  00000000000004C8: C5 FA 6F 4C 24 40  vmovdqu     xmm1,xmmword ptr [rsp+40h]
+  00000000000004CE: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  00000000000004D2: 0F 38 CB 4C 24 50  sha256rnds2 xmm1,xmmword ptr [rsp+50h],xmm0
+  00000000000004D8: C5 FA 7F 4C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm1
+  00000000000004DE: C5 FA 6F 4C 24 20  vmovdqu     xmm1,xmmword ptr [rsp+20h]
+  00000000000004E4: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  00000000000004E8: 0F 38 CB 4C 24 10  sha256rnds2 xmm1,xmmword ptr [rsp+10h],xmm0
+  00000000000004EE: C5 F9 70 84 24 80  vpshufd     xmm0,xmmword ptr [rsp+80h],0Eh
+                    00 00 00 0E
+  00000000000004F8: 44 0F 38 CB 2C 24  sha256rnds2 xmm13,xmmword ptr [rsp],xmm0
+  00000000000004FE: C5 FA 7F 4C 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm1
+  0000000000000504: C5 FA 6F 4C 24 50  vmovdqu     xmm1,xmmword ptr [rsp+50h]
+  000000000000050A: C5 7A 7F 6C 24 70  vmovdqu     xmmword ptr [rsp+70h],xmm13
+  0000000000000510: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  0000000000000515: 44 0F 38 CB 74 24  sha256rnds2 xmm14,xmmword ptr [rsp+30h],xmm0
+                    30
+  000000000000051C: C5 FA 6F 15 00 00  vmovdqu     xmm2,xmmword ptr [__xmm@00000280000000000000000000000000]
+                    00 00
+  0000000000000524: C5 7A 7F 74 24 60  vmovdqu     xmmword ptr [rsp+60h],xmm14
+  000000000000052A: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  000000000000052F: 0F 38 CB 4C 24 40  sha256rnds2 xmm1,xmmword ptr [rsp+40h],xmm0
+  0000000000000535: C5 FA 7F 4C 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm1
+  000000000000053B: C5 FA 6F 4C 24 10  vmovdqu     xmm1,xmmword ptr [rsp+10h]
+  0000000000000541: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  0000000000000546: 0F 38 CB 4C 24 20  sha256rnds2 xmm1,xmmword ptr [rsp+20h],xmm0
+  000000000000054C: C5 FA 6F 25 60 00  vmovdqu     xmm4,xmmword ptr [K256+60h]
+                    00 00
+  0000000000000554: C5 FA 7F 4C 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm1
+  000000000000055A: C5 F9 EF C0        vpxor       xmm0,xmm0,xmm0
+  000000000000055E: 0F 38 CC C2        sha256msg1  xmm0,xmm2
+  0000000000000562: C4 E3 31 0F CD 04  vpalignr    xmm1,xmm9,xmm5,4
+  0000000000000568: C5 71 FE E8        vpaddd      xmm13,xmm1,xmm0
+  000000000000056C: C5 F9 EF C0        vpxor       xmm0,xmm0,xmm0
+  0000000000000570: 0F 38 CC C2        sha256msg1  xmm0,xmm2
+  0000000000000574: C4 E3 29 0F CE 04  vpalignr    xmm1,xmm10,xmm6,4
+  000000000000057A: C5 71 FE F0        vpaddd      xmm14,xmm1,xmm0
+  000000000000057E: C5 F9 EF C0        vpxor       xmm0,xmm0,xmm0
+  0000000000000582: 0F 38 CC C2        sha256msg1  xmm0,xmm2
+  0000000000000586: C4 E3 21 0F CF 04  vpalignr    xmm1,xmm11,xmm7,4
+  000000000000058C: C5 71 FE F8        vpaddd      xmm15,xmm1,xmm0
+  0000000000000590: C5 F1 EF C9        vpxor       xmm1,xmm1,xmm1
+  0000000000000594: 0F 38 CC CA        sha256msg1  xmm1,xmm2
+  0000000000000598: C4 C3 19 0F C0 04  vpalignr    xmm0,xmm12,xmm8,4
+  000000000000059E: C5 F9 FE C1        vpaddd      xmm0,xmm0,xmm1
+  00000000000005A2: 41 0F 38 CD C4     sha256msg2  xmm0,xmm12
+  00000000000005A7: C5 FA 7F 84 24 90  vmovdqu     xmmword ptr [rsp+90h],xmm0
+                    00 00 00
+  00000000000005B0: 45 0F 38 CD E9     sha256msg2  xmm13,xmm9
+  00000000000005B5: C4 C1 59 FE CD     vpaddd      xmm1,xmm4,xmm13
+  00000000000005BA: C5 FA 7F 8C 24 80  vmovdqu     xmmword ptr [rsp+80h],xmm1
+                    00 00 00
+  00000000000005C3: 45 0F 38 CD F2     sha256msg2  xmm14,xmm10
+  00000000000005C8: C4 C1 59 FE D6     vpaddd      xmm2,xmm4,xmm14
+  00000000000005CD: 45 0F 38 CD FB     sha256msg2  xmm15,xmm11
+  00000000000005D2: C4 C1 59 FE DF     vpaddd      xmm3,xmm4,xmm15
+  00000000000005D7: C5 D9 FE E0        vpaddd      xmm4,xmm4,xmm0
+  00000000000005DB: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  00000000000005DF: C5 FA 6F 0C 24     vmovdqu     xmm1,xmmword ptr [rsp]
+  00000000000005E4: 0F 38 CB 4C 24 70  sha256rnds2 xmm1,xmmword ptr [rsp+70h],xmm0
+  00000000000005EA: C5 FA 7F 0C 24     vmovdqu     xmmword ptr [rsp],xmm1
+  00000000000005EF: C5 FA 6F 4C 24 30  vmovdqu     xmm1,xmmword ptr [rsp+30h]
+  00000000000005F5: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  00000000000005F9: 0F 38 CB 4C 24 60  sha256rnds2 xmm1,xmmword ptr [rsp+60h],xmm0
+  00000000000005FF: C5 FA 7F 4C 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm1
+  0000000000000605: C5 FA 6F 4C 24 40  vmovdqu     xmm1,xmmword ptr [rsp+40h]
+  000000000000060B: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  000000000000060F: 0F 38 CB 4C 24 50  sha256rnds2 xmm1,xmmword ptr [rsp+50h],xmm0
+  0000000000000615: C5 FA 7F 4C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm1
+  000000000000061B: C5 FA 6F 4C 24 20  vmovdqu     xmm1,xmmword ptr [rsp+20h]
+  0000000000000621: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  0000000000000625: 0F 38 CB 4C 24 10  sha256rnds2 xmm1,xmmword ptr [rsp+10h],xmm0
+  000000000000062B: C5 F9 70 84 24 80  vpshufd     xmm0,xmmword ptr [rsp+80h],0Eh
+                    00 00 00 0E
+  0000000000000635: C5 FA 7F 4C 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm1
+  000000000000063B: C5 FA 6F 4C 24 70  vmovdqu     xmm1,xmmword ptr [rsp+70h]
+  0000000000000641: 0F 38 CB 0C 24     sha256rnds2 xmm1,xmmword ptr [rsp],xmm0
+  0000000000000646: C5 FA 7F 4C 24 70  vmovdqu     xmmword ptr [rsp+70h],xmm1
+  000000000000064C: C5 FA 6F 4C 24 60  vmovdqu     xmm1,xmmword ptr [rsp+60h]
+  0000000000000652: C5 FA 7F A4 24 A0  vmovdqu     xmmword ptr [rsp+0A0h],xmm4
+                    00 00 00
+  000000000000065B: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  0000000000000660: 0F 38 CB 4C 24 30  sha256rnds2 xmm1,xmmword ptr [rsp+30h],xmm0
+  0000000000000666: C5 FA 6F 15 00 00  vmovdqu     xmm2,xmmword ptr [__xmm@00000280000000000000000000000000]
+                    00 00
+  000000000000066E: C5 FA 7F 4C 24 60  vmovdqu     xmmword ptr [rsp+60h],xmm1
+  0000000000000674: C5 FA 6F 4C 24 50  vmovdqu     xmm1,xmmword ptr [rsp+50h]
+  000000000000067A: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  000000000000067F: 0F 38 CB 4C 24 40  sha256rnds2 xmm1,xmmword ptr [rsp+40h],xmm0
+  0000000000000685: C5 FA 7F 4C 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm1
+  000000000000068B: C5 FA 6F 4C 24 10  vmovdqu     xmm1,xmmword ptr [rsp+10h]
+  0000000000000691: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  0000000000000696: 0F 38 CB 4C 24 20  sha256rnds2 xmm1,xmmword ptr [rsp+20h],xmm0
+  000000000000069C: C5 FA 7F 4C 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm1
+  00000000000006A2: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  00000000000006A6: 0F 38 CC C5        sha256msg1  xmm0,xmm5
+  00000000000006AA: C4 C3 11 0F C9 04  vpalignr    xmm1,xmm13,xmm9,4
+  00000000000006B0: C5 F1 FE D8        vpaddd      xmm3,xmm1,xmm0
+  00000000000006B4: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  00000000000006B8: 0F 38 CC C6        sha256msg1  xmm0,xmm6
+  00000000000006BC: 41 0F 38 CD DD     sha256msg2  xmm3,xmm13
+  00000000000006C1: C4 C3 09 0F CA 04  vpalignr    xmm1,xmm14,xmm10,4
+  00000000000006C7: C5 F1 FE E0        vpaddd      xmm4,xmm1,xmm0
+  00000000000006CB: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  00000000000006CF: C5 FA 6F 94 24 90  vmovdqu     xmm2,xmmword ptr [rsp+90h]
+                    00 00 00
+  00000000000006D8: 0F 38 CC C7        sha256msg1  xmm0,xmm7
+  00000000000006DC: 41 0F 38 CD E6     sha256msg2  xmm4,xmm14
+  00000000000006E1: C4 C3 01 0F CB 04  vpalignr    xmm1,xmm15,xmm11,4
+  00000000000006E7: C5 F1 FE C0        vpaddd      xmm0,xmm1,xmm0
+  00000000000006EB: 41 0F 38 CD C7     sha256msg2  xmm0,xmm15
+  00000000000006F0: C5 FA 7F 84 24 10  vmovdqu     xmmword ptr [rsp+110h],xmm0
+                    01 00 00
+  00000000000006F9: C5 FA 6F 05 00 00  vmovdqu     xmm0,xmmword ptr [__xmm@00000280000000000000000000000000]
+                    00 00
+  0000000000000701: 41 0F 38 CC C0     sha256msg1  xmm0,xmm8
+  0000000000000706: C4 C3 69 0F CC 04  vpalignr    xmm1,xmm2,xmm12,4
+  000000000000070C: C5 F1 FE C0        vpaddd      xmm0,xmm1,xmm0
+  0000000000000710: C5 E1 FE 0D 70 00  vpaddd      xmm1,xmm3,xmmword ptr [K256+70h]
+                    00 00
+  0000000000000718: C5 FA 7F 8C 24 80  vmovdqu     xmmword ptr [rsp+80h],xmm1
+                    00 00 00
+  0000000000000721: 0F 38 CD C2        sha256msg2  xmm0,xmm2
+  0000000000000725: C5 D9 FE 15 70 00  vpaddd      xmm2,xmm4,xmmword ptr [K256+70h]
+                    00 00
+  000000000000072D: C5 FA 7F 84 24 C0  vmovdqu     xmmword ptr [rsp+0C0h],xmm0
+                    00 00 00
+  0000000000000736: C5 FA 7F A4 24 D0  vmovdqu     xmmword ptr [rsp+0D0h],xmm4
+                    00 00 00
+  000000000000073F: C5 FA 6F 25 70 00  vmovdqu     xmm4,xmmword ptr [K256+70h]
+                    00 00
+  0000000000000747: C5 FA 7F 9C 24 E0  vmovdqu     xmmword ptr [rsp+0E0h],xmm3
+                    00 00 00
+  0000000000000750: C5 D9 FE 9C 24 10  vpaddd      xmm3,xmm4,xmmword ptr [rsp+110h]
+                    01 00 00
+  0000000000000759: C5 D9 FE E0        vpaddd      xmm4,xmm4,xmm0
+  000000000000075D: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  0000000000000761: C5 FA 6F 0C 24     vmovdqu     xmm1,xmmword ptr [rsp]
+  0000000000000766: 0F 38 CB 4C 24 70  sha256rnds2 xmm1,xmmword ptr [rsp+70h],xmm0
+  000000000000076C: C5 FA 7F 0C 24     vmovdqu     xmmword ptr [rsp],xmm1
+  0000000000000771: C5 FA 6F 4C 24 30  vmovdqu     xmm1,xmmword ptr [rsp+30h]
+  0000000000000777: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  000000000000077B: 0F 38 CB 4C 24 60  sha256rnds2 xmm1,xmmword ptr [rsp+60h],xmm0
+  0000000000000781: C5 FA 7F 4C 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm1
+  0000000000000787: C5 FA 6F 4C 24 40  vmovdqu     xmm1,xmmword ptr [rsp+40h]
+  000000000000078D: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  0000000000000791: 0F 38 CB 4C 24 50  sha256rnds2 xmm1,xmmword ptr [rsp+50h],xmm0
+  0000000000000797: C5 FA 7F 4C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm1
+  000000000000079D: C5 FA 6F 4C 24 20  vmovdqu     xmm1,xmmword ptr [rsp+20h]
+  00000000000007A3: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  00000000000007A7: 0F 38 CB 4C 24 10  sha256rnds2 xmm1,xmmword ptr [rsp+10h],xmm0
+  00000000000007AD: C5 F9 70 84 24 80  vpshufd     xmm0,xmmword ptr [rsp+80h],0Eh
+                    00 00 00 0E
+  00000000000007B7: C5 FA 7F 4C 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm1
+  00000000000007BD: C5 FA 6F 4C 24 70  vmovdqu     xmm1,xmmword ptr [rsp+70h]
+  00000000000007C3: 0F 38 CB 0C 24     sha256rnds2 xmm1,xmmword ptr [rsp],xmm0
+  00000000000007C8: C5 FA 7F 4C 24 70  vmovdqu     xmmword ptr [rsp+70h],xmm1
+  00000000000007CE: C5 FA 6F 4C 24 60  vmovdqu     xmm1,xmmword ptr [rsp+60h]
+  00000000000007D4: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  00000000000007D9: 0F 38 CB 4C 24 30  sha256rnds2 xmm1,xmmword ptr [rsp+30h],xmm0
+  00000000000007DF: C5 FA 7F 4C 24 60  vmovdqu     xmmword ptr [rsp+60h],xmm1
+  00000000000007E5: C5 FA 6F 4C 24 50  vmovdqu     xmm1,xmmword ptr [rsp+50h]
+  00000000000007EB: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  00000000000007F0: 0F 38 CB 4C 24 40  sha256rnds2 xmm1,xmmword ptr [rsp+40h],xmm0
+  00000000000007F6: C5 FA 7F 4C 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm1
+  00000000000007FC: C5 FA 6F 4C 24 10  vmovdqu     xmm1,xmmword ptr [rsp+10h]
+  0000000000000802: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  0000000000000807: 0F 38 CB 4C 24 20  sha256rnds2 xmm1,xmmword ptr [rsp+20h],xmm0
+  000000000000080D: C5 FA 7F 4C 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm1
+  0000000000000813: C5 FA 6F 8C 24 E0  vmovdqu     xmm1,xmmword ptr [rsp+0E0h]
+                    00 00 00
+  000000000000081C: C4 C3 71 0F C5 04  vpalignr    xmm0,xmm1,xmm13,4
+  0000000000000822: 41 0F 38 CC E9     sha256msg1  xmm5,xmm9
+  0000000000000827: C5 F9 FE D5        vpaddd      xmm2,xmm0,xmm5
+  000000000000082B: 0F 38 CD D1        sha256msg2  xmm2,xmm1
+  000000000000082F: C5 FA 7F 94 24 50  vmovdqu     xmmword ptr [rsp+150h],xmm2
+                    01 00 00
+  0000000000000838: C5 FA 7F A4 24 A0  vmovdqu     xmmword ptr [rsp+0A0h],xmm4
+                    00 00 00
+  0000000000000841: C5 FA 6F 2D 80 00  vmovdqu     xmm5,xmmword ptr [K256+80h]
+                    00 00
+  0000000000000849: C5 FA 6F 8C 24 D0  vmovdqu     xmm1,xmmword ptr [rsp+0D0h]
+                    00 00 00
+  0000000000000852: C4 C3 71 0F C6 04  vpalignr    xmm0,xmm1,xmm14,4
+  0000000000000858: 41 0F 38 CC FB     sha256msg1  xmm7,xmm11
+  000000000000085D: 45 0F 38 CC C4     sha256msg1  xmm8,xmm12
+  0000000000000862: 41 0F 38 CC F2     sha256msg1  xmm6,xmm10
+  0000000000000867: C5 F9 FE DE        vpaddd      xmm3,xmm0,xmm6
+  000000000000086B: C5 FA 6F 74 24 70  vmovdqu     xmm6,xmmword ptr [rsp+70h]
+  0000000000000871: 0F 38 CD D9        sha256msg2  xmm3,xmm1
+  0000000000000875: C5 FA 6F 8C 24 10  vmovdqu     xmm1,xmmword ptr [rsp+110h]
+                    01 00 00
+  000000000000087E: C4 C3 71 0F C7 04  vpalignr    xmm0,xmm1,xmm15,4
+  0000000000000884: C5 F9 FE E7        vpaddd      xmm4,xmm0,xmm7
+  0000000000000888: C5 FA 6F 3C 24     vmovdqu     xmm7,xmmword ptr [rsp]
+  000000000000088D: 0F 38 CD E1        sha256msg2  xmm4,xmm1
+  0000000000000891: C5 FA 6F 8C 24 C0  vmovdqu     xmm1,xmmword ptr [rsp+0C0h]
+                    00 00 00
+  000000000000089A: C4 E3 71 0F 84 24  vpalignr    xmm0,xmm1,xmmword ptr [rsp+90h],4
+                    90 00 00 00 04
+  00000000000008A5: C4 C1 79 FE C0     vpaddd      xmm0,xmm0,xmm8
+  00000000000008AA: C5 7A 6F 44 24 30  vmovdqu     xmm8,xmmword ptr [rsp+30h]
+  00000000000008B0: 0F 38 CD C1        sha256msg2  xmm0,xmm1
+  00000000000008B4: C5 FA 7F 84 24 F0  vmovdqu     xmmword ptr [rsp+0F0h],xmm0
+                    00 00 00
+  00000000000008BD: C5 D1 FE CA        vpaddd      xmm1,xmm5,xmm2
+  00000000000008C1: C5 D1 FE D3        vpaddd      xmm2,xmm5,xmm3
+  00000000000008C5: C5 FA 7F 9C 24 30  vmovdqu     xmmword ptr [rsp+130h],xmm3
+                    01 00 00
+  00000000000008CE: C5 D1 FE DC        vpaddd      xmm3,xmm5,xmm4
+  00000000000008D2: C5 FA 7F A4 24 60  vmovdqu     xmmword ptr [rsp+160h],xmm4
+                    01 00 00
+  00000000000008DB: C5 D1 FE E0        vpaddd      xmm4,xmm5,xmm0
+  00000000000008DF: C5 FA 6F 6C 24 40  vmovdqu     xmm5,xmmword ptr [rsp+40h]
+  00000000000008E5: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  00000000000008E9: 0F 38 CB FE        sha256rnds2 xmm7,xmm6,xmm0
+  00000000000008ED: C5 FA 7F 3C 24     vmovdqu     xmmword ptr [rsp],xmm7
+  00000000000008F2: C5 FA 6F 7C 24 60  vmovdqu     xmm7,xmmword ptr [rsp+60h]
+  00000000000008F8: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  00000000000008FC: 44 0F 38 CB C7     sha256rnds2 xmm8,xmm7,xmm0
+  0000000000000901: C5 7A 7F 44 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm8
+  0000000000000907: C5 7A 6F 44 24 50  vmovdqu     xmm8,xmmword ptr [rsp+50h]
+  000000000000090D: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  0000000000000911: 41 0F 38 CB E8     sha256rnds2 xmm5,xmm8,xmm0
+  0000000000000916: C5 FA 7F 6C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm5
+  000000000000091C: C5 FA 6F 6C 24 20  vmovdqu     xmm5,xmmword ptr [rsp+20h]
+  0000000000000922: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  0000000000000926: 0F 38 CB 6C 24 10  sha256rnds2 xmm5,xmmword ptr [rsp+10h],xmm0
+  000000000000092C: C5 F9 70 C1 0E     vpshufd     xmm0,xmm1,0Eh
+  0000000000000931: 0F 38 CB 34 24     sha256rnds2 xmm6,xmmword ptr [rsp],xmm0
+  0000000000000936: C5 FA 6F 4C 24 10  vmovdqu     xmm1,xmmword ptr [rsp+10h]
+  000000000000093C: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  0000000000000941: 0F 38 CB 7C 24 30  sha256rnds2 xmm7,xmmword ptr [rsp+30h],xmm0
+  0000000000000947: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  000000000000094C: 44 0F 38 CB 44 24  sha256rnds2 xmm8,xmmword ptr [rsp+40h],xmm0
+                    40
+  0000000000000953: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  0000000000000958: 0F 38 CB CD        sha256rnds2 xmm1,xmm5,xmm0
+  000000000000095C: C5 FA 7F 4C 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm1
+  0000000000000962: C5 FA 6F 8C 24 50  vmovdqu     xmm1,xmmword ptr [rsp+150h]
+                    01 00 00
+  000000000000096B: C4 E3 71 0F 84 24  vpalignr    xmm0,xmm1,xmmword ptr [rsp+0E0h],4
+                    E0 00 00 00 04
+  0000000000000976: 45 0F 38 CC CD     sha256msg1  xmm9,xmm13
+  000000000000097B: C4 C1 79 FE D1     vpaddd      xmm2,xmm0,xmm9
+  0000000000000980: C5 7A 6F 8C 24 C0  vmovdqu     xmm9,xmmword ptr [rsp+0C0h]
+                    00 00 00
+  0000000000000989: 0F 38 CD D1        sha256msg2  xmm2,xmm1
+  000000000000098D: C5 FA 6F 8C 24 30  vmovdqu     xmm1,xmmword ptr [rsp+130h]
+                    01 00 00
+  0000000000000996: C5 FA 7F 7C 24 60  vmovdqu     xmmword ptr [rsp+60h],xmm7
+  000000000000099C: C5 FA 6F BC 24 D0  vmovdqu     xmm7,xmmword ptr [rsp+0D0h]
+                    00 00 00
+  00000000000009A5: C4 E3 71 0F C7 04  vpalignr    xmm0,xmm1,xmm7,4
+  00000000000009AB: 45 0F 38 CC D6     sha256msg1  xmm10,xmm14
+  00000000000009B0: C4 C1 79 FE DA     vpaddd      xmm3,xmm0,xmm10
+  00000000000009B5: 0F 38 CD D9        sha256msg2  xmm3,xmm1
+  00000000000009B9: C5 FA 6F 8C 24 60  vmovdqu     xmm1,xmmword ptr [rsp+160h]
+                    01 00 00
+  00000000000009C2: C5 7A 7F 44 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm8
+  00000000000009C8: C5 7A 6F 84 24 10  vmovdqu     xmm8,xmmword ptr [rsp+110h]
+                    01 00 00
+  00000000000009D1: C4 C3 71 0F C0 04  vpalignr    xmm0,xmm1,xmm8,4
+  00000000000009D7: 45 0F 38 CC DF     sha256msg1  xmm11,xmm15
+  00000000000009DC: C4 C1 79 FE E3     vpaddd      xmm4,xmm0,xmm11
+  00000000000009E1: 0F 38 CD E1        sha256msg2  xmm4,xmm1
+  00000000000009E5: C5 FA 6F 8C 24 F0  vmovdqu     xmm1,xmmword ptr [rsp+0F0h]
+                    00 00 00
+  00000000000009EE: C5 FA 7F 6C 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm5
+  00000000000009F4: C5 FA 6F AC 24 90  vmovdqu     xmm5,xmmword ptr [rsp+90h]
+                    00 00 00
+  00000000000009FD: C4 C3 71 0F C1 04  vpalignr    xmm0,xmm1,xmm9,4
+  0000000000000A03: 44 0F 38 CC E5     sha256msg1  xmm12,xmm5
+  0000000000000A08: C4 C1 79 FE C4     vpaddd      xmm0,xmm0,xmm12
+  0000000000000A0D: C5 FA 7F 74 24 70  vmovdqu     xmmword ptr [rsp+70h],xmm6
+  0000000000000A13: C5 FA 7F 94 24 B0  vmovdqu     xmmword ptr [rsp+0B0h],xmm2
+                    00 00 00
+  0000000000000A1C: C5 FA 7F 9C 24 40  vmovdqu     xmmword ptr [rsp+140h],xmm3
+                    01 00 00
+  0000000000000A25: C5 FA 7F A4 24 A0  vmovdqu     xmmword ptr [rsp+0A0h],xmm4
+                    00 00 00
+  0000000000000A2E: C5 FA 6F 35 90 00  vmovdqu     xmm6,xmmword ptr [K256+90h]
+                    00 00
+  0000000000000A36: C5 7A 6F 54 24 70  vmovdqu     xmm10,xmmword ptr [rsp+70h]
+  0000000000000A3C: C5 7A 6F 1C 24     vmovdqu     xmm11,xmmword ptr [rsp]
+  0000000000000A41: C5 7A 6F 64 24 30  vmovdqu     xmm12,xmmword ptr [rsp+30h]
+  0000000000000A47: 0F 38 CD C1        sha256msg2  xmm0,xmm1
+  0000000000000A4B: C5 FA 7F 84 24 80  vmovdqu     xmmword ptr [rsp+80h],xmm0
+                    00 00 00
+  0000000000000A54: C5 C9 FE CA        vpaddd      xmm1,xmm6,xmm2
+  0000000000000A58: C5 C9 FE D3        vpaddd      xmm2,xmm6,xmm3
+  0000000000000A5C: C5 C9 FE DC        vpaddd      xmm3,xmm6,xmm4
+  0000000000000A60: C5 C9 FE E0        vpaddd      xmm4,xmm6,xmm0
+  0000000000000A64: C5 FA 6F 74 24 40  vmovdqu     xmm6,xmmword ptr [rsp+40h]
+  0000000000000A6A: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  0000000000000A6E: 45 0F 38 CB DA     sha256rnds2 xmm11,xmm10,xmm0
+  0000000000000A73: C5 7A 7F 1C 24     vmovdqu     xmmword ptr [rsp],xmm11
+  0000000000000A78: C5 7A 6F 5C 24 60  vmovdqu     xmm11,xmmword ptr [rsp+60h]
+  0000000000000A7E: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  0000000000000A82: 45 0F 38 CB E3     sha256rnds2 xmm12,xmm11,xmm0
+  0000000000000A87: C5 7A 7F 64 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm12
+  0000000000000A8D: C5 7A 6F 64 24 50  vmovdqu     xmm12,xmmword ptr [rsp+50h]
+  0000000000000A93: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  0000000000000A97: 41 0F 38 CB F4     sha256rnds2 xmm6,xmm12,xmm0
+  0000000000000A9C: C5 FA 7F 74 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm6
+  0000000000000AA2: C5 FA 6F 74 24 20  vmovdqu     xmm6,xmmword ptr [rsp+20h]
+  0000000000000AA8: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  0000000000000AAC: 0F 38 CB 74 24 10  sha256rnds2 xmm6,xmmword ptr [rsp+10h],xmm0
+  0000000000000AB2: C5 F9 70 C1 0E     vpshufd     xmm0,xmm1,0Eh
+  0000000000000AB7: 44 0F 38 CB 14 24  sha256rnds2 xmm10,xmmword ptr [rsp],xmm0
+  0000000000000ABD: C5 FA 6F 4C 24 10  vmovdqu     xmm1,xmmword ptr [rsp+10h]
+  0000000000000AC3: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  0000000000000AC8: 44 0F 38 CB 5C 24  sha256rnds2 xmm11,xmmword ptr [rsp+30h],xmm0
+                    30
+  0000000000000ACF: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  0000000000000AD4: 44 0F 38 CB 64 24  sha256rnds2 xmm12,xmmword ptr [rsp+40h],xmm0
+                    40
+  0000000000000ADB: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  0000000000000AE0: 0F 38 CB CE        sha256rnds2 xmm1,xmm6,xmm0
+  0000000000000AE4: C5 7A 7F 5C 24 60  vmovdqu     xmmword ptr [rsp+60h],xmm11
+  0000000000000AEA: C5 7A 6F 5C 24 30  vmovdqu     xmm11,xmmword ptr [rsp+30h]
+  0000000000000AF0: C5 FA 7F 4C 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm1
+  0000000000000AF6: C5 FA 6F 8C 24 B0  vmovdqu     xmm1,xmmword ptr [rsp+0B0h]
+                    00 00 00
+  0000000000000AFF: C4 E3 71 0F 84 24  vpalignr    xmm0,xmm1,xmmword ptr [rsp+150h],4
+                    50 01 00 00 04
+  0000000000000B0A: 44 0F 38 CC F7     sha256msg1  xmm14,xmm7
+  0000000000000B0F: 45 0F 38 CC F8     sha256msg1  xmm15,xmm8
+  0000000000000B14: 41 0F 38 CC E9     sha256msg1  xmm5,xmm9
+  0000000000000B19: C5 7A 7F 54 24 70  vmovdqu     xmmword ptr [rsp+70h],xmm10
+  0000000000000B1F: C5 7A 6F 14 24     vmovdqu     xmm10,xmmword ptr [rsp]
+  0000000000000B24: C5 FA 7F 74 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm6
+  0000000000000B2A: C5 FA 6F B4 24 E0  vmovdqu     xmm6,xmmword ptr [rsp+0E0h]
+                    00 00 00
+  0000000000000B33: 44 0F 38 CC EE     sha256msg1  xmm13,xmm6
+  0000000000000B38: C4 C1 79 FE D5     vpaddd      xmm2,xmm0,xmm13
+  0000000000000B3D: C5 7A 6F AC 24 40  vmovdqu     xmm13,xmmword ptr [rsp+140h]
+                    01 00 00
+  0000000000000B46: C4 E3 11 0F 84 24  vpalignr    xmm0,xmm13,xmmword ptr [rsp+130h],4
+                    30 01 00 00 04
+  0000000000000B51: C4 C1 79 FE DE     vpaddd      xmm3,xmm0,xmm14
+  0000000000000B56: C5 7A 6F B4 24 A0  vmovdqu     xmm14,xmmword ptr [rsp+0A0h]
+                    00 00 00
+  0000000000000B5F: C4 E3 09 0F 84 24  vpalignr    xmm0,xmm14,xmmword ptr [rsp+160h],4
+                    60 01 00 00 04
+  0000000000000B6A: C4 C1 79 FE E7     vpaddd      xmm4,xmm0,xmm15
+  0000000000000B6F: C5 7A 6F BC 24 80  vmovdqu     xmm15,xmmword ptr [rsp+80h]
+                    00 00 00
+  0000000000000B78: C4 E3 01 0F 84 24  vpalignr    xmm0,xmm15,xmmword ptr [rsp+0F0h],4
+                    F0 00 00 00 04
+  0000000000000B83: C5 F9 FE ED        vpaddd      xmm5,xmm0,xmm5
+  0000000000000B87: C5 FA 6F 05 A0 00  vmovdqu     xmm0,xmmword ptr [K256+0A0h]
+                    00 00
+  0000000000000B8F: 0F 38 CD D1        sha256msg2  xmm2,xmm1
+  0000000000000B93: C5 F9 FE CA        vpaddd      xmm1,xmm0,xmm2
+  0000000000000B97: 41 0F 38 CD DD     sha256msg2  xmm3,xmm13
+  0000000000000B9C: 41 0F 38 CD E6     sha256msg2  xmm4,xmm14
+  0000000000000BA1: 41 0F 38 CD EF     sha256msg2  xmm5,xmm15
+  0000000000000BA6: C5 FA 7F 94 24 10  vmovdqu     xmmword ptr [rsp+110h],xmm2
+                    01 00 00
+  0000000000000BAF: C5 F9 FE D3        vpaddd      xmm2,xmm0,xmm3
+  0000000000000BB3: C5 FA 7F 9C 24 20  vmovdqu     xmmword ptr [rsp+120h],xmm3
+                    01 00 00
+  0000000000000BBC: C5 F9 FE DC        vpaddd      xmm3,xmm0,xmm4
+  0000000000000BC0: C5 FA 7F A4 24 00  vmovdqu     xmmword ptr [rsp+100h],xmm4
+                    01 00 00
+  0000000000000BC9: C5 F9 FE E5        vpaddd      xmm4,xmm0,xmm5
+  0000000000000BCD: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  0000000000000BD1: 44 0F 38 CB 54 24  sha256rnds2 xmm10,xmmword ptr [rsp+70h],xmm0
+                    70
+  0000000000000BD8: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  0000000000000BDC: 44 0F 38 CB 5C 24  sha256rnds2 xmm11,xmmword ptr [rsp+60h],xmm0
+                    60
+  0000000000000BE3: C5 7A 7F 5C 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm11
+  0000000000000BE9: C5 7A 6F 5C 24 40  vmovdqu     xmm11,xmmword ptr [rsp+40h]
+  0000000000000BEF: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  0000000000000BF3: 45 0F 38 CB DC     sha256rnds2 xmm11,xmm12,xmm0
+  0000000000000BF8: C5 7A 7F 5C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm11
+  0000000000000BFE: C5 7A 7F 64 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm12
+  0000000000000C04: C5 FA 7F AC 24 C0  vmovdqu     xmmword ptr [rsp+0C0h],xmm5
+                    00 00 00
+  0000000000000C0D: C5 7A 7F 14 24     vmovdqu     xmmword ptr [rsp],xmm10
+  0000000000000C12: C5 7A 6F 64 24 20  vmovdqu     xmm12,xmmword ptr [rsp+20h]
+  0000000000000C18: 0F 38 CC B4 24 50  sha256msg1  xmm6,xmmword ptr [rsp+150h]
+                    01 00 00
+  0000000000000C21: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  0000000000000C25: 44 0F 38 CB 64 24  sha256rnds2 xmm12,xmmword ptr [rsp+10h],xmm0
+                    10
+  0000000000000C2C: C5 F9 70 C1 0E     vpshufd     xmm0,xmm1,0Eh
+  0000000000000C31: C5 FA 6F 4C 24 70  vmovdqu     xmm1,xmmword ptr [rsp+70h]
+  0000000000000C37: 41 0F 38 CB CA     sha256rnds2 xmm1,xmm10,xmm0
+  0000000000000C3C: C5 FA 7F 4C 24 70  vmovdqu     xmmword ptr [rsp+70h],xmm1
+  0000000000000C42: C5 FA 6F 4C 24 60  vmovdqu     xmm1,xmmword ptr [rsp+60h]
+  0000000000000C48: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  0000000000000C4D: 0F 38 CB 4C 24 30  sha256rnds2 xmm1,xmmword ptr [rsp+30h],xmm0
+  0000000000000C53: C5 FA 7F 4C 24 60  vmovdqu     xmmword ptr [rsp+60h],xmm1
+  0000000000000C59: C5 FA 6F 4C 24 50  vmovdqu     xmm1,xmmword ptr [rsp+50h]
+  0000000000000C5F: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  0000000000000C64: 41 0F 38 CB CB     sha256rnds2 xmm1,xmm11,xmm0
+  0000000000000C69: C5 7A 6F 9C 24 30  vmovdqu     xmm11,xmmword ptr [rsp+130h]
+                    01 00 00
+  0000000000000C72: C5 FA 7F 4C 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm1
+  0000000000000C78: C5 FA 6F 4C 24 10  vmovdqu     xmm1,xmmword ptr [rsp+10h]
+  0000000000000C7E: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  0000000000000C83: C5 FA 6F 25 B0 00  vmovdqu     xmm4,xmmword ptr [K256+0B0h]
+                    00 00
+  0000000000000C8B: 41 0F 38 CB CC     sha256rnds2 xmm1,xmm12,xmm0
+  0000000000000C90: C5 FA 7F 4C 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm1
+  0000000000000C96: C5 FA 6F 8C 24 10  vmovdqu     xmm1,xmmword ptr [rsp+110h]
+                    01 00 00
+  0000000000000C9F: C4 E3 71 0F 84 24  vpalignr    xmm0,xmm1,xmmword ptr [rsp+0B0h],4
+                    B0 00 00 00 04
+  0000000000000CAA: C5 F9 FE F6        vpaddd      xmm6,xmm0,xmm6
+  0000000000000CAE: 0F 38 CD F1        sha256msg2  xmm6,xmm1
+  0000000000000CB2: C5 FA 6F 8C 24 20  vmovdqu     xmm1,xmmword ptr [rsp+120h]
+                    01 00 00
+  0000000000000CBB: C4 C3 71 0F C5 04  vpalignr    xmm0,xmm1,xmm13,4
+  0000000000000CC1: C5 7A 7F 64 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm12
+  0000000000000CC7: C5 7A 6F A4 24 60  vmovdqu     xmm12,xmmword ptr [rsp+160h]
+                    01 00 00
+  0000000000000CD0: C4 41 7A 6F EA     vmovdqu     xmm13,xmm10
+  0000000000000CD5: C5 7A 6F 54 24 20  vmovdqu     xmm10,xmmword ptr [rsp+20h]
+  0000000000000CDB: 41 0F 38 CC FB     sha256msg1  xmm7,xmm11
+  0000000000000CE0: C5 F9 FE FF        vpaddd      xmm7,xmm0,xmm7
+  0000000000000CE4: 0F 38 CD F9        sha256msg2  xmm7,xmm1
+  0000000000000CE8: C5 FA 6F 8C 24 00  vmovdqu     xmm1,xmmword ptr [rsp+100h]
+                    01 00 00
+  0000000000000CF1: C4 C3 71 0F C6 04  vpalignr    xmm0,xmm1,xmm14,4
+  0000000000000CF7: C5 7A 6F 74 24 30  vmovdqu     xmm14,xmmword ptr [rsp+30h]
+  0000000000000CFD: C5 D9 FE D7        vpaddd      xmm2,xmm4,xmm7
+  0000000000000D01: 45 0F 38 CC C4     sha256msg1  xmm8,xmm12
+  0000000000000D06: C4 C1 79 FE D8     vpaddd      xmm3,xmm0,xmm8
+  0000000000000D0B: C4 C3 51 0F C7 04  vpalignr    xmm0,xmm5,xmm15,4
+  0000000000000D11: C5 7A 6F 7C 24 40  vmovdqu     xmm15,xmmword ptr [rsp+40h]
+  0000000000000D17: C5 FA 6F AC 24 F0  vmovdqu     xmm5,xmmword ptr [rsp+0F0h]
+                    00 00 00
+  0000000000000D20: 44 0F 38 CC CD     sha256msg1  xmm9,xmm5
+  0000000000000D25: C4 C1 79 FE C1     vpaddd      xmm0,xmm0,xmm9
+  0000000000000D2A: 0F 38 CD 84 24 C0  sha256msg2  xmm0,xmmword ptr [rsp+0C0h]
+                    00 00 00
+  0000000000000D33: C5 7A 6F 4C 24 70  vmovdqu     xmm9,xmmword ptr [rsp+70h]
+  0000000000000D39: C5 FA 7F 84 24 90  vmovdqu     xmmword ptr [rsp+90h],xmm0
+                    00 00 00
+  0000000000000D42: 0F 38 CD D9        sha256msg2  xmm3,xmm1
+  0000000000000D46: C5 D9 FE CE        vpaddd      xmm1,xmm4,xmm6
+  0000000000000D4A: C5 FA 7F 9C 24 E0  vmovdqu     xmmword ptr [rsp+0E0h],xmm3
+                    00 00 00
+  0000000000000D53: C5 D9 FE DB        vpaddd      xmm3,xmm4,xmm3
+  0000000000000D57: C5 D9 FE E0        vpaddd      xmm4,xmm4,xmm0
+  0000000000000D5B: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  0000000000000D5F: 45 0F 38 CB E9     sha256rnds2 xmm13,xmm9,xmm0
+  0000000000000D64: C5 7A 7F 2C 24     vmovdqu     xmmword ptr [rsp],xmm13
+  0000000000000D69: C5 7A 6F 6C 24 60  vmovdqu     xmm13,xmmword ptr [rsp+60h]
+  0000000000000D6F: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  0000000000000D73: 45 0F 38 CB F5     sha256rnds2 xmm14,xmm13,xmm0
+  0000000000000D78: C5 7A 7F 74 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm14
+  0000000000000D7E: C5 7A 6F 74 24 50  vmovdqu     xmm14,xmmword ptr [rsp+50h]
+  0000000000000D84: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  0000000000000D88: 45 0F 38 CB FE     sha256rnds2 xmm15,xmm14,xmm0
+  0000000000000D8D: C5 7A 7F 7C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm15
+  0000000000000D93: C5 7A 6F 7C 24 10  vmovdqu     xmm15,xmmword ptr [rsp+10h]
+  0000000000000D99: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  0000000000000D9D: 45 0F 38 CB D7     sha256rnds2 xmm10,xmm15,xmm0
+  0000000000000DA2: C5 F9 70 C1 0E     vpshufd     xmm0,xmm1,0Eh
+  0000000000000DA7: 44 0F 38 CB 0C 24  sha256rnds2 xmm9,xmmword ptr [rsp],xmm0
+  0000000000000DAD: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  0000000000000DB2: 44 0F 38 CB 6C 24  sha256rnds2 xmm13,xmmword ptr [rsp+30h],xmm0
+                    30
+  0000000000000DB9: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  0000000000000DBE: 44 0F 38 CB 74 24  sha256rnds2 xmm14,xmmword ptr [rsp+40h],xmm0
+                    40
+  0000000000000DC5: C5 7A 7F 74 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm14
+  0000000000000DCB: C5 FA 7F B4 24 D0  vmovdqu     xmmword ptr [rsp+0D0h],xmm6
+                    00 00 00
+  0000000000000DD4: C5 FA 7F BC 24 30  vmovdqu     xmmword ptr [rsp+130h],xmm7
+                    01 00 00
+  0000000000000DDD: C5 7A 7F 54 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm10
+  0000000000000DE3: C5 7A 7F 4C 24 70  vmovdqu     xmmword ptr [rsp+70h],xmm9
+  0000000000000DE9: C5 7A 7F 6C 24 60  vmovdqu     xmmword ptr [rsp+60h],xmm13
+  0000000000000DEF: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  0000000000000DF4: C5 FA 6F 8C 24 E0  vmovdqu     xmm1,xmmword ptr [rsp+0E0h]
+                    00 00 00
+  0000000000000DFD: 45 0F 38 CB FA     sha256rnds2 xmm15,xmm10,xmm0
+  0000000000000E02: C4 E3 49 0F 84 24  vpalignr    xmm0,xmm6,xmmword ptr [rsp+110h],4
+                    10 01 00 00 04
+  0000000000000E0D: C5 FA 6F B4 24 B0  vmovdqu     xmm6,xmmword ptr [rsp+0B0h]
+                    00 00 00
+  0000000000000E16: C5 7A 6F 94 24 50  vmovdqu     xmm10,xmmword ptr [rsp+150h]
+                    01 00 00
+  0000000000000E1F: C5 7A 7F 7C 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm15
+  0000000000000E25: 44 0F 38 CC D6     sha256msg1  xmm10,xmm6
+  0000000000000E2A: C4 41 79 FE EA     vpaddd      xmm13,xmm0,xmm10
+  0000000000000E2F: C4 E3 41 0F 84 24  vpalignr    xmm0,xmm7,xmmword ptr [rsp+120h],4
+                    20 01 00 00 04
+  0000000000000E3A: 44 0F 38 CD AC 24  sha256msg2  xmm13,xmmword ptr [rsp+0D0h]
+                    D0 00 00 00
+  0000000000000E44: C5 FA 6F BC 24 40  vmovdqu     xmm7,xmmword ptr [rsp+140h]
+                    01 00 00
+  0000000000000E4D: 44 0F 38 CC DF     sha256msg1  xmm11,xmm7
+  0000000000000E52: C4 41 79 FE F3     vpaddd      xmm14,xmm0,xmm11
+  0000000000000E57: C4 E3 71 0F 84 24  vpalignr    xmm0,xmm1,xmmword ptr [rsp+100h],4
+                    00 01 00 00 04
+  0000000000000E62: 44 0F 38 CD B4 24  sha256msg2  xmm14,xmmword ptr [rsp+130h]
+                    30 01 00 00
+  0000000000000E6C: C5 7A 6F 9C 24 A0  vmovdqu     xmm11,xmmword ptr [rsp+0A0h]
+                    00 00 00
+  0000000000000E75: 45 0F 38 CC E3     sha256msg1  xmm12,xmm11
+  0000000000000E7A: C4 41 79 FE FC     vpaddd      xmm15,xmm0,xmm12
+  0000000000000E7F: C5 7A 6F A4 24 80  vmovdqu     xmm12,xmmword ptr [rsp+80h]
+                    00 00 00
+  0000000000000E88: 44 0F 38 CD F9     sha256msg2  xmm15,xmm1
+  0000000000000E8D: C5 FA 6F 8C 24 90  vmovdqu     xmm1,xmmword ptr [rsp+90h]
+                    00 00 00
+  0000000000000E96: C4 E3 71 0F 84 24  vpalignr    xmm0,xmm1,xmmword ptr [rsp+0C0h],4
+                    C0 00 00 00 04
+  0000000000000EA1: C5 7A 7F BC 24 B0  vmovdqu     xmmword ptr [rsp+0B0h],xmm15
+                    00 00 00
+  0000000000000EAA: 41 0F 38 CC EC     sha256msg1  xmm5,xmm12
+  0000000000000EAF: C5 79 FE C5        vpaddd      xmm8,xmm0,xmm5
+  0000000000000EB3: C5 FA 6F 05 C0 00  vmovdqu     xmm0,xmmword ptr [K256+0C0h]
+                    00 00
+  0000000000000EBB: C4 C1 79 FE DF     vpaddd      xmm3,xmm0,xmm15
+  0000000000000EC0: C5 7A 6F 7C 24 40  vmovdqu     xmm15,xmmword ptr [rsp+40h]
+  0000000000000EC6: 44 0F 38 CD C1     sha256msg2  xmm8,xmm1
+  0000000000000ECB: C4 C1 79 FE E0     vpaddd      xmm4,xmm0,xmm8
+  0000000000000ED0: C4 C1 79 FE CD     vpaddd      xmm1,xmm0,xmm13
+  0000000000000ED5: C4 C1 79 FE D6     vpaddd      xmm2,xmm0,xmm14
+  0000000000000EDA: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  0000000000000EDE: C5 7A 7F 84 24 F0  vmovdqu     xmmword ptr [rsp+0F0h],xmm8
+                    00 00 00
+  0000000000000EE7: C5 7A 6F 04 24     vmovdqu     xmm8,xmmword ptr [rsp]
+  0000000000000EEC: C4 C1 7A 6F E9     vmovdqu     xmm5,xmm9
+  0000000000000EF1: 44 0F 38 CB C5     sha256rnds2 xmm8,xmm5,xmm0
+  0000000000000EF6: C5 7A 7F 04 24     vmovdqu     xmmword ptr [rsp],xmm8
+  0000000000000EFB: C5 7A 6F 44 24 30  vmovdqu     xmm8,xmmword ptr [rsp+30h]
+  0000000000000F01: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  0000000000000F05: 44 0F 38 CB 44 24  sha256rnds2 xmm8,xmmword ptr [rsp+60h],xmm0
+                    60
+  0000000000000F0C: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  0000000000000F10: 44 0F 38 CB 7C 24  sha256rnds2 xmm15,xmmword ptr [rsp+50h],xmm0
+                    50
+  0000000000000F17: C5 7A 7F 7C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm15
+  0000000000000F1D: C5 7A 6F 7C 24 20  vmovdqu     xmm15,xmmword ptr [rsp+20h]
+  0000000000000F23: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  0000000000000F27: 44 0F 38 CB 7C 24  sha256rnds2 xmm15,xmmword ptr [rsp+10h],xmm0
+                    10
+  0000000000000F2E: C5 F9 70 C1 0E     vpshufd     xmm0,xmm1,0Eh
+  0000000000000F33: 0F 38 CB 2C 24     sha256rnds2 xmm5,xmmword ptr [rsp],xmm0
+  0000000000000F38: C5 FA 6F 4C 24 60  vmovdqu     xmm1,xmmword ptr [rsp+60h]
+  0000000000000F3E: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  0000000000000F43: 41 0F 38 CB C8     sha256rnds2 xmm1,xmm8,xmm0
+  0000000000000F48: C5 FA 7F 4C 24 60  vmovdqu     xmmword ptr [rsp+60h],xmm1
+  0000000000000F4E: C5 FA 6F 4C 24 50  vmovdqu     xmm1,xmmword ptr [rsp+50h]
+  0000000000000F54: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  0000000000000F59: 0F 38 CB 4C 24 40  sha256rnds2 xmm1,xmmword ptr [rsp+40h],xmm0
+  0000000000000F5F: C5 FA 7F 4C 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm1
+  0000000000000F65: C5 FA 6F 4C 24 10  vmovdqu     xmm1,xmmword ptr [rsp+10h]
+  0000000000000F6B: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  0000000000000F70: 41 0F 38 CB CF     sha256rnds2 xmm1,xmm15,xmm0
+  0000000000000F75: C4 E3 11 0F 84 24  vpalignr    xmm0,xmm13,xmmword ptr [rsp+0D0h],4
+                    D0 00 00 00 04
+  0000000000000F80: C5 FA 7F 6C 24 70  vmovdqu     xmmword ptr [rsp+70h],xmm5
+  0000000000000F86: C5 FA 6F AC 24 10  vmovdqu     xmm5,xmmword ptr [rsp+110h]
+                    01 00 00
+  0000000000000F8F: 0F 38 CC F5        sha256msg1  xmm6,xmm5
+  0000000000000F93: C5 79 FE CE        vpaddd      xmm9,xmm0,xmm6
+  0000000000000F97: C4 E3 09 0F 84 24  vpalignr    xmm0,xmm14,xmmword ptr [rsp+130h],4
+                    30 01 00 00 04
+  0000000000000FA2: C5 FA 6F B4 24 20  vmovdqu     xmm6,xmmword ptr [rsp+120h]
+                    01 00 00
+  0000000000000FAB: 0F 38 CC FE        sha256msg1  xmm7,xmm6
+  0000000000000FAF: C5 79 FE D7        vpaddd      xmm10,xmm0,xmm7
+  0000000000000FB3: C5 FA 6F BC 24 00  vmovdqu     xmm7,xmmword ptr [rsp+100h]
+                    01 00 00
+  0000000000000FBC: C5 7A 7F 7C 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm15
+  0000000000000FC2: C5 7A 6F BC 24 B0  vmovdqu     xmm15,xmmword ptr [rsp+0B0h]
+                    00 00 00
+  0000000000000FCB: C4 E3 01 0F 84 24  vpalignr    xmm0,xmm15,xmmword ptr [rsp+0E0h],4
+                    E0 00 00 00 04
+  0000000000000FD6: 44 0F 38 CC DF     sha256msg1  xmm11,xmm7
+  0000000000000FDB: C4 41 79 FE DB     vpaddd      xmm11,xmm0,xmm11
+  0000000000000FE0: C5 7A 7F AC 24 60  vmovdqu     xmmword ptr [rsp+160h],xmm13
+                    01 00 00
+  0000000000000FE9: C5 7A 7F B4 24 40  vmovdqu     xmmword ptr [rsp+140h],xmm14
+                    01 00 00
+  0000000000000FF2: C5 7A 7F 44 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm8
+  0000000000000FF8: C5 FA 7F 4C 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm1
+  0000000000000FFE: 45 0F 38 CD CD     sha256msg2  xmm9,xmm13
+  0000000000001003: 45 0F 38 CD D6     sha256msg2  xmm10,xmm14
+  0000000000001008: C5 7A 6F 84 24 F0  vmovdqu     xmm8,xmmword ptr [rsp+0F0h]
+                    00 00 00
+  0000000000001011: C4 E3 39 0F 84 24  vpalignr    xmm0,xmm8,xmmword ptr [rsp+90h],4
+                    90 00 00 00 04
+  000000000000101C: C5 7A 6F 74 24 20  vmovdqu     xmm14,xmmword ptr [rsp+20h]
+  0000000000001022: 44 0F 38 CC A4 24  sha256msg1  xmm12,xmmword ptr [rsp+0C0h]
+                    C0 00 00 00
+  000000000000102C: 0F 38 CC AC 24 D0  sha256msg1  xmm5,xmmword ptr [rsp+0D0h]
+                    00 00 00
+  0000000000001035: 0F 38 CC B4 24 30  sha256msg1  xmm6,xmmword ptr [rsp+130h]
+                    01 00 00
+  000000000000103E: 0F 38 CC BC 24 E0  sha256msg1  xmm7,xmmword ptr [rsp+0E0h]
+                    00 00 00
+  0000000000001047: C4 41 79 FE E4     vpaddd      xmm12,xmm0,xmm12
+  000000000000104C: C5 FA 6F 05 D0 00  vmovdqu     xmm0,xmmword ptr [K256+0D0h]
+                    00 00
+  0000000000001054: C4 C1 79 FE C9     vpaddd      xmm1,xmm0,xmm9
+  0000000000001059: C4 C1 79 FE D2     vpaddd      xmm2,xmm0,xmm10
+  000000000000105E: 45 0F 38 CD DF     sha256msg2  xmm11,xmm15
+  0000000000001063: C5 7A 6F 7C 24 30  vmovdqu     xmm15,xmmword ptr [rsp+30h]
+  0000000000001069: C4 C1 79 FE DB     vpaddd      xmm3,xmm0,xmm11
+  000000000000106E: 45 0F 38 CD E0     sha256msg2  xmm12,xmm8
+  0000000000001073: C5 7A 6F 04 24     vmovdqu     xmm8,xmmword ptr [rsp]
+  0000000000001078: C4 C1 79 FE E4     vpaddd      xmm4,xmm0,xmm12
+  000000000000107D: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  0000000000001081: 44 0F 38 CB 44 24  sha256rnds2 xmm8,xmmword ptr [rsp+70h],xmm0
+                    70
+  0000000000001088: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  000000000000108C: 44 0F 38 CB 7C 24  sha256rnds2 xmm15,xmmword ptr [rsp+60h],xmm0
+                    60
+  0000000000001093: C5 7A 7F 7C 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm15
+  0000000000001099: C5 7A 6F 7C 24 40  vmovdqu     xmm15,xmmword ptr [rsp+40h]
+  000000000000109F: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  00000000000010A3: 44 0F 38 CB 7C 24  sha256rnds2 xmm15,xmmword ptr [rsp+50h],xmm0
+                    50
+  00000000000010AA: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  00000000000010AE: 44 0F 38 CB 74 24  sha256rnds2 xmm14,xmmword ptr [rsp+10h],xmm0
+                    10
+  00000000000010B5: C5 F9 70 C1 0E     vpshufd     xmm0,xmm1,0Eh
+  00000000000010BA: C5 FA 6F 4C 24 70  vmovdqu     xmm1,xmmword ptr [rsp+70h]
+  00000000000010C0: 41 0F 38 CB C8     sha256rnds2 xmm1,xmm8,xmm0
+  00000000000010C5: C5 FA 7F 4C 24 70  vmovdqu     xmmword ptr [rsp+70h],xmm1
+  00000000000010CB: C5 FA 6F 4C 24 60  vmovdqu     xmm1,xmmword ptr [rsp+60h]
+  00000000000010D1: C5 7A 7F 74 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm14
+  00000000000010D7: C5 7A 7F 04 24     vmovdqu     xmmword ptr [rsp],xmm8
+  00000000000010DC: C5 7A 7F 7C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm15
+  00000000000010E2: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  00000000000010E7: 0F 38 CB 4C 24 30  sha256rnds2 xmm1,xmmword ptr [rsp+30h],xmm0
+  00000000000010ED: C5 FA 7F 4C 24 60  vmovdqu     xmmword ptr [rsp+60h],xmm1
+  00000000000010F3: C5 FA 6F 4C 24 50  vmovdqu     xmm1,xmmword ptr [rsp+50h]
+  00000000000010F9: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  00000000000010FE: 41 0F 38 CB CF     sha256rnds2 xmm1,xmm15,xmm0
+  0000000000001103: C5 7A 6F 3C 24     vmovdqu     xmm15,xmmword ptr [rsp]
+  0000000000001108: C5 FA 7F 4C 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm1
+  000000000000110E: C5 FA 6F 4C 24 10  vmovdqu     xmm1,xmmword ptr [rsp+10h]
+  0000000000001114: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  0000000000001119: 41 0F 38 CB CE     sha256rnds2 xmm1,xmm14,xmm0
+  000000000000111E: C5 7A 6F 74 24 30  vmovdqu     xmm14,xmmword ptr [rsp+30h]
+  0000000000001124: C4 C3 31 0F C5 04  vpalignr    xmm0,xmm9,xmm13,4
+  000000000000112A: C5 7A 6F 6C 24 20  vmovdqu     xmm13,xmmword ptr [rsp+20h]
+  0000000000001130: C5 F9 FE ED        vpaddd      xmm5,xmm0,xmm5
+  0000000000001134: C4 E3 29 0F 84 24  vpalignr    xmm0,xmm10,xmmword ptr [rsp+140h],4
+                    40 01 00 00 04
+  000000000000113F: C5 F9 FE F6        vpaddd      xmm6,xmm0,xmm6
+  0000000000001143: C4 E3 21 0F 84 24  vpalignr    xmm0,xmm11,xmmword ptr [rsp+0B0h],4
+                    B0 00 00 00 04
+  000000000000114E: C5 F9 FE FF        vpaddd      xmm7,xmm0,xmm7
+  0000000000001152: C4 E3 19 0F 84 24  vpalignr    xmm0,xmm12,xmmword ptr [rsp+0F0h],4
+                    F0 00 00 00 04
+  000000000000115D: C5 FA 7F 4C 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm1
+  0000000000001163: C5 FA 6F 8C 24 C0  vmovdqu     xmm1,xmmword ptr [rsp+0C0h]
+                    00 00 00
+  000000000000116C: 0F 38 CC 8C 24 90  sha256msg1  xmm1,xmmword ptr [rsp+90h]
+                    00 00 00
+  0000000000001175: C5 79 FE C1        vpaddd      xmm8,xmm0,xmm1
+  0000000000001179: C5 FA 6F 05 E0 00  vmovdqu     xmm0,xmmword ptr [K256+0E0h]
+                    00 00
+  0000000000001181: 41 0F 38 CD E9     sha256msg2  xmm5,xmm9
+  0000000000001186: C5 F9 FE CD        vpaddd      xmm1,xmm0,xmm5
+  000000000000118A: 45 0F 38 CD C4     sha256msg2  xmm8,xmm12
+  000000000000118F: C4 C1 79 FE E0     vpaddd      xmm4,xmm0,xmm8
+  0000000000001194: 41 0F 38 CD F2     sha256msg2  xmm6,xmm10
+  0000000000001199: C5 F9 FE D6        vpaddd      xmm2,xmm0,xmm6
+  000000000000119D: 41 0F 38 CD FB     sha256msg2  xmm7,xmm11
+  00000000000011A2: C5 F9 FE DF        vpaddd      xmm3,xmm0,xmm7
+  00000000000011A6: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  00000000000011AA: 44 0F 38 CB 7C 24  sha256rnds2 xmm15,xmmword ptr [rsp+70h],xmm0
+                    70
+  00000000000011B1: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  00000000000011B5: 44 0F 38 CB 74 24  sha256rnds2 xmm14,xmmword ptr [rsp+60h],xmm0
+                    60
+  00000000000011BC: C5 7A 7F 74 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm14
+  00000000000011C2: C5 7A 6F 74 24 40  vmovdqu     xmm14,xmmword ptr [rsp+40h]
+  00000000000011C8: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  00000000000011CC: 44 0F 38 CB 74 24  sha256rnds2 xmm14,xmmword ptr [rsp+50h],xmm0
+                    50
+  00000000000011D3: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  00000000000011D7: 44 0F 38 CB 6C 24  sha256rnds2 xmm13,xmmword ptr [rsp+10h],xmm0
+                    10
+  00000000000011DE: C5 7A 7F 6C 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm13
+  00000000000011E4: C5 7A 7F 3C 24     vmovdqu     xmmword ptr [rsp],xmm15
+  00000000000011E9: C5 7A 7F 74 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm14
+  00000000000011EF: C5 F9 70 C1 0E     vpshufd     xmm0,xmm1,0Eh
+  00000000000011F4: C5 FA 6F 4C 24 70  vmovdqu     xmm1,xmmword ptr [rsp+70h]
+  00000000000011FA: 41 0F 38 CB CF     sha256rnds2 xmm1,xmm15,xmm0
+  00000000000011FF: C5 FA 7F 4C 24 70  vmovdqu     xmmword ptr [rsp+70h],xmm1
+  0000000000001205: C5 FA 6F 4C 24 60  vmovdqu     xmm1,xmmword ptr [rsp+60h]
+  000000000000120B: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  0000000000001210: 0F 38 CB 4C 24 30  sha256rnds2 xmm1,xmmword ptr [rsp+30h],xmm0
+  0000000000001216: C5 FA 7F 4C 24 60  vmovdqu     xmmword ptr [rsp+60h],xmm1
+  000000000000121C: C5 FA 6F 4C 24 50  vmovdqu     xmm1,xmmword ptr [rsp+50h]
+  0000000000001222: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  0000000000001227: 41 0F 38 CB CE     sha256rnds2 xmm1,xmm14,xmm0
+  000000000000122C: C5 FA 7F 4C 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm1
+  0000000000001232: C5 FA 6F 4C 24 10  vmovdqu     xmm1,xmmword ptr [rsp+10h]
+  0000000000001238: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  000000000000123D: 41 0F 38 CB CD     sha256rnds2 xmm1,xmm13,xmm0
+  0000000000001242: C5 FA 7F 4C 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm1
+  0000000000001248: C5 FA 6F 8C 24 D0  vmovdqu     xmm1,xmmword ptr [rsp+0D0h]
+                    00 00 00
+  0000000000001251: 0F 38 CC 8C 24 60  sha256msg1  xmm1,xmmword ptr [rsp+160h]
+                    01 00 00
+  000000000000125A: C4 C3 51 0F C1 04  vpalignr    xmm0,xmm5,xmm9,4
+  0000000000001260: C5 7A 6F 4C 24 50  vmovdqu     xmm9,xmmword ptr [rsp+50h]
+  0000000000001266: C5 F9 FE C9        vpaddd      xmm1,xmm0,xmm1
+  000000000000126A: 0F 38 CD CD        sha256msg2  xmm1,xmm5
+  000000000000126E: C5 FA 6F 2D F0 00  vmovdqu     xmm5,xmmword ptr [K256+0F0h]
+                    00 00
+  0000000000001276: C5 F1 FE E5        vpaddd      xmm4,xmm1,xmm5
+  000000000000127A: C5 FA 6F 8C 24 30  vmovdqu     xmm1,xmmword ptr [rsp+130h]
+                    01 00 00
+  0000000000001283: 0F 38 CC 8C 24 40  sha256msg1  xmm1,xmmword ptr [rsp+140h]
+                    01 00 00
+  000000000000128C: C4 C3 49 0F C2 04  vpalignr    xmm0,xmm6,xmm10,4
+  0000000000001292: C5 7A 6F 54 24 10  vmovdqu     xmm10,xmmword ptr [rsp+10h]
+  0000000000001298: C5 F9 FE C9        vpaddd      xmm1,xmm0,xmm1
+  000000000000129C: 0F 38 CD CE        sha256msg2  xmm1,xmm6
+  00000000000012A0: C5 F1 FE DD        vpaddd      xmm3,xmm1,xmm5
+  00000000000012A4: C5 FA 6F 8C 24 E0  vmovdqu     xmm1,xmmword ptr [rsp+0E0h]
+                    00 00 00
+  00000000000012AD: 0F 38 CC 8C 24 B0  sha256msg1  xmm1,xmmword ptr [rsp+0B0h]
+                    00 00 00
+  00000000000012B6: C4 C3 41 0F C3 04  vpalignr    xmm0,xmm7,xmm11,4
+  00000000000012BC: C5 7A 6F 5C 24 30  vmovdqu     xmm11,xmmword ptr [rsp+30h]
+  00000000000012C2: C5 F9 FE C9        vpaddd      xmm1,xmm0,xmm1
+  00000000000012C6: 0F 38 CD CF        sha256msg2  xmm1,xmm7
+  00000000000012CA: C5 F1 FE D5        vpaddd      xmm2,xmm1,xmm5
+  00000000000012CE: C5 FA 6F 8C 24 90  vmovdqu     xmm1,xmmword ptr [rsp+90h]
+                    00 00 00
+  00000000000012D7: 0F 38 CC 8C 24 F0  sha256msg1  xmm1,xmmword ptr [rsp+0F0h]
+                    00 00 00
+  00000000000012E0: C4 C3 39 0F C4 04  vpalignr    xmm0,xmm8,xmm12,4
+  00000000000012E6: C5 F9 FE C9        vpaddd      xmm1,xmm0,xmm1
+  00000000000012EA: 41 0F 38 CD C8     sha256msg2  xmm1,xmm8
+  00000000000012EF: C5 7A 6F 44 24 60  vmovdqu     xmm8,xmmword ptr [rsp+60h]
+  00000000000012F5: C5 F1 FE CD        vpaddd      xmm1,xmm1,xmm5
+  00000000000012F9: C5 FA 6F 6C 24 70  vmovdqu     xmm5,xmmword ptr [rsp+70h]
+  00000000000012FF: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  0000000000001303: C4 C1 7A 6F F7     vmovdqu     xmm6,xmm15
+  0000000000001308: C5 7A 6F BC 24 80  vmovdqu     xmm15,xmmword ptr [rsp+180h]
+                    01 00 00
+  0000000000001311: 0F 38 CB F5        sha256rnds2 xmm6,xmm5,xmm0
+  0000000000001315: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  0000000000001319: 45 0F 38 CB D8     sha256rnds2 xmm11,xmm8,xmm0
+  000000000000131E: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  0000000000001322: C4 41 7A 6F E6     vmovdqu     xmm12,xmm14
+  0000000000001327: C5 7A 6F B4 24 70  vmovdqu     xmm14,xmmword ptr [rsp+170h]
+                    01 00 00
+  0000000000001330: 45 0F 38 CB E1     sha256rnds2 xmm12,xmm9,xmm0
+  0000000000001335: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  0000000000001339: 45 0F 38 CB EA     sha256rnds2 xmm13,xmm10,xmm0
+  000000000000133E: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  0000000000001343: 0F 38 CB EE        sha256rnds2 xmm5,xmm6,xmm0
+  0000000000001347: C4 C1 51 FE FE     vpaddd      xmm7,xmm5,xmm14
+  000000000000134C: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  0000000000001351: 45 0F 38 CB C3     sha256rnds2 xmm8,xmm11,xmm0
+  0000000000001356: C4 C1 39 FE EE     vpaddd      xmm5,xmm8,xmm14
+  000000000000135B: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  0000000000001360: 45 0F 38 CB CC     sha256rnds2 xmm9,xmm12,xmm0
+  0000000000001365: C5 F9 70 C1 0E     vpshufd     xmm0,xmm1,0Eh
+  000000000000136A: 45 0F 38 CB D5     sha256rnds2 xmm10,xmm13,xmm0
+  000000000000136F: C4 C1 49 FE F7     vpaddd      xmm6,xmm6,xmm15
+  0000000000001374: C4 C1 21 FE E7     vpaddd      xmm4,xmm11,xmm15
+  0000000000001379: C4 C1 31 FE DE     vpaddd      xmm3,xmm9,xmm14
+  000000000000137E: C4 C1 29 FE CE     vpaddd      xmm1,xmm10,xmm14
+  0000000000001383: C4 C1 19 FE D7     vpaddd      xmm2,xmm12,xmm15
+  0000000000001388: C5 40 C6 C6 BB     vshufps     xmm8,xmm7,xmm6,0BBh
+  000000000000138D: C5 40 C6 CE 11     vshufps     xmm9,xmm7,xmm6,11h
+  0000000000001392: C4 C1 11 FE C7     vpaddd      xmm0,xmm13,xmm15
+  0000000000001397: C5 50 C6 D4 11     vshufps     xmm10,xmm5,xmm4,11h
+  000000000000139C: C5 D0 C6 F4 BB     vshufps     xmm6,xmm5,xmm4,0BBh
+  00000000000013A1: C5 E0 C6 EA BB     vshufps     xmm5,xmm3,xmm2,0BBh
+  00000000000013A6: C5 F0 C6 F8 BB     vshufps     xmm7,xmm1,xmm0,0BBh
+  00000000000013AB: C5 60 C6 DA 11     vshufps     xmm11,xmm3,xmm2,11h
+  00000000000013B0: C5 7A 6F 2D 00 00  vmovdqu     xmm13,xmmword ptr [__xmm@6a09e667bb67ae85510e527f9b05688c]
+                    00 00
+  00000000000013B8: C5 7A 6F 35 00 00  vmovdqu     xmm14,xmmword ptr [__xmm@3c6ef372a54ff53a1f83d9ab5be0cd19]
+                    00 00
+  00000000000013C0: C5 70 C6 E0 11     vshufps     xmm12,xmm1,xmm0,11h
+  00000000000013C5: C5 FA 6F 05 00 00  vmovdqu     xmm0,xmmword ptr [K256]
+                    00 00
+  00000000000013CD: C5 C1 FE E0        vpaddd      xmm4,xmm7,xmm0
+  00000000000013D1: C5 B9 FE D0        vpaddd      xmm2,xmm8,xmm0
+  00000000000013D5: C5 C9 FE C8        vpaddd      xmm1,xmm6,xmm0
+  00000000000013D9: C5 D1 FE D8        vpaddd      xmm3,xmm5,xmm0
+  00000000000013DD: C4 41 7A 6F FE     vmovdqu     xmm15,xmm14
+  00000000000013E2: C5 7A 7F 34 24     vmovdqu     xmmword ptr [rsp],xmm14
+  00000000000013E7: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  00000000000013EB: 44 0F 38 CB 3D 00  sha256rnds2 xmm15,xmmword ptr [__xmm@6a09e667bb67ae85510e527f9b05688c],xmm0
+                    00 00 00
+  00000000000013F4: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  00000000000013F8: 44 0F 38 CB 35 00  sha256rnds2 xmm14,xmmword ptr [__xmm@6a09e667bb67ae85510e527f9b05688c],xmm0
+                    00 00 00
+  0000000000001401: C5 7A 7F 34 24     vmovdqu     xmmword ptr [rsp],xmm14
+  0000000000001406: C5 7A 6F 35 00 00  vmovdqu     xmm14,xmmword ptr [__xmm@3c6ef372a54ff53a1f83d9ab5be0cd19]
+                    00 00
+  000000000000140E: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  0000000000001412: C5 7A 7F 74 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm14
+  0000000000001418: 45 0F 38 CB F5     sha256rnds2 xmm14,xmm13,xmm0
+  000000000000141D: C5 7A 7F 74 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm14
+  0000000000001423: C5 7A 6F 35 00 00  vmovdqu     xmm14,xmmword ptr [__xmm@3c6ef372a54ff53a1f83d9ab5be0cd19]
+                    00 00
+  000000000000142B: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  000000000000142F: 45 0F 38 CB F5     sha256rnds2 xmm14,xmm13,xmm0
+  0000000000001434: C5 7A 7F 74 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm14
+  000000000000143A: C4 41 7A 6F F5     vmovdqu     xmm14,xmm13
+  000000000000143F: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  0000000000001444: 45 0F 38 CB F7     sha256rnds2 xmm14,xmm15,xmm0
+  0000000000001449: C5 F9 70 C1 0E     vpshufd     xmm0,xmm1,0Eh
+  000000000000144E: C4 C1 7A 6F CD     vmovdqu     xmm1,xmm13
+  0000000000001453: C5 7A 7F 7C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm15
+  0000000000001459: C4 41 7A 6F FD     vmovdqu     xmm15,xmm13
+  000000000000145E: 44 0F 38 CB 3C 24  sha256rnds2 xmm15,xmmword ptr [rsp],xmm0
+  0000000000001464: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  0000000000001469: 0F 38 CB 4C 24 30  sha256rnds2 xmm1,xmmword ptr [rsp+30h],xmm0
+  000000000000146F: C5 FA 7F 4C 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm1
+  0000000000001475: C4 C1 7A 6F CD     vmovdqu     xmm1,xmm13
+  000000000000147A: C5 7A 6F 6C 24 40  vmovdqu     xmm13,xmmword ptr [rsp+40h]
+  0000000000001480: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  0000000000001485: 0F 38 CB 4C 24 10  sha256rnds2 xmm1,xmmword ptr [rsp+10h],xmm0
+  000000000000148B: C5 FA 6F 05 10 00  vmovdqu     xmm0,xmmword ptr [K256+10h]
+                    00 00
+  0000000000001493: C4 C1 79 FE DB     vpaddd      xmm3,xmm0,xmm11
+  0000000000001498: C4 C1 79 FE D2     vpaddd      xmm2,xmm0,xmm10
+  000000000000149D: C4 C1 79 FE E4     vpaddd      xmm4,xmm0,xmm12
+  00000000000014A2: C5 FA 7F 9C 24 80  vmovdqu     xmmword ptr [rsp+80h],xmm3
+                    00 00 00
+  00000000000014AB: C5 FA 7F 4C 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm1
+  00000000000014B1: C4 C1 79 FE C9     vpaddd      xmm1,xmm0,xmm9
+  00000000000014B6: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  00000000000014BA: 45 0F 38 CB EE     sha256rnds2 xmm13,xmm14,xmm0
+  00000000000014BF: C5 7A 7F 6C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm13
+  00000000000014C5: C5 7A 6F 2C 24     vmovdqu     xmm13,xmmword ptr [rsp]
+  00000000000014CA: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  00000000000014CE: 45 0F 38 CB EF     sha256rnds2 xmm13,xmm15,xmm0
+  00000000000014D3: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  00000000000014D7: C5 FA 6F 5C 24 30  vmovdqu     xmm3,xmmword ptr [rsp+30h]
+  00000000000014DD: C5 7A 7F 2C 24     vmovdqu     xmmword ptr [rsp],xmm13
+  00000000000014E2: C5 7A 6F 6C 24 50  vmovdqu     xmm13,xmmword ptr [rsp+50h]
+  00000000000014E8: 41 0F 38 CB DD     sha256rnds2 xmm3,xmm13,xmm0
+  00000000000014ED: C5 FA 7F 5C 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm3
+  00000000000014F3: C5 FA 6F 5C 24 10  vmovdqu     xmm3,xmmword ptr [rsp+10h]
+  00000000000014F9: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  00000000000014FD: 0F 38 CB 5C 24 20  sha256rnds2 xmm3,xmmword ptr [rsp+20h],xmm0
+  0000000000001503: C5 F9 70 C1 0E     vpshufd     xmm0,xmm1,0Eh
+  0000000000001508: 44 0F 38 CB 74 24  sha256rnds2 xmm14,xmmword ptr [rsp+40h],xmm0
+                    40
+  000000000000150F: C5 FA 6F 4C 24 20  vmovdqu     xmm1,xmmword ptr [rsp+20h]
+  0000000000001515: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  000000000000151A: 44 0F 38 CB 3C 24  sha256rnds2 xmm15,xmmword ptr [rsp],xmm0
+  0000000000001520: C5 F9 70 84 24 80  vpshufd     xmm0,xmmword ptr [rsp+80h],0Eh
+                    00 00 00 0E
+  000000000000152A: 44 0F 38 CB 6C 24  sha256rnds2 xmm13,xmmword ptr [rsp+30h],xmm0
+                    30
+  0000000000001531: C5 FA 6F 54 24 40  vmovdqu     xmm2,xmmword ptr [rsp+40h]
+  0000000000001537: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  000000000000153C: C5 FA 6F 64 24 30  vmovdqu     xmm4,xmmword ptr [rsp+30h]
+  0000000000001542: 0F 38 CB CB        sha256rnds2 xmm1,xmm3,xmm0
+  0000000000001546: C5 FA 6F 05 00 00  vmovdqu     xmm0,xmmword ptr [__xmm@00000000000000000000000080000000]
+                    00 00
+  000000000000154E: C5 F9 FE 05 20 00  vpaddd      xmm0,xmm0,xmmword ptr [K256+20h]
+                    00 00
+  0000000000001556: C5 FA 7F 5C 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm3
+  000000000000155C: C5 FA 6F 1C 24     vmovdqu     xmm3,xmmword ptr [rsp]
+  0000000000001561: C5 FA 7F BC 24 A0  vmovdqu     xmmword ptr [rsp+0A0h],xmm7
+                    00 00 00
+  000000000000156A: C5 FA 6F 7C 24 10  vmovdqu     xmm7,xmmword ptr [rsp+10h]
+  0000000000001570: 41 0F 38 CB D6     sha256rnds2 xmm2,xmm14,xmm0
+  0000000000001575: 41 0F 38 CB DF     sha256rnds2 xmm3,xmm15,xmm0
+  000000000000157A: 41 0F 38 CB E5     sha256rnds2 xmm4,xmm13,xmm0
+  000000000000157F: 0F 38 CB F9        sha256rnds2 xmm7,xmm1,xmm0
+  0000000000001583: C5 F9 70 C0 0E     vpshufd     xmm0,xmm0,0Eh
+  0000000000001588: 0F 38 CB CF        sha256rnds2 xmm1,xmm7,xmm0
+  000000000000158C: 44 0F 38 CB F2     sha256rnds2 xmm14,xmm2,xmm0
+  0000000000001591: 44 0F 38 CB FB     sha256rnds2 xmm15,xmm3,xmm0
+  0000000000001596: 44 0F 38 CB EC     sha256rnds2 xmm13,xmm4,xmm0
+  000000000000159B: C5 FA 6F 05 00 00  vmovdqu     xmm0,xmmword ptr [__xmm@00000100000000000000000000000000]
+                    00 00
+  00000000000015A3: C5 F9 FE 05 30 00  vpaddd      xmm0,xmm0,xmmword ptr [K256+30h]
+                    00 00
+  00000000000015AB: 0F 38 CB F9        sha256rnds2 xmm7,xmm1,xmm0
+  00000000000015AF: 41 0F 38 CB D6     sha256rnds2 xmm2,xmm14,xmm0
+  00000000000015B4: 41 0F 38 CB DF     sha256rnds2 xmm3,xmm15,xmm0
+  00000000000015B9: 41 0F 38 CB E5     sha256rnds2 xmm4,xmm13,xmm0
+  00000000000015BE: C5 F9 70 C0 0E     vpshufd     xmm0,xmm0,0Eh
+  00000000000015C3: 0F 38 CB CF        sha256rnds2 xmm1,xmm7,xmm0
+  00000000000015C7: 44 0F 38 CB F2     sha256rnds2 xmm14,xmm2,xmm0
+  00000000000015CC: 44 0F 38 CB FB     sha256rnds2 xmm15,xmm3,xmm0
+  00000000000015D1: 44 0F 38 CB EC     sha256rnds2 xmm13,xmm4,xmm0
+  00000000000015D6: C5 FA 6F 05 00 00  vmovdqu     xmm0,xmmword ptr [__xmm@00000100000000000000000000000000]
+                    00 00
+  00000000000015DE: C5 FA 7F 4C 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm1
+  00000000000015E4: C5 FA 6F 8C 24 90  vmovdqu     xmm1,xmmword ptr [rsp+190h]
+                    01 00 00
+  00000000000015ED: C5 FA 7F 7C 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm7
+  00000000000015F3: C5 FA 6F BC 24 A0  vmovdqu     xmm7,xmmword ptr [rsp+0A0h]
+                    00 00 00
+  00000000000015FC: 45 0F 38 CC C1     sha256msg1  xmm8,xmm9
+  0000000000001601: C5 39 FE C1        vpaddd      xmm8,xmm8,xmm1
+  0000000000001605: 44 0F 38 CD C0     sha256msg2  xmm8,xmm0
+  000000000000160A: 41 0F 38 CC F2     sha256msg1  xmm6,xmm10
+  000000000000160F: C5 C9 FE F1        vpaddd      xmm6,xmm6,xmm1
+  0000000000001613: 0F 38 CD F0        sha256msg2  xmm6,xmm0
+  0000000000001617: C5 FA 7F 54 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm2
+  000000000000161D: 41 0F 38 CC EB     sha256msg1  xmm5,xmm11
+  0000000000001622: C5 D1 FE E9        vpaddd      xmm5,xmm5,xmm1
+  0000000000001626: 0F 38 CD E8        sha256msg2  xmm5,xmm0
+  000000000000162A: C5 FA 7F 1C 24     vmovdqu     xmmword ptr [rsp],xmm3
+  000000000000162F: C5 FA 7F 64 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm4
+  0000000000001635: 41 0F 38 CC FC     sha256msg1  xmm7,xmm12
+  000000000000163A: C5 C1 FE F9        vpaddd      xmm7,xmm7,xmm1
+  000000000000163E: 0F 38 CD F8        sha256msg2  xmm7,xmm0
+  0000000000001642: C5 FA 6F 05 40 00  vmovdqu     xmm0,xmmword ptr [K256+40h]
+                    00 00
+  000000000000164A: C4 C1 79 FE C8     vpaddd      xmm1,xmm0,xmm8
+  000000000000164F: C5 F9 FE D6        vpaddd      xmm2,xmm0,xmm6
+  0000000000001653: C5 FA 7F 8C 24 80  vmovdqu     xmmword ptr [rsp+80h],xmm1
+                    00 00 00
+  000000000000165C: C5 F9 FE DD        vpaddd      xmm3,xmm0,xmm5
+  0000000000001660: C5 F9 FE E7        vpaddd      xmm4,xmm0,xmm7
+  0000000000001664: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  0000000000001668: C5 FA 6F 4C 24 40  vmovdqu     xmm1,xmmword ptr [rsp+40h]
+  000000000000166E: 41 0F 38 CB CE     sha256rnds2 xmm1,xmm14,xmm0
+  0000000000001673: C5 FA 7F 4C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm1
+  0000000000001679: C5 FA 6F 0C 24     vmovdqu     xmm1,xmmword ptr [rsp]
+  000000000000167E: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  0000000000001682: 41 0F 38 CB CF     sha256rnds2 xmm1,xmm15,xmm0
+  0000000000001687: C5 FA 7F 0C 24     vmovdqu     xmmword ptr [rsp],xmm1
+  000000000000168C: C5 FA 6F 4C 24 30  vmovdqu     xmm1,xmmword ptr [rsp+30h]
+  0000000000001692: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  0000000000001696: 41 0F 38 CB CD     sha256rnds2 xmm1,xmm13,xmm0
+  000000000000169B: C5 FA 7F 4C 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm1
+  00000000000016A1: C5 FA 6F 4C 24 10  vmovdqu     xmm1,xmmword ptr [rsp+10h]
+  00000000000016A7: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  00000000000016AB: 0F 38 CB 4C 24 20  sha256rnds2 xmm1,xmmword ptr [rsp+20h],xmm0
+  00000000000016B1: C5 F9 70 84 24 80  vpshufd     xmm0,xmmword ptr [rsp+80h],0Eh
+                    00 00 00 0E
+  00000000000016BB: 44 0F 38 CB 74 24  sha256rnds2 xmm14,xmmword ptr [rsp+40h],xmm0
+                    40
+  00000000000016C2: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  00000000000016C7: 44 0F 38 CB 3C 24  sha256rnds2 xmm15,xmmword ptr [rsp],xmm0
+  00000000000016CD: C5 FA 6F 15 00 00  vmovdqu     xmm2,xmmword ptr [__xmm@00000100000000000000000000000000]
+                    00 00
+  00000000000016D5: C5 FA 7F 4C 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm1
+  00000000000016DB: C5 FA 6F 4C 24 20  vmovdqu     xmm1,xmmword ptr [rsp+20h]
+  00000000000016E1: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  00000000000016E6: 44 0F 38 CB 6C 24  sha256rnds2 xmm13,xmmword ptr [rsp+30h],xmm0
+                    30
+  00000000000016ED: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  00000000000016F2: 0F 38 CB 4C 24 10  sha256rnds2 xmm1,xmmword ptr [rsp+10h],xmm0
+  00000000000016F8: C4 E3 39 0F C2 04  vpalignr    xmm0,xmm8,xmm2,4
+  00000000000016FE: C5 FA 7F 4C 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm1
+  0000000000001704: C5 FA 6F 0D 00 00  vmovdqu     xmm1,xmmword ptr [__xmm@00000000000000000000000080000000]
+                    00 00
+  000000000000170C: 44 0F 38 CC C9     sha256msg1  xmm9,xmm1
+  0000000000001711: C4 41 79 FE C9     vpaddd      xmm9,xmm0,xmm9
+  0000000000001716: C4 E3 49 0F C2 04  vpalignr    xmm0,xmm6,xmm2,4
+  000000000000171C: 44 0F 38 CC D1     sha256msg1  xmm10,xmm1
+  0000000000001721: C4 41 79 FE D2     vpaddd      xmm10,xmm0,xmm10
+  0000000000001726: 44 0F 38 CD D6     sha256msg2  xmm10,xmm6
+  000000000000172B: 45 0F 38 CD C8     sha256msg2  xmm9,xmm8
+  0000000000001730: C4 E3 51 0F C2 04  vpalignr    xmm0,xmm5,xmm2,4
+  0000000000001736: 44 0F 38 CC D9     sha256msg1  xmm11,xmm1
+  000000000000173B: 44 0F 38 CC E1     sha256msg1  xmm12,xmm1
+  0000000000001740: C4 41 79 FE DB     vpaddd      xmm11,xmm0,xmm11
+  0000000000001745: C4 E3 41 0F C2 04  vpalignr    xmm0,xmm7,xmm2,4
+  000000000000174B: C4 41 79 FE E4     vpaddd      xmm12,xmm0,xmm12
+  0000000000001750: C5 FA 6F 05 50 00  vmovdqu     xmm0,xmmword ptr [K256+50h]
+                    00 00
+  0000000000001758: C4 C1 79 FE C9     vpaddd      xmm1,xmm0,xmm9
+  000000000000175D: C5 FA 7F 8C 24 80  vmovdqu     xmmword ptr [rsp+80h],xmm1
+                    00 00 00
+  0000000000001766: C4 C1 79 FE D2     vpaddd      xmm2,xmm0,xmm10
+  000000000000176B: 44 0F 38 CD E7     sha256msg2  xmm12,xmm7
+  0000000000001770: C4 C1 79 FE E4     vpaddd      xmm4,xmm0,xmm12
+  0000000000001775: 44 0F 38 CD DD     sha256msg2  xmm11,xmm5
+  000000000000177A: C4 C1 79 FE DB     vpaddd      xmm3,xmm0,xmm11
+  000000000000177F: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  0000000000001783: C5 FA 6F 4C 24 40  vmovdqu     xmm1,xmmword ptr [rsp+40h]
+  0000000000001789: 41 0F 38 CB CE     sha256rnds2 xmm1,xmm14,xmm0
+  000000000000178E: C5 FA 7F 4C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm1
+  0000000000001794: C5 FA 6F 0C 24     vmovdqu     xmm1,xmmword ptr [rsp]
+  0000000000001799: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  000000000000179D: 41 0F 38 CB CF     sha256rnds2 xmm1,xmm15,xmm0
+  00000000000017A2: C5 FA 7F 0C 24     vmovdqu     xmmword ptr [rsp],xmm1
+  00000000000017A7: C5 FA 6F 4C 24 30  vmovdqu     xmm1,xmmword ptr [rsp+30h]
+  00000000000017AD: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  00000000000017B1: 41 0F 38 CB CD     sha256rnds2 xmm1,xmm13,xmm0
+  00000000000017B6: C5 FA 7F 4C 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm1
+  00000000000017BC: C5 FA 6F 4C 24 10  vmovdqu     xmm1,xmmword ptr [rsp+10h]
+  00000000000017C2: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  00000000000017C6: 0F 38 CB 4C 24 20  sha256rnds2 xmm1,xmmword ptr [rsp+20h],xmm0
+  00000000000017CC: C5 F9 70 84 24 80  vpshufd     xmm0,xmmword ptr [rsp+80h],0Eh
+                    00 00 00 0E
+  00000000000017D6: 44 0F 38 CB 74 24  sha256rnds2 xmm14,xmmword ptr [rsp+40h],xmm0
+                    40
+  00000000000017DD: C5 FA 7F 4C 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm1
+  00000000000017E3: C5 FA 6F 4C 24 20  vmovdqu     xmm1,xmmword ptr [rsp+20h]
+  00000000000017E9: C5 7A 7F 74 24 70  vmovdqu     xmmword ptr [rsp+70h],xmm14
+  00000000000017EF: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  00000000000017F4: 44 0F 38 CB 3C 24  sha256rnds2 xmm15,xmmword ptr [rsp],xmm0
+  00000000000017FA: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  00000000000017FF: 44 0F 38 CB 6C 24  sha256rnds2 xmm13,xmmword ptr [rsp+30h],xmm0
+                    30
+  0000000000001806: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  000000000000180B: 0F 38 CB 4C 24 10  sha256rnds2 xmm1,xmmword ptr [rsp+10h],xmm0
+  0000000000001811: C5 FA 6F 25 60 00  vmovdqu     xmm4,xmmword ptr [K256+60h]
+                    00 00
+  0000000000001819: C5 FA 7F 4C 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm1
+  000000000000181F: C5 7A 7F 6C 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm13
+  0000000000001825: C5 7A 7F 7C 24 60  vmovdqu     xmmword ptr [rsp+60h],xmm15
+  000000000000182B: C4 C3 31 0F C0 04  vpalignr    xmm0,xmm9,xmm8,4
+  0000000000001831: C5 79 FE AC 24 A0  vpaddd      xmm13,xmm0,xmmword ptr [rsp+1A0h]
+                    01 00 00
+  000000000000183A: C4 E3 29 0F C6 04  vpalignr    xmm0,xmm10,xmm6,4
+  0000000000001840: C5 79 FE B4 24 B0  vpaddd      xmm14,xmm0,xmmword ptr [rsp+1B0h]
+                    01 00 00
+  0000000000001849: C4 E3 21 0F C5 04  vpalignr    xmm0,xmm11,xmm5,4
+  000000000000184F: C5 79 FE BC 24 C0  vpaddd      xmm15,xmm0,xmmword ptr [rsp+1C0h]
+                    01 00 00
+  0000000000001858: C4 E3 19 0F C7 04  vpalignr    xmm0,xmm12,xmm7,4
+  000000000000185E: C5 F9 FE 84 24 D0  vpaddd      xmm0,xmm0,xmmword ptr [rsp+1D0h]
+                    01 00 00
+  0000000000001867: 41 0F 38 CD C4     sha256msg2  xmm0,xmm12
+  000000000000186C: C5 FA 7F 84 24 C0  vmovdqu     xmmword ptr [rsp+0C0h],xmm0
+                    00 00 00
+  0000000000001875: 45 0F 38 CD E9     sha256msg2  xmm13,xmm9
+  000000000000187A: C4 C1 59 FE CD     vpaddd      xmm1,xmm4,xmm13
+  000000000000187F: C5 FA 7F 8C 24 80  vmovdqu     xmmword ptr [rsp+80h],xmm1
+                    00 00 00
+  0000000000001888: 45 0F 38 CD F2     sha256msg2  xmm14,xmm10
+  000000000000188D: C4 C1 59 FE D6     vpaddd      xmm2,xmm4,xmm14
+  0000000000001892: 45 0F 38 CD FB     sha256msg2  xmm15,xmm11
+  0000000000001897: C4 C1 59 FE DF     vpaddd      xmm3,xmm4,xmm15
+  000000000000189C: C5 D9 FE E0        vpaddd      xmm4,xmm4,xmm0
+  00000000000018A0: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  00000000000018A4: C5 FA 6F 4C 24 40  vmovdqu     xmm1,xmmword ptr [rsp+40h]
+  00000000000018AA: 0F 38 CB 4C 24 70  sha256rnds2 xmm1,xmmword ptr [rsp+70h],xmm0
+  00000000000018B0: C5 FA 7F 4C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm1
+  00000000000018B6: C5 FA 6F 0C 24     vmovdqu     xmm1,xmmword ptr [rsp]
+  00000000000018BB: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  00000000000018BF: 0F 38 CB 4C 24 60  sha256rnds2 xmm1,xmmword ptr [rsp+60h],xmm0
+  00000000000018C5: C5 FA 7F 0C 24     vmovdqu     xmmword ptr [rsp],xmm1
+  00000000000018CA: C5 FA 6F 4C 24 30  vmovdqu     xmm1,xmmword ptr [rsp+30h]
+  00000000000018D0: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  00000000000018D4: 0F 38 CB 4C 24 50  sha256rnds2 xmm1,xmmword ptr [rsp+50h],xmm0
+  00000000000018DA: C5 FA 7F 4C 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm1
+  00000000000018E0: C5 FA 6F 4C 24 10  vmovdqu     xmm1,xmmword ptr [rsp+10h]
+  00000000000018E6: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  00000000000018EA: 0F 38 CB 4C 24 20  sha256rnds2 xmm1,xmmword ptr [rsp+20h],xmm0
+  00000000000018F0: C5 F9 70 84 24 80  vpshufd     xmm0,xmmword ptr [rsp+80h],0Eh
+                    00 00 00 0E
+  00000000000018FA: C5 FA 7F 4C 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm1
+  0000000000001900: C5 FA 6F 4C 24 70  vmovdqu     xmm1,xmmword ptr [rsp+70h]
+  0000000000001906: 0F 38 CB 4C 24 40  sha256rnds2 xmm1,xmmword ptr [rsp+40h],xmm0
+  000000000000190C: C5 FA 7F 4C 24 70  vmovdqu     xmmword ptr [rsp+70h],xmm1
+  0000000000001912: C5 FA 7F A4 24 A0  vmovdqu     xmmword ptr [rsp+0A0h],xmm4
+                    00 00 00
+  000000000000191B: C5 FA 6F 4C 24 60  vmovdqu     xmm1,xmmword ptr [rsp+60h]
+  0000000000001921: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  0000000000001926: 0F 38 CB 0C 24     sha256rnds2 xmm1,xmmword ptr [rsp],xmm0
+  000000000000192B: C5 FA 6F 15 00 00  vmovdqu     xmm2,xmmword ptr [__xmm@00000100000000000000000000000000]
+                    00 00
+  0000000000001933: C5 FA 7F 4C 24 60  vmovdqu     xmmword ptr [rsp+60h],xmm1
+  0000000000001939: C5 FA 6F 4C 24 50  vmovdqu     xmm1,xmmword ptr [rsp+50h]
+  000000000000193F: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  0000000000001944: 0F 38 CB 4C 24 30  sha256rnds2 xmm1,xmmword ptr [rsp+30h],xmm0
+  000000000000194A: C5 FA 7F 4C 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm1
+  0000000000001950: C5 FA 6F 4C 24 20  vmovdqu     xmm1,xmmword ptr [rsp+20h]
+  0000000000001956: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  000000000000195B: 0F 38 CB 4C 24 10  sha256rnds2 xmm1,xmmword ptr [rsp+10h],xmm0
+  0000000000001961: C5 FA 7F 4C 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm1
+  0000000000001967: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  000000000000196B: 41 0F 38 CC C0     sha256msg1  xmm0,xmm8
+  0000000000001970: C4 C3 11 0F C9 04  vpalignr    xmm1,xmm13,xmm9,4
+  0000000000001976: C5 F1 FE D8        vpaddd      xmm3,xmm1,xmm0
+  000000000000197A: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  000000000000197E: 0F 38 CC C6        sha256msg1  xmm0,xmm6
+  0000000000001982: 41 0F 38 CD DD     sha256msg2  xmm3,xmm13
+  0000000000001987: C4 C3 09 0F CA 04  vpalignr    xmm1,xmm14,xmm10,4
+  000000000000198D: C5 F1 FE E0        vpaddd      xmm4,xmm1,xmm0
+  0000000000001991: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  0000000000001995: C5 FA 6F 94 24 C0  vmovdqu     xmm2,xmmword ptr [rsp+0C0h]
+                    00 00 00
+  000000000000199E: 0F 38 CC C5        sha256msg1  xmm0,xmm5
+  00000000000019A2: 41 0F 38 CD E6     sha256msg2  xmm4,xmm14
+  00000000000019A7: C4 C3 01 0F CB 04  vpalignr    xmm1,xmm15,xmm11,4
+  00000000000019AD: C5 F1 FE C0        vpaddd      xmm0,xmm1,xmm0
+  00000000000019B1: 41 0F 38 CD C7     sha256msg2  xmm0,xmm15
+  00000000000019B6: C5 FA 7F 84 24 D0  vmovdqu     xmmword ptr [rsp+0D0h],xmm0
+                    00 00 00
+  00000000000019BF: C5 FA 6F 05 00 00  vmovdqu     xmm0,xmmword ptr [__xmm@00000100000000000000000000000000]
+                    00 00
+  00000000000019C7: 0F 38 CC C7        sha256msg1  xmm0,xmm7
+  00000000000019CB: C4 C3 69 0F CC 04  vpalignr    xmm1,xmm2,xmm12,4
+  00000000000019D1: C5 F1 FE C0        vpaddd      xmm0,xmm1,xmm0
+  00000000000019D5: C5 E1 FE 0D 70 00  vpaddd      xmm1,xmm3,xmmword ptr [K256+70h]
+                    00 00
+  00000000000019DD: C5 FA 7F 8C 24 40  vmovdqu     xmmword ptr [rsp+140h],xmm1
+                    01 00 00
+  00000000000019E6: 0F 38 CD C2        sha256msg2  xmm0,xmm2
+  00000000000019EA: C5 D9 FE 15 70 00  vpaddd      xmm2,xmm4,xmmword ptr [K256+70h]
+                    00 00
+  00000000000019F2: C5 FA 7F 84 24 A0  vmovdqu     xmmword ptr [rsp+0A0h],xmm0
+                    00 00 00
+  00000000000019FB: C5 FA 7F A4 24 80  vmovdqu     xmmword ptr [rsp+80h],xmm4
+                    00 00 00
+  0000000000001A04: C5 FA 6F 25 70 00  vmovdqu     xmm4,xmmword ptr [K256+70h]
+                    00 00
+  0000000000001A0C: C5 FA 7F 9C 24 90  vmovdqu     xmmword ptr [rsp+90h],xmm3
+                    00 00 00
+  0000000000001A15: C5 D9 FE 9C 24 D0  vpaddd      xmm3,xmm4,xmmword ptr [rsp+0D0h]
+                    00 00 00
+  0000000000001A1E: C5 D9 FE E0        vpaddd      xmm4,xmm4,xmm0
+  0000000000001A22: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  0000000000001A26: C5 FA 6F 4C 24 40  vmovdqu     xmm1,xmmword ptr [rsp+40h]
+  0000000000001A2C: 0F 38 CB 4C 24 70  sha256rnds2 xmm1,xmmword ptr [rsp+70h],xmm0
+  0000000000001A32: C5 FA 7F 4C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm1
+  0000000000001A38: C5 FA 6F 0C 24     vmovdqu     xmm1,xmmword ptr [rsp]
+  0000000000001A3D: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  0000000000001A41: 0F 38 CB 4C 24 60  sha256rnds2 xmm1,xmmword ptr [rsp+60h],xmm0
+  0000000000001A47: C5 FA 7F 0C 24     vmovdqu     xmmword ptr [rsp],xmm1
+  0000000000001A4C: C5 FA 6F 4C 24 30  vmovdqu     xmm1,xmmword ptr [rsp+30h]
+  0000000000001A52: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  0000000000001A56: 0F 38 CB 4C 24 50  sha256rnds2 xmm1,xmmword ptr [rsp+50h],xmm0
+  0000000000001A5C: C5 FA 7F 4C 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm1
+  0000000000001A62: C5 FA 6F 4C 24 10  vmovdqu     xmm1,xmmword ptr [rsp+10h]
+  0000000000001A68: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  0000000000001A6C: 0F 38 CB 4C 24 20  sha256rnds2 xmm1,xmmword ptr [rsp+20h],xmm0
+  0000000000001A72: C5 F9 70 84 24 40  vpshufd     xmm0,xmmword ptr [rsp+140h],0Eh
+                    01 00 00 0E
+  0000000000001A7C: C5 FA 7F 4C 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm1
+  0000000000001A82: C5 FA 6F 4C 24 70  vmovdqu     xmm1,xmmword ptr [rsp+70h]
+  0000000000001A88: 0F 38 CB 4C 24 40  sha256rnds2 xmm1,xmmword ptr [rsp+40h],xmm0
+  0000000000001A8E: C5 FA 7F 4C 24 70  vmovdqu     xmmword ptr [rsp+70h],xmm1
+  0000000000001A94: C5 FA 6F 4C 24 60  vmovdqu     xmm1,xmmword ptr [rsp+60h]
+  0000000000001A9A: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  0000000000001A9F: 0F 38 CB 0C 24     sha256rnds2 xmm1,xmmword ptr [rsp],xmm0
+  0000000000001AA4: C5 FA 7F 4C 24 60  vmovdqu     xmmword ptr [rsp+60h],xmm1
+  0000000000001AAA: C5 FA 6F 4C 24 50  vmovdqu     xmm1,xmmword ptr [rsp+50h]
+  0000000000001AB0: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  0000000000001AB5: 0F 38 CB 4C 24 30  sha256rnds2 xmm1,xmmword ptr [rsp+30h],xmm0
+  0000000000001ABB: C5 FA 7F 4C 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm1
+  0000000000001AC1: C5 FA 6F 4C 24 20  vmovdqu     xmm1,xmmword ptr [rsp+20h]
+  0000000000001AC7: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  0000000000001ACC: 0F 38 CB 4C 24 10  sha256rnds2 xmm1,xmmword ptr [rsp+10h],xmm0
+  0000000000001AD2: C5 FA 6F 84 24 90  vmovdqu     xmm0,xmmword ptr [rsp+90h]
+                    00 00 00
+  0000000000001ADB: C4 C3 79 0F C5 04  vpalignr    xmm0,xmm0,xmm13,4
+  0000000000001AE1: 45 0F 38 CC C1     sha256msg1  xmm8,xmm9
+  0000000000001AE6: C4 C1 79 FE D0     vpaddd      xmm2,xmm0,xmm8
+  0000000000001AEB: C5 FA 7F A4 24 00  vmovdqu     xmmword ptr [rsp+100h],xmm4
+                    01 00 00
+  0000000000001AF4: C5 FA 7F 4C 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm1
+  0000000000001AFA: 0F 38 CD 94 24 90  sha256msg2  xmm2,xmmword ptr [rsp+90h]
+                    00 00 00
+  0000000000001B03: C5 FA 6F 8C 24 D0  vmovdqu     xmm1,xmmword ptr [rsp+0D0h]
+                    00 00 00
+  0000000000001B0C: C5 FA 6F 84 24 80  vmovdqu     xmm0,xmmword ptr [rsp+80h]
+                    00 00 00
+  0000000000001B15: C5 7A 6F 44 24 30  vmovdqu     xmm8,xmmword ptr [rsp+30h]
+  0000000000001B1B: C4 C3 79 0F C6 04  vpalignr    xmm0,xmm0,xmm14,4
+  0000000000001B21: 41 0F 38 CC EB     sha256msg1  xmm5,xmm11
+  0000000000001B26: 41 0F 38 CC FC     sha256msg1  xmm7,xmm12
+  0000000000001B2B: C5 FA 7F 94 24 E0  vmovdqu     xmmword ptr [rsp+0E0h],xmm2
+                    00 00 00
+  0000000000001B34: 41 0F 38 CC F2     sha256msg1  xmm6,xmm10
+  0000000000001B39: C5 F9 FE DE        vpaddd      xmm3,xmm0,xmm6
+  0000000000001B3D: C5 FA 6F B4 24 80  vmovdqu     xmm6,xmmword ptr [rsp+80h]
+                    00 00 00
+  0000000000001B46: C4 C3 71 0F C7 04  vpalignr    xmm0,xmm1,xmm15,4
+  0000000000001B4C: C5 F9 FE E5        vpaddd      xmm4,xmm0,xmm5
+  0000000000001B50: C5 FA 6F 2D 80 00  vmovdqu     xmm5,xmmword ptr [K256+80h]
+                    00 00
+  0000000000001B58: 0F 38 CD E1        sha256msg2  xmm4,xmm1
+  0000000000001B5C: C5 FA 6F 8C 24 A0  vmovdqu     xmm1,xmmword ptr [rsp+0A0h]
+                    00 00 00
+  0000000000001B65: C4 E3 71 0F 84 24  vpalignr    xmm0,xmm1,xmmword ptr [rsp+0C0h],4
+                    C0 00 00 00 04
+  0000000000001B70: C5 F9 FE C7        vpaddd      xmm0,xmm0,xmm7
+  0000000000001B74: C5 FA 6F 7C 24 70  vmovdqu     xmm7,xmmword ptr [rsp+70h]
+  0000000000001B7A: 0F 38 CD C1        sha256msg2  xmm0,xmm1
+  0000000000001B7E: C5 FA 7F 84 24 B0  vmovdqu     xmmword ptr [rsp+0B0h],xmm0
+                    00 00 00
+  0000000000001B87: C5 D1 FE CA        vpaddd      xmm1,xmm5,xmm2
+  0000000000001B8B: 0F 38 CD DE        sha256msg2  xmm3,xmm6
+  0000000000001B8F: C5 D1 FE D3        vpaddd      xmm2,xmm5,xmm3
+  0000000000001B93: C5 FA 7F 9C 24 00  vmovdqu     xmmword ptr [rsp+100h],xmm3
+                    01 00 00
+  0000000000001B9C: C5 D1 FE DC        vpaddd      xmm3,xmm5,xmm4
+  0000000000001BA0: C5 FA 7F A4 24 20  vmovdqu     xmmword ptr [rsp+120h],xmm4
+                    01 00 00
+  0000000000001BA9: C5 D1 FE E0        vpaddd      xmm4,xmm5,xmm0
+  0000000000001BAD: C5 FA 6F 6C 24 40  vmovdqu     xmm5,xmmword ptr [rsp+40h]
+  0000000000001BB3: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  0000000000001BB7: 0F 38 CB EF        sha256rnds2 xmm5,xmm7,xmm0
+  0000000000001BBB: C5 FA 7F 6C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm5
+  0000000000001BC1: C5 FA 6F 2C 24     vmovdqu     xmm5,xmmword ptr [rsp]
+  0000000000001BC6: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  0000000000001BCA: 0F 38 CB 6C 24 60  sha256rnds2 xmm5,xmmword ptr [rsp+60h],xmm0
+  0000000000001BD0: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  0000000000001BD4: 44 0F 38 CB 44 24  sha256rnds2 xmm8,xmmword ptr [rsp+50h],xmm0
+                    50
+  0000000000001BDB: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  0000000000001BDF: C5 7A 7F 44 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm8
+  0000000000001BE5: C5 7A 6F 44 24 10  vmovdqu     xmm8,xmmword ptr [rsp+10h]
+  0000000000001BEB: 44 0F 38 CB 44 24  sha256rnds2 xmm8,xmmword ptr [rsp+20h],xmm0
+                    20
+  0000000000001BF2: C5 F9 70 C1 0E     vpshufd     xmm0,xmm1,0Eh
+  0000000000001BF7: 0F 38 CB 7C 24 40  sha256rnds2 xmm7,xmmword ptr [rsp+40h],xmm0
+  0000000000001BFD: C5 FA 6F 4C 24 60  vmovdqu     xmm1,xmmword ptr [rsp+60h]
+  0000000000001C03: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  0000000000001C08: 0F 38 CB CD        sha256rnds2 xmm1,xmm5,xmm0
+  0000000000001C0C: C5 FA 7F 4C 24 60  vmovdqu     xmmword ptr [rsp+60h],xmm1
+  0000000000001C12: C5 FA 6F 4C 24 50  vmovdqu     xmm1,xmmword ptr [rsp+50h]
+  0000000000001C18: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  0000000000001C1D: 0F 38 CB 4C 24 30  sha256rnds2 xmm1,xmmword ptr [rsp+30h],xmm0
+  0000000000001C23: C5 FA 7F 4C 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm1
+  0000000000001C29: C5 FA 6F 4C 24 20  vmovdqu     xmm1,xmmword ptr [rsp+20h]
+  0000000000001C2F: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  0000000000001C34: 41 0F 38 CB C8     sha256rnds2 xmm1,xmm8,xmm0
+  0000000000001C39: C5 FA 7F 4C 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm1
+  0000000000001C3F: C5 FA 6F 8C 24 E0  vmovdqu     xmm1,xmmword ptr [rsp+0E0h]
+                    00 00 00
+  0000000000001C48: C4 E3 71 0F 84 24  vpalignr    xmm0,xmm1,xmmword ptr [rsp+90h],4
+                    90 00 00 00 04
+  0000000000001C53: 45 0F 38 CC CD     sha256msg1  xmm9,xmm13
+  0000000000001C58: C4 C1 79 FE D1     vpaddd      xmm2,xmm0,xmm9
+  0000000000001C5D: C5 7A 6F 8C 24 A0  vmovdqu     xmm9,xmmword ptr [rsp+0A0h]
+                    00 00 00
+  0000000000001C66: 0F 38 CD D1        sha256msg2  xmm2,xmm1
+  0000000000001C6A: C5 FA 6F 8C 24 00  vmovdqu     xmm1,xmmword ptr [rsp+100h]
+                    01 00 00
+  0000000000001C73: C4 E3 71 0F C6 04  vpalignr    xmm0,xmm1,xmm6,4
+  0000000000001C79: 45 0F 38 CC D6     sha256msg1  xmm10,xmm14
+  0000000000001C7E: C4 C1 79 FE DA     vpaddd      xmm3,xmm0,xmm10
+  0000000000001C83: 0F 38 CD D9        sha256msg2  xmm3,xmm1
+  0000000000001C87: C5 FA 6F 8C 24 20  vmovdqu     xmm1,xmmword ptr [rsp+120h]
+                    01 00 00
+  0000000000001C90: C5 FA 7F 7C 24 70  vmovdqu     xmmword ptr [rsp+70h],xmm7
+  0000000000001C96: C5 FA 6F BC 24 D0  vmovdqu     xmm7,xmmword ptr [rsp+0D0h]
+                    00 00 00
+  0000000000001C9F: C4 E3 71 0F C7 04  vpalignr    xmm0,xmm1,xmm7,4
+  0000000000001CA5: 45 0F 38 CC DF     sha256msg1  xmm11,xmm15
+  0000000000001CAA: C4 C1 79 FE E3     vpaddd      xmm4,xmm0,xmm11
+  0000000000001CAF: 0F 38 CD E1        sha256msg2  xmm4,xmm1
+  0000000000001CB3: C5 FA 6F 8C 24 B0  vmovdqu     xmm1,xmmword ptr [rsp+0B0h]
+                    00 00 00
+  0000000000001CBC: C5 FA 7F 2C 24     vmovdqu     xmmword ptr [rsp],xmm5
+  0000000000001CC1: C5 FA 6F AC 24 C0  vmovdqu     xmm5,xmmword ptr [rsp+0C0h]
+                    00 00 00
+  0000000000001CCA: C4 C3 71 0F C1 04  vpalignr    xmm0,xmm1,xmm9,4
+  0000000000001CD0: C5 7A 7F 44 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm8
+  0000000000001CD6: C5 FA 7F 94 24 F0  vmovdqu     xmmword ptr [rsp+0F0h],xmm2
+                    00 00 00
+  0000000000001CDF: C5 FA 7F 9C 24 80  vmovdqu     xmmword ptr [rsp+80h],xmm3
+                    00 00 00
+  0000000000001CE8: C5 FA 7F A4 24 40  vmovdqu     xmmword ptr [rsp+140h],xmm4
+                    01 00 00
+  0000000000001CF1: C5 7A 6F 05 90 00  vmovdqu     xmm8,xmmword ptr [K256+90h]
+                    00 00
+  0000000000001CF9: C5 7A 6F 54 24 70  vmovdqu     xmm10,xmmword ptr [rsp+70h]
+  0000000000001CFF: C5 7A 6F 5C 24 40  vmovdqu     xmm11,xmmword ptr [rsp+40h]
+  0000000000001D05: 44 0F 38 CC E5     sha256msg1  xmm12,xmm5
+  0000000000001D0A: C4 C1 79 FE C4     vpaddd      xmm0,xmm0,xmm12
+  0000000000001D0F: C5 7A 6F 24 24     vmovdqu     xmm12,xmmword ptr [rsp]
+  0000000000001D14: 0F 38 CD C1        sha256msg2  xmm0,xmm1
+  0000000000001D18: C5 FA 7F 84 24 A0  vmovdqu     xmmword ptr [rsp+0A0h],xmm0
+                    00 00 00
+  0000000000001D21: C5 B9 FE CA        vpaddd      xmm1,xmm8,xmm2
+  0000000000001D25: C5 B9 FE D3        vpaddd      xmm2,xmm8,xmm3
+  0000000000001D29: C5 B9 FE DC        vpaddd      xmm3,xmm8,xmm4
+  0000000000001D2D: C5 B9 FE E0        vpaddd      xmm4,xmm8,xmm0
+  0000000000001D31: C5 7A 6F 44 24 30  vmovdqu     xmm8,xmmword ptr [rsp+30h]
+  0000000000001D37: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  0000000000001D3B: 45 0F 38 CB DA     sha256rnds2 xmm11,xmm10,xmm0
+  0000000000001D40: C5 7A 7F 5C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm11
+  0000000000001D46: C5 7A 6F 5C 24 60  vmovdqu     xmm11,xmmword ptr [rsp+60h]
+  0000000000001D4C: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  0000000000001D50: 45 0F 38 CB E3     sha256rnds2 xmm12,xmm11,xmm0
+  0000000000001D55: C5 7A 7F 24 24     vmovdqu     xmmword ptr [rsp],xmm12
+  0000000000001D5A: C5 7A 6F 64 24 50  vmovdqu     xmm12,xmmword ptr [rsp+50h]
+  0000000000001D60: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  0000000000001D64: 45 0F 38 CB C4     sha256rnds2 xmm8,xmm12,xmm0
+  0000000000001D69: C5 7A 7F 44 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm8
+  0000000000001D6F: C5 7A 6F 44 24 10  vmovdqu     xmm8,xmmword ptr [rsp+10h]
+  0000000000001D75: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  0000000000001D79: 44 0F 38 CB 44 24  sha256rnds2 xmm8,xmmword ptr [rsp+20h],xmm0
+                    20
+  0000000000001D80: C5 F9 70 C1 0E     vpshufd     xmm0,xmm1,0Eh
+  0000000000001D85: 44 0F 38 CB 54 24  sha256rnds2 xmm10,xmmword ptr [rsp+40h],xmm0
+                    40
+  0000000000001D8C: C5 FA 6F 4C 24 20  vmovdqu     xmm1,xmmword ptr [rsp+20h]
+  0000000000001D92: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  0000000000001D97: 44 0F 38 CB 1C 24  sha256rnds2 xmm11,xmmword ptr [rsp],xmm0
+  0000000000001D9D: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  0000000000001DA2: 44 0F 38 CB 64 24  sha256rnds2 xmm12,xmmword ptr [rsp+30h],xmm0
+                    30
+  0000000000001DA9: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  0000000000001DAE: 41 0F 38 CB C8     sha256rnds2 xmm1,xmm8,xmm0
+  0000000000001DB3: C5 7A 7F 5C 24 60  vmovdqu     xmmword ptr [rsp+60h],xmm11
+  0000000000001DB9: C5 7A 6F 1C 24     vmovdqu     xmm11,xmmword ptr [rsp]
+  0000000000001DBE: C5 FA 7F 4C 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm1
+  0000000000001DC4: C5 FA 6F 8C 24 F0  vmovdqu     xmm1,xmmword ptr [rsp+0F0h]
+                    00 00 00
+  0000000000001DCD: C4 E3 71 0F 84 24  vpalignr    xmm0,xmm1,xmmword ptr [rsp+0E0h],4
+                    E0 00 00 00 04
+  0000000000001DD8: 44 0F 38 CC F6     sha256msg1  xmm14,xmm6
+  0000000000001DDD: 44 0F 38 CC FF     sha256msg1  xmm15,xmm7
+  0000000000001DE2: 41 0F 38 CC E9     sha256msg1  xmm5,xmm9
+  0000000000001DE7: C5 7A 7F 54 24 70  vmovdqu     xmmword ptr [rsp+70h],xmm10
+  0000000000001DED: C5 7A 6F 54 24 40  vmovdqu     xmm10,xmmword ptr [rsp+40h]
+  0000000000001DF3: C5 7A 7F 44 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm8
+  0000000000001DF9: C5 7A 6F 84 24 90  vmovdqu     xmm8,xmmword ptr [rsp+90h]
+                    00 00 00
+  0000000000001E02: 45 0F 38 CC E8     sha256msg1  xmm13,xmm8
+  0000000000001E07: C4 C1 79 FE D5     vpaddd      xmm2,xmm0,xmm13
+  0000000000001E0C: C5 7A 6F AC 24 80  vmovdqu     xmm13,xmmword ptr [rsp+80h]
+                    00 00 00
+  0000000000001E15: C4 E3 11 0F 84 24  vpalignr    xmm0,xmm13,xmmword ptr [rsp+100h],4
+                    00 01 00 00 04
+  0000000000001E20: C4 C1 79 FE DE     vpaddd      xmm3,xmm0,xmm14
+  0000000000001E25: C5 7A 6F B4 24 40  vmovdqu     xmm14,xmmword ptr [rsp+140h]
+                    01 00 00
+  0000000000001E2E: C4 E3 09 0F 84 24  vpalignr    xmm0,xmm14,xmmword ptr [rsp+120h],4
+                    20 01 00 00 04
+  0000000000001E39: C4 C1 79 FE E7     vpaddd      xmm4,xmm0,xmm15
+  0000000000001E3E: C5 7A 6F BC 24 A0  vmovdqu     xmm15,xmmword ptr [rsp+0A0h]
+                    00 00 00
+  0000000000001E47: C4 E3 01 0F 84 24  vpalignr    xmm0,xmm15,xmmword ptr [rsp+0B0h],4
+                    B0 00 00 00 04
+  0000000000001E52: C5 F9 FE ED        vpaddd      xmm5,xmm0,xmm5
+  0000000000001E56: C5 FA 6F 05 A0 00  vmovdqu     xmm0,xmmword ptr [K256+0A0h]
+                    00 00
+  0000000000001E5E: 0F 38 CD D1        sha256msg2  xmm2,xmm1
+  0000000000001E62: C5 F9 FE CA        vpaddd      xmm1,xmm0,xmm2
+  0000000000001E66: 41 0F 38 CD DD     sha256msg2  xmm3,xmm13
+  0000000000001E6B: 41 0F 38 CD E6     sha256msg2  xmm4,xmm14
+  0000000000001E70: 41 0F 38 CD EF     sha256msg2  xmm5,xmm15
+  0000000000001E75: C5 FA 7F 94 24 D0  vmovdqu     xmmword ptr [rsp+0D0h],xmm2
+                    00 00 00
+  0000000000001E7E: C5 F9 FE D3        vpaddd      xmm2,xmm0,xmm3
+  0000000000001E82: C5 FA 7F 9C 24 30  vmovdqu     xmmword ptr [rsp+130h],xmm3
+                    01 00 00
+  0000000000001E8B: C5 F9 FE DC        vpaddd      xmm3,xmm0,xmm4
+  0000000000001E8F: C5 FA 7F A4 24 C0  vmovdqu     xmmword ptr [rsp+0C0h],xmm4
+                    00 00 00
+  0000000000001E98: C5 F9 FE E5        vpaddd      xmm4,xmm0,xmm5
+  0000000000001E9C: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  0000000000001EA0: 44 0F 38 CB 54 24  sha256rnds2 xmm10,xmmword ptr [rsp+70h],xmm0
+                    70
+  0000000000001EA7: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  0000000000001EAB: 44 0F 38 CB 5C 24  sha256rnds2 xmm11,xmmword ptr [rsp+60h],xmm0
+                    60
+  0000000000001EB2: C5 7A 7F 1C 24     vmovdqu     xmmword ptr [rsp],xmm11
+  0000000000001EB7: C5 7A 6F 5C 24 30  vmovdqu     xmm11,xmmword ptr [rsp+30h]
+  0000000000001EBD: C5 7A 7F 64 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm12
+  0000000000001EC3: C5 FA 7F AC 24 60  vmovdqu     xmmword ptr [rsp+160h],xmm5
+                    01 00 00
+  0000000000001ECC: C5 7A 7F 54 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm10
+  0000000000001ED2: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  0000000000001ED6: 44 0F 38 CC 84 24  sha256msg1  xmm8,xmmword ptr [rsp+0E0h]
+                    E0 00 00 00
+  0000000000001EE0: 45 0F 38 CB DC     sha256rnds2 xmm11,xmm12,xmm0
+  0000000000001EE5: C5 7A 6F 64 24 10  vmovdqu     xmm12,xmmword ptr [rsp+10h]
+  0000000000001EEB: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  0000000000001EEF: 44 0F 38 CB 64 24  sha256rnds2 xmm12,xmmword ptr [rsp+20h],xmm0
+                    20
+  0000000000001EF6: C5 F9 70 C1 0E     vpshufd     xmm0,xmm1,0Eh
+  0000000000001EFB: C5 FA 6F 4C 24 70  vmovdqu     xmm1,xmmword ptr [rsp+70h]
+  0000000000001F01: 41 0F 38 CB CA     sha256rnds2 xmm1,xmm10,xmm0
+  0000000000001F06: C5 FA 7F 4C 24 70  vmovdqu     xmmword ptr [rsp+70h],xmm1
+  0000000000001F0C: C5 FA 6F 4C 24 60  vmovdqu     xmm1,xmmword ptr [rsp+60h]
+  0000000000001F12: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  0000000000001F17: 0F 38 CB 0C 24     sha256rnds2 xmm1,xmmword ptr [rsp],xmm0
+  0000000000001F1C: C5 FA 7F 4C 24 60  vmovdqu     xmmword ptr [rsp+60h],xmm1
+  0000000000001F22: C5 FA 6F 4C 24 50  vmovdqu     xmm1,xmmword ptr [rsp+50h]
+  0000000000001F28: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  0000000000001F2D: 41 0F 38 CB CB     sha256rnds2 xmm1,xmm11,xmm0
+  0000000000001F32: C5 FA 7F 4C 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm1
+  0000000000001F38: C5 FA 6F 4C 24 20  vmovdqu     xmm1,xmmword ptr [rsp+20h]
+  0000000000001F3E: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  0000000000001F43: 41 0F 38 CB CC     sha256rnds2 xmm1,xmm12,xmm0
+  0000000000001F48: C5 FA 7F 4C 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm1
+  0000000000001F4E: C5 FA 6F 8C 24 D0  vmovdqu     xmm1,xmmword ptr [rsp+0D0h]
+                    00 00 00
+  0000000000001F57: C4 E3 71 0F 84 24  vpalignr    xmm0,xmm1,xmmword ptr [rsp+0F0h],4
+                    F0 00 00 00 04
+  0000000000001F62: C4 C1 79 FE D0     vpaddd      xmm2,xmm0,xmm8
+  0000000000001F67: C5 7A 6F 84 24 30  vmovdqu     xmm8,xmmword ptr [rsp+130h]
+                    01 00 00
+  0000000000001F70: C4 C3 39 0F C5 04  vpalignr    xmm0,xmm8,xmm13,4
+  0000000000001F76: C5 7A 6F 2C 24     vmovdqu     xmm13,xmmword ptr [rsp]
+  0000000000001F7B: 0F 38 CD D1        sha256msg2  xmm2,xmm1
+  0000000000001F7F: C5 FA 6F 8C 24 C0  vmovdqu     xmm1,xmmword ptr [rsp+0C0h]
+                    00 00 00
+  0000000000001F88: C5 7A 7F 5C 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm11
+  0000000000001F8E: C5 7A 6F 9C 24 00  vmovdqu     xmm11,xmmword ptr [rsp+100h]
+                    01 00 00
+  0000000000001F97: 41 0F 38 CC F3     sha256msg1  xmm6,xmm11
+  0000000000001F9C: C5 F9 FE DE        vpaddd      xmm3,xmm0,xmm6
+  0000000000001FA0: C5 FA 6F 35 B0 00  vmovdqu     xmm6,xmmword ptr [K256+0B0h]
+                    00 00
+  0000000000001FA8: C4 C3 71 0F C6 04  vpalignr    xmm0,xmm1,xmm14,4
+  0000000000001FAE: C5 7A 6F 74 24 30  vmovdqu     xmm14,xmmword ptr [rsp+30h]
+  0000000000001FB4: C5 7A 7F 64 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm12
+  0000000000001FBA: C5 7A 6F A4 24 20  vmovdqu     xmm12,xmmword ptr [rsp+120h]
+                    01 00 00
+  0000000000001FC3: 41 0F 38 CC FC     sha256msg1  xmm7,xmm12
+  0000000000001FC8: C5 F9 FE E7        vpaddd      xmm4,xmm0,xmm7
+  0000000000001FCC: C5 FA 6F 7C 24 60  vmovdqu     xmm7,xmmword ptr [rsp+60h]
+  0000000000001FD2: C4 C3 51 0F C7 04  vpalignr    xmm0,xmm5,xmm15,4
+  0000000000001FD8: C5 FA 6F AC 24 B0  vmovdqu     xmm5,xmmword ptr [rsp+0B0h]
+                    00 00 00
+  0000000000001FE1: 0F 38 CD E1        sha256msg2  xmm4,xmm1
+  0000000000001FE5: C5 C9 FE CA        vpaddd      xmm1,xmm6,xmm2
+  0000000000001FE9: 41 0F 38 CD D8     sha256msg2  xmm3,xmm8
+  0000000000001FEE: C4 41 7A 6F FA     vmovdqu     xmm15,xmm10
+  0000000000001FF3: C5 7A 6F 54 24 10  vmovdqu     xmm10,xmmword ptr [rsp+10h]
+  0000000000001FF9: 44 0F 38 CC CD     sha256msg1  xmm9,xmm5
+  0000000000001FFE: C4 C1 79 FE C1     vpaddd      xmm0,xmm0,xmm9
+  0000000000002003: 0F 38 CD 84 24 60  sha256msg2  xmm0,xmmword ptr [rsp+160h]
+                    01 00 00
+  000000000000200C: C5 FA 7F 84 24 10  vmovdqu     xmmword ptr [rsp+110h],xmm0
+                    01 00 00
+  0000000000002015: C5 FA 7F 94 24 90  vmovdqu     xmmword ptr [rsp+90h],xmm2
+                    00 00 00
+  000000000000201E: C5 C9 FE D3        vpaddd      xmm2,xmm6,xmm3
+  0000000000002022: C5 FA 7F 9C 24 00  vmovdqu     xmmword ptr [rsp+100h],xmm3
+                    01 00 00
+  000000000000202B: C5 C9 FE DC        vpaddd      xmm3,xmm6,xmm4
+  000000000000202F: C5 FA 7F A4 24 50  vmovdqu     xmmword ptr [rsp+150h],xmm4
+                    01 00 00
+  0000000000002038: C5 C9 FE E0        vpaddd      xmm4,xmm6,xmm0
+  000000000000203C: C5 FA 6F 74 24 70  vmovdqu     xmm6,xmmword ptr [rsp+70h]
+  0000000000002042: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  0000000000002046: 44 0F 38 CB FE     sha256rnds2 xmm15,xmm6,xmm0
+  000000000000204B: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  000000000000204F: 44 0F 38 CB EF     sha256rnds2 xmm13,xmm7,xmm0
+  0000000000002054: C5 7A 7F 2C 24     vmovdqu     xmmword ptr [rsp],xmm13
+  0000000000002059: C5 7A 6F 6C 24 50  vmovdqu     xmm13,xmmword ptr [rsp+50h]
+  000000000000205F: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  0000000000002063: 45 0F 38 CB F5     sha256rnds2 xmm14,xmm13,xmm0
+  0000000000002068: C5 7A 7F 74 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm14
+  000000000000206E: C5 7A 6F 74 24 20  vmovdqu     xmm14,xmmword ptr [rsp+20h]
+  0000000000002074: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  0000000000002078: 45 0F 38 CB D6     sha256rnds2 xmm10,xmm14,xmm0
+  000000000000207D: C5 F9 70 C1 0E     vpshufd     xmm0,xmm1,0Eh
+  0000000000002082: 41 0F 38 CB F7     sha256rnds2 xmm6,xmm15,xmm0
+  0000000000002087: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  000000000000208C: 0F 38 CB 3C 24     sha256rnds2 xmm7,xmmword ptr [rsp],xmm0
+  0000000000002091: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  0000000000002096: 44 0F 38 CB 6C 24  sha256rnds2 xmm13,xmmword ptr [rsp+30h],xmm0
+                    30
+  000000000000209D: C5 7A 7F 7C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm15
+  00000000000020A3: C5 7A 7F 54 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm10
+  00000000000020A9: C5 FA 7F 74 24 70  vmovdqu     xmmword ptr [rsp+70h],xmm6
+  00000000000020AF: C5 FA 7F 7C 24 60  vmovdqu     xmmword ptr [rsp+60h],xmm7
+  00000000000020B5: C5 FA 6F 8C 24 90  vmovdqu     xmm1,xmmword ptr [rsp+90h]
+                    00 00 00
+  00000000000020BE: C5 FA 6F B4 24 F0  vmovdqu     xmm6,xmmword ptr [rsp+0F0h]
+                    00 00 00
+  00000000000020C7: C5 FA 6F BC 24 80  vmovdqu     xmm7,xmmword ptr [rsp+80h]
+                    00 00 00
+  00000000000020D0: C5 7A 6F 4C 24 40  vmovdqu     xmm9,xmmword ptr [rsp+40h]
+  00000000000020D6: C5 7A 7F 6C 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm13
+  00000000000020DC: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  00000000000020E1: 45 0F 38 CB F2     sha256rnds2 xmm14,xmm10,xmm0
+  00000000000020E6: C4 E3 71 0F 84 24  vpalignr    xmm0,xmm1,xmmword ptr [rsp+0D0h],4
+                    D0 00 00 00 04
+  00000000000020F1: C5 7A 6F 94 24 E0  vmovdqu     xmm10,xmmword ptr [rsp+0E0h]
+                    00 00 00
+  00000000000020FA: 44 0F 38 CC D6     sha256msg1  xmm10,xmm6
+  00000000000020FF: C4 41 79 FE EA     vpaddd      xmm13,xmm0,xmm10
+  0000000000002104: C5 7A 6F 94 24 00  vmovdqu     xmm10,xmmword ptr [rsp+100h]
+                    01 00 00
+  000000000000210D: C4 C3 29 0F C0 04  vpalignr    xmm0,xmm10,xmm8,4
+  0000000000002113: 44 0F 38 CD E9     sha256msg2  xmm13,xmm1
+  0000000000002118: C5 FA 6F 8C 24 50  vmovdqu     xmm1,xmmword ptr [rsp+150h]
+                    01 00 00
+  0000000000002121: C5 7A 7F 74 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm14
+  0000000000002127: 44 0F 38 CC DF     sha256msg1  xmm11,xmm7
+  000000000000212C: C4 41 79 FE F3     vpaddd      xmm14,xmm0,xmm11
+  0000000000002131: C4 E3 71 0F 84 24  vpalignr    xmm0,xmm1,xmmword ptr [rsp+0C0h],4
+                    C0 00 00 00 04
+  000000000000213C: C5 7A 6F 9C 24 40  vmovdqu     xmm11,xmmword ptr [rsp+140h]
+                    01 00 00
+  0000000000002145: 45 0F 38 CD F2     sha256msg2  xmm14,xmm10
+  000000000000214A: 45 0F 38 CC E3     sha256msg1  xmm12,xmm11
+  000000000000214F: C4 41 79 FE FC     vpaddd      xmm15,xmm0,xmm12
+  0000000000002154: C5 7A 6F A4 24 A0  vmovdqu     xmm12,xmmword ptr [rsp+0A0h]
+                    00 00 00
+  000000000000215D: 44 0F 38 CD F9     sha256msg2  xmm15,xmm1
+  0000000000002162: C5 FA 6F 8C 24 10  vmovdqu     xmm1,xmmword ptr [rsp+110h]
+                    01 00 00
+  000000000000216B: C4 E3 71 0F 84 24  vpalignr    xmm0,xmm1,xmmword ptr [rsp+160h],4
+                    60 01 00 00 04
+  0000000000002176: 41 0F 38 CC EC     sha256msg1  xmm5,xmm12
+  000000000000217B: C5 79 FE C5        vpaddd      xmm8,xmm0,xmm5
+  000000000000217F: C5 FA 6F 05 C0 00  vmovdqu     xmm0,xmmword ptr [K256+0C0h]
+                    00 00
+  0000000000002187: C5 FA 6F 6C 24 70  vmovdqu     xmm5,xmmword ptr [rsp+70h]
+  000000000000218D: C4 C1 79 FE DF     vpaddd      xmm3,xmm0,xmm15
+  0000000000002192: 44 0F 38 CD C1     sha256msg2  xmm8,xmm1
+  0000000000002197: C4 C1 79 FE E0     vpaddd      xmm4,xmm0,xmm8
+  000000000000219C: C4 C1 79 FE CD     vpaddd      xmm1,xmm0,xmm13
+  00000000000021A1: C4 C1 79 FE D6     vpaddd      xmm2,xmm0,xmm14
+  00000000000021A6: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  00000000000021AA: 44 0F 38 CB CD     sha256rnds2 xmm9,xmm5,xmm0
+  00000000000021AF: C5 7A 7F 4C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm9
+  00000000000021B5: C5 7A 6F 4C 24 60  vmovdqu     xmm9,xmmword ptr [rsp+60h]
+  00000000000021BB: C5 7A 7F 84 24 B0  vmovdqu     xmmword ptr [rsp+0B0h],xmm8
+                    00 00 00
+  00000000000021C4: C5 7A 6F 04 24     vmovdqu     xmm8,xmmword ptr [rsp]
+  00000000000021C9: C5 7A 7F BC 24 20  vmovdqu     xmmword ptr [rsp+120h],xmm15
+                    01 00 00
+  00000000000021D2: C5 7A 6F 7C 24 10  vmovdqu     xmm15,xmmword ptr [rsp+10h]
+  00000000000021D8: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  00000000000021DC: 45 0F 38 CB C1     sha256rnds2 xmm8,xmm9,xmm0
+  00000000000021E1: C5 7A 7F 04 24     vmovdqu     xmmword ptr [rsp],xmm8
+  00000000000021E6: C5 7A 6F 44 24 30  vmovdqu     xmm8,xmmword ptr [rsp+30h]
+  00000000000021EC: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  00000000000021F0: 44 0F 38 CB 44 24  sha256rnds2 xmm8,xmmword ptr [rsp+50h],xmm0
+                    50
+  00000000000021F7: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  00000000000021FB: 44 0F 38 CB 7C 24  sha256rnds2 xmm15,xmmword ptr [rsp+20h],xmm0
+                    20
+  0000000000002202: C5 F9 70 C1 0E     vpshufd     xmm0,xmm1,0Eh
+  0000000000002207: 0F 38 CB 6C 24 40  sha256rnds2 xmm5,xmmword ptr [rsp+40h],xmm0
+  000000000000220D: C5 FA 6F 4C 24 50  vmovdqu     xmm1,xmmword ptr [rsp+50h]
+  0000000000002213: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  0000000000002218: 44 0F 38 CB 0C 24  sha256rnds2 xmm9,xmmword ptr [rsp],xmm0
+  000000000000221E: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  0000000000002223: 41 0F 38 CB C8     sha256rnds2 xmm1,xmm8,xmm0
+  0000000000002228: C5 FA 7F 4C 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm1
+  000000000000222E: C5 FA 6F 4C 24 20  vmovdqu     xmm1,xmmword ptr [rsp+20h]
+  0000000000002234: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  0000000000002239: 41 0F 38 CB CF     sha256rnds2 xmm1,xmm15,xmm0
+  000000000000223E: C4 E3 11 0F 84 24  vpalignr    xmm0,xmm13,xmmword ptr [rsp+90h],4
+                    90 00 00 00 04
+  0000000000002249: C5 7A 7F 4C 24 60  vmovdqu     xmmword ptr [rsp+60h],xmm9
+  000000000000224F: C5 FA 7F 6C 24 70  vmovdqu     xmmword ptr [rsp+70h],xmm5
+  0000000000002255: C5 FA 6F AC 24 D0  vmovdqu     xmm5,xmmword ptr [rsp+0D0h]
+                    00 00 00
+  000000000000225E: 0F 38 CC F5        sha256msg1  xmm6,xmm5
+  0000000000002262: C5 79 FE CE        vpaddd      xmm9,xmm0,xmm6
+  0000000000002266: C5 FA 6F B4 24 30  vmovdqu     xmm6,xmmword ptr [rsp+130h]
+                    01 00 00
+  000000000000226F: C4 C3 09 0F C2 04  vpalignr    xmm0,xmm14,xmm10,4
+  0000000000002275: 0F 38 CC FE        sha256msg1  xmm7,xmm6
+  0000000000002279: C5 79 FE D7        vpaddd      xmm10,xmm0,xmm7
+  000000000000227D: C5 7A 7F 7C 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm15
+  0000000000002283: C5 7A 6F BC 24 20  vmovdqu     xmm15,xmmword ptr [rsp+120h]
+                    01 00 00
+  000000000000228C: 45 0F 38 CD D6     sha256msg2  xmm10,xmm14
+  0000000000002291: C5 7A 7F AC 24 F0  vmovdqu     xmmword ptr [rsp+0F0h],xmm13
+                    00 00 00
+  000000000000229A: C5 7A 7F B4 24 80  vmovdqu     xmmword ptr [rsp+80h],xmm14
+                    00 00 00
+  00000000000022A3: C5 7A 7F 44 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm8
+  00000000000022A9: C5 FA 7F 4C 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm1
+  00000000000022AF: 45 0F 38 CD CD     sha256msg2  xmm9,xmm13
+  00000000000022B4: C4 E3 01 0F 84 24  vpalignr    xmm0,xmm15,xmmword ptr [rsp+150h],4
+                    50 01 00 00 04
+  00000000000022BF: C5 7A 6F 84 24 B0  vmovdqu     xmm8,xmmword ptr [rsp+0B0h]
+                    00 00 00
+  00000000000022C8: C5 FA 6F BC 24 C0  vmovdqu     xmm7,xmmword ptr [rsp+0C0h]
+                    00 00 00
+  00000000000022D1: 44 0F 38 CC A4 24  sha256msg1  xmm12,xmmword ptr [rsp+160h]
+                    60 01 00 00
+  00000000000022DB: C5 7A 6F 74 24 10  vmovdqu     xmm14,xmmword ptr [rsp+10h]
+  00000000000022E1: 0F 38 CC AC 24 90  sha256msg1  xmm5,xmmword ptr [rsp+90h]
+                    00 00 00
+  00000000000022EA: 0F 38 CC B4 24 00  sha256msg1  xmm6,xmmword ptr [rsp+100h]
+                    01 00 00
+  00000000000022F3: 44 0F 38 CC DF     sha256msg1  xmm11,xmm7
+  00000000000022F8: 0F 38 CC BC 24 50  sha256msg1  xmm7,xmmword ptr [rsp+150h]
+                    01 00 00
+  0000000000002301: C4 41 79 FE DB     vpaddd      xmm11,xmm0,xmm11
+  0000000000002306: C4 E3 39 0F 84 24  vpalignr    xmm0,xmm8,xmmword ptr [rsp+110h],4
+                    10 01 00 00 04
+  0000000000002311: C4 41 79 FE E4     vpaddd      xmm12,xmm0,xmm12
+  0000000000002316: C5 FA 6F 05 D0 00  vmovdqu     xmm0,xmmword ptr [K256+0D0h]
+                    00 00
+  000000000000231E: C4 C1 79 FE C9     vpaddd      xmm1,xmm0,xmm9
+  0000000000002323: C4 C1 79 FE D2     vpaddd      xmm2,xmm0,xmm10
+  0000000000002328: 45 0F 38 CD DF     sha256msg2  xmm11,xmm15
+  000000000000232D: C5 7A 6F 3C 24     vmovdqu     xmm15,xmmword ptr [rsp]
+  0000000000002332: C4 C1 79 FE DB     vpaddd      xmm3,xmm0,xmm11
+  0000000000002337: 45 0F 38 CD E0     sha256msg2  xmm12,xmm8
+  000000000000233C: C5 7A 6F 44 24 40  vmovdqu     xmm8,xmmword ptr [rsp+40h]
+  0000000000002342: C4 C1 79 FE E4     vpaddd      xmm4,xmm0,xmm12
+  0000000000002347: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  000000000000234B: 44 0F 38 CB 44 24  sha256rnds2 xmm8,xmmword ptr [rsp+70h],xmm0
+                    70
+  0000000000002352: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  0000000000002356: 44 0F 38 CB 7C 24  sha256rnds2 xmm15,xmmword ptr [rsp+60h],xmm0
+                    60
+  000000000000235D: C5 7A 7F 3C 24     vmovdqu     xmmword ptr [rsp],xmm15
+  0000000000002362: C5 7A 6F 7C 24 30  vmovdqu     xmm15,xmmword ptr [rsp+30h]
+  0000000000002368: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  000000000000236C: 44 0F 38 CB 7C 24  sha256rnds2 xmm15,xmmword ptr [rsp+50h],xmm0
+                    50
+  0000000000002373: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  0000000000002377: 44 0F 38 CB 74 24  sha256rnds2 xmm14,xmmword ptr [rsp+20h],xmm0
+                    20
+  000000000000237E: C5 F9 70 C1 0E     vpshufd     xmm0,xmm1,0Eh
+  0000000000002383: C5 FA 6F 4C 24 70  vmovdqu     xmm1,xmmword ptr [rsp+70h]
+  0000000000002389: 41 0F 38 CB C8     sha256rnds2 xmm1,xmm8,xmm0
+  000000000000238E: C5 FA 7F 4C 24 70  vmovdqu     xmmword ptr [rsp+70h],xmm1
+  0000000000002394: C5 FA 6F 4C 24 60  vmovdqu     xmm1,xmmword ptr [rsp+60h]
+  000000000000239A: C5 7A 7F 44 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm8
+  00000000000023A0: C5 7A 7F 7C 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm15
+  00000000000023A6: C5 7A 7F 74 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm14
+  00000000000023AC: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  00000000000023B1: 0F 38 CB 0C 24     sha256rnds2 xmm1,xmmword ptr [rsp],xmm0
+  00000000000023B6: C5 FA 7F 4C 24 60  vmovdqu     xmmword ptr [rsp+60h],xmm1
+  00000000000023BC: C5 FA 6F 4C 24 50  vmovdqu     xmm1,xmmword ptr [rsp+50h]
+  00000000000023C2: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  00000000000023C7: 41 0F 38 CB CF     sha256rnds2 xmm1,xmm15,xmm0
+  00000000000023CC: C5 7A 6F 7C 24 40  vmovdqu     xmm15,xmmword ptr [rsp+40h]
+  00000000000023D2: C5 FA 7F 4C 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm1
+  00000000000023D8: C5 FA 6F 4C 24 20  vmovdqu     xmm1,xmmword ptr [rsp+20h]
+  00000000000023DE: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  00000000000023E3: 41 0F 38 CB CE     sha256rnds2 xmm1,xmm14,xmm0
+  00000000000023E8: C5 7A 6F 34 24     vmovdqu     xmm14,xmmword ptr [rsp]
+  00000000000023ED: C5 FA 7F 4C 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm1
+  00000000000023F3: C5 FA 6F 8C 24 60  vmovdqu     xmm1,xmmword ptr [rsp+160h]
+                    01 00 00
+  00000000000023FC: 0F 38 CC 8C 24 10  sha256msg1  xmm1,xmmword ptr [rsp+110h]
+                    01 00 00
+  0000000000002405: C4 C3 31 0F C5 04  vpalignr    xmm0,xmm9,xmm13,4
+  000000000000240B: C5 F9 FE ED        vpaddd      xmm5,xmm0,xmm5
+  000000000000240F: C4 E3 29 0F 84 24  vpalignr    xmm0,xmm10,xmmword ptr [rsp+80h],4
+                    80 00 00 00 04
+  000000000000241A: C5 F9 FE F6        vpaddd      xmm6,xmm0,xmm6
+  000000000000241E: C4 E3 21 0F 84 24  vpalignr    xmm0,xmm11,xmmword ptr [rsp+120h],4
+                    20 01 00 00 04
+  0000000000002429: C5 F9 FE FF        vpaddd      xmm7,xmm0,xmm7
+  000000000000242D: C4 E3 19 0F 84 24  vpalignr    xmm0,xmm12,xmmword ptr [rsp+0B0h],4
+                    B0 00 00 00 04
+  0000000000002438: C5 79 FE C1        vpaddd      xmm8,xmm0,xmm1
+  000000000000243C: C5 FA 6F 05 E0 00  vmovdqu     xmm0,xmmword ptr [K256+0E0h]
+                    00 00
+  0000000000002444: 41 0F 38 CD E9     sha256msg2  xmm5,xmm9
+  0000000000002449: C5 F9 FE CD        vpaddd      xmm1,xmm0,xmm5
+  000000000000244D: 45 0F 38 CD C4     sha256msg2  xmm8,xmm12
+  0000000000002452: C4 C1 79 FE E0     vpaddd      xmm4,xmm0,xmm8
+  0000000000002457: 41 0F 38 CD F2     sha256msg2  xmm6,xmm10
+  000000000000245C: C5 F9 FE D6        vpaddd      xmm2,xmm0,xmm6
+  0000000000002460: 41 0F 38 CD FB     sha256msg2  xmm7,xmm11
+  0000000000002465: C5 F9 FE DF        vpaddd      xmm3,xmm0,xmm7
+  0000000000002469: C5 FA 6F C1        vmovdqu     xmm0,xmm1
+  000000000000246D: 44 0F 38 CB 7C 24  sha256rnds2 xmm15,xmmword ptr [rsp+70h],xmm0
+                    70
+  0000000000002474: C5 FA 6F C2        vmovdqu     xmm0,xmm2
+  0000000000002478: 44 0F 38 CB 74 24  sha256rnds2 xmm14,xmmword ptr [rsp+60h],xmm0
+                    60
+  000000000000247F: C5 7A 7F 34 24     vmovdqu     xmmword ptr [rsp],xmm14
+  0000000000002484: C5 7A 6F 74 24 30  vmovdqu     xmm14,xmmword ptr [rsp+30h]
+  000000000000248A: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  000000000000248E: 44 0F 38 CB 74 24  sha256rnds2 xmm14,xmmword ptr [rsp+50h],xmm0
+                    50
+  0000000000002495: C5 7A 7F 74 24 30  vmovdqu     xmmword ptr [rsp+30h],xmm14
+  000000000000249B: C5 7A 7F 7C 24 40  vmovdqu     xmmword ptr [rsp+40h],xmm15
+  00000000000024A1: C5 7A 6F 6C 24 10  vmovdqu     xmm13,xmmword ptr [rsp+10h]
+  00000000000024A7: C5 FA 6F C4        vmovdqu     xmm0,xmm4
+  00000000000024AB: 44 0F 38 CB 6C 24  sha256rnds2 xmm13,xmmword ptr [rsp+20h],xmm0
+                    20
+  00000000000024B2: C5 F9 70 C1 0E     vpshufd     xmm0,xmm1,0Eh
+  00000000000024B7: C5 FA 6F 4C 24 70  vmovdqu     xmm1,xmmword ptr [rsp+70h]
+  00000000000024BD: 41 0F 38 CB CF     sha256rnds2 xmm1,xmm15,xmm0
+  00000000000024C2: C5 FA 7F 4C 24 70  vmovdqu     xmmword ptr [rsp+70h],xmm1
+  00000000000024C8: C5 FA 6F 4C 24 60  vmovdqu     xmm1,xmmword ptr [rsp+60h]
+  00000000000024CE: C5 F9 70 C2 0E     vpshufd     xmm0,xmm2,0Eh
+  00000000000024D3: 0F 38 CB 0C 24     sha256rnds2 xmm1,xmmword ptr [rsp],xmm0
+  00000000000024D8: C5 FA 6F 15 F0 00  vmovdqu     xmm2,xmmword ptr [K256+0F0h]
+                    00 00
+  00000000000024E0: C5 FA 7F 4C 24 60  vmovdqu     xmmword ptr [rsp+60h],xmm1
+  00000000000024E6: C5 FA 6F 4C 24 50  vmovdqu     xmm1,xmmword ptr [rsp+50h]
+  00000000000024EC: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  00000000000024F1: 41 0F 38 CB CE     sha256rnds2 xmm1,xmm14,xmm0
+  00000000000024F6: C5 FA 7F 4C 24 50  vmovdqu     xmmword ptr [rsp+50h],xmm1
+  00000000000024FC: C5 FA 6F 4C 24 20  vmovdqu     xmm1,xmmword ptr [rsp+20h]
+  0000000000002502: C5 F9 70 C4 0E     vpshufd     xmm0,xmm4,0Eh
+  0000000000002507: C5 FA 6F 64 24 60  vmovdqu     xmm4,xmmword ptr [rsp+60h]
+  000000000000250D: 41 0F 38 CB CD     sha256rnds2 xmm1,xmm13,xmm0
+  0000000000002512: C5 FA 7F 4C 24 20  vmovdqu     xmmword ptr [rsp+20h],xmm1
+  0000000000002518: C5 FA 6F 8C 24 90  vmovdqu     xmm1,xmmword ptr [rsp+90h]
+                    00 00 00
+  0000000000002521: 0F 38 CC 8C 24 F0  sha256msg1  xmm1,xmmword ptr [rsp+0F0h]
+                    00 00 00
+  000000000000252A: C4 C3 51 0F C1 04  vpalignr    xmm0,xmm5,xmm9,4
+  0000000000002530: C5 7A 6F 4C 24 20  vmovdqu     xmm9,xmmword ptr [rsp+20h]
+  0000000000002536: C5 F9 FE C9        vpaddd      xmm1,xmm0,xmm1
+  000000000000253A: 0F 38 CD CD        sha256msg2  xmm1,xmm5
+  000000000000253E: C5 F1 FE DA        vpaddd      xmm3,xmm1,xmm2
+  0000000000002542: C5 FA 6F 8C 24 00  vmovdqu     xmm1,xmmword ptr [rsp+100h]
+                    01 00 00
+  000000000000254B: 0F 38 CC 8C 24 80  sha256msg1  xmm1,xmmword ptr [rsp+80h]
+                    00 00 00
+  0000000000002554: C4 C3 49 0F C2 04  vpalignr    xmm0,xmm6,xmm10,4
+  000000000000255A: C5 7A 6F 54 24 30  vmovdqu     xmm10,xmmword ptr [rsp+30h]
+  0000000000002560: C5 F9 FE C9        vpaddd      xmm1,xmm0,xmm1
+  0000000000002564: 0F 38 CD CE        sha256msg2  xmm1,xmm6
+  0000000000002568: C5 FA 6F 74 24 50  vmovdqu     xmm6,xmmword ptr [rsp+50h]
+  000000000000256E: C4 C3 41 0F C3 04  vpalignr    xmm0,xmm7,xmm11,4
+  0000000000002574: C5 7A 7F 6C 24 10  vmovdqu     xmmword ptr [rsp+10h],xmm13
+  000000000000257A: C5 7A 6F 5C 24 10  vmovdqu     xmm11,xmmword ptr [rsp+10h]
+  0000000000002580: C5 71 FE EA        vpaddd      xmm13,xmm1,xmm2
+  0000000000002584: C5 FA 6F 8C 24 50  vmovdqu     xmm1,xmmword ptr [rsp+150h]
+                    01 00 00
+  000000000000258D: 0F 38 CC 8C 24 20  sha256msg1  xmm1,xmmword ptr [rsp+120h]
+                    01 00 00
+  0000000000002596: C5 F9 FE C9        vpaddd      xmm1,xmm0,xmm1
+  000000000000259A: 0F 38 CD CF        sha256msg2  xmm1,xmm7
+  000000000000259E: C5 FA 6F 3C 24     vmovdqu     xmm7,xmmword ptr [rsp]
+  00000000000025A3: C5 71 FE F2        vpaddd      xmm14,xmm1,xmm2
+  00000000000025A7: C5 FA 6F 8C 24 10  vmovdqu     xmm1,xmmword ptr [rsp+110h]
+                    01 00 00
+  00000000000025B0: 0F 38 CC 8C 24 B0  sha256msg1  xmm1,xmmword ptr [rsp+0B0h]
+                    00 00 00
+  00000000000025B9: C4 C3 39 0F C4 04  vpalignr    xmm0,xmm8,xmm12,4
+  00000000000025BF: C5 F9 FE C9        vpaddd      xmm1,xmm0,xmm1
+  00000000000025C3: C5 FA 6F C3        vmovdqu     xmm0,xmm3
+  00000000000025C7: 41 0F 38 CD C8     sha256msg2  xmm1,xmm8
+  00000000000025CC: C5 71 FE E2        vpaddd      xmm12,xmm1,xmm2
+  00000000000025D0: C5 FA 6F 54 24 70  vmovdqu     xmm2,xmmword ptr [rsp+70h]
+  00000000000025D6: C4 C1 7A 6F EF     vmovdqu     xmm5,xmm15
+  00000000000025DB: 0F 38 CB EA        sha256rnds2 xmm5,xmm2,xmm0
+  00000000000025DF: C4 C1 7A 6F C5     vmovdqu     xmm0,xmm13
+  00000000000025E4: 0F 38 CB FC        sha256rnds2 xmm7,xmm4,xmm0
+  00000000000025E8: C4 C1 7A 6F C6     vmovdqu     xmm0,xmm14
+  00000000000025ED: 44 0F 38 CB D6     sha256rnds2 xmm10,xmm6,xmm0
+  00000000000025F2: C4 C1 7A 6F C4     vmovdqu     xmm0,xmm12
+  00000000000025F7: 45 0F 38 CB D9     sha256rnds2 xmm11,xmm9,xmm0
+  00000000000025FC: 4D 85 D2           test        r10,r10
+  00000000000025FF: 0F 84 FF 00 00 00  je          0000000000002704
+  0000000000002605: C5 FA 6F 0D 00 00  vmovdqu     xmm1,xmmword ptr [__xmm@6a09e667bb67ae85510e527f9b05688c]
+                    00 00
+  000000000000260D: C5 7A 6F 05 00 00  vmovdqu     xmm8,xmmword ptr [__xmm@3c6ef372a54ff53a1f83d9ab5be0cd19]
+                    00 00
+  0000000000002615: 8B C8              mov         ecx,eax
+  0000000000002617: C1 E1 05           shl         ecx,5
+  000000000000261A: C5 F9 70 C3 0E     vpshufd     xmm0,xmm3,0Eh
+  000000000000261F: 0F 38 CB D5        sha256rnds2 xmm2,xmm5,xmm0
+  0000000000002623: C5 E9 FE D9        vpaddd      xmm3,xmm2,xmm1
+  0000000000002627: C4 C1 51 FE D0     vpaddd      xmm2,xmm5,xmm8
+  000000000000262C: C4 C1 79 70 C5 0E  vpshufd     xmm0,xmm13,0Eh
+  0000000000002632: 0F 38 CB E7        sha256rnds2 xmm4,xmm7,xmm0
+  0000000000002636: C5 D9 FE E9        vpaddd      xmm5,xmm4,xmm1
+  000000000000263A: C4 C1 41 FE E0     vpaddd      xmm4,xmm7,xmm8
+  000000000000263F: C4 C1 79 70 C6 0E  vpshufd     xmm0,xmm14,0Eh
+  0000000000002645: 41 0F 38 CB F2     sha256rnds2 xmm6,xmm10,xmm0
+  000000000000264A: C5 C9 FE F9        vpaddd      xmm7,xmm6,xmm1
+  000000000000264E: C4 C1 29 FE F0     vpaddd      xmm6,xmm10,xmm8
+  0000000000002653: C5 7A 6F 15 00 00  vmovdqu     xmm10,xmmword ptr [__xmm@0c0d0e0f08090a0b0405060700010203]
+                    00 00
+  000000000000265B: C4 C1 79 70 C4 0E  vpshufd     xmm0,xmm12,0Eh
+  0000000000002661: 45 0F 38 CB CB     sha256rnds2 xmm9,xmm11,xmm0
+  0000000000002666: C5 E0 C6 C2 BB     vshufps     xmm0,xmm3,xmm2,0BBh
+  000000000000266B: C5 31 FE C9        vpaddd      xmm9,xmm9,xmm1
+  000000000000266F: C4 C2 79 00 CA     vpshufb     xmm1,xmm0,xmm10
+  0000000000002674: C4 A1 7A 7F 0C 11  vmovdqu     xmmword ptr [rcx+r10],xmm1
+  000000000000267A: C5 E0 C6 C2 11     vshufps     xmm0,xmm3,xmm2,11h
+  000000000000267F: C4 C2 79 00 D2     vpshufb     xmm2,xmm0,xmm10
+  0000000000002684: C4 A1 7A 7F 54 11  vmovdqu     xmmword ptr [rcx+r10+10h],xmm2
+                    10
+  000000000000268B: 83 C1 20           add         ecx,20h
+  000000000000268E: C5 D0 C6 C4 BB     vshufps     xmm0,xmm5,xmm4,0BBh
+  0000000000002693: C4 C2 79 00 CA     vpshufb     xmm1,xmm0,xmm10
+  0000000000002698: C5 D0 C6 C4 11     vshufps     xmm0,xmm5,xmm4,11h
+  000000000000269D: C4 A1 7A 7F 0C 11  vmovdqu     xmmword ptr [rcx+r10],xmm1
+  00000000000026A3: C4 C2 79 00 D2     vpshufb     xmm2,xmm0,xmm10
+  00000000000026A8: C4 A1 7A 7F 54 11  vmovdqu     xmmword ptr [rcx+r10+10h],xmm2
+                    10
+  00000000000026AF: 8D 48 02           lea         ecx,[rax+2]
+  00000000000026B2: C1 E1 05           shl         ecx,5
+  00000000000026B5: C5 C0 C6 C6 BB     vshufps     xmm0,xmm7,xmm6,0BBh
+  00000000000026BA: C4 C2 79 00 CA     vpshufb     xmm1,xmm0,xmm10
+  00000000000026BF: C5 C0 C6 C6 11     vshufps     xmm0,xmm7,xmm6,11h
+  00000000000026C4: C4 A1 7A 7F 0C 11  vmovdqu     xmmword ptr [rcx+r10],xmm1
+  00000000000026CA: C4 C2 79 00 D2     vpshufb     xmm2,xmm0,xmm10
+  00000000000026CF: C4 A1 7A 7F 54 11  vmovdqu     xmmword ptr [rcx+r10+10h],xmm2
+                    10
+  00000000000026D6: 8D 48 03           lea         ecx,[rax+3]
+  00000000000026D9: C4 41 21 FE C0     vpaddd      xmm8,xmm11,xmm8
+  00000000000026DE: C4 C1 30 C6 C0 BB  vshufps     xmm0,xmm9,xmm8,0BBh
+  00000000000026E4: C1 E1 05           shl         ecx,5
+  00000000000026E7: C4 C2 79 00 CA     vpshufb     xmm1,xmm0,xmm10
+  00000000000026EC: C4 C1 30 C6 C0 11  vshufps     xmm0,xmm9,xmm8,11h
+  00000000000026F2: C4 C2 79 00 D2     vpshufb     xmm2,xmm0,xmm10
+  00000000000026F7: C4 A1 7A 7F 0C 11  vmovdqu     xmmword ptr [rcx+r10],xmm1
+  00000000000026FD: C4 A1 7A 7F 54 11  vmovdqu     xmmword ptr [rcx+r10+10h],xmm2
+                    10
+  0000000000002704: C5 7A 6F 94 24 70  vmovdqu     xmm10,xmmword ptr [rsp+170h]
+                    01 00 00
+  000000000000270D: C5 7A 6F AC 24 80  vmovdqu     xmm13,xmmword ptr [rsp+180h]
+                    01 00 00
+  0000000000002716: 83 C0 04           add         eax,4
+  0000000000002719: 41 3B C0           cmp         eax,r8d
+  000000000000271C: 0F 82 3E DA FF FF  jb          0000000000000160
+  0000000000002722: C5 78 28 BC 24 E0  vmovaps     xmm15,xmmword ptr [rsp+1E0h]
+                    01 00 00
+  000000000000272B: C5 78 28 B4 24 F0  vmovaps     xmm14,xmmword ptr [rsp+1F0h]
+                    01 00 00
+  0000000000002734: C5 78 28 A4 24 10  vmovaps     xmm12,xmmword ptr [rsp+210h]
+                    02 00 00
+  000000000000273D: C5 78 28 9C 24 20  vmovaps     xmm11,xmmword ptr [rsp+220h]
+                    02 00 00
+  0000000000002746: C5 78 28 8C 24 40  vmovaps     xmm9,xmmword ptr [rsp+240h]
+                    02 00 00
+  000000000000274F: C5 78 28 84 24 50  vmovaps     xmm8,xmmword ptr [rsp+250h]
+                    02 00 00
+  0000000000002758: C5 F8 28 BC 24 60  vmovaps     xmm7,xmmword ptr [rsp+260h]
+                    02 00 00
+  0000000000002761: C5 F8 28 B4 24 70  vmovaps     xmm6,xmmword ptr [rsp+270h]
+                    02 00 00
+  000000000000276A: 4C 8B BC 24 A0 02  mov         r15,qword ptr [rsp+2A0h]
+                    00 00
+  0000000000002772: 4C 8B B4 24 98 02  mov         r14,qword ptr [rsp+298h]
+                    00 00
+  000000000000277A: 48 8B B4 24 90 02  mov         rsi,qword ptr [rsp+290h]
+                    00 00
+  0000000000002782: 4C 8D 9C 24 80 02  lea         r11,[rsp+280h]
+                    00 00
+  000000000000278A: 49 8B 5B 28        mov         rbx,qword ptr [r11+28h]
+  000000000000278E: C4 41 78 28 53 B0  vmovaps     xmm10,xmmword ptr [r11-50h]
+  0000000000002794: C4 41 78 28 6B 80  vmovaps     xmm13,xmmword ptr [r11-80h]
+  000000000000279A: 49 8B E3           mov         rsp,r11
+  000000000000279D: 5F                 pop         rdi
+  000000000000279E: C3                 ret
+
+  Summary
+
+          90 .chks64
+          74 .debug$S
+          2F .drectve
+          24 .pdata
+         160 .rdata
+        27A4 .text$mn
+          64 .xdata

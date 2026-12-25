@@ -1,0 +1,12 @@
+{
+  "sample_count": 50000,
+  "avg_w3_bit_flips": 1.99988,
+  "avg_sig0_bit_flips": 5.74168,
+  "avg_w18_bit_flips": 6.62254,
+  "avg_w19_bit_flips": 1.99994,
+  "diffusion_verdict": "COMPLETE_AVALANCHE",
+  "incremental_advantage": false,
+  "cost_direct_shani_uops": 1,
+  "cost_incremental_software_uops": 8,
+  "falsification_reason": "Incremental update cost (8 uOps) strictly exceeds direct SHA-NI message expansion (1 uOp) due to non-linear sigma diffusion."
+}

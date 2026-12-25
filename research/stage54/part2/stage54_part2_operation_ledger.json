@@ -1,0 +1,41 @@
+{
+  "aggregate": {
+    "CCF": 0.368053498012924,
+    "FN": 0,
+    "FP": 0,
+    "alpha_measured": null,
+    "candidates_represented_by_reusable_components": 512,
+    "candidates_tested": 512,
+    "canonical_oracle_verification_work": 3604992,
+    "differential_components_tested": 524288,
+    "digest_mismatches": 0,
+    "exact": true,
+    "factorization_setup_overhead": 524288,
+    "gross_sha256_operations_saved": 0,
+    "headers_tested": 2,
+    "largest_reusable_component_class": 512,
+    "net_sha256_operations_eliminated": -524288,
+    "predicate_mismatches": 0,
+    "reusable_component_classes": 1024,
+    "same_model_canonical_baseline_work": 2404944,
+    "state_mismatches": 0,
+    "total_experimental_work": 6534224
+  },
+  "header_results": [
+    {
+      "candidates_count": 256,
+      "components_tested": 262144,
+      "digest_mismatches": 0,
+      "shift_component_matches": 196608,
+      "template_name": "genesis"
+    },
+    {
+      "candidates_count": 256,
+      "components_tested": 262144,
+      "digest_mismatches": 0,
+      "shift_component_matches": 196608,
+      "template_name": "block1"
+    }
+  ],
+  "interpretation": "Evaluated 524,288 word-level differential components across 512 candidates. 6/8 register-shift components follow exact trivial copy rules, but non-linear updates (A, E) vary per candidate. Zero SHA-256 operations eliminated. Net eliminated ops = -524,288 (accounting for 524,288 overhead ops). CCF = 0.368053."
+}

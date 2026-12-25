@@ -1,0 +1,1608 @@
+{
+  "aggregate": {
+    "CCF": 0.061329259649599545,
+    "FN": 0,
+    "FP": 0,
+    "candidate_trace_generation_work": 2404944,
+    "canonical_oracle_verification_work": 3604992,
+    "digest_mismatches": 0,
+    "exact": true,
+    "maximum_single_subspace_partition_reuse_potential": 27030,
+    "partition_construction_work": 15354,
+    "partition_trees": 6,
+    "predicate_classification_work": 10758,
+    "predicate_mismatches": 0,
+    "same_model_canonical_baseline_work": 2404944,
+    "sha_work_actually_eliminated": 0,
+    "signature_index_work": 33177600,
+    "tested_candidates": 512,
+    "total_work": 39213648,
+    "work_saved_vs_canonical_baseline": -36808704
+  },
+  "operation_model": {
+    "accounting_note": "Signature matches are discovered post-hash and are reported as potential only. The experiment does not implement cache reuse and credits zero SHA work as actually eliminated.",
+    "compression_work": 2344,
+    "exact_reuse_rule": "Schedule expansions share only if all four recurrence operands match; round nodes share only if the full 8-word entering state and W[t] match; feed-forward adds share only if both operands match.",
+    "feed_forward_word_work": 1,
+    "round_work": 26,
+    "same_model_baseline": "One shared first-block midstate plus two complete nonce-dependent SHA-256 compressions per candidate.",
+    "schedule_word_work": 14,
+    "signature_index_work_per_feed_forward_node": 3,
+    "signature_index_work_per_round_node": 10,
+    "signature_index_work_per_schedule_node": 5
+  },
+  "partition_summaries": [
+    {
+      "bit_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "depth_summaries": [
+        {
+          "bit_fixed_order": [],
+          "depth": 0,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 0,
+          "homogeneous_subspaces": 0,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 27030,
+          "predicate_classification_work": 255,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 765,
+          "repeated_schedule_expansion_instances": 510,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 3,
+          "shared_schedule_expansion_classes": 2,
+          "signature_index_work": 614400,
+          "subspace_count": 1,
+          "subspace_size_histogram": {
+            "256": 1
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0
+          ],
+          "depth": 1,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 1,
+          "homogeneous_subspaces": 1,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 26924,
+          "predicate_classification_work": 254,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 762,
+          "repeated_schedule_expansion_instances": 508,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 6,
+          "shared_schedule_expansion_classes": 4,
+          "signature_index_work": 614400,
+          "subspace_count": 2,
+          "subspace_size_histogram": {
+            "128": 2
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            1
+          ],
+          "depth": 2,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 3,
+          "homogeneous_subspaces": 3,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 26712,
+          "predicate_classification_work": 252,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 756,
+          "repeated_schedule_expansion_instances": 504,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 12,
+          "shared_schedule_expansion_classes": 8,
+          "signature_index_work": 614400,
+          "subspace_count": 4,
+          "subspace_size_histogram": {
+            "64": 4
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            1,
+            2
+          ],
+          "depth": 3,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 7,
+          "homogeneous_subspaces": 7,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 26288,
+          "predicate_classification_work": 248,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 744,
+          "repeated_schedule_expansion_instances": 496,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 24,
+          "shared_schedule_expansion_classes": 16,
+          "signature_index_work": 614400,
+          "subspace_count": 8,
+          "subspace_size_histogram": {
+            "32": 8
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "depth": 4,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 15,
+          "homogeneous_subspaces": 15,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 25440,
+          "predicate_classification_work": 240,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 720,
+          "repeated_schedule_expansion_instances": 480,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 48,
+          "shared_schedule_expansion_classes": 32,
+          "signature_index_work": 614400,
+          "subspace_count": 16,
+          "subspace_size_histogram": {
+            "16": 16
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "depth": 5,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 31,
+          "homogeneous_subspaces": 31,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 23744,
+          "predicate_classification_work": 224,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 672,
+          "repeated_schedule_expansion_instances": 448,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 96,
+          "shared_schedule_expansion_classes": 64,
+          "signature_index_work": 614400,
+          "subspace_count": 32,
+          "subspace_size_histogram": {
+            "8": 32
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "depth": 6,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 63,
+          "homogeneous_subspaces": 63,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 20352,
+          "predicate_classification_work": 192,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 576,
+          "repeated_schedule_expansion_instances": 384,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 192,
+          "shared_schedule_expansion_classes": 128,
+          "signature_index_work": 614400,
+          "subspace_count": 64,
+          "subspace_size_histogram": {
+            "4": 64
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "depth": 7,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 127,
+          "homogeneous_subspaces": 127,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 13568,
+          "predicate_classification_work": 128,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 384,
+          "repeated_schedule_expansion_instances": 256,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 384,
+          "shared_schedule_expansion_classes": 256,
+          "signature_index_work": 614400,
+          "subspace_count": 128,
+          "subspace_size_histogram": {
+            "2": 128
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "depth": 8,
+          "heterogeneous_subspaces": 0,
+          "homogeneous_false_subspaces": 255,
+          "homogeneous_subspaces": 256,
+          "homogeneous_true_subspaces": 1,
+          "potential_reusable_sha_work": 0,
+          "predicate_classification_work": 0,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 0,
+          "repeated_schedule_expansion_instances": 0,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 0,
+          "shared_schedule_expansion_classes": 0,
+          "signature_index_work": 614400,
+          "subspace_count": 256,
+          "subspace_size_histogram": {
+            "1": 256
+          }
+        }
+      ],
+      "partition_construction_work": 2559,
+      "partition_order": "low_to_high",
+      "predicate_classification_work": 1793,
+      "signature_index_work": 5529600,
+      "subspace_count_across_all_depths": 511,
+      "template": "genesis"
+    },
+    {
+      "bit_order": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "depth_summaries": [
+        {
+          "bit_fixed_order": [],
+          "depth": 0,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 0,
+          "homogeneous_subspaces": 0,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 27030,
+          "predicate_classification_work": 255,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 765,
+          "repeated_schedule_expansion_instances": 510,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 3,
+          "shared_schedule_expansion_classes": 2,
+          "signature_index_work": 614400,
+          "subspace_count": 1,
+          "subspace_size_histogram": {
+            "256": 1
+          }
+        },
+        {
+          "bit_fixed_order": [
+            7
+          ],
+          "depth": 1,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 1,
+          "homogeneous_subspaces": 1,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 26924,
+          "predicate_classification_work": 254,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 762,
+          "repeated_schedule_expansion_instances": 508,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 6,
+          "shared_schedule_expansion_classes": 4,
+          "signature_index_work": 614400,
+          "subspace_count": 2,
+          "subspace_size_histogram": {
+            "128": 2
+          }
+        },
+        {
+          "bit_fixed_order": [
+            7,
+            6
+          ],
+          "depth": 2,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 3,
+          "homogeneous_subspaces": 3,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 26712,
+          "predicate_classification_work": 252,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 756,
+          "repeated_schedule_expansion_instances": 504,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 12,
+          "shared_schedule_expansion_classes": 8,
+          "signature_index_work": 614400,
+          "subspace_count": 4,
+          "subspace_size_histogram": {
+            "64": 4
+          }
+        },
+        {
+          "bit_fixed_order": [
+            7,
+            6,
+            5
+          ],
+          "depth": 3,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 7,
+          "homogeneous_subspaces": 7,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 26288,
+          "predicate_classification_work": 248,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 744,
+          "repeated_schedule_expansion_instances": 496,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 24,
+          "shared_schedule_expansion_classes": 16,
+          "signature_index_work": 614400,
+          "subspace_count": 8,
+          "subspace_size_histogram": {
+            "32": 8
+          }
+        },
+        {
+          "bit_fixed_order": [
+            7,
+            6,
+            5,
+            4
+          ],
+          "depth": 4,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 15,
+          "homogeneous_subspaces": 15,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 25440,
+          "predicate_classification_work": 240,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 720,
+          "repeated_schedule_expansion_instances": 480,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 48,
+          "shared_schedule_expansion_classes": 32,
+          "signature_index_work": 614400,
+          "subspace_count": 16,
+          "subspace_size_histogram": {
+            "16": 16
+          }
+        },
+        {
+          "bit_fixed_order": [
+            7,
+            6,
+            5,
+            4,
+            3
+          ],
+          "depth": 5,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 31,
+          "homogeneous_subspaces": 31,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 23744,
+          "predicate_classification_work": 224,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 672,
+          "repeated_schedule_expansion_instances": 448,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 96,
+          "shared_schedule_expansion_classes": 64,
+          "signature_index_work": 614400,
+          "subspace_count": 32,
+          "subspace_size_histogram": {
+            "8": 32
+          }
+        },
+        {
+          "bit_fixed_order": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2
+          ],
+          "depth": 6,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 63,
+          "homogeneous_subspaces": 63,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 20352,
+          "predicate_classification_work": 192,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 576,
+          "repeated_schedule_expansion_instances": 384,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 192,
+          "shared_schedule_expansion_classes": 128,
+          "signature_index_work": 614400,
+          "subspace_count": 64,
+          "subspace_size_histogram": {
+            "4": 64
+          }
+        },
+        {
+          "bit_fixed_order": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "depth": 7,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 127,
+          "homogeneous_subspaces": 127,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 13568,
+          "predicate_classification_work": 128,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 384,
+          "repeated_schedule_expansion_instances": 256,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 384,
+          "shared_schedule_expansion_classes": 256,
+          "signature_index_work": 614400,
+          "subspace_count": 128,
+          "subspace_size_histogram": {
+            "2": 128
+          }
+        },
+        {
+          "bit_fixed_order": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "depth": 8,
+          "heterogeneous_subspaces": 0,
+          "homogeneous_false_subspaces": 255,
+          "homogeneous_subspaces": 256,
+          "homogeneous_true_subspaces": 1,
+          "potential_reusable_sha_work": 0,
+          "predicate_classification_work": 0,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 0,
+          "repeated_schedule_expansion_instances": 0,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 0,
+          "shared_schedule_expansion_classes": 0,
+          "signature_index_work": 614400,
+          "subspace_count": 256,
+          "subspace_size_histogram": {
+            "1": 256
+          }
+        }
+      ],
+      "partition_construction_work": 2559,
+      "partition_order": "high_to_low",
+      "predicate_classification_work": 1793,
+      "signature_index_work": 5529600,
+      "subspace_count_across_all_depths": 511,
+      "template": "genesis"
+    },
+    {
+      "bit_order": [
+        0,
+        7,
+        1,
+        6,
+        2,
+        5,
+        3,
+        4
+      ],
+      "depth_summaries": [
+        {
+          "bit_fixed_order": [],
+          "depth": 0,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 0,
+          "homogeneous_subspaces": 0,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 27030,
+          "predicate_classification_work": 255,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 765,
+          "repeated_schedule_expansion_instances": 510,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 3,
+          "shared_schedule_expansion_classes": 2,
+          "signature_index_work": 614400,
+          "subspace_count": 1,
+          "subspace_size_histogram": {
+            "256": 1
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0
+          ],
+          "depth": 1,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 1,
+          "homogeneous_subspaces": 1,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 26924,
+          "predicate_classification_work": 254,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 762,
+          "repeated_schedule_expansion_instances": 508,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 6,
+          "shared_schedule_expansion_classes": 4,
+          "signature_index_work": 614400,
+          "subspace_count": 2,
+          "subspace_size_histogram": {
+            "128": 2
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            7
+          ],
+          "depth": 2,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 3,
+          "homogeneous_subspaces": 3,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 26712,
+          "predicate_classification_work": 252,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 756,
+          "repeated_schedule_expansion_instances": 504,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 12,
+          "shared_schedule_expansion_classes": 8,
+          "signature_index_work": 614400,
+          "subspace_count": 4,
+          "subspace_size_histogram": {
+            "64": 4
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            7,
+            1
+          ],
+          "depth": 3,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 7,
+          "homogeneous_subspaces": 7,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 26288,
+          "predicate_classification_work": 248,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 744,
+          "repeated_schedule_expansion_instances": 496,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 24,
+          "shared_schedule_expansion_classes": 16,
+          "signature_index_work": 614400,
+          "subspace_count": 8,
+          "subspace_size_histogram": {
+            "32": 8
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            7,
+            1,
+            6
+          ],
+          "depth": 4,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 15,
+          "homogeneous_subspaces": 15,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 25440,
+          "predicate_classification_work": 240,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 720,
+          "repeated_schedule_expansion_instances": 480,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 48,
+          "shared_schedule_expansion_classes": 32,
+          "signature_index_work": 614400,
+          "subspace_count": 16,
+          "subspace_size_histogram": {
+            "16": 16
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            7,
+            1,
+            6,
+            2
+          ],
+          "depth": 5,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 31,
+          "homogeneous_subspaces": 31,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 23744,
+          "predicate_classification_work": 224,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 672,
+          "repeated_schedule_expansion_instances": 448,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 96,
+          "shared_schedule_expansion_classes": 64,
+          "signature_index_work": 614400,
+          "subspace_count": 32,
+          "subspace_size_histogram": {
+            "8": 32
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            7,
+            1,
+            6,
+            2,
+            5
+          ],
+          "depth": 6,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 63,
+          "homogeneous_subspaces": 63,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 20352,
+          "predicate_classification_work": 192,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 576,
+          "repeated_schedule_expansion_instances": 384,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 192,
+          "shared_schedule_expansion_classes": 128,
+          "signature_index_work": 614400,
+          "subspace_count": 64,
+          "subspace_size_histogram": {
+            "4": 64
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            7,
+            1,
+            6,
+            2,
+            5,
+            3
+          ],
+          "depth": 7,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 127,
+          "homogeneous_subspaces": 127,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 13568,
+          "predicate_classification_work": 128,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 384,
+          "repeated_schedule_expansion_instances": 256,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 384,
+          "shared_schedule_expansion_classes": 256,
+          "signature_index_work": 614400,
+          "subspace_count": 128,
+          "subspace_size_histogram": {
+            "2": 128
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            7,
+            1,
+            6,
+            2,
+            5,
+            3,
+            4
+          ],
+          "depth": 8,
+          "heterogeneous_subspaces": 0,
+          "homogeneous_false_subspaces": 255,
+          "homogeneous_subspaces": 256,
+          "homogeneous_true_subspaces": 1,
+          "potential_reusable_sha_work": 0,
+          "predicate_classification_work": 0,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 0,
+          "repeated_schedule_expansion_instances": 0,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 0,
+          "shared_schedule_expansion_classes": 0,
+          "signature_index_work": 614400,
+          "subspace_count": 256,
+          "subspace_size_histogram": {
+            "1": 256
+          }
+        }
+      ],
+      "partition_construction_work": 2559,
+      "partition_order": "alternating_ends",
+      "predicate_classification_work": 1793,
+      "signature_index_work": 5529600,
+      "subspace_count_across_all_depths": 511,
+      "template": "genesis"
+    },
+    {
+      "bit_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "depth_summaries": [
+        {
+          "bit_fixed_order": [],
+          "depth": 0,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 0,
+          "homogeneous_subspaces": 0,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 27030,
+          "predicate_classification_work": 255,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 765,
+          "repeated_schedule_expansion_instances": 510,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 3,
+          "shared_schedule_expansion_classes": 2,
+          "signature_index_work": 614400,
+          "subspace_count": 1,
+          "subspace_size_histogram": {
+            "256": 1
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0
+          ],
+          "depth": 1,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 1,
+          "homogeneous_subspaces": 1,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 26924,
+          "predicate_classification_work": 254,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 762,
+          "repeated_schedule_expansion_instances": 508,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 6,
+          "shared_schedule_expansion_classes": 4,
+          "signature_index_work": 614400,
+          "subspace_count": 2,
+          "subspace_size_histogram": {
+            "128": 2
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            1
+          ],
+          "depth": 2,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 3,
+          "homogeneous_subspaces": 3,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 26712,
+          "predicate_classification_work": 252,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 756,
+          "repeated_schedule_expansion_instances": 504,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 12,
+          "shared_schedule_expansion_classes": 8,
+          "signature_index_work": 614400,
+          "subspace_count": 4,
+          "subspace_size_histogram": {
+            "64": 4
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            1,
+            2
+          ],
+          "depth": 3,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 7,
+          "homogeneous_subspaces": 7,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 26288,
+          "predicate_classification_work": 248,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 744,
+          "repeated_schedule_expansion_instances": 496,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 24,
+          "shared_schedule_expansion_classes": 16,
+          "signature_index_work": 614400,
+          "subspace_count": 8,
+          "subspace_size_histogram": {
+            "32": 8
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "depth": 4,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 15,
+          "homogeneous_subspaces": 15,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 25440,
+          "predicate_classification_work": 240,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 720,
+          "repeated_schedule_expansion_instances": 480,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 48,
+          "shared_schedule_expansion_classes": 32,
+          "signature_index_work": 614400,
+          "subspace_count": 16,
+          "subspace_size_histogram": {
+            "16": 16
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "depth": 5,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 31,
+          "homogeneous_subspaces": 31,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 23744,
+          "predicate_classification_work": 224,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 672,
+          "repeated_schedule_expansion_instances": 448,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 96,
+          "shared_schedule_expansion_classes": 64,
+          "signature_index_work": 614400,
+          "subspace_count": 32,
+          "subspace_size_histogram": {
+            "8": 32
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "depth": 6,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 63,
+          "homogeneous_subspaces": 63,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 20352,
+          "predicate_classification_work": 192,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 576,
+          "repeated_schedule_expansion_instances": 384,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 192,
+          "shared_schedule_expansion_classes": 128,
+          "signature_index_work": 614400,
+          "subspace_count": 64,
+          "subspace_size_histogram": {
+            "4": 64
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "depth": 7,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 127,
+          "homogeneous_subspaces": 127,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 13568,
+          "predicate_classification_work": 128,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 384,
+          "repeated_schedule_expansion_instances": 256,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 384,
+          "shared_schedule_expansion_classes": 256,
+          "signature_index_work": 614400,
+          "subspace_count": 128,
+          "subspace_size_histogram": {
+            "2": 128
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "depth": 8,
+          "heterogeneous_subspaces": 0,
+          "homogeneous_false_subspaces": 255,
+          "homogeneous_subspaces": 256,
+          "homogeneous_true_subspaces": 1,
+          "potential_reusable_sha_work": 0,
+          "predicate_classification_work": 0,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 0,
+          "repeated_schedule_expansion_instances": 0,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 0,
+          "shared_schedule_expansion_classes": 0,
+          "signature_index_work": 614400,
+          "subspace_count": 256,
+          "subspace_size_histogram": {
+            "1": 256
+          }
+        }
+      ],
+      "partition_construction_work": 2559,
+      "partition_order": "low_to_high",
+      "predicate_classification_work": 1793,
+      "signature_index_work": 5529600,
+      "subspace_count_across_all_depths": 511,
+      "template": "block1"
+    },
+    {
+      "bit_order": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "depth_summaries": [
+        {
+          "bit_fixed_order": [],
+          "depth": 0,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 0,
+          "homogeneous_subspaces": 0,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 27030,
+          "predicate_classification_work": 255,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 765,
+          "repeated_schedule_expansion_instances": 510,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 3,
+          "shared_schedule_expansion_classes": 2,
+          "signature_index_work": 614400,
+          "subspace_count": 1,
+          "subspace_size_histogram": {
+            "256": 1
+          }
+        },
+        {
+          "bit_fixed_order": [
+            7
+          ],
+          "depth": 1,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 1,
+          "homogeneous_subspaces": 1,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 26924,
+          "predicate_classification_work": 254,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 762,
+          "repeated_schedule_expansion_instances": 508,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 6,
+          "shared_schedule_expansion_classes": 4,
+          "signature_index_work": 614400,
+          "subspace_count": 2,
+          "subspace_size_histogram": {
+            "128": 2
+          }
+        },
+        {
+          "bit_fixed_order": [
+            7,
+            6
+          ],
+          "depth": 2,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 3,
+          "homogeneous_subspaces": 3,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 26712,
+          "predicate_classification_work": 252,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 756,
+          "repeated_schedule_expansion_instances": 504,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 12,
+          "shared_schedule_expansion_classes": 8,
+          "signature_index_work": 614400,
+          "subspace_count": 4,
+          "subspace_size_histogram": {
+            "64": 4
+          }
+        },
+        {
+          "bit_fixed_order": [
+            7,
+            6,
+            5
+          ],
+          "depth": 3,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 7,
+          "homogeneous_subspaces": 7,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 26288,
+          "predicate_classification_work": 248,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 744,
+          "repeated_schedule_expansion_instances": 496,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 24,
+          "shared_schedule_expansion_classes": 16,
+          "signature_index_work": 614400,
+          "subspace_count": 8,
+          "subspace_size_histogram": {
+            "32": 8
+          }
+        },
+        {
+          "bit_fixed_order": [
+            7,
+            6,
+            5,
+            4
+          ],
+          "depth": 4,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 15,
+          "homogeneous_subspaces": 15,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 25440,
+          "predicate_classification_work": 240,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 720,
+          "repeated_schedule_expansion_instances": 480,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 48,
+          "shared_schedule_expansion_classes": 32,
+          "signature_index_work": 614400,
+          "subspace_count": 16,
+          "subspace_size_histogram": {
+            "16": 16
+          }
+        },
+        {
+          "bit_fixed_order": [
+            7,
+            6,
+            5,
+            4,
+            3
+          ],
+          "depth": 5,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 31,
+          "homogeneous_subspaces": 31,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 23744,
+          "predicate_classification_work": 224,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 672,
+          "repeated_schedule_expansion_instances": 448,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 96,
+          "shared_schedule_expansion_classes": 64,
+          "signature_index_work": 614400,
+          "subspace_count": 32,
+          "subspace_size_histogram": {
+            "8": 32
+          }
+        },
+        {
+          "bit_fixed_order": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2
+          ],
+          "depth": 6,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 63,
+          "homogeneous_subspaces": 63,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 20352,
+          "predicate_classification_work": 192,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 576,
+          "repeated_schedule_expansion_instances": 384,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 192,
+          "shared_schedule_expansion_classes": 128,
+          "signature_index_work": 614400,
+          "subspace_count": 64,
+          "subspace_size_histogram": {
+            "4": 64
+          }
+        },
+        {
+          "bit_fixed_order": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "depth": 7,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 127,
+          "homogeneous_subspaces": 127,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 13568,
+          "predicate_classification_work": 128,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 384,
+          "repeated_schedule_expansion_instances": 256,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 384,
+          "shared_schedule_expansion_classes": 256,
+          "signature_index_work": 614400,
+          "subspace_count": 128,
+          "subspace_size_histogram": {
+            "2": 128
+          }
+        },
+        {
+          "bit_fixed_order": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "depth": 8,
+          "heterogeneous_subspaces": 0,
+          "homogeneous_false_subspaces": 255,
+          "homogeneous_subspaces": 256,
+          "homogeneous_true_subspaces": 1,
+          "potential_reusable_sha_work": 0,
+          "predicate_classification_work": 0,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 0,
+          "repeated_schedule_expansion_instances": 0,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 0,
+          "shared_schedule_expansion_classes": 0,
+          "signature_index_work": 614400,
+          "subspace_count": 256,
+          "subspace_size_histogram": {
+            "1": 256
+          }
+        }
+      ],
+      "partition_construction_work": 2559,
+      "partition_order": "high_to_low",
+      "predicate_classification_work": 1793,
+      "signature_index_work": 5529600,
+      "subspace_count_across_all_depths": 511,
+      "template": "block1"
+    },
+    {
+      "bit_order": [
+        0,
+        7,
+        1,
+        6,
+        2,
+        5,
+        3,
+        4
+      ],
+      "depth_summaries": [
+        {
+          "bit_fixed_order": [],
+          "depth": 0,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 0,
+          "homogeneous_subspaces": 0,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 27030,
+          "predicate_classification_work": 255,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 765,
+          "repeated_schedule_expansion_instances": 510,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 3,
+          "shared_schedule_expansion_classes": 2,
+          "signature_index_work": 614400,
+          "subspace_count": 1,
+          "subspace_size_histogram": {
+            "256": 1
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0
+          ],
+          "depth": 1,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 1,
+          "homogeneous_subspaces": 1,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 26924,
+          "predicate_classification_work": 254,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 762,
+          "repeated_schedule_expansion_instances": 508,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 6,
+          "shared_schedule_expansion_classes": 4,
+          "signature_index_work": 614400,
+          "subspace_count": 2,
+          "subspace_size_histogram": {
+            "128": 2
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            7
+          ],
+          "depth": 2,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 3,
+          "homogeneous_subspaces": 3,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 26712,
+          "predicate_classification_work": 252,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 756,
+          "repeated_schedule_expansion_instances": 504,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 12,
+          "shared_schedule_expansion_classes": 8,
+          "signature_index_work": 614400,
+          "subspace_count": 4,
+          "subspace_size_histogram": {
+            "64": 4
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            7,
+            1
+          ],
+          "depth": 3,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 7,
+          "homogeneous_subspaces": 7,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 26288,
+          "predicate_classification_work": 248,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 744,
+          "repeated_schedule_expansion_instances": 496,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 24,
+          "shared_schedule_expansion_classes": 16,
+          "signature_index_work": 614400,
+          "subspace_count": 8,
+          "subspace_size_histogram": {
+            "32": 8
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            7,
+            1,
+            6
+          ],
+          "depth": 4,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 15,
+          "homogeneous_subspaces": 15,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 25440,
+          "predicate_classification_work": 240,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 720,
+          "repeated_schedule_expansion_instances": 480,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 48,
+          "shared_schedule_expansion_classes": 32,
+          "signature_index_work": 614400,
+          "subspace_count": 16,
+          "subspace_size_histogram": {
+            "16": 16
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            7,
+            1,
+            6,
+            2
+          ],
+          "depth": 5,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 31,
+          "homogeneous_subspaces": 31,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 23744,
+          "predicate_classification_work": 224,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 672,
+          "repeated_schedule_expansion_instances": 448,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 96,
+          "shared_schedule_expansion_classes": 64,
+          "signature_index_work": 614400,
+          "subspace_count": 32,
+          "subspace_size_histogram": {
+            "8": 32
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            7,
+            1,
+            6,
+            2,
+            5
+          ],
+          "depth": 6,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 63,
+          "homogeneous_subspaces": 63,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 20352,
+          "predicate_classification_work": 192,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 576,
+          "repeated_schedule_expansion_instances": 384,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 192,
+          "shared_schedule_expansion_classes": 128,
+          "signature_index_work": 614400,
+          "subspace_count": 64,
+          "subspace_size_histogram": {
+            "4": 64
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            7,
+            1,
+            6,
+            2,
+            5,
+            3
+          ],
+          "depth": 7,
+          "heterogeneous_subspaces": 1,
+          "homogeneous_false_subspaces": 127,
+          "homogeneous_subspaces": 127,
+          "homogeneous_true_subspaces": 0,
+          "potential_reusable_sha_work": 13568,
+          "predicate_classification_work": 128,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 384,
+          "repeated_schedule_expansion_instances": 256,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 384,
+          "shared_schedule_expansion_classes": 256,
+          "signature_index_work": 614400,
+          "subspace_count": 128,
+          "subspace_size_histogram": {
+            "2": 128
+          }
+        },
+        {
+          "bit_fixed_order": [
+            0,
+            7,
+            1,
+            6,
+            2,
+            5,
+            3,
+            4
+          ],
+          "depth": 8,
+          "heterogeneous_subspaces": 0,
+          "homogeneous_false_subspaces": 255,
+          "homogeneous_subspaces": 256,
+          "homogeneous_true_subspaces": 1,
+          "potential_reusable_sha_work": 0,
+          "predicate_classification_work": 0,
+          "repeated_feed_forward_instances": 0,
+          "repeated_round_operation_instances": 0,
+          "repeated_schedule_expansion_instances": 0,
+          "sha_work_actually_eliminated": 0,
+          "shared_feed_forward_classes": 0,
+          "shared_round_operation_classes": 0,
+          "shared_schedule_expansion_classes": 0,
+          "signature_index_work": 614400,
+          "subspace_count": 256,
+          "subspace_size_histogram": {
+            "1": 256
+          }
+        }
+      ],
+      "partition_construction_work": 2559,
+      "partition_order": "alternating_ends",
+      "predicate_classification_work": 1793,
+      "signature_index_work": 5529600,
+      "subspace_count_across_all_depths": 511,
+      "template": "block1"
+    }
+  ]
+}

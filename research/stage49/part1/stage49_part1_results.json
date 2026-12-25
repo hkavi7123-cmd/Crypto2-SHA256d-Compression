@@ -1,0 +1,893 @@
+{
+  "N_values": [
+    16,
+    64,
+    256,
+    1024
+  ],
+  "aggregate": {
+    "CCF": 0.23386893550387197,
+    "FN": 0,
+    "FP": 0,
+    "backward_candidate_work": 6854400,
+    "backward_middle_state_mismatches": 0,
+    "backward_shared_work": 0,
+    "candidate_specific_work": 13643520,
+    "digest_mismatches": 0,
+    "exact": true,
+    "exact_reusable_middle_structures": 0,
+    "forward_candidate_work": 6789120,
+    "forward_middle_state_mismatches": 0,
+    "forward_shared_work": 9376,
+    "matching_indexing_work": 81600,
+    "middle_state_representation_cost_bits": 4177920,
+    "reconstructed_final_state_mismatches": 0,
+    "reconstruction_work": 6854400,
+    "representation_materialization_work": 130560,
+    "same_model_canonical_baseline_work": 6385056,
+    "sha256_operations_eliminated": 0,
+    "tested_candidates": 1360,
+    "total_work": 27301856,
+    "verification_work": 206720,
+    "work_saved_vs_canonical_baseline": -20916800
+  },
+  "benchmark_cases": [
+    {
+      "CCF": 0.23916000890449923,
+      "FN": 0,
+      "FP": 0,
+      "N": 16,
+      "backward_candidate_work": 80640,
+      "backward_middle_state_mismatches": 0,
+      "backward_shared_work": 0,
+      "candidate_specific_work": 160512,
+      "canonical_false_count": 16,
+      "canonical_true_count": 0,
+      "carry_variation": {
+        "pass1_candidate_block": {
+          "addition_sites_per_candidate": {
+            "feed_forward": 8,
+            "round": 448,
+            "schedule": 144
+          },
+          "carry_mask_differences_vs_nonce_0": {
+            "feed_forward": 120,
+            "round": 6169,
+            "schedule": 1672
+          }
+        },
+        "pass2_digest_block": {
+          "addition_sites_per_candidate": {
+            "feed_forward": 8,
+            "round": 448,
+            "schedule": 144
+          },
+          "carry_mask_differences_vs_nonce_0": {
+            "feed_forward": 120,
+            "round": 6547,
+            "schedule": 1847
+          }
+        }
+      },
+      "digest_mismatches": 0,
+      "exact": true,
+      "forward_candidate_work": 79872,
+      "forward_middle_state_mismatches": 0,
+      "forward_shared_work": 2344,
+      "matching_indexing_work": 960,
+      "middle_points_tested": 6,
+      "middle_state_representation_cost_bits": 49152,
+      "reconstructed_final_state_mismatches": 0,
+      "reconstruction_work": 80640,
+      "representation_materialization_work": 1536,
+      "same_model_canonical_baseline_work": 77352,
+      "split_rounds": [
+        16,
+        32,
+        48
+      ],
+      "split_summaries": [
+        {
+          "compressions": [
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 16,
+              "compression": "pass1_candidate_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 16,
+              "unique_state_and_remaining_schedule_pairs": 16,
+              "unique_values_per_state_word": [
+                16,
+                16,
+                16,
+                16,
+                16,
+                16,
+                16,
+                16
+              ]
+            },
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 16,
+              "compression": "pass2_digest_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 16,
+              "unique_state_and_remaining_schedule_pairs": 16,
+              "unique_values_per_state_word": [
+                16,
+                16,
+                16,
+                16,
+                16,
+                16,
+                16,
+                16
+              ]
+            }
+          ],
+          "split_round": 16
+        },
+        {
+          "compressions": [
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 16,
+              "compression": "pass1_candidate_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 16,
+              "unique_state_and_remaining_schedule_pairs": 16,
+              "unique_values_per_state_word": [
+                16,
+                16,
+                16,
+                16,
+                16,
+                16,
+                16,
+                16
+              ]
+            },
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 16,
+              "compression": "pass2_digest_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 16,
+              "unique_state_and_remaining_schedule_pairs": 16,
+              "unique_values_per_state_word": [
+                16,
+                16,
+                16,
+                16,
+                16,
+                16,
+                16,
+                16
+              ]
+            }
+          ],
+          "split_round": 32
+        },
+        {
+          "compressions": [
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 16,
+              "compression": "pass1_candidate_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 16,
+              "unique_state_and_remaining_schedule_pairs": 16,
+              "unique_values_per_state_word": [
+                16,
+                16,
+                16,
+                16,
+                16,
+                16,
+                16,
+                16
+              ]
+            },
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 16,
+              "compression": "pass2_digest_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 16,
+              "unique_state_and_remaining_schedule_pairs": 16,
+              "unique_values_per_state_word": [
+                16,
+                16,
+                16,
+                16,
+                16,
+                16,
+                16,
+                16
+              ]
+            }
+          ],
+          "split_round": 48
+        }
+      ],
+      "total_work": 323432,
+      "verification_work": 2432,
+      "work_saved_vs_canonical_baseline": -246080
+    },
+    {
+      "CCF": 0.2350018963298246,
+      "FN": 0,
+      "FP": 0,
+      "N": 64,
+      "backward_candidate_work": 322560,
+      "backward_middle_state_mismatches": 0,
+      "backward_shared_work": 0,
+      "candidate_specific_work": 642048,
+      "canonical_false_count": 64,
+      "canonical_true_count": 0,
+      "carry_variation": {
+        "pass1_candidate_block": {
+          "addition_sites_per_candidate": {
+            "feed_forward": 8,
+            "round": 448,
+            "schedule": 144
+          },
+          "carry_mask_differences_vs_nonce_0": {
+            "feed_forward": 504,
+            "round": 25908,
+            "schedule": 7023
+          }
+        },
+        "pass2_digest_block": {
+          "addition_sites_per_candidate": {
+            "feed_forward": 8,
+            "round": 448,
+            "schedule": 144
+          },
+          "carry_mask_differences_vs_nonce_0": {
+            "feed_forward": 504,
+            "round": 27503,
+            "schedule": 7762
+          }
+        }
+      },
+      "digest_mismatches": 0,
+      "exact": true,
+      "forward_candidate_work": 319488,
+      "forward_middle_state_mismatches": 0,
+      "forward_shared_work": 2344,
+      "matching_indexing_work": 3840,
+      "middle_points_tested": 6,
+      "middle_state_representation_cost_bits": 196608,
+      "reconstructed_final_state_mismatches": 0,
+      "reconstruction_work": 322560,
+      "representation_materialization_work": 6144,
+      "same_model_canonical_baseline_work": 302376,
+      "split_rounds": [
+        16,
+        32,
+        48
+      ],
+      "split_summaries": [
+        {
+          "compressions": [
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 64,
+              "compression": "pass1_candidate_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 64,
+              "unique_state_and_remaining_schedule_pairs": 64,
+              "unique_values_per_state_word": [
+                64,
+                64,
+                64,
+                64,
+                64,
+                64,
+                64,
+                64
+              ]
+            },
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 64,
+              "compression": "pass2_digest_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 64,
+              "unique_state_and_remaining_schedule_pairs": 64,
+              "unique_values_per_state_word": [
+                64,
+                64,
+                64,
+                64,
+                64,
+                64,
+                64,
+                64
+              ]
+            }
+          ],
+          "split_round": 16
+        },
+        {
+          "compressions": [
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 64,
+              "compression": "pass1_candidate_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 64,
+              "unique_state_and_remaining_schedule_pairs": 64,
+              "unique_values_per_state_word": [
+                64,
+                64,
+                64,
+                64,
+                64,
+                64,
+                64,
+                64
+              ]
+            },
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 64,
+              "compression": "pass2_digest_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 64,
+              "unique_state_and_remaining_schedule_pairs": 64,
+              "unique_values_per_state_word": [
+                64,
+                64,
+                64,
+                64,
+                64,
+                64,
+                64,
+                64
+              ]
+            }
+          ],
+          "split_round": 32
+        },
+        {
+          "compressions": [
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 64,
+              "compression": "pass1_candidate_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 64,
+              "unique_state_and_remaining_schedule_pairs": 64,
+              "unique_values_per_state_word": [
+                64,
+                64,
+                64,
+                64,
+                64,
+                64,
+                64,
+                64
+              ]
+            },
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 64,
+              "compression": "pass2_digest_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 64,
+              "unique_state_and_remaining_schedule_pairs": 64,
+              "unique_values_per_state_word": [
+                64,
+                64,
+                64,
+                64,
+                64,
+                64,
+                64,
+                64
+              ]
+            }
+          ],
+          "split_round": 48
+        }
+      ],
+      "total_work": 1286696,
+      "verification_work": 9728,
+      "work_saved_vs_canonical_baseline": -984320
+    },
+    {
+      "CCF": 0.23395525698516192,
+      "FN": 0,
+      "FP": 0,
+      "N": 256,
+      "backward_candidate_work": 1290240,
+      "backward_middle_state_mismatches": 0,
+      "backward_shared_work": 0,
+      "candidate_specific_work": 2568192,
+      "canonical_false_count": 256,
+      "canonical_true_count": 0,
+      "carry_variation": {
+        "pass1_candidate_block": {
+          "addition_sites_per_candidate": {
+            "feed_forward": 8,
+            "round": 448,
+            "schedule": 144
+          },
+          "carry_mask_differences_vs_nonce_0": {
+            "feed_forward": 2040,
+            "round": 104949,
+            "schedule": 28402
+          }
+        },
+        "pass2_digest_block": {
+          "addition_sites_per_candidate": {
+            "feed_forward": 8,
+            "round": 448,
+            "schedule": 144
+          },
+          "carry_mask_differences_vs_nonce_0": {
+            "feed_forward": 2040,
+            "round": 111310,
+            "schedule": 31429
+          }
+        }
+      },
+      "digest_mismatches": 0,
+      "exact": true,
+      "forward_candidate_work": 1277952,
+      "forward_middle_state_mismatches": 0,
+      "forward_shared_work": 2344,
+      "matching_indexing_work": 15360,
+      "middle_points_tested": 6,
+      "middle_state_representation_cost_bits": 786432,
+      "reconstructed_final_state_mismatches": 0,
+      "reconstruction_work": 1290240,
+      "representation_materialization_work": 24576,
+      "same_model_canonical_baseline_work": 1202472,
+      "split_rounds": [
+        16,
+        32,
+        48
+      ],
+      "split_summaries": [
+        {
+          "compressions": [
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 256,
+              "compression": "pass1_candidate_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 256,
+              "unique_state_and_remaining_schedule_pairs": 256,
+              "unique_values_per_state_word": [
+                256,
+                256,
+                256,
+                256,
+                256,
+                256,
+                256,
+                256
+              ]
+            },
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 256,
+              "compression": "pass2_digest_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 256,
+              "unique_state_and_remaining_schedule_pairs": 256,
+              "unique_values_per_state_word": [
+                256,
+                256,
+                256,
+                256,
+                256,
+                256,
+                256,
+                256
+              ]
+            }
+          ],
+          "split_round": 16
+        },
+        {
+          "compressions": [
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 256,
+              "compression": "pass1_candidate_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 256,
+              "unique_state_and_remaining_schedule_pairs": 256,
+              "unique_values_per_state_word": [
+                256,
+                256,
+                256,
+                256,
+                256,
+                256,
+                256,
+                256
+              ]
+            },
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 256,
+              "compression": "pass2_digest_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 256,
+              "unique_state_and_remaining_schedule_pairs": 256,
+              "unique_values_per_state_word": [
+                256,
+                256,
+                256,
+                256,
+                256,
+                256,
+                256,
+                256
+              ]
+            }
+          ],
+          "split_round": 32
+        },
+        {
+          "compressions": [
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 256,
+              "compression": "pass1_candidate_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 256,
+              "unique_state_and_remaining_schedule_pairs": 256,
+              "unique_values_per_state_word": [
+                256,
+                256,
+                256,
+                256,
+                256,
+                256,
+                256,
+                256
+              ]
+            },
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 256,
+              "compression": "pass2_digest_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 256,
+              "unique_state_and_remaining_schedule_pairs": 256,
+              "unique_values_per_state_word": [
+                256,
+                256,
+                256,
+                256,
+                256,
+                256,
+                256,
+                256
+              ]
+            }
+          ],
+          "split_round": 48
+        }
+      ],
+      "total_work": 5139752,
+      "verification_work": 38912,
+      "work_saved_vs_canonical_baseline": -3937280
+    },
+    {
+      "CCF": 0.23369314950542955,
+      "FN": 0,
+      "FP": 0,
+      "N": 1024,
+      "backward_candidate_work": 5160960,
+      "backward_middle_state_mismatches": 0,
+      "backward_shared_work": 0,
+      "candidate_specific_work": 10272768,
+      "canonical_false_count": 1024,
+      "canonical_true_count": 0,
+      "carry_variation": {
+        "pass1_candidate_block": {
+          "addition_sites_per_candidate": {
+            "feed_forward": 8,
+            "round": 448,
+            "schedule": 144
+          },
+          "carry_mask_differences_vs_nonce_0": {
+            "feed_forward": 8183,
+            "round": 421263,
+            "schedule": 114142
+          }
+        },
+        "pass2_digest_block": {
+          "addition_sites_per_candidate": {
+            "feed_forward": 8,
+            "round": 448,
+            "schedule": 144
+          },
+          "carry_mask_differences_vs_nonce_0": {
+            "feed_forward": 8184,
+            "round": 446529,
+            "schedule": 126079
+          }
+        }
+      },
+      "digest_mismatches": 0,
+      "exact": true,
+      "forward_candidate_work": 5111808,
+      "forward_middle_state_mismatches": 0,
+      "forward_shared_work": 2344,
+      "matching_indexing_work": 61440,
+      "middle_points_tested": 6,
+      "middle_state_representation_cost_bits": 3145728,
+      "reconstructed_final_state_mismatches": 0,
+      "reconstruction_work": 5160960,
+      "representation_materialization_work": 98304,
+      "same_model_canonical_baseline_work": 4802856,
+      "split_rounds": [
+        16,
+        32,
+        48
+      ],
+      "split_summaries": [
+        {
+          "compressions": [
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 1024,
+              "compression": "pass1_candidate_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 1024,
+              "unique_state_and_remaining_schedule_pairs": 1024,
+              "unique_values_per_state_word": [
+                1024,
+                1024,
+                1024,
+                1024,
+                1024,
+                1024,
+                1024,
+                1024
+              ]
+            },
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 1024,
+              "compression": "pass2_digest_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 1024,
+              "unique_state_and_remaining_schedule_pairs": 1024,
+              "unique_values_per_state_word": [
+                1024,
+                1024,
+                1024,
+                1024,
+                1024,
+                1024,
+                1024,
+                1024
+              ]
+            }
+          ],
+          "split_round": 16
+        },
+        {
+          "compressions": [
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 1024,
+              "compression": "pass1_candidate_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 1024,
+              "unique_state_and_remaining_schedule_pairs": 1024,
+              "unique_values_per_state_word": [
+                1024,
+                1024,
+                1024,
+                1024,
+                1024,
+                1024,
+                1024,
+                1024
+              ]
+            },
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 1024,
+              "compression": "pass2_digest_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 1024,
+              "unique_state_and_remaining_schedule_pairs": 1024,
+              "unique_values_per_state_word": [
+                1024,
+                1024,
+                1024,
+                1024,
+                1024,
+                1024,
+                1024,
+                1024
+              ]
+            }
+          ],
+          "split_round": 32
+        },
+        {
+          "compressions": [
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 1024,
+              "compression": "pass1_candidate_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 1024,
+              "unique_state_and_remaining_schedule_pairs": 1024,
+              "unique_values_per_state_word": [
+                1024,
+                1024,
+                1024,
+                1024,
+                1024,
+                1024,
+                1024,
+                1024
+              ]
+            },
+            {
+              "backward_middle_state_mismatches": 0,
+              "candidate_count": 1024,
+              "compression": "pass2_digest_block",
+              "exact_reusable_middle_structures": 0,
+              "forward_middle_state_mismatches": 0,
+              "reconstructed_final_state_mismatches": 0,
+              "repeated_full_state_candidate_members": 0,
+              "repeated_reusable_structure_candidate_members": 0,
+              "unique_full_middle_states": 1024,
+              "unique_state_and_remaining_schedule_pairs": 1024,
+              "unique_values_per_state_word": [
+                1024,
+                1024,
+                1024,
+                1024,
+                1024,
+                1024,
+                1024,
+                1024
+              ]
+            }
+          ],
+          "split_round": 48
+        }
+      ],
+      "total_work": 20551976,
+      "verification_work": 155648,
+      "work_saved_vs_canonical_baseline": -15749120
+    }
+  ],
+  "candidate_definition": "GENESIS_HEADER_76 with big-endian nonce values 0..N-1",
+  "header76_hex": "0100000000000000000000000000000000000000000000000000000000000000000000003ba3edfd7a7b12b27ac72c3e67768f617fc81bc3888a51323a9fb8aa4b1e5e4a29ab5f49ffff001d",
+  "interpretation": "Exact inversion reconstructs each tested middle state, but endpoint generation, per-candidate inverse rounds, and reconstruction add work. No SHA-256 operation reduction is credited absent a measured reduction.",
+  "operation_model": {
+    "accounting_note": "Forward state generation is the canonical baseline. Bidirectional prefix/suffix evaluations, reconstruction, indexing, representations, and verification are additional work. State storage size is not treated as computational savings.",
+    "compression_work": 2344,
+    "feed_forward_word_work": 1,
+    "inverse_feed_forward_work_per_word": 1,
+    "inverse_round_work": 26,
+    "middle_state_word_width": 32,
+    "round_work": 26,
+    "same_model_baseline": "One shared first-block midstate plus two complete nonce-dependent SHA-256 compressions per candidate.",
+    "schedule_word_work": 14
+  },
+  "proof": {
+    "feed_forward_inverse": "The compression output is initial_state + working_state modulo 2^32; subtracting the known initial state recovers the post-round working state exactly.",
+    "reuse_condition": "A suffix can be reused only when the exact middle state and all remaining message-schedule words match. Both are indexed; a state-only coincidence is not counted as reusable structure.",
+    "round_inverse": "Given the message schedule, a round is inverted exactly by recovering old a/b/c from new b/c/d, old e/f/g from new f/g/h, deriving t1 from new a minus t2, then recovering old d and old h with modulo-2^32 subtraction."
+  },
+  "scaling": {
+    "alpha": 1.0,
+    "model": "C_total(N) = a + b*N^alpha; grid-search least squares"
+  },
+  "split_rounds": [
+    16,
+    32,
+    48
+  ],
+  "stage": "STAGE 49 PART 1 - BIDIRECTIONAL / MEET-IN-THE-MIDDLE COMPRESSION DISCOVERY"
+}

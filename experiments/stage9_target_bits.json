@@ -1,0 +1,27 @@
+{
+  "route": "Route F (Algebraic Solution for Target Bits)",
+  "status": "KILLED",
+  "reason": "Exactness analysis proves that Round 61 is the strict minimal round depth for the H7 target predicate. Any condition prior to Round 61 requires all terms of round 60 (d60, h60, Sigma1(e60), Ch, K60, W60); evaluating that condition is mathematically identical to computing round 60. Dropping any term (such as d60 or Ch) causes false negatives (FN > 0), violating exactness. Therefore, no earlier exact certification exists for single candidates before Round 61.",
+  "round_61_exactness": {
+    "false_positives": 0,
+    "false_negatives": 0,
+    "classification": "Necessary and Sufficient"
+  },
+  "round_60_approximations": [
+    {
+      "hypothesis": "Drop d60 state addend",
+      "false_positives": 39,
+      "false_negatives": 43,
+      "classification": "Unsound (FN > 0)"
+    },
+    {
+      "hypothesis": "Drop Ch non-linear term",
+      "false_positives": 32,
+      "false_negatives": 42,
+      "classification": "Unsound (FN > 0)"
+    }
+  ],
+  "baseline_ops": 3540,
+  "best_fundamental_gain": 0.0,
+  "exactness_verified": true
+}

@@ -1,0 +1,64 @@
+{
+  "vertical_cone_sweep_w8": [
+    {
+      "num_rounds": 1,
+      "width": 8,
+      "total_input_state_bits": 64,
+      "dependency_cone_bits": 10,
+      "dependency_ratio": 0.15625
+    },
+    {
+      "num_rounds": 2,
+      "width": 8,
+      "total_input_state_bits": 64,
+      "dependency_cone_bits": 44,
+      "dependency_ratio": 0.6875
+    },
+    {
+      "num_rounds": 3,
+      "width": 8,
+      "total_input_state_bits": 64,
+      "dependency_cone_bits": 61,
+      "dependency_ratio": 0.953125
+    },
+    {
+      "num_rounds": 4,
+      "width": 8,
+      "total_input_state_bits": 64,
+      "dependency_cone_bits": 64,
+      "dependency_ratio": 1.0
+    },
+    {
+      "num_rounds": 8,
+      "width": 8,
+      "total_input_state_bits": 64,
+      "dependency_cone_bits": 64,
+      "dependency_ratio": 1.0
+    }
+  ],
+  "vertical_cone_w32": {
+    "r1": {
+      "num_rounds": 1,
+      "width": 32,
+      "total_input_state_bits": 256,
+      "dependency_cone_bits": 9,
+      "dependency_ratio": 0.03515625
+    },
+    "r3": {
+      "num_rounds": 3,
+      "width": 32,
+      "total_input_state_bits": 256,
+      "dependency_cone_bits": 230,
+      "dependency_ratio": 0.8984375
+    }
+  },
+  "horizontal_decomposition": {
+    "decomposition": "Horizontal State/Message Decomposition",
+    "components_m": 2,
+    "separable_at_round_1": true,
+    "separable_at_round_ge_2": false,
+    "reason": "Round feedback loop feeds W_t into S_{t+1} via a_{t+1} and e_{t+1}, eliminating separability for r >= 2.",
+    "measured_speedup": 1.0
+  },
+  "conclusion": "Vertical decomposition fails because rotation offsets and carry chains diffuse input dependencies rapidly: by round 3, every individual output bit depends on >90% of all 256 input bits (full dependency cone). Horizontal decomposition is strictly limited to round 1 due to the non-linear feedback loop. Exact decomposition into low-dimensional subfunctions is impossible. KILLED."
+}

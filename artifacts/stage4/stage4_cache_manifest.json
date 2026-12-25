@@ -1,0 +1,380 @@
+{
+  "cache_engine_version": "Stage 4 v1.0",
+  "entries_count": 9,
+  "entries": [
+    {
+      "transformation_id": "STAGE4.TRANS.TYPE_E.NBODY",
+      "source_workload_id": "Tier1_NBody_Multipole",
+      "input_signature": "c82d0bb19d64a3c0",
+      "state_signature": "0b2d88ee06cdcd93",
+      "dependency_signature": "64ac907c722cb818",
+      "transformation_type": "TYPE_E",
+      "preconditions": {
+        "min_distance": 50.0,
+        "cluster_radius": 10.0
+      },
+      "transformation_graph": {
+        "multipole_expansion": "Q0/r + Q1.d/r^3 + 0.5*d.Q2.d/r^5"
+      },
+      "output_mapping": {
+        "potential": "V_approx"
+      },
+      "verification_rule": {
+        "type": "NUMERICAL_RELATIVE_TOLERANCE",
+        "tolerance": 0.015
+      },
+      "costs": {
+        "c_construction": 2500.0,
+        "c_storage": 32.0,
+        "c_lookup": 2.0,
+        "c_application": 35.0,
+        "c_verification": 2.0,
+        "c_transfer": 0.0,
+        "c_maintenance": 0.0
+      },
+      "break_even": {
+        "n_break_even": 4,
+        "asymptotic_ccr": 18.05128205128205,
+        "asymptotic_mu": 0.05539772727272727
+      },
+      "exactness_class": "NUMERICALLY_APPROXIMATE",
+      "provenance": "Stage 4 Type E Multipole Cache Engine",
+      "ledger_operation_ids": [
+        "STAGE4.CACHE.CONSTRUCT.STAGE4.TRANS.TYPE_E.NBODY",
+        "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.NBODY"
+      ]
+    },
+    {
+      "transformation_id": "STAGE4.TRANS.TYPE_E.FDTD",
+      "source_workload_id": "Tier2_FDTD_WaveSweep",
+      "input_signature": "910cd7c02e10043f",
+      "state_signature": "05035cfc3a667a7a",
+      "dependency_signature": "a739c55e20e90a07",
+      "transformation_type": "TYPE_E",
+      "preconditions": {
+        "grid_size": 64,
+        "timesteps": 32
+      },
+      "transformation_graph": {
+        "greens_factorization": "G = (I - dt^2 L)^-1"
+      },
+      "output_mapping": {
+        "waveform": "u(t, x)"
+      },
+      "verification_rule": {
+        "type": "NUMERICAL_RELATIVE_TOLERANCE",
+        "tolerance": 1e-06
+      },
+      "costs": {
+        "c_construction": 11936.0,
+        "c_storage": 128.0,
+        "c_lookup": 32.0,
+        "c_application": 1280.0,
+        "c_verification": 2.0,
+        "c_transfer": 0.0,
+        "c_maintenance": 0.0
+      },
+      "break_even": {
+        "n_break_even": 2,
+        "asymptotic_ccr": 9.278538812785389,
+        "asymptotic_mu": 0.1077755905511811
+      },
+      "exactness_class": "NUMERICALLY_APPROXIMATE",
+      "provenance": "Stage 4 Type E FDTD Cache Engine",
+      "ledger_operation_ids": [
+        "STAGE4.CACHE.CONSTRUCT.STAGE4.TRANS.TYPE_E.FDTD",
+        "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_E.FDTD"
+      ]
+    },
+    {
+      "transformation_id": "STAGE4.TRANS.CONTROL.SHA256",
+      "source_workload_id": "Tier3_SHA256d_Control",
+      "input_signature": "ab1234c9cd1937c3",
+      "state_signature": "9b829df820fbb46d",
+      "dependency_signature": "524d7e1e11c3873a",
+      "transformation_type": "CONTROL_SHA256",
+      "preconditions": {
+        "candidate_valid": true
+      },
+      "transformation_graph": {
+        "hash1": "SHA256(H80)",
+        "hash2": "SHA256(Hash1)"
+      },
+      "output_mapping": {
+        "digest": "sha256d_32b"
+      },
+      "verification_rule": {
+        "type": "EXACT_BITWISE_EQUALITY",
+        "tolerance": 0.0
+      },
+      "costs": {
+        "c_construction": 0.0,
+        "c_storage": 0.0,
+        "c_lookup": 2.0,
+        "c_application": 3346.0,
+        "c_verification": 2.0,
+        "c_transfer": 0.0,
+        "c_maintenance": 0.0
+      },
+      "break_even": {
+        "n_break_even": Infinity,
+        "asymptotic_ccr": 0.0,
+        "asymptotic_mu": 1.0
+      },
+      "exactness_class": "EXACT",
+      "provenance": "Stage 4 Tier 3 SHA-256d Control",
+      "ledger_operation_ids": [
+        "BASELINE_INTEGRATED"
+      ]
+    },
+    {
+      "transformation_id": "STAGE4.TRANS.TYPE_A.INVARIANT",
+      "source_workload_id": "InvariantKernel",
+      "input_signature": "bee94e469d8a3251",
+      "state_signature": "a713951decab9784",
+      "dependency_signature": "4446db1dd44beb41",
+      "transformation_type": "TYPE_A",
+      "preconditions": {
+        "invariant_state_valid": true
+      },
+      "transformation_graph": {
+        "shared_node": "I(x)",
+        "residual_op": "ADD(I, p)"
+      },
+      "output_mapping": {
+        "res": "I + p"
+      },
+      "verification_rule": {
+        "type": "EXACT_BITWISE_ZERO_DIFF",
+        "tolerance": 0.0
+      },
+      "costs": {
+        "c_construction": 8.0,
+        "c_storage": 1.0,
+        "c_lookup": 1.0,
+        "c_application": 1.0,
+        "c_verification": 1.0,
+        "c_transfer": 0.0,
+        "c_maintenance": 0.0
+      },
+      "break_even": {
+        "n_break_even": 2,
+        "asymptotic_ccr": 3.0,
+        "asymptotic_mu": 0.3333333333333333
+      },
+      "exactness_class": "EXACT",
+      "provenance": "Stage 4 Type A Invariant Engine",
+      "ledger_operation_ids": [
+        "STAGE4.CACHE.CONSTRUCT.STAGE4.TRANS.TYPE_A.INVARIANT",
+        "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_A.INVARIANT"
+      ]
+    },
+    {
+      "transformation_id": "STAGE4.TRANS.TYPE_B.DELTA",
+      "source_workload_id": "DeltaRecurrenceKernel",
+      "input_signature": "98be7a2eb90ea9e5",
+      "state_signature": "238eb8a1e8a47ac7",
+      "dependency_signature": "ad3a9d0cb6caf268",
+      "transformation_type": "TYPE_B",
+      "preconditions": {
+        "linear_region": true
+      },
+      "transformation_graph": {
+        "base_state": "F(x0)",
+        "step_op": "F(x0) + rate * delta"
+      },
+      "output_mapping": {
+        "res": "base_fx + rate * delta"
+      },
+      "verification_rule": {
+        "type": "EXACT_BITWISE_TOLERANCE",
+        "tolerance": 1e-12
+      },
+      "costs": {
+        "c_construction": 4.0,
+        "c_storage": 2.0,
+        "c_lookup": 1.0,
+        "c_application": 2.0,
+        "c_verification": 1.0,
+        "c_transfer": 0.0,
+        "c_maintenance": 0.0
+      },
+      "break_even": {
+        "n_break_even": 4,
+        "asymptotic_ccr": 1.5,
+        "asymptotic_mu": 0.6666666666666666
+      },
+      "exactness_class": "EXACT",
+      "provenance": "Stage 4 Type B Parameter Delta Engine",
+      "ledger_operation_ids": [
+        "STAGE4.CACHE.CONSTRUCT.STAGE4.TRANS.TYPE_B.DELTA",
+        "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_B.DELTA"
+      ]
+    },
+    {
+      "transformation_id": "STAGE4.TRANS.TYPE_C.PREFIX",
+      "source_workload_id": "PipelinePrefixKernel",
+      "input_signature": "562aa653141c35a5",
+      "state_signature": "31fecd95cb5ce8ea",
+      "dependency_signature": "04158848f0c8b4a6",
+      "transformation_type": "TYPE_C",
+      "preconditions": {
+        "shared_data_constant": true
+      },
+      "transformation_graph": {
+        "prefix_node": "P(data)",
+        "residual_op": "P + R_i"
+      },
+      "output_mapping": {
+        "res": "P + R_i"
+      },
+      "verification_rule": {
+        "type": "EXACT_BITWISE_TOLERANCE",
+        "tolerance": 1e-12
+      },
+      "costs": {
+        "c_construction": 20.0,
+        "c_storage": 1.0,
+        "c_lookup": 1.0,
+        "c_application": 1.0,
+        "c_verification": 1.0,
+        "c_transfer": 0.0,
+        "c_maintenance": 0.0
+      },
+      "break_even": {
+        "n_break_even": 2,
+        "asymptotic_ccr": 7.0,
+        "asymptotic_mu": 0.14285714285714285
+      },
+      "exactness_class": "EXACT",
+      "provenance": "Stage 4 Type C Shared Prefix Engine",
+      "ledger_operation_ids": [
+        "STAGE4.CACHE.CONSTRUCT.STAGE4.TRANS.TYPE_C.PREFIX",
+        "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_C.PREFIX"
+      ]
+    },
+    {
+      "transformation_id": "STAGE4.TRANS.TYPE_D.COMPOSED",
+      "source_workload_id": "ComposedAffineKernel",
+      "input_signature": "0221079a4a5487dd",
+      "state_signature": "aa6362cf5ac89370",
+      "dependency_signature": "b8ac294ac74ffb65",
+      "transformation_type": "TYPE_D",
+      "preconditions": {
+        "affine_composition_valid": true
+      },
+      "transformation_graph": {
+        "composed_coefficients": "A=a2*a1, B=a2*b1+b2",
+        "eval": "A*x+B"
+      },
+      "output_mapping": {
+        "res": "A*x+B"
+      },
+      "verification_rule": {
+        "type": "EXACT_BITWISE_TOLERANCE",
+        "tolerance": 1e-12
+      },
+      "costs": {
+        "c_construction": 3.0,
+        "c_storage": 2.0,
+        "c_lookup": 1.0,
+        "c_application": 2.0,
+        "c_verification": 1.0,
+        "c_transfer": 0.0,
+        "c_maintenance": 0.0
+      },
+      "break_even": {
+        "n_break_even": 6,
+        "asymptotic_ccr": 1.25,
+        "asymptotic_mu": 0.8
+      },
+      "exactness_class": "EXACT",
+      "provenance": "Stage 4 Type D Composition Engine",
+      "ledger_operation_ids": [
+        "STAGE4.CACHE.CONSTRUCT.STAGE4.TRANS.TYPE_D.COMPOSED",
+        "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_D.COMPOSED"
+      ]
+    },
+    {
+      "transformation_id": "STAGE4.TRANS.TYPE_F.INCREMENTAL",
+      "source_workload_id": "RunningStatisticsKernel",
+      "input_signature": "e3c3893eb354a3ca",
+      "state_signature": "6dc2564db13d9d10",
+      "dependency_signature": "0a59fd9f308ee132",
+      "transformation_type": "TYPE_F",
+      "preconditions": {
+        "stream_order_monotonic": true
+      },
+      "transformation_graph": {
+        "state": "(count, mean, m2)",
+        "step": "Welford(state, x_new)"
+      },
+      "output_mapping": {
+        "mean": "mean",
+        "var": "m2/count"
+      },
+      "verification_rule": {
+        "type": "NUMERICAL_ABSOLUTE_TOLERANCE",
+        "tolerance": 1e-08
+      },
+      "costs": {
+        "c_construction": 20.0,
+        "c_storage": 3.0,
+        "c_lookup": 1.0,
+        "c_application": 5.0,
+        "c_verification": 1.0,
+        "c_transfer": 0.0,
+        "c_maintenance": 0.0
+      },
+      "break_even": {
+        "n_break_even": 1,
+        "asymptotic_ccr": 28.571428571428573,
+        "asymptotic_mu": 0.035
+      },
+      "exactness_class": "EXACT",
+      "provenance": "Stage 4 Type F Incremental Engine",
+      "ledger_operation_ids": [
+        "STAGE4.CACHE.CONSTRUCT.STAGE4.TRANS.TYPE_F.INCREMENTAL",
+        "STAGE4.CACHE.APPLY.STAGE4.TRANS.TYPE_F.INCREMENTAL"
+      ]
+    },
+    {
+      "transformation_id": "STAGE4.TRANS.CONTROL.NEGATIVE",
+      "source_workload_id": "NegativeControl_Uncorrelated",
+      "input_signature": "4532003f82354265",
+      "state_signature": "602a3c926641a521",
+      "dependency_signature": "68d35157221b89f0",
+      "transformation_type": "NEGATIVE_CONTROL",
+      "preconditions": {
+        "independent_streams": true
+      },
+      "transformation_graph": {
+        "independent_kernel": "10_unshared_ops"
+      },
+      "output_mapping": {
+        "out": "val"
+      },
+      "verification_rule": {
+        "type": "EXACT_BITWISE_TOLERANCE",
+        "tolerance": 1e-10
+      },
+      "costs": {
+        "c_construction": 25.0,
+        "c_storage": 4.0,
+        "c_lookup": 2.0,
+        "c_application": 10.0,
+        "c_verification": 1.0,
+        "c_transfer": 0.0,
+        "c_maintenance": 0.0
+      },
+      "break_even": {
+        "n_break_even": Infinity,
+        "asymptotic_ccr": 0.0,
+        "asymptotic_mu": 1.0
+      },
+      "exactness_class": "EXACT",
+      "provenance": "Stage 4 Negative Control",
+      "ledger_operation_ids": []
+    }
+  ]
+}

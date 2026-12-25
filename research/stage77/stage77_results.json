@@ -1,0 +1,64 @@
+{
+  "stage": "Stage 77",
+  "title": "Non-Linear Carry-Propagation Bound Analysis",
+  "description": "Empirically measures carry-chain run lengths and MSB propagation rates across Rounds 3..10.",
+  "outcome": "PASS",
+  "hypothesis_status": "FALSIFIED",
+  "per_round_carry_bounds": {
+    "round_3": {
+      "mean_max_carry_run_bits": 4.602,
+      "peak_carry_run_bits": 8,
+      "msb_carry_rate_pct": 47.66,
+      "carry_mask_changed_vs_prev_nonce_pct": 100.0
+    },
+    "round_4": {
+      "mean_max_carry_run_bits": 9.75,
+      "peak_carry_run_bits": 20,
+      "msb_carry_rate_pct": 100.0,
+      "carry_mask_changed_vs_prev_nonce_pct": 97.65
+    },
+    "round_5": {
+      "mean_max_carry_run_bits": 8.18,
+      "peak_carry_run_bits": 22,
+      "msb_carry_rate_pct": 17.97,
+      "carry_mask_changed_vs_prev_nonce_pct": 100.0
+    },
+    "round_6": {
+      "mean_max_carry_run_bits": 5.641,
+      "peak_carry_run_bits": 13,
+      "msb_carry_rate_pct": 69.92,
+      "carry_mask_changed_vs_prev_nonce_pct": 100.0
+    },
+    "round_7": {
+      "mean_max_carry_run_bits": 4.547,
+      "peak_carry_run_bits": 11,
+      "msb_carry_rate_pct": 47.27,
+      "carry_mask_changed_vs_prev_nonce_pct": 100.0
+    },
+    "round_8": {
+      "mean_max_carry_run_bits": 7.262,
+      "peak_carry_run_bits": 20,
+      "msb_carry_rate_pct": 59.38,
+      "carry_mask_changed_vs_prev_nonce_pct": 100.0
+    },
+    "round_9": {
+      "mean_max_carry_run_bits": 7.375,
+      "peak_carry_run_bits": 27,
+      "msb_carry_rate_pct": 49.22,
+      "carry_mask_changed_vs_prev_nonce_pct": 100.0
+    },
+    "round_10": {
+      "mean_max_carry_run_bits": 7.672,
+      "peak_carry_run_bits": 21,
+      "msb_carry_rate_pct": 48.05,
+      "carry_mask_changed_vs_prev_nonce_pct": 100.0
+    }
+  },
+  "aggregate_summary": {
+    "headers_tested": 1,
+    "total_candidate_evaluations": 256,
+    "additional_ops_saved": 0,
+    "exactness_verified": true
+  },
+  "interpretation": "Carry masks changed on 97.65% of consecutive nonce pairs by Round 4, with MSB carry rate 100.0% and peak carry run up to 27 bits. Dynamic carry propagation prevents truncating 32-bit additions (0 ops saved, FALSIFIED)."
+}

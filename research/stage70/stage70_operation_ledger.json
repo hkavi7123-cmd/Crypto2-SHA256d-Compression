@@ -1,0 +1,12 @@
+{
+  "stage": "Stage 70",
+  "op_model": "strict_primitive_32bit (add32=xor=and=or=not=shr=rotr=1)",
+  "canonical_ops": 4592,
+  "stage57_61_64_ops": 4233,
+  "stage70_ops": 3987,
+  "additional_ops_eliminated": 246,
+  "total_ops_eliminated_vs_canonical": 605,
+  "ccf_primitive": 1.1517432,
+  "hypothesis_status": "VERIFIED IMPROVEMENT",
+  "outcome": "PASS"
+}

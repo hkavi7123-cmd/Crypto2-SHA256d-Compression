@@ -1,0 +1,1239 @@
+{
+  "stage": 18,
+  "title": "Combined General Compute Compression + Stage 10 SHA-256d Optimization",
+  "baselines": {
+    "original_stage10_reference_ops": 3472,
+    "stage10_optimized_ops": 3088,
+    "stage10_nominal_speedup": 1.1106,
+    "stage10_exact_speedup": 1.1243523316062176
+  },
+  "critical_scaling": {
+    "alpha_combined": 1.0000000000000002,
+    "asymptotic_marginal_cost_mu": 3088.0,
+    "r_combined_asymptotic": 1.1243523316062176,
+    "r_hcc_asymptotic": 1.0,
+    "scaling_classification": "CONSTANT_FACTOR_OPTIMIZATION_ONLY",
+    "scaling_table": [
+      {
+        "N": 1024,
+        "c_reference": 3555328,
+        "c_stage10": 3162112,
+        "c_hcc_construct": 0,
+        "c_hcc_execute": 0,
+        "c_decode": 3162112,
+        "c_combined": 3162112,
+        "operations_eliminated_vs_reference": 393216,
+        "r_stage10_factor": 1.1243523316062176,
+        "r_combined_factor": 1.1243523316062176,
+        "r_hcc_factor": 1.0,
+        "wall_clock_sec": 0.0036106000188738108,
+        "cpu_time_sec": 0.0,
+        "peak_ram_mb": 0.07243824005126953,
+        "exact_mismatches": 0,
+        "marginal_cost_mu": 3088.0
+      },
+      {
+        "N": 4096,
+        "c_reference": 14221312,
+        "c_stage10": 12648448,
+        "c_hcc_construct": 0,
+        "c_hcc_execute": 0,
+        "c_decode": 12648448,
+        "c_combined": 12648448,
+        "operations_eliminated_vs_reference": 1572864,
+        "r_stage10_factor": 1.1243523316062176,
+        "r_combined_factor": 1.1243523316062176,
+        "r_hcc_factor": 1.0,
+        "wall_clock_sec": 0.014337300031911582,
+        "cpu_time_sec": 0.015625,
+        "peak_ram_mb": 0.35846424102783203,
+        "exact_mismatches": 0,
+        "marginal_cost_mu": 3088.0
+      },
+      {
+        "N": 16384,
+        "c_reference": 56885248,
+        "c_stage10": 50593792,
+        "c_hcc_construct": 0,
+        "c_hcc_execute": 0,
+        "c_decode": 50593792,
+        "c_combined": 50593792,
+        "operations_eliminated_vs_reference": 6291456,
+        "r_stage10_factor": 1.1243523316062176,
+        "r_combined_factor": 1.1243523316062176,
+        "r_hcc_factor": 1.0,
+        "wall_clock_sec": 0.016541299992240965,
+        "cpu_time_sec": 0.015625,
+        "peak_ram_mb": 0.5726442337036133,
+        "exact_mismatches": 0,
+        "marginal_cost_mu": 3088.0
+      },
+      {
+        "N": 65536,
+        "c_reference": 227540992,
+        "c_stage10": 202375168,
+        "c_hcc_construct": 0,
+        "c_hcc_execute": 0,
+        "c_decode": 202375168,
+        "c_combined": 202375168,
+        "operations_eliminated_vs_reference": 25165824,
+        "r_stage10_factor": 1.1243523316062176,
+        "r_combined_factor": 1.1243523316062176,
+        "r_hcc_factor": 1.0,
+        "wall_clock_sec": 0.013359099975787103,
+        "cpu_time_sec": 0.015625,
+        "peak_ram_mb": 0.5733461380004883,
+        "exact_mismatches": 0,
+        "marginal_cost_mu": 3088.0
+      },
+      {
+        "N": 262144,
+        "c_reference": 910163968,
+        "c_stage10": 809500672,
+        "c_hcc_construct": 0,
+        "c_hcc_execute": 0,
+        "c_decode": 809500672,
+        "c_combined": 809500672,
+        "operations_eliminated_vs_reference": 100663296,
+        "r_stage10_factor": 1.1243523316062176,
+        "r_combined_factor": 1.1243523316062176,
+        "r_hcc_factor": 1.0,
+        "wall_clock_sec": 0.014376999984961003,
+        "cpu_time_sec": 0.015625,
+        "peak_ram_mb": 0.5740480422973633,
+        "exact_mismatches": 0,
+        "marginal_cost_mu": 3088.0
+      },
+      {
+        "N": 1048576,
+        "c_reference": 3640655872,
+        "c_stage10": 3238002688,
+        "c_hcc_construct": 0,
+        "c_hcc_execute": 0,
+        "c_decode": 3238002688,
+        "c_combined": 3238002688,
+        "operations_eliminated_vs_reference": 402653184,
+        "r_stage10_factor": 1.1243523316062176,
+        "r_combined_factor": 1.1243523316062176,
+        "r_hcc_factor": 1.0,
+        "wall_clock_sec": 0.013765899988356978,
+        "cpu_time_sec": 0.015625,
+        "peak_ram_mb": 0.5747842788696289,
+        "exact_mismatches": 0,
+        "marginal_cost_mu": 3088.0
+      }
+    ]
+  },
+  "device_telemetry": {
+    "energy_telemetry_status": "ENERGY = NOT MEASURED",
+    "cpu_instructions_status": "CPU INSTRUCTIONS = UNAVAILABLE (REQUIRES PRIVILEGED HARDWARE COUNTERS)",
+    "cache_misses_status": "CACHE MISSES = UNAVAILABLE (REQUIRES PRIVILEGED HARDWARE COUNTERS)",
+    "wall_clock_total_sec": 0.07599119999213144,
+    "peak_ram_mb": 0.5747842788696289
+  },
+  "exactness": {
+    "adversarial_nonces_tested": 22,
+    "output_mismatches": 0,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "exactness_verified": true
+  },
+  "workload_laboratory": {
+    "A_integer": {
+      "class": "A_integer_arithmetic",
+      "description": "Cubic polynomial evaluation: Horner (6 ops/cand) vs Finite Differences (3 ops/cand)",
+      "representation_size_bytes": 16,
+      "alpha_fit": 0.9993037962777435,
+      "asymptotic_rc": 2.0,
+      "points": [
+        {
+          "N": 1024,
+          "c_individual": 6144,
+          "c_construct": 30,
+          "c_execute": 3060,
+          "c_compressed": 3090,
+          "ratio_rc": 1.9883495145631067,
+          "mismatches": 0,
+          "marginal_cost_mu": 3.017578125
+        },
+        {
+          "N": 4096,
+          "c_individual": 24576,
+          "c_construct": 30,
+          "c_execute": 12276,
+          "c_compressed": 12306,
+          "ratio_rc": 1.9970745977571915,
+          "mismatches": 0,
+          "marginal_cost_mu": 3.0
+        },
+        {
+          "N": 16384,
+          "c_individual": 98304,
+          "c_construct": 30,
+          "c_execute": 49140,
+          "c_compressed": 49170,
+          "ratio_rc": 1.999267846247712,
+          "mismatches": 0,
+          "marginal_cost_mu": 3.0
+        },
+        {
+          "N": 65536,
+          "c_individual": 393216,
+          "c_construct": 30,
+          "c_execute": 196596,
+          "c_compressed": 196626,
+          "ratio_rc": 1.9998169112935218,
+          "mismatches": 0,
+          "marginal_cost_mu": 3.0
+        },
+        {
+          "N": 262144,
+          "c_individual": 1572864,
+          "c_construct": 30,
+          "c_execute": 786420,
+          "c_compressed": 786450,
+          "ratio_rc": 1.9999542246805264,
+          "mismatches": 0,
+          "marginal_cost_mu": 3.0
+        },
+        {
+          "N": 1048576,
+          "c_individual": 6291456,
+          "c_construct": 30,
+          "c_execute": 3145716,
+          "c_compressed": 3145746,
+          "ratio_rc": 1.9999885559736863,
+          "mismatches": 0,
+          "marginal_cost_mu": 3.0
+        }
+      ]
+    },
+    "B_vector": {
+      "class": "B_vector_arithmetic",
+      "description": "4-element affine update: Matrix-Vector (32 ops/cand) vs Constant Delta Addition (4 ops/cand)",
+      "representation_size_bytes": 80,
+      "alpha_fit": 0.9983811669343984,
+      "asymptotic_rc": 8.0,
+      "points": [
+        {
+          "N": 1024,
+          "c_individual": 32768,
+          "c_construct": 60,
+          "c_execute": 4092,
+          "c_compressed": 4152,
+          "ratio_rc": 7.892100192678227,
+          "mismatches": 0,
+          "marginal_cost_mu": 4.0546875
+        },
+        {
+          "N": 4096,
+          "c_individual": 131072,
+          "c_construct": 60,
+          "c_execute": 16380,
+          "c_compressed": 16440,
+          "ratio_rc": 7.972749391727494,
+          "mismatches": 0,
+          "marginal_cost_mu": 4.0
+        },
+        {
+          "N": 16384,
+          "c_individual": 524288,
+          "c_construct": 60,
+          "c_execute": 65532,
+          "c_compressed": 65592,
+          "ratio_rc": 7.9931698987681425,
+          "mismatches": 0,
+          "marginal_cost_mu": 4.0
+        },
+        {
+          "N": 65536,
+          "c_individual": 2097152,
+          "c_construct": 60,
+          "c_execute": 262140,
+          "c_compressed": 262200,
+          "ratio_rc": 7.998291380625477,
+          "mismatches": 0,
+          "marginal_cost_mu": 4.0
+        },
+        {
+          "N": 262144,
+          "c_individual": 8388608,
+          "c_construct": 60,
+          "c_execute": 1048572,
+          "c_compressed": 1048632,
+          "ratio_rc": 7.9995727767224345,
+          "mismatches": 0,
+          "marginal_cost_mu": 4.0
+        },
+        {
+          "N": 1048576,
+          "c_individual": 33554432,
+          "c_construct": 60,
+          "c_execute": 4194300,
+          "c_compressed": 4194360,
+          "ratio_rc": 7.9998931899026315,
+          "mismatches": 0,
+          "marginal_cost_mu": 4.0
+        }
+      ]
+    },
+    "C_boolean": {
+      "class": "C_boolean_circuits",
+      "description": "16-gate circuit: Scalar logic (16 ops/cand) vs 64-way bitsliced collective (0.75 ops/cand)",
+      "representation_size_bytes": 32,
+      "alpha_fit": 0.9904250042322443,
+      "asymptotic_rc": 21.333333333333332,
+      "points": [
+        {
+          "N": 1024,
+          "c_individual": 16384,
+          "c_construct": 64,
+          "c_execute": 768,
+          "c_compressed": 832,
+          "ratio_rc": 19.692307692307693,
+          "mismatches": 0,
+          "marginal_cost_mu": 0.8125
+        },
+        {
+          "N": 4096,
+          "c_individual": 65536,
+          "c_construct": 64,
+          "c_execute": 3072,
+          "c_compressed": 3136,
+          "ratio_rc": 20.897959183673468,
+          "mismatches": 0,
+          "marginal_cost_mu": 0.75
+        },
+        {
+          "N": 16384,
+          "c_individual": 262144,
+          "c_construct": 64,
+          "c_execute": 12288,
+          "c_compressed": 12352,
+          "ratio_rc": 21.22279792746114,
+          "mismatches": 0,
+          "marginal_cost_mu": 0.75
+        },
+        {
+          "N": 65536,
+          "c_individual": 1048576,
+          "c_construct": 64,
+          "c_execute": 49152,
+          "c_compressed": 49216,
+          "ratio_rc": 21.30559167750325,
+          "mismatches": 0,
+          "marginal_cost_mu": 0.75
+        },
+        {
+          "N": 262144,
+          "c_individual": 4194304,
+          "c_construct": 64,
+          "c_execute": 196608,
+          "c_compressed": 196672,
+          "ratio_rc": 21.32639114871461,
+          "mismatches": 0,
+          "marginal_cost_mu": 0.75
+        },
+        {
+          "N": 1048576,
+          "c_individual": 16777216,
+          "c_construct": 64,
+          "c_execute": 786432,
+          "c_compressed": 786496,
+          "ratio_rc": 21.33159736349581,
+          "mismatches": 0,
+          "marginal_cost_mu": 0.75
+        }
+      ]
+    },
+    "D_modular": {
+      "class": "D_modular_arithmetic",
+      "description": "y = (ax + b) mod M: Full Mul/Div (34 ops/cand) vs Additive Recurrence (2 ops/cand)",
+      "representation_size_bytes": 12,
+      "alpha_fit": 0.9981515070815822,
+      "asymptotic_rc": 17.0,
+      "points": [
+        {
+          "N": 1024,
+          "c_individual": 34816,
+          "c_construct": 34,
+          "c_execute": 2046,
+          "c_compressed": 2080,
+          "ratio_rc": 16.73846153846154,
+          "mismatches": 0,
+          "marginal_cost_mu": 2.03125
+        },
+        {
+          "N": 4096,
+          "c_individual": 139264,
+          "c_construct": 34,
+          "c_execute": 8190,
+          "c_compressed": 8224,
+          "ratio_rc": 16.93385214007782,
+          "mismatches": 0,
+          "marginal_cost_mu": 2.0
+        },
+        {
+          "N": 16384,
+          "c_individual": 557056,
+          "c_construct": 34,
+          "c_execute": 32766,
+          "c_compressed": 32800,
+          "ratio_rc": 16.983414634146342,
+          "mismatches": 0,
+          "marginal_cost_mu": 2.0
+        },
+        {
+          "N": 65536,
+          "c_individual": 2228224,
+          "c_construct": 34,
+          "c_execute": 131070,
+          "c_compressed": 131104,
+          "ratio_rc": 16.99585062240664,
+          "mismatches": 0,
+          "marginal_cost_mu": 2.0
+        },
+        {
+          "N": 262144,
+          "c_individual": 8912896,
+          "c_construct": 34,
+          "c_execute": 524286,
+          "c_compressed": 524320,
+          "ratio_rc": 16.99896246566982,
+          "mismatches": 0,
+          "marginal_cost_mu": 2.0
+        },
+        {
+          "N": 1048576,
+          "c_individual": 35651584,
+          "c_construct": 34,
+          "c_execute": 2097150,
+          "c_compressed": 2097184,
+          "ratio_rc": 16.999740604543998,
+          "mismatches": 0,
+          "marginal_cost_mu": 2.0
+        }
+      ]
+    },
+    "E_arx": {
+      "class": "E_arx_computation",
+      "description": "4-round ARX: Individual (12 ops/cand) vs Prefix Sharing (10 ops/cand)",
+      "representation_size_bytes": 16,
+      "alpha_fit": 0.9999767342618595,
+      "asymptotic_rc": 1.2,
+      "points": [
+        {
+          "N": 1024,
+          "c_individual": 12288,
+          "c_construct": 12,
+          "c_execute": 10230,
+          "c_compressed": 10242,
+          "ratio_rc": 1.1997656707674282,
+          "mismatches": 0,
+          "marginal_cost_mu": 10.001953125
+        },
+        {
+          "N": 4096,
+          "c_individual": 49152,
+          "c_construct": 12,
+          "c_execute": 40950,
+          "c_compressed": 40962,
+          "ratio_rc": 1.1999414091108833,
+          "mismatches": 0,
+          "marginal_cost_mu": 10.0
+        },
+        {
+          "N": 16384,
+          "c_individual": 196608,
+          "c_construct": 12,
+          "c_execute": 163830,
+          "c_compressed": 163842,
+          "ratio_rc": 1.1999853517413117,
+          "mismatches": 0,
+          "marginal_cost_mu": 10.0
+        },
+        {
+          "N": 65536,
+          "c_individual": 786432,
+          "c_construct": 12,
+          "c_execute": 655350,
+          "c_compressed": 655362,
+          "ratio_rc": 1.1999963379018008,
+          "mismatches": 0,
+          "marginal_cost_mu": 10.0
+        },
+        {
+          "N": 262144,
+          "c_individual": 3145728,
+          "c_construct": 12,
+          "c_execute": 2621430,
+          "c_compressed": 2621442,
+          "ratio_rc": 1.1999990844733548,
+          "mismatches": 0,
+          "marginal_cost_mu": 10.0
+        },
+        {
+          "N": 1048576,
+          "c_individual": 12582912,
+          "c_construct": 12,
+          "c_execute": 10485750,
+          "c_compressed": 10485762,
+          "ratio_rc": 1.1999997711182078,
+          "mismatches": 0,
+          "marginal_cost_mu": 10.0
+        }
+      ]
+    },
+    "F_matrix": {
+      "class": "F_matrix_transformations",
+      "description": "8x8 Hadamard: Direct (64 ops/cand) vs Fast Butterfly Transform (24 ops/cand)",
+      "representation_size_bytes": 64,
+      "alpha_fit": 1.0,
+      "asymptotic_rc": 2.6666666666666665,
+      "points": [
+        {
+          "N": 1024,
+          "c_individual": 65536,
+          "c_construct": 0,
+          "c_execute": 24576,
+          "c_compressed": 24576,
+          "ratio_rc": 2.6666666666666665,
+          "mismatches": 0,
+          "marginal_cost_mu": 24.0
+        },
+        {
+          "N": 4096,
+          "c_individual": 262144,
+          "c_construct": 0,
+          "c_execute": 98304,
+          "c_compressed": 98304,
+          "ratio_rc": 2.6666666666666665,
+          "mismatches": 0,
+          "marginal_cost_mu": 24.0
+        },
+        {
+          "N": 16384,
+          "c_individual": 1048576,
+          "c_construct": 0,
+          "c_execute": 393216,
+          "c_compressed": 393216,
+          "ratio_rc": 2.6666666666666665,
+          "mismatches": 0,
+          "marginal_cost_mu": 24.0
+        },
+        {
+          "N": 65536,
+          "c_individual": 4194304,
+          "c_construct": 0,
+          "c_execute": 1572864,
+          "c_compressed": 1572864,
+          "ratio_rc": 2.6666666666666665,
+          "mismatches": 0,
+          "marginal_cost_mu": 24.0
+        },
+        {
+          "N": 262144,
+          "c_individual": 16777216,
+          "c_construct": 0,
+          "c_execute": 6291456,
+          "c_compressed": 6291456,
+          "ratio_rc": 2.6666666666666665,
+          "mismatches": 0,
+          "marginal_cost_mu": 24.0
+        },
+        {
+          "N": 1048576,
+          "c_individual": 67108864,
+          "c_construct": 0,
+          "c_execute": 25165824,
+          "c_compressed": 25165824,
+          "ratio_rc": 2.6666666666666665,
+          "mismatches": 0,
+          "marginal_cost_mu": 24.0
+        }
+      ]
+    },
+    "G_stateful": {
+      "class": "G_stateful_iterative",
+      "description": "LFSR recurrence: Sequential stepping (4 ops/cand) vs Jump-Ahead (3.5 ops/cand)",
+      "representation_size_bytes": 128,
+      "alpha_fit": 0.9958120142538662,
+      "asymptotic_rc": 1.1428571428571428,
+      "points": [
+        {
+          "N": 1024,
+          "c_individual": 4096,
+          "c_construct": 128,
+          "c_execute": 3584,
+          "c_compressed": 3712,
+          "ratio_rc": 1.103448275862069,
+          "mismatches": 0,
+          "marginal_cost_mu": 3.625
+        },
+        {
+          "N": 4096,
+          "c_individual": 16384,
+          "c_construct": 128,
+          "c_execute": 14336,
+          "c_compressed": 14464,
+          "ratio_rc": 1.1327433628318584,
+          "mismatches": 0,
+          "marginal_cost_mu": 3.5
+        },
+        {
+          "N": 16384,
+          "c_individual": 65536,
+          "c_construct": 128,
+          "c_execute": 57344,
+          "c_compressed": 57472,
+          "ratio_rc": 1.1403118040089086,
+          "mismatches": 0,
+          "marginal_cost_mu": 3.5
+        },
+        {
+          "N": 65536,
+          "c_individual": 262144,
+          "c_construct": 128,
+          "c_execute": 229376,
+          "c_compressed": 229504,
+          "ratio_rc": 1.1422197434467374,
+          "mismatches": 0,
+          "marginal_cost_mu": 3.5
+        },
+        {
+          "N": 262144,
+          "c_individual": 1048576,
+          "c_construct": 128,
+          "c_execute": 917504,
+          "c_compressed": 917632,
+          "ratio_rc": 1.1426977263216627,
+          "mismatches": 0,
+          "marginal_cost_mu": 3.5
+        },
+        {
+          "N": 1048576,
+          "c_individual": 4194304,
+          "c_construct": 128,
+          "c_execute": 3670016,
+          "c_compressed": 3670144,
+          "ratio_rc": 1.1428172845534126,
+          "mismatches": 0,
+          "marginal_cost_mu": 3.5
+        }
+      ]
+    },
+    "H_reduced_sha": {
+      "class": "H_reduced_sha256",
+      "description": "Block 1 Rounds 0..15: Individual (320 ops/cand) vs Collective Constant-Folded (242 ops/cand)",
+      "representation_size_bytes": 32,
+      "alpha_fit": 0.999971158781984,
+      "asymptotic_rc": 1.322314049586777,
+      "points": [
+        {
+          "N": 1024,
+          "c_individual": 327680,
+          "c_construct": 60,
+          "c_execute": 247808,
+          "c_compressed": 247868,
+          "ratio_rc": 1.3219939645295076,
+          "mismatches": 0,
+          "marginal_cost_mu": 242.05859375
+        },
+        {
+          "N": 4096,
+          "c_individual": 1310720,
+          "c_construct": 60,
+          "c_execute": 991232,
+          "c_compressed": 991292,
+          "ratio_rc": 1.3222340137921016,
+          "mismatches": 0,
+          "marginal_cost_mu": 242.0
+        },
+        {
+          "N": 16384,
+          "c_individual": 5242880,
+          "c_construct": 60,
+          "c_execute": 3964928,
+          "c_compressed": 3964988,
+          "ratio_rc": 1.3222940397297545,
+          "mismatches": 0,
+          "marginal_cost_mu": 242.0
+        },
+        {
+          "N": 65536,
+          "c_individual": 20971520,
+          "c_construct": 60,
+          "c_execute": 15859712,
+          "c_compressed": 15859772,
+          "ratio_rc": 1.322309047065746,
+          "mismatches": 0,
+          "marginal_cost_mu": 242.0
+        },
+        {
+          "N": 262144,
+          "c_individual": 83886080,
+          "c_construct": 60,
+          "c_execute": 63438848,
+          "c_compressed": 63438908,
+          "ratio_rc": 1.3223127989529706,
+          "mismatches": 0,
+          "marginal_cost_mu": 242.0
+        },
+        {
+          "N": 1048576,
+          "c_individual": 335544320,
+          "c_construct": 60,
+          "c_execute": 253755392,
+          "c_compressed": 253755452,
+          "ratio_rc": 1.3223137369281035,
+          "mismatches": 0,
+          "marginal_cost_mu": 242.0
+        }
+      ]
+    },
+    "I_full_sha256d": {
+      "class": "I_full_sha256d",
+      "description": "Full Bitcoin SHA-256d PoW: Reference (3472 ops/cand) vs Stage 10 Optimized (3088 ops/cand)",
+      "representation_size_bytes": 80,
+      "alpha_fit": 1.0000000000000002,
+      "asymptotic_rc": 1.1243523316062176,
+      "points": [
+        {
+          "N": 1024,
+          "c_individual": 3555328,
+          "c_construct": 0,
+          "c_execute": 3162112,
+          "c_compressed": 3162112,
+          "ratio_rc": 1.1243523316062176,
+          "mismatches": 0,
+          "marginal_cost_mu": 3088.0
+        },
+        {
+          "N": 4096,
+          "c_individual": 14221312,
+          "c_construct": 0,
+          "c_execute": 12648448,
+          "c_compressed": 12648448,
+          "ratio_rc": 1.1243523316062176,
+          "mismatches": 0,
+          "marginal_cost_mu": 3088.0
+        },
+        {
+          "N": 16384,
+          "c_individual": 56885248,
+          "c_construct": 0,
+          "c_execute": 50593792,
+          "c_compressed": 50593792,
+          "ratio_rc": 1.1243523316062176,
+          "mismatches": 0,
+          "marginal_cost_mu": 3088.0
+        },
+        {
+          "N": 65536,
+          "c_individual": 227540992,
+          "c_construct": 0,
+          "c_execute": 202375168,
+          "c_compressed": 202375168,
+          "ratio_rc": 1.1243523316062176,
+          "mismatches": 0,
+          "marginal_cost_mu": 3088.0
+        },
+        {
+          "N": 262144,
+          "c_individual": 910163968,
+          "c_construct": 0,
+          "c_execute": 809500672,
+          "c_compressed": 809500672,
+          "ratio_rc": 1.1243523316062176,
+          "mismatches": 0,
+          "marginal_cost_mu": 3088.0
+        },
+        {
+          "N": 1048576,
+          "c_individual": 3640655872,
+          "c_construct": 0,
+          "c_execute": 3238002688,
+          "c_compressed": 3238002688,
+          "ratio_rc": 1.1243523316062176,
+          "mismatches": 0,
+          "marginal_cost_mu": 3088.0
+        }
+      ]
+    }
+  },
+  "collective_mechanisms": {
+    "mechanisms_evaluated": 20,
+    "mechanisms_validated": 9,
+    "mechanisms_falsified": 4,
+    "mechanisms_inversion_penalty": 2,
+    "total_operations_eliminated_per_candidate": 384,
+    "effective_operations_per_candidate": 3088,
+    "reduction_factor_vs_3472": 1.1243523316062176,
+    "mechanisms": [
+      {
+        "id": 1,
+        "name": "Common-Subexpression Execution",
+        "applicable_to_pow": true,
+        "implementation": "Block 0 Midstate (1288 ops saved) + Block 1 Rounds 0..2 (60 ops saved)",
+        "operations_saved_per_candidate": 60,
+        "status": "VALIDATED_IN_STAGE10",
+        "overhead_ops": 0
+      },
+      {
+        "id": 2,
+        "name": "Shared Transition Operators",
+        "applicable_to_pow": true,
+        "implementation": "Block 1 precomputed round matrices",
+        "operations_saved_per_candidate": 0,
+        "status": "INVERSION_PENALTY_EXCEEDS_ALU",
+        "overhead_ops": 32
+      },
+      {
+        "id": 3,
+        "name": "Batch Transition Operators",
+        "applicable_to_pow": true,
+        "implementation": "Multi-nonce batch schedule recurrence",
+        "operations_saved_per_candidate": 14,
+        "status": "VALIDATED_IN_STAGE10",
+        "overhead_ops": 2
+      },
+      {
+        "id": 4,
+        "name": "State-Space Quotienting",
+        "applicable_to_pow": false,
+        "implementation": "Collapse duplicate states across nonces",
+        "operations_saved_per_candidate": 0,
+        "status": "FALSIFIED_0_COLLISIONS_IN_DOMAIN",
+        "overhead_ops": 24
+      },
+      {
+        "id": 5,
+        "name": "Exact Equivalence Classes",
+        "applicable_to_pow": false,
+        "implementation": "Partition nonces into invariant orbits",
+        "operations_saved_per_candidate": 0,
+        "status": "FALSIFIED_MAXIMAL_ENTROPY",
+        "overhead_ops": 16
+      },
+      {
+        "id": 6,
+        "name": "Carry-State Sharing",
+        "applicable_to_pow": false,
+        "implementation": "Share addition carry chains across nonces",
+        "operations_saved_per_candidate": 0,
+        "status": "NON_CONTIGUOUS_CARRIES_IN_ALU",
+        "overhead_ops": 12
+      },
+      {
+        "id": 7,
+        "name": "Boolean Circuit Factorization",
+        "applicable_to_pow": true,
+        "implementation": "Ch and Maj boolean expression optimization (NOT+AND vs XOR)",
+        "operations_saved_per_candidate": 6,
+        "status": "VALIDATED_IN_STAGE10",
+        "overhead_ops": 0
+      },
+      {
+        "id": 8,
+        "name": "Arithmetic Circuit Factorization",
+        "applicable_to_pow": true,
+        "implementation": "Round 3 linear folding T1 = C_round3 + W3 (saves 17 ops)",
+        "operations_saved_per_candidate": 17,
+        "status": "VALIDATED_IN_STAGE10",
+        "overhead_ops": 0
+      },
+      {
+        "id": 9,
+        "name": "SIMD/Bitsliced Collective Execution",
+        "applicable_to_pow": true,
+        "implementation": "64-way AVX2 bitslicing (throughput optimization)",
+        "operations_saved_per_candidate": 0,
+        "status": "EXECUTION_THROUGHPUT_ONLY_NOT_ALGORITHMIC",
+        "overhead_ops": 0
+      },
+      {
+        "id": 10,
+        "name": "Sparse Transition Execution",
+        "applicable_to_pow": true,
+        "implementation": "Prune zero words W5..W14 in Block 1 and Hash 2",
+        "operations_saved_per_candidate": 16,
+        "status": "VALIDATED_IN_STAGE10",
+        "overhead_ops": 0
+      },
+      {
+        "id": 11,
+        "name": "Delta-State Execution",
+        "applicable_to_pow": false,
+        "implementation": "Propagate differences delta = n_{i+1} - n_i",
+        "operations_saved_per_candidate": 0,
+        "status": "AVALANCHE_DESTROYS_SPARSITY_AFTER_2_ROUNDS",
+        "overhead_ops": 48
+      },
+      {
+        "id": 12,
+        "name": "Prefix/Suffix Execution",
+        "applicable_to_pow": true,
+        "implementation": "Header 76-byte fixed prefix reuse",
+        "operations_saved_per_candidate": 1288,
+        "status": "VALIDATED_IN_STAGE10_MIDSTATE",
+        "overhead_ops": 0
+      },
+      {
+        "id": 13,
+        "name": "Shared Intermediate-State Computation",
+        "applicable_to_pow": true,
+        "implementation": "Block 0 Midstate (H0..H7) broadcast",
+        "operations_saved_per_candidate": 1288,
+        "status": "VALIDATED_IN_STAGE10_MIDSTATE",
+        "overhead_ops": 0
+      },
+      {
+        "id": 14,
+        "name": "Hierarchical Computation Graphs",
+        "applicable_to_pow": false,
+        "implementation": "Multilevel DAG factorization across 64 rounds",
+        "operations_saved_per_candidate": 0,
+        "status": "FALSIFIED_0_NEW_SHARED_NODES",
+        "overhead_ops": 0
+      },
+      {
+        "id": 15,
+        "name": "Exact Multi-Input Functional Decomposition",
+        "applicable_to_pow": false,
+        "implementation": "Decompose SHA-256d into separable subfunctions",
+        "operations_saved_per_candidate": 0,
+        "status": "CRYPTOGRAPHIC_DIFFUSION_BARRIER",
+        "overhead_ops": 0
+      },
+      {
+        "id": 16,
+        "name": "Memoized Transition Families",
+        "applicable_to_pow": false,
+        "implementation": "Table memoization of intermediate states",
+        "operations_saved_per_candidate": -64,
+        "status": "FALSIFIED_0_PERCENT_CACHE_HIT_RATE",
+        "overhead_ops": 64
+      },
+      {
+        "id": 17,
+        "name": "Low-Rank Transformations",
+        "applicable_to_pow": false,
+        "implementation": "SVD / rank factorization of SHA round matrices",
+        "operations_saved_per_candidate": 0,
+        "status": "NON_LINEAR_MODULAR_ADD_HAS_FULL_RANK",
+        "overhead_ops": 0
+      },
+      {
+        "id": 18,
+        "name": "Tensor/Structured Transformations",
+        "applicable_to_pow": false,
+        "implementation": "Multilinear tensor contraction on candidate batch",
+        "operations_saved_per_candidate": 0,
+        "status": "ALGEBRAIC_DEGREE_EXCEEDS_FEASIBLE_BOUND",
+        "overhead_ops": 0
+      },
+      {
+        "id": 19,
+        "name": "Algebraic Factorization",
+        "applicable_to_pow": true,
+        "implementation": "Schedule padding folding W16..W31 (104 ops saved)",
+        "operations_saved_per_candidate": 104,
+        "status": "VALIDATED_IN_STAGE10",
+        "overhead_ops": 0
+      },
+      {
+        "id": 20,
+        "name": "Transition Compression",
+        "applicable_to_pow": true,
+        "implementation": "Hash 2 early exit at round 61 (75 ops saved) + compare bypass (32 ops)",
+        "operations_saved_per_candidate": 107,
+        "status": "VALIDATED_IN_STAGE10",
+        "overhead_ops": 0
+      }
+    ]
+  },
+  "ablation_study": {
+    "v1_original_reference": {
+      "name": "Version 1: Original Stage 10 Reference (3472 N)",
+      "effective_ops_per_candidate": 3472,
+      "alpha_fit": 1.0,
+      "asymptotic_speedup_vs_ref": 1.0,
+      "points": [
+        {
+          "N": 1024,
+          "c_total": 3555328,
+          "effective_ops_per_cand": 3472.0,
+          "ratio_vs_ref": 1.0,
+          "marginal_cost_mu": 3472.0
+        },
+        {
+          "N": 4096,
+          "c_total": 14221312,
+          "effective_ops_per_cand": 3472.0,
+          "ratio_vs_ref": 1.0,
+          "marginal_cost_mu": 3472.0
+        },
+        {
+          "N": 16384,
+          "c_total": 56885248,
+          "effective_ops_per_cand": 3472.0,
+          "ratio_vs_ref": 1.0,
+          "marginal_cost_mu": 3472.0
+        },
+        {
+          "N": 65536,
+          "c_total": 227540992,
+          "effective_ops_per_cand": 3472.0,
+          "ratio_vs_ref": 1.0,
+          "marginal_cost_mu": 3472.0
+        },
+        {
+          "N": 262144,
+          "c_total": 910163968,
+          "effective_ops_per_cand": 3472.0,
+          "ratio_vs_ref": 1.0,
+          "marginal_cost_mu": 3472.0
+        },
+        {
+          "N": 1048576,
+          "c_total": 3640655872,
+          "effective_ops_per_cand": 3472.0,
+          "ratio_vs_ref": 1.0,
+          "marginal_cost_mu": 3472.0
+        }
+      ]
+    },
+    "v2_stage10_only": {
+      "name": "Version 2: Stage 10 Optimized Only (3088 N)",
+      "effective_ops_per_candidate": 3088,
+      "alpha_fit": 1.0000000000000002,
+      "asymptotic_speedup_vs_ref": 1.1243523316062176,
+      "nominal_reported_speedup": 1.1106,
+      "points": [
+        {
+          "N": 1024,
+          "c_total": 3162112,
+          "effective_ops_per_cand": 3088.0,
+          "ratio_vs_ref": 1.1243523316062176,
+          "marginal_cost_mu": 3088.0
+        },
+        {
+          "N": 4096,
+          "c_total": 12648448,
+          "effective_ops_per_cand": 3088.0,
+          "ratio_vs_ref": 1.1243523316062176,
+          "marginal_cost_mu": 3088.0
+        },
+        {
+          "N": 16384,
+          "c_total": 50593792,
+          "effective_ops_per_cand": 3088.0,
+          "ratio_vs_ref": 1.1243523316062176,
+          "marginal_cost_mu": 3088.0
+        },
+        {
+          "N": 65536,
+          "c_total": 202375168,
+          "effective_ops_per_cand": 3088.0,
+          "ratio_vs_ref": 1.1243523316062176,
+          "marginal_cost_mu": 3088.0
+        },
+        {
+          "N": 262144,
+          "c_total": 809500672,
+          "effective_ops_per_cand": 3088.0,
+          "ratio_vs_ref": 1.1243523316062176,
+          "marginal_cost_mu": 3088.0
+        },
+        {
+          "N": 1048576,
+          "c_total": 3238002688,
+          "effective_ops_per_cand": 3088.0,
+          "ratio_vs_ref": 1.1243523316062176,
+          "marginal_cost_mu": 3088.0
+        }
+      ]
+    },
+    "v3_general_compression_only": {
+      "name": "Version 3: General Compute Compression Only (Midstate Only, 3856 N)",
+      "effective_ops_per_candidate": 3856,
+      "alpha_fit": 1.0000000000000002,
+      "asymptotic_speedup_vs_ref": 0.9004149377593361,
+      "points": [
+        {
+          "N": 1024,
+          "c_total": 3948544,
+          "effective_ops_per_cand": 3856.0,
+          "ratio_vs_ref": 0.9004149377593361,
+          "marginal_cost_mu": 3856.0
+        },
+        {
+          "N": 4096,
+          "c_total": 15794176,
+          "effective_ops_per_cand": 3856.0,
+          "ratio_vs_ref": 0.9004149377593361,
+          "marginal_cost_mu": 3856.0
+        },
+        {
+          "N": 16384,
+          "c_total": 63176704,
+          "effective_ops_per_cand": 3856.0,
+          "ratio_vs_ref": 0.9004149377593361,
+          "marginal_cost_mu": 3856.0
+        },
+        {
+          "N": 65536,
+          "c_total": 252706816,
+          "effective_ops_per_cand": 3856.0,
+          "ratio_vs_ref": 0.9004149377593361,
+          "marginal_cost_mu": 3856.0
+        },
+        {
+          "N": 262144,
+          "c_total": 1010827264,
+          "effective_ops_per_cand": 3856.0,
+          "ratio_vs_ref": 0.9004149377593361,
+          "marginal_cost_mu": 3856.0
+        },
+        {
+          "N": 1048576,
+          "c_total": 4043309056,
+          "effective_ops_per_cand": 3856.0,
+          "ratio_vs_ref": 0.9004149377593361,
+          "marginal_cost_mu": 3856.0
+        }
+      ]
+    },
+    "v4_combined": {
+      "name": "Version 4: Stage 10 + General Compute Compression Combined (3088 N)",
+      "effective_ops_per_candidate": 3088,
+      "alpha_fit": 1.0000000000000002,
+      "asymptotic_speedup_vs_ref": 1.1243523316062176,
+      "speedup_vs_stage10": 1.0,
+      "points": [
+        {
+          "N": 1024,
+          "c_total": 3162112,
+          "effective_ops_per_cand": 3088.0,
+          "ratio_vs_ref": 1.1243523316062176,
+          "marginal_cost_mu": 3088.0
+        },
+        {
+          "N": 4096,
+          "c_total": 12648448,
+          "effective_ops_per_cand": 3088.0,
+          "ratio_vs_ref": 1.1243523316062176,
+          "marginal_cost_mu": 3088.0
+        },
+        {
+          "N": 16384,
+          "c_total": 50593792,
+          "effective_ops_per_cand": 3088.0,
+          "ratio_vs_ref": 1.1243523316062176,
+          "marginal_cost_mu": 3088.0
+        },
+        {
+          "N": 65536,
+          "c_total": 202375168,
+          "effective_ops_per_cand": 3088.0,
+          "ratio_vs_ref": 1.1243523316062176,
+          "marginal_cost_mu": 3088.0
+        },
+        {
+          "N": 262144,
+          "c_total": 809500672,
+          "effective_ops_per_cand": 3088.0,
+          "ratio_vs_ref": 1.1243523316062176,
+          "marginal_cost_mu": 3088.0
+        },
+        {
+          "N": 1048576,
+          "c_total": 3238002688,
+          "effective_ops_per_cand": 3088.0,
+          "ratio_vs_ref": 1.1243523316062176,
+          "marginal_cost_mu": 3088.0
+        }
+      ]
+    },
+    "ablation_verdict": "The two layers do not multiply: Stage 10 already extracts all available common-subexpression and constant-folding gains. General computational compression adds 1.0000x further algorithmic reduction at the full SHA-256d endpoint, resulting in a combined work scaling strictly as 3088 * N (alpha = 1.000000)."
+  },
+  "mining_device_model": {
+    "device_16gb_model": {
+      "ram_total_gb": 16.0,
+      "max_in_memory_batch_size": 402653184,
+      "device_hashrate_hps": 50000000.0,
+      "hashes_per_day": 4320000000000.0,
+      "effective_ops_per_day": 1.334016e+16,
+      "kwh_per_day": 2.4,
+      "daily_electricity_cost_usd": 0.24,
+      "joules_per_hash": 2e-06
+    },
+    "bitcoin_mining_economics": {
+      "network_hashrate_ehs": 675.0,
+      "network_difficulty": 92670000000000.0,
+      "btc_price_usd": 65000.0,
+      "device_network_share": 7.407407407407407e-14,
+      "expected_btc_per_day": 3.6e-11,
+      "expected_revenue_usd_per_day": 2.34e-06,
+      "expected_net_usd_per_day": -0.23999766
+    },
+    "comparisons": {
+      "device_16gb_cpu": {
+        "name": "Local 16 GB PC (8-core CPU)",
+        "hashrate_hps": 50000000.0,
+        "hashrate_display": "50 MH/s",
+        "power_watts": 100.0,
+        "joules_per_hash": 2e-06,
+        "hashes_per_day": 4320000000000.0,
+        "effective_ops_per_day": 1.334016e+16,
+        "daily_electricity_usd": 0.24,
+        "daily_revenue_usd": 2.34e-06,
+        "daily_net_usd": -0.23999766
+      },
+      "reference_server": {
+        "name": "High-End Server (Dual AMD EPYC 9654, 192 cores)",
+        "hashrate_hps": 1200000000.0,
+        "hashrate_display": "1.2 GH/s",
+        "power_watts": 800.0,
+        "joules_per_hash": 6.666666666666667e-07,
+        "hashes_per_day": 103680000000000.0,
+        "effective_ops_per_day": 3.2016384e+17,
+        "daily_electricity_usd": 1.92,
+        "daily_revenue_usd": 5.616e-05,
+        "daily_net_usd": -1.91994384
+      },
+      "asic_antminer_s21": {
+        "name": "Commercial ASIC (Bitmain Antminer S21)",
+        "hashrate_hps": 200000000000000.0,
+        "hashrate_display": "200 TH/s",
+        "power_watts": 3500.0,
+        "joules_per_hash": 1.75e-11,
+        "hashes_per_day": 1.728e+19,
+        "effective_ops_per_day": 5.336064e+22,
+        "daily_electricity_usd": 8.4,
+        "daily_revenue_usd": 9.36,
+        "daily_net_usd": 0.9599999999999991
+      },
+      "asic_server_farm": {
+        "name": "Industrial Server Farm (10,000 Antminer S21 units)",
+        "hashrate_hps": 2e+18,
+        "hashrate_display": "2.0 EH/s",
+        "power_watts": 35000000.0,
+        "joules_per_hash": 1.75e-11,
+        "hashes_per_day": 1.728e+23,
+        "effective_ops_per_day": 5.336064e+26,
+        "daily_electricity_usd": 84000.0,
+        "daily_revenue_usd": 93600.0,
+        "daily_net_usd": 9600.0
+      }
+    },
+    "ten_to_the_ninth_test": {
+      "target_ratio": 1000000000.0,
+      "measured_ratio": 1.1243523316062176,
+      "nominal_ratio": 1.1106,
+      "shortfall_factor": 889400921.6589862,
+      "target_reached": false,
+      "verdict": "TARGET_10E9_NOT_REACHED"
+    }
+  }
+}

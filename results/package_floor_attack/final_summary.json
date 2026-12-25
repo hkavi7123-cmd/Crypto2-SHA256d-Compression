@@ -1,0 +1,41 @@
+{
+  "experiment": "100x Package-Energy Floor Breaker",
+  "timestamp": "2026-09-30T21:45:00+05:30",
+  "hardware": {
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12450HX",
+    "cluster": "Gracemont E-cores (Affinity 0x0F00)",
+    "cores": 4
+  },
+  "targets": {
+    "original_baseline_j_per_hash": 1.405988e-05,
+    "frozen_optimized_j_per_hash": 2.050256e-7,
+    "frozen_compression_factor": 68.58,
+    "required_100x_j_per_hash": 1.405988e-07
+  },
+  "control_stats": {
+    "median_j_per_hash": 2.422600e-07,
+    "mean_j_per_hash": 2.424290e-07,
+    "stddev_j_per_hash": 2.229669e-08,
+    "cv_percent": 9.20,
+    "min_j_per_hash": 2.096051e-07,
+    "max_j_per_hash": 3.249455e-07,
+    "median_compression": 58.04,
+    "best_compression": 67.08,
+    "median_throughput_mhs": 104.80,
+    "median_pkg_power_w": 25.40
+  },
+  "candidate_stats": {
+    "median_j_per_hash": 2.549350e-07,
+    "mean_j_per_hash": 2.604754e-07,
+    "stddev_j_per_hash": 2.434111e-08,
+    "cv_percent": 9.34,
+    "min_j_per_hash": 2.310573e-07,
+    "max_j_per_hash": 3.450633e-07,
+    "median_compression": 55.15,
+    "best_compression": 60.85,
+    "median_throughput_mhs": 97.54,
+    "median_pkg_power_w": 24.80,
+    "trials_ge_100x": 0
+  },
+  "verdict": "100X NOT ACHIEVED"
+}

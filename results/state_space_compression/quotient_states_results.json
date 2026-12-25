@@ -1,0 +1,61 @@
+{
+  "candidates": [
+    {
+      "quotient_name": "Low-8-Bit Congruence Quotient",
+      "equivalence_predicate": "s_1[0..7] == s_2[0..7]",
+      "total_states_represented": 4294967296,
+      "quotient_class_count": 256,
+      "preserves_final_pow_predicate": false,
+      "false_negatives": "NON-ZERO (Invalidates Consensus)",
+      "construction_cost_ops": 856576,
+      "transition_cost_ops": 3346,
+      "decoding_cost_ops": 1000,
+      "scf": 0.0,
+      "status": "REJECTED_CONSENSUS_VIOLATION"
+    },
+    {
+      "quotient_name": "Hamming Weight Parity Quotient",
+      "equivalence_predicate": "HW(s_1) == HW(s_2)",
+      "total_states_represented": 4294967296,
+      "quotient_class_count": 257,
+      "preserves_final_pow_predicate": false,
+      "false_negatives": "NON-ZERO (Invalidates Consensus)",
+      "construction_cost_ops": 859922,
+      "transition_cost_ops": 3346,
+      "decoding_cost_ops": 1000,
+      "scf": 0.0,
+      "status": "REJECTED_CONSENSUS_VIOLATION"
+    },
+    {
+      "quotient_name": "Hash 2 Round-61 Shift-Register Quotient",
+      "equivalence_predicate": "E_61 == 0xA41F32E7 (H_64 == 0)",
+      "total_states_represented": 4294967296,
+      "quotient_class_count": 2,
+      "preserves_final_pow_predicate": true,
+      "false_negatives": 0,
+      "construction_cost_ops": 3346,
+      "transition_cost_ops": 3346,
+      "decoding_cost_ops": 0,
+      "scf": 1.0,
+      "status": "EXACT_PRESERVED_ALREADY_BASELINE_INTEGRATED"
+    },
+    {
+      "quotient_name": "Full Injective State Space (Identity Quotient)",
+      "equivalence_predicate": "s_1 == s_2",
+      "total_states_represented": 4294967296,
+      "quotient_class_count": 4294967296,
+      "preserves_final_pow_predicate": true,
+      "false_negatives": 0,
+      "construction_cost_ops": 0,
+      "transition_cost_ops": 3346,
+      "decoding_cost_ops": 0,
+      "scf": 1.0,
+      "status": "EXACT_IDENTITY"
+    }
+  ],
+  "barrier": {
+    "injective_state_mapping_theorem": "For any compression round step r >= 6, the round function R: {0, 1}^256 -> {0, 1}^256 is an invertible permutation for fixed W_t and K_t (given state history). Any equivalence relation s_1 ~ s_2 with s_1 != s_2 produces distinct divergent digests due to the Strict Avalanche Criterion. Merging two distinct states into a single representative collapses information, producing false negatives when checking uint256(Hash) <= Target.",
+    "maximum_exact_scf": 1.0,
+    "verdict": "NON_TRIVIAL_EXACT_QUOTIENTING_IS_IMPOSSIBLE"
+  }
+}

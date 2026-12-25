@@ -1,0 +1,209 @@
+{
+  "experiment": "TargetQuotientAnalysis",
+  "stage": "Stage11",
+  "elapsed_s": 0.46900570002617314,
+  "result": {
+    "width": 8,
+    "target": "0x8000000000000000000000000000000000000000000000000000000000000000",
+    "rounds_tested": [
+      4,
+      8,
+      12,
+      16,
+      24,
+      32,
+      48,
+      56,
+      60,
+      64
+    ],
+    "round_results": {
+      "4": {
+        "round": 4,
+        "agreement_rate": 0.554688,
+        "false_positives": 0,
+        "false_negatives": 114,
+        "precision": 0.0,
+        "recall": 0.0,
+        "r_round_positives": 0,
+        "full_round_positives": 114,
+        "confusion_matrix": {
+          "TN": 142,
+          "FN": 114,
+          "FP": 0,
+          "TP": 0
+        },
+        "is_exact_filter": false,
+        "is_exact_predictor": false
+      },
+      "8": {
+        "round": 8,
+        "agreement_rate": 0.460938,
+        "false_positives": 78,
+        "false_negatives": 60,
+        "precision": 0.409091,
+        "recall": 0.473684,
+        "r_round_positives": 132,
+        "full_round_positives": 114,
+        "confusion_matrix": {
+          "TN": 64,
+          "FN": 60,
+          "FP": 78,
+          "TP": 54
+        },
+        "is_exact_filter": false,
+        "is_exact_predictor": false
+      },
+      "12": {
+        "round": 12,
+        "agreement_rate": 0.464844,
+        "false_positives": 82,
+        "false_negatives": 55,
+        "precision": 0.41844,
+        "recall": 0.517544,
+        "r_round_positives": 141,
+        "full_round_positives": 114,
+        "confusion_matrix": {
+          "TN": 60,
+          "FN": 55,
+          "FP": 82,
+          "TP": 59
+        },
+        "is_exact_filter": false,
+        "is_exact_predictor": false
+      },
+      "16": {
+        "round": 16,
+        "agreement_rate": 0.492188,
+        "false_positives": 64,
+        "false_negatives": 66,
+        "precision": 0.428571,
+        "recall": 0.421053,
+        "r_round_positives": 112,
+        "full_round_positives": 114,
+        "confusion_matrix": {
+          "TN": 78,
+          "FN": 66,
+          "FP": 64,
+          "TP": 48
+        },
+        "is_exact_filter": false,
+        "is_exact_predictor": false
+      },
+      "24": {
+        "round": 24,
+        "agreement_rate": 0.484375,
+        "false_positives": 72,
+        "false_negatives": 60,
+        "precision": 0.428571,
+        "recall": 0.473684,
+        "r_round_positives": 126,
+        "full_round_positives": 114,
+        "confusion_matrix": {
+          "TN": 70,
+          "FN": 60,
+          "FP": 72,
+          "TP": 54
+        },
+        "is_exact_filter": false,
+        "is_exact_predictor": false
+      },
+      "32": {
+        "round": 32,
+        "agreement_rate": 0.503906,
+        "false_positives": 73,
+        "false_negatives": 54,
+        "precision": 0.451128,
+        "recall": 0.526316,
+        "r_round_positives": 133,
+        "full_round_positives": 114,
+        "confusion_matrix": {
+          "TN": 69,
+          "FN": 54,
+          "FP": 73,
+          "TP": 60
+        },
+        "is_exact_filter": false,
+        "is_exact_predictor": false
+      },
+      "48": {
+        "round": 48,
+        "agreement_rate": 0.515625,
+        "false_positives": 70,
+        "false_negatives": 54,
+        "precision": 0.461538,
+        "recall": 0.526316,
+        "r_round_positives": 130,
+        "full_round_positives": 114,
+        "confusion_matrix": {
+          "TN": 72,
+          "FN": 54,
+          "FP": 70,
+          "TP": 60
+        },
+        "is_exact_filter": false,
+        "is_exact_predictor": false
+      },
+      "56": {
+        "round": 56,
+        "agreement_rate": 0.460938,
+        "false_positives": 76,
+        "false_negatives": 62,
+        "precision": 0.40625,
+        "recall": 0.45614,
+        "r_round_positives": 128,
+        "full_round_positives": 114,
+        "confusion_matrix": {
+          "TN": 66,
+          "FN": 62,
+          "FP": 76,
+          "TP": 52
+        },
+        "is_exact_filter": false,
+        "is_exact_predictor": false
+      },
+      "60": {
+        "round": 60,
+        "agreement_rate": 0.507812,
+        "false_positives": 68,
+        "false_negatives": 58,
+        "precision": 0.451613,
+        "recall": 0.491228,
+        "r_round_positives": 124,
+        "full_round_positives": 114,
+        "confusion_matrix": {
+          "TN": 74,
+          "FN": 58,
+          "FP": 68,
+          "TP": 56
+        },
+        "is_exact_filter": false,
+        "is_exact_predictor": false
+      },
+      "64": {
+        "round": 64,
+        "agreement_rate": 1.0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "r_round_positives": 114,
+        "full_round_positives": 114,
+        "confusion_matrix": {
+          "TN": 142,
+          "FN": 0,
+          "FP": 0,
+          "TP": 114
+        },
+        "is_exact_filter": true,
+        "is_exact_predictor": true
+      }
+    },
+    "verdict": "NO_USEFUL_QUOTIENT"
+  },
+  "key_findings": {
+    "only_full_round_is_exact": true,
+    "no_reduced_round_shortcut_found": true,
+    "verdict": "REDUCED_ROUND_NOT_EXACT_PREDICTOR"
+  }
+}

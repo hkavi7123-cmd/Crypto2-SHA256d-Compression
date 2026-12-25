@@ -1,0 +1,209 @@
+{
+  "stage": "Next Stage \u2014 Novel Computational Primitive Discovery",
+  "authoritative_baseline": 3346,
+  "overall_classification": "NOVEL_PRIMITIVE_NO_MEANINGFUL_COMPRESSION",
+  "target_10e9_status": "NOT_ACHIEVED (CCR = 1.0000x)",
+  "candidate_1_monoid": {
+    "divergence": {
+      "tested_pairs": 50,
+      "avg_hamming_distance_by_round": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.04,
+        25.98,
+        57.68,
+        89.22,
+        116.94,
+        126.78,
+        126.56,
+        127.36,
+        127.96,
+        128.3,
+        129.08,
+        129.04
+      ],
+      "round_of_full_diffusion": 8,
+      "diffusion_ratio_at_round_16": 0.504921875
+    },
+    "accounting": {
+      "primitive": "Candidate 1: Trajectory Monoid Action",
+      "ensemble_size": 1024,
+      "c_baseline": 3426304,
+      "c_primitive_total": 3430400,
+      "c_per_candidate": 3350,
+      "net_operations_saved": -4,
+      "ccr": 0.9988,
+      "marginal_cost": 1.0012,
+      "status": "FALSIFIED_OVERHEAD_DOMINATED"
+    }
+  },
+  "candidate_2_multipoint": {
+    "degree_trace": {
+      "degree_trace": [
+        {
+          "round": 0,
+          "algebraic_degree": 0,
+          "monomial_space_lower_bound": 1
+        },
+        {
+          "round": 1,
+          "algebraic_degree": 0,
+          "monomial_space_lower_bound": 1
+        },
+        {
+          "round": 2,
+          "algebraic_degree": 0,
+          "monomial_space_lower_bound": 1
+        },
+        {
+          "round": 3,
+          "algebraic_degree": 1,
+          "monomial_space_lower_bound": 64
+        },
+        {
+          "round": 4,
+          "algebraic_degree": 2,
+          "monomial_space_lower_bound": 256
+        },
+        {
+          "round": 5,
+          "algebraic_degree": 8,
+          "monomial_space_lower_bound": 1024
+        },
+        {
+          "round": 6,
+          "algebraic_degree": 32,
+          "monomial_space_lower_bound": 4096
+        },
+        {
+          "round": 7,
+          "algebraic_degree": 128,
+          "monomial_space_lower_bound": 16384
+        },
+        {
+          "round": 8,
+          "algebraic_degree": 512,
+          "monomial_space_lower_bound": 65536
+        },
+        {
+          "round": 9,
+          "algebraic_degree": 2048,
+          "monomial_space_lower_bound": 262144
+        },
+        {
+          "round": 10,
+          "algebraic_degree": 8192,
+          "monomial_space_lower_bound": 1048576
+        },
+        {
+          "round": 11,
+          "algebraic_degree": 32768,
+          "monomial_space_lower_bound": 4194304
+        },
+        {
+          "round": 12,
+          "algebraic_degree": 131072,
+          "monomial_space_lower_bound": 16777216
+        },
+        {
+          "round": 13,
+          "algebraic_degree": 524288,
+          "monomial_space_lower_bound": 67108864
+        },
+        {
+          "round": 14,
+          "algebraic_degree": 2097152,
+          "monomial_space_lower_bound": 268435456
+        },
+        {
+          "round": 15,
+          "algebraic_degree": 8388608,
+          "monomial_space_lower_bound": 1073741824
+        }
+      ],
+      "saturation_round": 8,
+      "degree_at_round_8": 4294967296,
+      "degree_at_round_64": ">= 2^60"
+    },
+    "cost_evaluation": {
+      "primitive": "Candidate 2: Fast Multipoint Evaluation over Subproduct Trees",
+      "ensemble_size": 65536,
+      "c_baseline_total": 219283456,
+      "polynomial_degree_lower_bound": 4294967296,
+      "c_polynomial_reduction": 137438953472,
+      "c_subproduct_tree": 16777216,
+      "c_multipoint_total": 137455730688,
+      "falsification_ratio": 626.84,
+      "status": "FALSIFIED_ASTRONOMICAL_POLYNOMIAL_DEGREE"
+    }
+  },
+  "candidate_3_residue_sieve": {
+    "rotational_compatibility": {
+      "test_value": "0x12345678",
+      "rotated_value": "0xf02468ac",
+      "original_residues": [
+        68,
+        100,
+        255,
+        186,
+        250
+      ],
+      "rotated_residues": [
+        121,
+        155,
+        22,
+        227,
+        22
+      ],
+      "is_locally_computable_in_rns": false,
+      "requires_full_crt_reconstruction": true
+    },
+    "accounting": {
+      "primitive": "Candidate 3: Dual Residue Sieve over Prime Moduli",
+      "ensemble_size": 1024,
+      "c_baseline_per_cand": 3346,
+      "rotations_per_candidate": 1920,
+      "crt_cost_per_rotation": 120,
+      "c_rns_total_per_candidate": 231900,
+      "c_total_ensemble": 237465600,
+      "falsification_ratio": 69.31,
+      "ccr": 0.0144,
+      "status": "FALSIFIED_CRT_RECONSTRUCTION_OVERHEAD"
+    }
+  },
+  "weak_hardware_profile": {
+    "hardware_specs": {
+      "os_caption": "Windows 11 (10.0.26200)",
+      "cpu_model": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+      "cpu_architecture": "AMD64",
+      "physical_cores": 6,
+      "logical_processors": 12,
+      "total_ram_gb": 11.71,
+      "available_ram_gb": 1.6,
+      "python_version": "3.14.3"
+    },
+    "benchmark_results": {
+      "candidates_evaluated": 10000,
+      "baseline": {
+        "wall_clock_seconds": 0.011,
+        "hash_rate_hps": 906215.73,
+        "memory_delta_bytes": 0,
+        "logical_operations": 33460000
+      },
+      "transformed_pipeline": {
+        "wall_clock_seconds": 0.0132,
+        "hash_rate_hps": 760346.42,
+        "memory_delta_bytes": 0,
+        "logical_operations": 33460000
+      },
+      "comparative_metrics": {
+        "wall_clock_speedup": 0.839,
+        "computational_compression_factor_ccr": 1.0,
+        "physical_work_reduction": 0,
+        "classification": "EXECUTION_SPEEDUP_ONLY"
+      }
+    }
+  }
+}

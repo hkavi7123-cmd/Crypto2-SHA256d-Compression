@@ -1,0 +1,87 @@
+{
+  "scaling_data": [
+    {
+      "ensemble_size": 2,
+      "c_independent": 6692,
+      "c_shared_pool_identified": 146,
+      "c_shared_already_in_baseline": 146,
+      "c_new_shared_credit": 0,
+      "c_residual_per_candidate": 3346,
+      "c_overhead": 3,
+      "c_total_physical": 6692,
+      "ccr": 1.0,
+      "status": "BASELINE_INTEGRATED_NO_NEW_SAVINGS",
+      "marginal_cost_mu": 1.0
+    },
+    {
+      "ensemble_size": 4,
+      "c_independent": 13384,
+      "c_shared_pool_identified": 146,
+      "c_shared_already_in_baseline": 146,
+      "c_new_shared_credit": 0,
+      "c_residual_per_candidate": 3346,
+      "c_overhead": 6,
+      "c_total_physical": 13384,
+      "ccr": 1.0,
+      "status": "BASELINE_INTEGRATED_NO_NEW_SAVINGS",
+      "marginal_cost_mu": 1.0
+    },
+    {
+      "ensemble_size": 16,
+      "c_independent": 53536,
+      "c_shared_pool_identified": 146,
+      "c_shared_already_in_baseline": 146,
+      "c_new_shared_credit": 0,
+      "c_residual_per_candidate": 3346,
+      "c_overhead": 24,
+      "c_total_physical": 53536,
+      "ccr": 1.0,
+      "status": "BASELINE_INTEGRATED_NO_NEW_SAVINGS",
+      "marginal_cost_mu": 1.0
+    },
+    {
+      "ensemble_size": 256,
+      "c_independent": 856576,
+      "c_shared_pool_identified": 146,
+      "c_shared_already_in_baseline": 146,
+      "c_new_shared_credit": 0,
+      "c_residual_per_candidate": 3346,
+      "c_overhead": 384,
+      "c_total_physical": 856576,
+      "ccr": 1.0,
+      "status": "BASELINE_INTEGRATED_NO_NEW_SAVINGS",
+      "marginal_cost_mu": 1.0
+    },
+    {
+      "ensemble_size": 4096,
+      "c_independent": 13705216,
+      "c_shared_pool_identified": 146,
+      "c_shared_already_in_baseline": 146,
+      "c_new_shared_credit": 0,
+      "c_residual_per_candidate": 3346,
+      "c_overhead": 6144,
+      "c_total_physical": 13705216,
+      "ccr": 1.0,
+      "status": "BASELINE_INTEGRATED_NO_NEW_SAVINGS",
+      "marginal_cost_mu": 1.0
+    },
+    {
+      "ensemble_size": 65536,
+      "c_independent": 219283456,
+      "c_shared_pool_identified": 146,
+      "c_shared_already_in_baseline": 146,
+      "c_new_shared_credit": 0,
+      "c_residual_per_candidate": 3346,
+      "c_overhead": 98304,
+      "c_total_physical": 219283456,
+      "ccr": 1.0,
+      "status": "BASELINE_INTEGRATED_NO_NEW_SAVINGS",
+      "marginal_cost_mu": 1.0
+    }
+  ],
+  "power_law_fit": {
+    "alpha": 1.0,
+    "scaling_coefficient_a": 3346.0,
+    "is_sublinear": false
+  }
+}

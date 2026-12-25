@@ -1,0 +1,16 @@
+{
+  "baseline_name": "Stage 10 Validated Single-Candidate",
+  "baseline_ops_per_candidate": 3472,
+  "naive_baseline_ops": 5144,
+  "midstate_baseline_ops": 3856,
+  "stage8_best_ops": 3540,
+  "target_gain_factor": 1000000000,
+  "target_marginal_ops": 3.472e-06,
+  "accounting_standard": "Stage 10 Canonical Itemized Ledger",
+  "correctness_requirements": {
+    "false_positives_allowed": 0,
+    "false_negatives_allowed": 0,
+    "probabilistic_shortcuts_allowed": false,
+    "hardware_parallelism_counts_as_algorithmic": false
+  }
+}

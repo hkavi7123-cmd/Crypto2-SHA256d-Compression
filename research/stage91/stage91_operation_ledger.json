@@ -1,0 +1,42 @@
+{
+  "stage": "Stage 91",
+  "batch_memory_profiles": [
+    {
+      "batch_size": 16,
+      "current_bytes": 1344,
+      "peak_bytes": 27600,
+      "peak_kb": 26.95,
+      "bytes_per_candidate_peak": 1725.0
+    },
+    {
+      "batch_size": 64,
+      "current_bytes": 4848,
+      "peak_bytes": 55760,
+      "peak_kb": 54.45,
+      "bytes_per_candidate_peak": 871.25
+    },
+    {
+      "batch_size": 256,
+      "current_bytes": 18960,
+      "peak_bytes": 175088,
+      "peak_kb": 170.98,
+      "bytes_per_candidate_peak": 683.94
+    },
+    {
+      "batch_size": 1024,
+      "current_bytes": 75536,
+      "peak_bytes": 652588,
+      "peak_kb": 637.29,
+      "bytes_per_candidate_peak": 637.29
+    },
+    {
+      "batch_size": 4096,
+      "current_bytes": 299408,
+      "peak_bytes": 2559916,
+      "peak_kb": 2499.92,
+      "bytes_per_candidate_peak": 624.98
+    }
+  ],
+  "hypothesis_status": "VERIFIED NO-GAIN",
+  "outcome": "PASS"
+}

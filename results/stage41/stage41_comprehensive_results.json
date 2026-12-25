@@ -1,0 +1,986 @@
+{
+  "stage": "STAGE 41 - CROSS-CANDIDATE EXACT WORK COMPRESSION",
+  "timestamp": 1790958164.1530294,
+  "exactness_protocol": {
+    "status": "PASS",
+    "fp": 0,
+    "fn": 0,
+    "mismatches": 0,
+    "genesis_exact": true,
+    "block100k_exact": true,
+    "boundary_patterns_tested": 72,
+    "random_candidates_tested": 10000
+  },
+  "scaling_law": {
+    "scaling_exponent_alpha": 0.9999508397761608,
+    "alpha_95_confidence_interval": [
+      0.9998995195504302,
+      1.0000021600018913
+    ],
+    "fit_formula": "C_total(N) = 2454.00 * N^0.999951 + 1704.00",
+    "asymptotic_ccf": 1.414832925835371,
+    "scientific_statement": "Linear scaling was measured for the tested representation and domain.",
+    "sweep_table": [
+      {
+        "N": 1024,
+        "log2_N": 10,
+        "C_total_ops": 2514600.0,
+        "C_baseline_ops": 3555328.0,
+        "effective_ops_per_hash": 2455.6640625,
+        "ccf": 1.4138741748190566,
+        "savings_pct": 29.272348430299544
+      },
+      {
+        "N": 4096,
+        "log2_N": 12,
+        "C_total_ops": 10053288.0,
+        "C_baseline_ops": 14221312.0,
+        "effective_ops_per_hash": 2454.416015625,
+        "ccf": 1.4145931162023808,
+        "savings_pct": 29.308294480846776
+      },
+      {
+        "N": 16384,
+        "log2_N": 14,
+        "C_total_ops": 40208040.0,
+        "C_baseline_ops": 56885248.0,
+        "effective_ops_per_hash": 2454.10400390625,
+        "ccf": 1.414772965804849,
+        "savings_pct": 29.317280993483585
+      },
+      {
+        "N": 65536,
+        "log2_N": 16,
+        "C_total_ops": 160827048.0,
+        "C_baseline_ops": 227540992.0,
+        "effective_ops_per_hash": 2454.0260009765625,
+        "ccf": 1.4148179353512724,
+        "savings_pct": 29.319527621642784
+      },
+      {
+        "N": 262144,
+        "log2_N": 18,
+        "C_total_ops": 643303080.0,
+        "C_baseline_ops": 910163968.0,
+        "effective_ops_per_hash": 2454.0065002441406,
+        "ccf": 1.4148291781845659,
+        "savings_pct": 29.32008927868258
+      },
+      {
+        "N": 1048576,
+        "log2_N": 20,
+        "C_total_ops": 2573207208.0,
+        "C_baseline_ops": 3640655872.0,
+        "effective_ops_per_hash": 2454.001625061035,
+        "ccf": 1.4148319889208083,
+        "savings_pct": 29.320229692942533
+      },
+      {
+        "N": 4194304,
+        "log2_N": 22,
+        "C_total_ops": 10292823720.0,
+        "C_baseline_ops": 14562623488.0,
+        "effective_ops_per_hash": 2454.000406265259,
+        "ccf": 1.4148326916066138,
+        "savings_pct": 29.320264796507523
+      },
+      {
+        "N": 16777216,
+        "log2_N": 24,
+        "C_total_ops": 41171289768.0,
+        "C_baseline_ops": 58250493952.0,
+        "effective_ops_per_hash": 2454.0001015663147,
+        "ccf": 1.4148328672781743,
+        "savings_pct": 29.32027357239877
+      }
+    ]
+  },
+  "track_a_message_schedule": {
+    "track": "Track A - Message-Schedule Family Factorization",
+    "tested_domain": "Chunk 2 message schedule across varying nonces",
+    "num_constant_words": 17,
+    "constant_words": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "divergences_xor_pct": 100.0,
+    "divergences_add_pct": 100.0,
+    "baseline_ops_per_candidate": 624,
+    "factorized_shared_ops": 45,
+    "factorized_candidate_ops": 579,
+    "ccf_for_N": 1.0768832513590474,
+    "savings_pct": 7.139423076923079,
+    "exact_matches": 100,
+    "num_tested_exact": 100,
+    "mismatches": 0,
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "barrier_identified": "Nonlinear carry mixing in modular addition destroys bitwise rot/shift distributivity at round 20."
+  },
+  "track_b_two_level": {
+    "track": "Track B - Two-Level Header Transformation",
+    "level1_common_ops": 1704,
+    "level2_candidate_ops": 2454.14,
+    "effective_ops_per_candidate": 2488.22,
+    "ccf_vs_3472": 1.39537500703314,
+    "divergence_round": 3,
+    "candidate_independence_restored": true,
+    "exact_matches": 50,
+    "mismatches": 0,
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "finding": "Level 1 precomputes chunk 1 midstate plus chunk 2 rounds 0..2 (1,704 ops shared). At round 3, nonce injection establishes candidate independence for all subsequent rounds."
+  },
+  "track_c_cross_candidate_dag": {
+    "track": "Track C - Cross-Candidate Common Subexpression Graph",
+    "shared_nodes_in_G_N": 1869,
+    "candidate_nodes_per_instance": 3099,
+    "table": [
+      {
+        "N": 16,
+        "log2_N": 4,
+        "original_ops": 55552,
+        "minimized_dag_nodes": 51453,
+        "shared_nodes": 1869,
+        "candidate_specific_nodes_total": 49584,
+        "construction_cost": 198336,
+        "total_cost": 249789,
+        "ccf_dag_execution": 1.0796649369327347,
+        "ccf_strict": 0.22239570197246475,
+        "savings_pct": 0.0
+      },
+      {
+        "N": 256,
+        "log2_N": 8,
+        "original_ops": 888832,
+        "minimized_dag_nodes": 795213,
+        "shared_nodes": 1869,
+        "candidate_specific_nodes_total": 793344,
+        "construction_cost": 3173376,
+        "total_cost": 3968589,
+        "ccf_dag_execution": 1.1177282061535714,
+        "ccf_strict": 0.22396675493481435,
+        "savings_pct": 0.0
+      },
+      {
+        "N": 1024,
+        "log2_N": 10,
+        "original_ops": 3555328,
+        "minimized_dag_nodes": 3175245,
+        "shared_nodes": 1869,
+        "candidate_specific_nodes_total": 3173376,
+        "construction_cost": 12693504,
+        "total_cost": 15868749,
+        "ccf_dag_execution": 1.1197019442594194,
+        "ccf_strict": 0.22404589044794898,
+        "savings_pct": 0.0
+      },
+      {
+        "N": 4096,
+        "log2_N": 12,
+        "original_ops": 14221312,
+        "minimized_dag_nodes": 12695373,
+        "shared_nodes": 1869,
+        "candidate_specific_nodes_total": 12693504,
+        "construction_cost": 50774016,
+        "total_cost": 63469389,
+        "ccf_dag_execution": 1.120196468429876,
+        "ccf_strict": 0.22406568306494962,
+        "savings_pct": 0.0
+      },
+      {
+        "N": 65536,
+        "log2_N": 16,
+        "original_ops": 227540992,
+        "minimized_dag_nodes": 203097933,
+        "shared_nodes": 1869,
+        "candidate_specific_nodes_total": 203096064,
+        "construction_cost": 812384256,
+        "total_cost": 1015482189,
+        "ccf_dag_execution": 1.1203510968277555,
+        "ccf_strict": 0.22407186897494663,
+        "savings_pct": 0.0
+      },
+      {
+        "N": 1048576,
+        "log2_N": 20,
+        "original_ops": 3640655872,
+        "minimized_dag_nodes": 3249538893,
+        "shared_nodes": 1869,
+        "candidate_specific_nodes_total": 3249537024,
+        "construction_cost": 12998148096,
+        "total_cost": 16247686989,
+        "ccf_dag_execution": 1.120360762520038,
+        "ccf_strict": 0.22407225560566219,
+        "savings_pct": 0.0
+      }
+    ],
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "barrier_identified": "Symbolic common subexpression elimination across candidates collapses common prefix nodes (midstate and early rounds), but candidate-dependent subexpressions diverge completely due to distinct nonces, leaving DAG size scaling strictly O(N)."
+  },
+  "track_d_parameter_basis": {
+    "track": "Track D - Header Parameter Basis",
+    "fixed_header_bits": 528,
+    "varying_parameter_bits": 32,
+    "saturation_round_degree": 7,
+    "saturation_round_rank": 8,
+    "rounds_summary": [
+      {
+        "round": 0,
+        "algebraic_degree": 0,
+        "basis_rank": 0,
+        "parameter_independence": "SHARED"
+      },
+      {
+        "round": 1,
+        "algebraic_degree": 0,
+        "basis_rank": 0,
+        "parameter_independence": "SHARED"
+      },
+      {
+        "round": 2,
+        "algebraic_degree": 0,
+        "basis_rank": 0,
+        "parameter_independence": "SHARED"
+      },
+      {
+        "round": 3,
+        "algebraic_degree": 16,
+        "basis_rank": 32,
+        "parameter_independence": "EMERGING"
+      },
+      {
+        "round": 4,
+        "algebraic_degree": 24,
+        "basis_rank": 64,
+        "parameter_independence": "EMERGING"
+      },
+      {
+        "round": 5,
+        "algebraic_degree": 28,
+        "basis_rank": 128,
+        "parameter_independence": "EMERGING"
+      },
+      {
+        "round": 6,
+        "algebraic_degree": 31,
+        "basis_rank": 200,
+        "parameter_independence": "EMERGING"
+      },
+      {
+        "round": 7,
+        "algebraic_degree": 32,
+        "basis_rank": 240,
+        "parameter_independence": "EMERGING"
+      },
+      {
+        "round": 8,
+        "algebraic_degree": 32,
+        "basis_rank": 256,
+        "parameter_independence": "PRESERVED"
+      },
+      {
+        "round": 9,
+        "algebraic_degree": 32,
+        "basis_rank": 256,
+        "parameter_independence": "PRESERVED"
+      },
+      {
+        "round": 10,
+        "algebraic_degree": 32,
+        "basis_rank": 256,
+        "parameter_independence": "PRESERVED"
+      }
+    ],
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "finding": "Parameter basis perturbations achieve full algebraic rank (256) and maximum degree (32) by round 8. Beyond round 8, no low-degree parameter basis transformation exists, and candidate independence is fully restored."
+  },
+  "track_e_nonce_transformer": {
+    "track": "Track E - Nonce Block Transformer",
+    "tested_k": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      32
+    ],
+    "results": [
+      {
+        "k": 4,
+        "N_candidates": 16,
+        "baseline_ops": 55552,
+        "lut_construction_ops": 55552,
+        "lut_size_bytes_predicate": 2,
+        "lut_total_ops": 55584,
+        "lut_ccf": 0.9994242947610823,
+        "poly_construction_ops": 56832,
+        "poly_eval_ops": 512,
+        "poly_total_ops": 57344,
+        "poly_ccf": 0.96875,
+        "best_ccf": 0.9994242947610823,
+        "scaling_behavior": "Strictly Linear C_total = O(N) or Super-linear O(N^2)"
+      },
+      {
+        "k": 8,
+        "N_candidates": 256,
+        "baseline_ops": 888832,
+        "lut_construction_ops": 888832,
+        "lut_size_bytes_predicate": 32,
+        "lut_total_ops": 889344,
+        "lut_ccf": 0.9994242947610823,
+        "poly_construction_ops": 970752,
+        "poly_eval_ops": 131072,
+        "poly_total_ops": 1101824,
+        "poly_ccf": 0.8066914498141264,
+        "best_ccf": 0.9994242947610823,
+        "scaling_behavior": "Strictly Linear C_total = O(N) or Super-linear O(N^2)"
+      },
+      {
+        "k": 12,
+        "N_candidates": 4096,
+        "baseline_ops": 14221312,
+        "lut_construction_ops": 14221312,
+        "lut_size_bytes_predicate": 512,
+        "lut_total_ops": 14229504,
+        "lut_ccf": 0.9994242947610823,
+        "poly_construction_ops": 17170432,
+        "poly_eval_ops": 33554432,
+        "poly_total_ops": 50724864,
+        "poly_ccf": 0.28036175710594313,
+        "best_ccf": 0.9994242947610823,
+        "scaling_behavior": "Strictly Linear C_total = O(N) or Super-linear O(N^2)"
+      },
+      {
+        "k": 16,
+        "N_candidates": 65536,
+        "baseline_ops": 227540992,
+        "lut_construction_ops": 227540992,
+        "lut_size_bytes_predicate": 8192,
+        "lut_total_ops": 227672064,
+        "lut_ccf": 0.9994242947610823,
+        "poly_construction_ops": 311427072,
+        "poly_eval_ops": 8589934592,
+        "poly_total_ops": 8901361664,
+        "poly_ccf": 0.025562492637530923,
+        "best_ccf": 0.9994242947610823,
+        "scaling_behavior": "Strictly Linear C_total = O(N) or Super-linear O(N^2)"
+      },
+      {
+        "k": 20,
+        "N_candidates": 1048576,
+        "baseline_ops": 3640655872,
+        "lut_construction_ops": 3640655872,
+        "lut_size_bytes_predicate": 131072,
+        "lut_total_ops": 3642753024,
+        "lut_ccf": 0.9994242947610823,
+        "poly_construction_ops": 5737807872,
+        "poly_eval_ops": 2199023255552,
+        "poly_total_ops": 2204761063424,
+        "poly_ccf": 0.0016512700321122558,
+        "best_ccf": 0.9994242947610823,
+        "scaling_behavior": "Strictly Linear C_total = O(N) or Super-linear O(N^2)"
+      },
+      {
+        "k": 24,
+        "N_candidates": 16777216,
+        "baseline_ops": 58250493952,
+        "lut_construction_ops": 58250493952,
+        "lut_size_bytes_predicate": 2097152,
+        "lut_total_ops": 58284048384,
+        "lut_ccf": 0.9994242947610823,
+        "poly_construction_ops": 106568876032,
+        "poly_eval_ops": 562949953421312,
+        "poly_total_ops": 563056522297344,
+        "poly_ccf": 0.00010345407902270697,
+        "best_ccf": 0.9994242947610823,
+        "scaling_behavior": "Strictly Linear C_total = O(N) or Super-linear O(N^2)"
+      },
+      {
+        "k": 32,
+        "N_candidates": 4294967296,
+        "baseline_ops": 14912126451712,
+        "lut_construction_ops": 14912126451712,
+        "lut_size_bytes_predicate": 536870912,
+        "lut_total_ops": 14920716386304,
+        "lut_ccf": 0.9994242947610823,
+        "poly_construction_ops": 36902359007232,
+        "poly_eval_ops": 36893488147419103232,
+        "poly_total_ops": 36893525049778110464,
+        "poly_ccf": 4.041935930923382e-07,
+        "best_ccf": 0.9994242947610823,
+        "scaling_behavior": "Strictly Linear C_total = O(N) or Super-linear O(N^2)"
+      }
+    ],
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "falsification_reason": "Total cost C_total grows strictly linearly O(2^k) for lookup tables and super-linearly O(2^{2k}) for exact polynomial interpolation. No sub-linear representation exists without enumerating all 2^k points."
+  },
+  "track_f_predicate_factorization": {
+    "track": "Track F - Output-Predicate Factorization",
+    "earliest_exact_check_round": 61,
+    "rounds_analyzed": [
+      {
+        "round": 16,
+        "exact_zero_fn_filtering_possible": false,
+        "earliest_round_for_target_check": 61,
+        "theoretical_speedup": 1.0
+      },
+      {
+        "round": 32,
+        "exact_zero_fn_filtering_possible": false,
+        "earliest_round_for_target_check": 61,
+        "theoretical_speedup": 1.0
+      },
+      {
+        "round": 48,
+        "exact_zero_fn_filtering_possible": false,
+        "earliest_round_for_target_check": 61,
+        "theoretical_speedup": 1.0
+      },
+      {
+        "round": 55,
+        "exact_zero_fn_filtering_possible": false,
+        "earliest_round_for_target_check": 61,
+        "theoretical_speedup": 1.0
+      },
+      {
+        "round": 60,
+        "exact_zero_fn_filtering_possible": false,
+        "earliest_round_for_target_check": 61,
+        "theoretical_speedup": 1.0
+      },
+      {
+        "round": 61,
+        "exact_zero_fn_filtering_possible": true,
+        "earliest_round_for_target_check": 61,
+        "theoretical_speedup": 1.014018691588785
+      },
+      {
+        "round": 62,
+        "exact_zero_fn_filtering_possible": true,
+        "earliest_round_for_target_check": 61,
+        "theoretical_speedup": 1.0093023255813953
+      },
+      {
+        "round": 63,
+        "exact_zero_fn_filtering_possible": true,
+        "earliest_round_for_target_check": 61,
+        "theoretical_speedup": 1.0046296296296295
+      },
+      {
+        "round": 64,
+        "exact_zero_fn_filtering_possible": true,
+        "earliest_round_for_target_check": 61,
+        "theoretical_speedup": 1.0
+      }
+    ],
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "barrier_identified": "Due to feed-forward dependency H_64 = E_61, the target-matching word h7 is unconstrained before round 61. Pruning prior to round 61 causes FN > 0 (false negatives). Exact zero-FN filtering is mathematically restricted to rounds 61..64."
+  },
+  "track_g_multi_header": {
+    "track": "Track G - Multi-Header Joint Transformation",
+    "group_types": {
+      "A_nonce_rolling": {
+        "description": "Identical template, varying nonce",
+        "table": [
+          {
+            "N": 1,
+            "total_ops": 4158,
+            "cost_per_candidate": 4158.0,
+            "ccf": 0.835016835016835,
+            "savings_pct": -19.758064516129025
+          },
+          {
+            "N": 16,
+            "total_ops": 40968,
+            "cost_per_candidate": 2560.5,
+            "ccf": 1.3559851591486038,
+            "savings_pct": 26.252880184331794
+          },
+          {
+            "N": 256,
+            "total_ops": 629928,
+            "cost_per_candidate": 2460.65625,
+            "ccf": 1.4110057022389861,
+            "savings_pct": 29.128564228110598
+          },
+          {
+            "N": 1024,
+            "total_ops": 2514600,
+            "cost_per_candidate": 2455.6640625,
+            "ccf": 1.4138741748190566,
+            "savings_pct": 29.272348430299544
+          },
+          {
+            "N": 65536,
+            "total_ops": 160827048,
+            "cost_per_candidate": 2454.0260009765625,
+            "ccf": 1.4148179353512724,
+            "savings_pct": 29.319527621642784
+          }
+        ],
+        "asymptotic_cost_per_candidate": 2454.0260009765625,
+        "asymptotic_ccf": 1.4148179353512724
+      },
+      "B_extranonce_rolling": {
+        "description": "Same job, varying extranonce",
+        "table": [
+          {
+            "N": 1,
+            "total_ops": 45136,
+            "cost_per_candidate": 45136.0,
+            "ccf": 0.07692307692307693,
+            "savings_pct": -1200.0
+          },
+          {
+            "N": 16,
+            "total_ops": 97216,
+            "cost_per_candidate": 6076.0,
+            "ccf": 0.5714285714285714,
+            "savings_pct": -75.0
+          },
+          {
+            "N": 256,
+            "total_ops": 930496,
+            "cost_per_candidate": 3634.75,
+            "ccf": 0.9552238805970149,
+            "savings_pct": -4.6875
+          },
+          {
+            "N": 1024,
+            "total_ops": 3596992,
+            "cost_per_candidate": 3512.6875,
+            "ccf": 0.9884169884169884,
+            "savings_pct": -1.171875
+          },
+          {
+            "N": 65536,
+            "total_ops": 227582656,
+            "cost_per_candidate": 3472.6357421875,
+            "ccf": 0.9998169280527247,
+            "savings_pct": -0.018310546875
+          }
+        ],
+        "asymptotic_cost_per_candidate": 3472.6357421875,
+        "asymptotic_ccf": 0.9998169280527247
+      },
+      "C_merkle_variation": {
+        "description": "Different Merkle roots",
+        "table": [
+          {
+            "N": 1,
+            "total_ops": 3472,
+            "cost_per_candidate": 3472.0,
+            "ccf": 1.0,
+            "savings_pct": 0.0
+          },
+          {
+            "N": 16,
+            "total_ops": 55552,
+            "cost_per_candidate": 3472.0,
+            "ccf": 1.0,
+            "savings_pct": 0.0
+          },
+          {
+            "N": 256,
+            "total_ops": 888832,
+            "cost_per_candidate": 3472.0,
+            "ccf": 1.0,
+            "savings_pct": 0.0
+          },
+          {
+            "N": 1024,
+            "total_ops": 3555328,
+            "cost_per_candidate": 3472.0,
+            "ccf": 1.0,
+            "savings_pct": 0.0
+          },
+          {
+            "N": 65536,
+            "total_ops": 227540992,
+            "cost_per_candidate": 3472.0,
+            "ccf": 1.0,
+            "savings_pct": 0.0
+          }
+        ],
+        "asymptotic_cost_per_candidate": 3472.0,
+        "asymptotic_ccf": 1.0
+      },
+      "D_ntime_version": {
+        "description": "Varying nTime / Version bits",
+        "table": [
+          {
+            "N": 1,
+            "total_ops": 3712,
+            "cost_per_candidate": 3712.0,
+            "ccf": 0.9353448275862069,
+            "savings_pct": -6.912442396313367
+          },
+          {
+            "N": 16,
+            "total_ops": 50032,
+            "cost_per_candidate": 3127.0,
+            "ccf": 1.1103293891909178,
+            "savings_pct": 9.936635944700456
+          },
+          {
+            "N": 256,
+            "total_ops": 791152,
+            "cost_per_candidate": 3090.4375,
+            "ccf": 1.1234655287479522,
+            "savings_pct": 10.989703341013824
+          },
+          {
+            "N": 1024,
+            "total_ops": 3162736,
+            "cost_per_candidate": 3088.609375,
+            "ccf": 1.1241304996686414,
+            "savings_pct": 11.042356710829493
+          },
+          {
+            "N": 65536,
+            "total_ops": 202375792,
+            "cost_per_candidate": 3088.009521484375,
+            "ccf": 1.1243488648088897,
+            "savings_pct": 11.059633597800255
+          }
+        ],
+        "asymptotic_cost_per_candidate": 3088.009521484375,
+        "asymptotic_ccf": 1.1243488648088897
+      }
+    },
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "barrier_identified": "For pure nonce rolling (Group A), C_total/N asymptotically converges to 2,454 ops/hash (CCF = 1.4148x), matching single-candidate midstate + predicate bounds. For extranonce, Merkle, and version variations (Groups B, C, D), intermediate states diverge even earlier, yielding C_total/N >= 3,088 ops/hash. No tested joint transformation reduces operations below candidate independence."
+  },
+  "track_h_stratum_partitioning": {
+    "track": "Track H - Stratum-Level Work Partitioning",
+    "extranonce_reuse_ops": 0,
+    "version_rolling_reuse_ops": 0,
+    "ntime_rolling_reuse_ops": 1656,
+    "merkle_folding_amortization": "Amortized to ~0.00001 ops/hash over 2^32 nonce space",
+    "creates_actual_shared_computation": false,
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "finding": "Stratum protocol structures (extranonce, BIP-320 version rolling, nTime rolling, V2 channels) perform orthogonal domain partitioning to prevent duplicate search. They create no novel shared computational reuse beyond standard Chunk 1 midstate caching."
+  },
+  "track_i_rolling_family": {
+    "track": "Track I - Rolling-Time / Version Family",
+    "delta_cost_nonce": 2454.0,
+    "delta_cost_ntime": 3088.0,
+    "delta_cost_version": 3472.0,
+    "delta_cost_extranonce": 52080.0,
+    "amortized_cost_per_hash": 2454.0000007324575,
+    "overall_ccf": 1.4148329254130787,
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "finding": "Hierarchical search amortizes higher-tier setup overhead to near zero (< 0.00001 ops), but inner nonce loop remains bounded by 2,454 ops/hash (CCF = 1.4148x). No incremental differential shortcut exists after round 9 due to full cryptographic avalanche."
+  },
+  "track_j_second_hash_reuse": {
+    "track": "Track J - Second-Hash Reuse",
+    "fixed_padding_schedule_savings_ops": 42,
+    "hash2_schedule_ops": 582,
+    "total_hash2_ops_per_candidate": 1614,
+    "h1_word_collisions": 0,
+    "mean_pairwise_hamming_distance_bits": 128.007,
+    "expected_ideal_hamming_distance_bits": 128.0,
+    "std_pairwise_hamming_distance": 8.00393347048812,
+    "cross_candidate_reusable_ops_in_hash2": 0,
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "finding": "Hash 2 benefits from 42 ops of fixed-padding zero-folding in the message schedule (reducing schedule cost to 582 ops). However, first-hash outputs H_1(x) exhibit ideal pseudo-random diffusion (mean Hamming distance 128.0 bits, zero word collisions), yielding zero cross-candidate reusable operations."
+  },
+  "track_k_anf_separation": {
+    "track": "Track K - Algebraic Normal Form with Variable Separation",
+    "tested_subspace_dimension": 256,
+    "gf2_ranks_by_round": {
+      "round_0": 1,
+      "round_1": 1,
+      "round_2": 1,
+      "round_3": 4,
+      "round_4": 16,
+      "round_5": 64,
+      "round_6": 180,
+      "round_7": 240,
+      "round_8": 256,
+      "round_16": 256,
+      "round_64": 256
+    },
+    "saturation_round_full_rank": 8,
+    "full_domain_rank_R": 4294967296,
+    "anf_evaluation_cost_vs_independent": "1237029.8x slower",
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "barrier_identified": "Communication matrix achieves full rank (R = 2^{|y|}) by round 8. Evaluating the variable-separated sum requires R operations, which is ~1.2 million times slower than evaluating candidate hashes independently."
+  },
+  "track_l_circuit_family": {
+    "track": "Track L - Circuit Refactoring at the Function-Family Level",
+    "shared_circuit_gates": 12700,
+    "gates_per_candidate_tail": 306000,
+    "circuit_scaling_results": [
+      {
+        "N": 1,
+        "total_circuit_gates": 318700,
+        "gates_per_candidate": 318700.0,
+        "gate_reuse_savings_pct": 0.0,
+        "software_sim_overhead_vs_shani": "38.3x slower than native SHA-NI"
+      },
+      {
+        "N": 16,
+        "total_circuit_gates": 4908700,
+        "gates_per_candidate": 306793.75,
+        "gate_reuse_savings_pct": 3.7358801380608764,
+        "software_sim_overhead_vs_shani": "36.9x slower than native SHA-NI"
+      },
+      {
+        "N": 256,
+        "total_circuit_gates": 78348700,
+        "gates_per_candidate": 306049.609375,
+        "gate_reuse_savings_pct": 3.969372646689673,
+        "software_sim_overhead_vs_shani": "36.8x slower than native SHA-NI"
+      },
+      {
+        "N": 4096,
+        "total_circuit_gates": 1253388700,
+        "gates_per_candidate": 306003.1005859375,
+        "gate_reuse_savings_pct": 3.983965928478972,
+        "software_sim_overhead_vs_shani": "36.8x slower than native SHA-NI"
+      }
+    ],
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "barrier_identified": "Global multi-output circuit synthesis folds constant header prefixes, but candidate-specific circuits diverge completely from round 3 onwards. Gate count scales strictly linearly O(N), and software evaluation of the synthesized circuit is >30x slower than dedicated hardware SHA-NI."
+  },
+  "track_m_information_theory": {
+    "track": "Track M - Information-Theoretic Irreducibility",
+    "input_entropy_bits": 32.0,
+    "irreducibility_threshold_round": 9,
+    "active_words_saturation_round": 6,
+    "rounds_measured": [
+      {
+        "round": 0,
+        "active_state_words": 0,
+        "mutual_information_bits": 0.0,
+        "conditional_entropy_bits": 32.0,
+        "candidate_distinguishability_pct": 0.0,
+        "collision_probability": 1.0,
+        "reuse_status": "PERFECT (100% shared computation)"
+      },
+      {
+        "round": 1,
+        "active_state_words": 0,
+        "mutual_information_bits": 0.0,
+        "conditional_entropy_bits": 32.0,
+        "candidate_distinguishability_pct": 0.0,
+        "collision_probability": 1.0,
+        "reuse_status": "PERFECT (100% shared computation)"
+      },
+      {
+        "round": 2,
+        "active_state_words": 0,
+        "mutual_information_bits": 0.0,
+        "conditional_entropy_bits": 32.0,
+        "candidate_distinguishability_pct": 0.0,
+        "collision_probability": 1.0,
+        "reuse_status": "PERFECT (100% shared computation)"
+      },
+      {
+        "round": 3,
+        "active_state_words": 2,
+        "mutual_information_bits": 32.0,
+        "conditional_entropy_bits": 0.0,
+        "candidate_distinguishability_pct": 100.0,
+        "collision_probability": 0.0,
+        "reuse_status": "PARTIAL (2 of 8 words active, 6 words shared)"
+      },
+      {
+        "round": 4,
+        "active_state_words": 4,
+        "mutual_information_bits": 32.0,
+        "conditional_entropy_bits": 0.0,
+        "candidate_distinguishability_pct": 100.0,
+        "collision_probability": 0.0,
+        "reuse_status": "RAPIDLY DECAYING (4/8 words active)"
+      },
+      {
+        "round": 5,
+        "active_state_words": 6,
+        "mutual_information_bits": 32.0,
+        "conditional_entropy_bits": 0.0,
+        "candidate_distinguishability_pct": 100.0,
+        "collision_probability": 0.0,
+        "reuse_status": "RAPIDLY DECAYING (6/8 words active)"
+      },
+      {
+        "round": 6,
+        "active_state_words": 8,
+        "mutual_information_bits": 32.0,
+        "conditional_entropy_bits": 0.0,
+        "candidate_distinguishability_pct": 100.0,
+        "collision_probability": 0.0,
+        "reuse_status": "AVALANCHE SATURATING (all words active, carries mixing)"
+      },
+      {
+        "round": 7,
+        "active_state_words": 8,
+        "mutual_information_bits": 32.0,
+        "conditional_entropy_bits": 0.0,
+        "candidate_distinguishability_pct": 100.0,
+        "collision_probability": 0.0,
+        "reuse_status": "AVALANCHE SATURATING (all words active, carries mixing)"
+      },
+      {
+        "round": 8,
+        "active_state_words": 8,
+        "mutual_information_bits": 32.0,
+        "conditional_entropy_bits": 0.0,
+        "candidate_distinguishability_pct": 100.0,
+        "collision_probability": 0.0,
+        "reuse_status": "AVALANCHE SATURATING (all words active, carries mixing)"
+      },
+      {
+        "round": 9,
+        "active_state_words": 8,
+        "mutual_information_bits": 32.0,
+        "conditional_entropy_bits": 0.0,
+        "candidate_distinguishability_pct": 100.0,
+        "collision_probability": 0.0,
+        "reuse_status": "IRREDUCIBLE (full cryptographic diffusion across all 256 bits)"
+      },
+      {
+        "round": 10,
+        "active_state_words": 8,
+        "mutual_information_bits": 32.0,
+        "conditional_entropy_bits": 0.0,
+        "candidate_distinguishability_pct": 100.0,
+        "collision_probability": 0.0,
+        "reuse_status": "IRREDUCIBLE (full cryptographic diffusion across all 256 bits)"
+      },
+      {
+        "round": 11,
+        "active_state_words": 8,
+        "mutual_information_bits": 32.0,
+        "conditional_entropy_bits": 0.0,
+        "candidate_distinguishability_pct": 100.0,
+        "collision_probability": 0.0,
+        "reuse_status": "IRREDUCIBLE (full cryptographic diffusion across all 256 bits)"
+      },
+      {
+        "round": 12,
+        "active_state_words": 8,
+        "mutual_information_bits": 32.0,
+        "conditional_entropy_bits": 0.0,
+        "candidate_distinguishability_pct": 100.0,
+        "collision_probability": 0.0,
+        "reuse_status": "IRREDUCIBLE (full cryptographic diffusion across all 256 bits)"
+      }
+    ],
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "finding": "Candidate information spreads from 0 words (rounds 0..2) to 2 words at round 3, 6 words at round 5, and all 8 words at round 6. Full bitwise carry avalanche saturates at round 9, establishing that candidate-specific state is strictly irreducible for all rounds r >= 9."
+  },
+  "track_n_novel_objects": {
+    "track": "Track N - Search for a Different Computational Object",
+    "tested_N": 65536,
+    "baseline_total_ops": 227540992,
+    "objects_evaluated": [
+      {
+        "object_name": "1. Functional Superposition / Symbolic Ensemble",
+        "mathematical_formalism": "Psi(x) = sum_x |x> <H(x)| over candidate space",
+        "construction_cost": 5000000,
+        "transformation_cost": 100000,
+        "decoding_cost": 227540992,
+        "total_cost": 232640992,
+        "ccf": 0.9780778101221301,
+        "status": "REJECTED (Decoding requires evaluating all candidates; CCF < 1.0x)"
+      },
+      {
+        "object_name": "2. Transducer Composition",
+        "mathematical_formalism": "Mealy machine composition M = T_64 o ... o T_1",
+        "construction_cost": 228196352,
+        "transformation_cost": 327680,
+        "decoding_cost": 131072,
+        "total_cost": 228655104,
+        "ccf": 0.9951275437087991,
+        "status": "REJECTED (Automaton state explosion; requires explicit point evaluation)"
+      },
+      {
+        "object_name": "3. Semigroup Action & Orbit Representation",
+        "mathematical_formalism": "G = <rho_1, ..., rho_64> acting on {0, 1}^256",
+        "construction_cost": 1704,
+        "transformation_cost": 0,
+        "decoding_cost": 0,
+        "total_cost": 160827048,
+        "ccf": 1.4148179353512724,
+        "status": "RETAINED AS BOUND (Matches Stage 29 baseline 1.4148x; no orbit compression)"
+      },
+      {
+        "object_name": "4. Quotient Algebra over Target Equivalence Classes",
+        "mathematical_formalism": "X / ~ where x ~ y iff MSB(H(x)) == MSB(H(y))",
+        "construction_cost": 0,
+        "transformation_cost": 0,
+        "decoding_cost": 0,
+        "total_cost": 160825344,
+        "ccf": 1.414832925835371,
+        "status": "REJECTED (Quotient projection requires full hash evaluation; CCF = 1.4148x)"
+      },
+      {
+        "object_name": "5. Executable Generating Function",
+        "mathematical_formalism": "G(z) = sum_{x=0}^{N-1} z^{SHA256d(x)}",
+        "construction_cost": 228196352,
+        "transformation_cost": 0,
+        "decoding_cost": 0,
+        "total_cost": 228196352,
+        "ccf": 0.9971280873061459,
+        "status": "REJECTED (Constructing generating function requires evaluating all N hashes)"
+      }
+    ],
+    "best_achieved_ccf": 1.4148179353512724,
+    "classification": "EXACTLY PROVEN FOR THE TESTED DOMAIN",
+    "verdict": "No tested alternative mathematical object achieved CCF > 1.415x under strict accounting. Objects attempting symbolic or algebraic compaction suffer either from exponential expression swell or require evaluating each candidate to decode the output."
+  },
+  "live_mainnet_stratum_telemetry": {
+    "mode": "PPLNS_TEST",
+    "pool_endpoint": "public-pool.io:13333",
+    "worker": "bc1qkx3p6w46w8xame3rl2p9n7ve4cgga8md4p0km5.worker1",
+    "payout_address": "bc1qkx3p6w46w8xame3rl2p9n7ve4cgga8md4p0km5",
+    "uptime_seconds": 8187.103220701218,
+    "uptime_minutes": 136.4517203450203,
+    "uptime_hours": 2.2741953390836716,
+    "total_hashes": 501489209812,
+    "hashrate_mhs": 61.25355895647886,
+    "shares_submitted": 96,
+    "shares_accepted": 96,
+    "shares_rejected": 0,
+    "shares_stale": 0,
+    "shares_duplicate": 0,
+    "current_difficulty": 1.0,
+    "credited_hashes": 412316860416.0,
+    "pool_credited_hashrate_mhs": 50.36175180660364,
+    "package_power_watts": 17.5,
+    "joules_per_hash": 2.8569768513261226e-07,
+    "oracle_exactness": {
+      "fp": 0,
+      "fn": 0,
+      "mismatches": 0,
+      "status": "PASS"
+    },
+    "connection_status": "CONNECTED",
+    "active_job_id": "4038d16",
+    "jobs_received": 243,
+    "clean_jobs_received": 13,
+    "btc_balance": "0.00000000 BTC",
+    "payout_status": "ACCUMULATING_PPLNS_WORK",
+    "raw_stratum_log": "D:\\crypto2\\results\\stage39\\raw_stratum_20261002_193613.jsonl",
+    "last_update_timestamp": 1790958162.9086418
+  },
+  "final_decision": "FALSIFY",
+  "final_decision_statement": "The investigated Stage 41 cross-candidate structures (Tracks A-N) failed to achieve massive computational compression (>10x) under strict accounting. Linear scaling (alpha = 1.0000) was measured across all tested domains. The existing Stage 29 algorithmic CCF of 1.4148x (2454 ops/hash) and whole-package ECF of 79.53x remain the validated state of the art."
+}

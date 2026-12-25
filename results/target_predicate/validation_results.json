@@ -1,0 +1,111 @@
+{
+  "known_headers": {
+    "real_headers_verified": [
+      {
+        "block_num": 0,
+        "name": "Bitcoin Genesis Block (Block 0)",
+        "hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "expected": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "match": true,
+        "target_predicate_satisfied": true
+      },
+      {
+        "block_num": 1,
+        "name": "Bitcoin Block 1",
+        "hash": "00000000839a8e6886ab5951d76f411475428afc90947ee320161bbf18eb6048",
+        "expected": "00000000839a8e6886ab5951d76f411475428afc90947ee320161bbf18eb6048",
+        "match": true,
+        "target_predicate_satisfied": true
+      },
+      {
+        "block_num": 2,
+        "name": "Bitcoin Block 2",
+        "hash": "00000000d1145790a8694403d4063f323d499e655c83426834d4ce2f8dd4a2ee",
+        "expected": "00000000d1145790a8694403d4063f323d499e655c83426834d4ce2f8dd4a2ee",
+        "match": true,
+        "target_predicate_satisfied": true
+      },
+      {
+        "block_num": 3,
+        "name": "Bitcoin Block 3",
+        "hash": "00000000c937983704a73af28acdec37b049d214adbda81d7e2a3dd146f6ed09",
+        "expected": "00000000c937983704a73af28acdec37b049d214adbda81d7e2a3dd146f6ed09",
+        "match": true,
+        "target_predicate_satisfied": true
+      },
+      {
+        "block_num": 4,
+        "name": "Bitcoin Block 4",
+        "hash": "0000000099c744455f58e6c6e98b671e1bf7f37346bfd4cf5d0274ad8ee660cb",
+        "expected": "0000000099c744455f58e6c6e98b671e1bf7f37346bfd4cf5d0274ad8ee660cb",
+        "match": true,
+        "target_predicate_satisfied": true
+      }
+    ],
+    "genesis_block_match": true,
+    "total_headers_tested": 5,
+    "fp_count": 0,
+    "fn_count": 0,
+    "mismatches": 0
+  },
+  "small_domains": [
+    {
+      "domain_exponent_p": 4,
+      "domain_size": 16,
+      "candidates_tested_exhaustively": 16,
+      "mismatches": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "qualifying_candidates": 0,
+      "elapsed_seconds": 0.0001,
+      "status": "PASS_EXACT_MATCH"
+    },
+    {
+      "domain_exponent_p": 8,
+      "domain_size": 256,
+      "candidates_tested_exhaustively": 256,
+      "mismatches": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "qualifying_candidates": 1,
+      "elapsed_seconds": 0.0016,
+      "status": "PASS_EXACT_MATCH"
+    },
+    {
+      "domain_exponent_p": 12,
+      "domain_size": 4096,
+      "candidates_tested_exhaustively": 4096,
+      "mismatches": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "qualifying_candidates": 19,
+      "elapsed_seconds": 0.0101,
+      "status": "PASS_EXACT_MATCH"
+    },
+    {
+      "domain_exponent_p": 16,
+      "domain_size": 65536,
+      "candidates_tested_exhaustively": 65536,
+      "mismatches": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "qualifying_candidates": 231,
+      "elapsed_seconds": 0.1758,
+      "status": "PASS_EXACT_MATCH"
+    }
+  ],
+  "large_domain": {
+    "validation_type": "Section 20 Randomized Large-Domain Validation",
+    "seed": 42,
+    "candidates_tested": 100000,
+    "target_threshold": "0x28f5c28f5c28f5c28f5c28f5c28f5c28f5c28f5c28f5c28f5c28f5c28f5c28f",
+    "qualifying_candidates_found": 1029,
+    "mismatches": 0,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "elapsed_seconds": 0.303,
+    "hashes_per_second": 330081.9,
+    "exactness_verified": true,
+    "status": "PASS_EXACT_MATCH"
+  }
+}

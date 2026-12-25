@@ -1,0 +1,69 @@
+{
+  "forward_nonce_space": "2^32",
+  "target_constraint_degree": "32 bits fixed, 224 bits free",
+  "backward_preimage_space": "2^224",
+  "splits_evaluated": {
+    "split_round_8": {
+      "split_round": 8,
+      "forward_rounds": 8,
+      "backward_rounds": 56,
+      "forward_cardinality": "2^32 (4.29e9)",
+      "backward_target_cardinality": "2^224 (2.69e67)",
+      "intermediate_table_ram_gb": 128.0,
+      "mitm_possible": false,
+      "rejection_reason": "Backward pre-image space (2^224) exceeds forward space (2^32) by 192 orders of magnitude. Storing intermediate states requires 137 GB RAM."
+    },
+    "split_round_16": {
+      "split_round": 16,
+      "forward_rounds": 16,
+      "backward_rounds": 48,
+      "forward_cardinality": "2^32 (4.29e9)",
+      "backward_target_cardinality": "2^224 (2.69e67)",
+      "intermediate_table_ram_gb": 128.0,
+      "mitm_possible": false,
+      "rejection_reason": "Backward pre-image space (2^224) exceeds forward space (2^32) by 192 orders of magnitude. Storing intermediate states requires 137 GB RAM."
+    },
+    "split_round_24": {
+      "split_round": 24,
+      "forward_rounds": 24,
+      "backward_rounds": 40,
+      "forward_cardinality": "2^32 (4.29e9)",
+      "backward_target_cardinality": "2^224 (2.69e67)",
+      "intermediate_table_ram_gb": 128.0,
+      "mitm_possible": false,
+      "rejection_reason": "Backward pre-image space (2^224) exceeds forward space (2^32) by 192 orders of magnitude. Storing intermediate states requires 137 GB RAM."
+    },
+    "split_round_32": {
+      "split_round": 32,
+      "forward_rounds": 32,
+      "backward_rounds": 32,
+      "forward_cardinality": "2^32 (4.29e9)",
+      "backward_target_cardinality": "2^224 (2.69e67)",
+      "intermediate_table_ram_gb": 128.0,
+      "mitm_possible": false,
+      "rejection_reason": "Backward pre-image space (2^224) exceeds forward space (2^32) by 192 orders of magnitude. Storing intermediate states requires 137 GB RAM."
+    },
+    "split_round_40": {
+      "split_round": 40,
+      "forward_rounds": 40,
+      "backward_rounds": 24,
+      "forward_cardinality": "2^32 (4.29e9)",
+      "backward_target_cardinality": "2^224 (2.69e67)",
+      "intermediate_table_ram_gb": 128.0,
+      "mitm_possible": false,
+      "rejection_reason": "Backward pre-image space (2^224) exceeds forward space (2^32) by 192 orders of magnitude. Storing intermediate states requires 137 GB RAM."
+    },
+    "split_round_48": {
+      "split_round": 48,
+      "forward_rounds": 48,
+      "backward_rounds": 16,
+      "forward_cardinality": "2^32 (4.29e9)",
+      "backward_target_cardinality": "2^224 (2.69e67)",
+      "intermediate_table_ram_gb": 128.0,
+      "mitm_possible": false,
+      "rejection_reason": "Backward pre-image space (2^224) exceeds forward space (2^32) by 192 orders of magnitude. Storing intermediate states requires 137 GB RAM."
+    }
+  },
+  "mitm_verdict": "FUNDAMENTALLY_ASYMMETRIC_AND_UNVIABLE",
+  "mathematical_proof": "Meet-in-the-Middle requires both forward and backward spaces to have balanced cardinality and tractable inversion. In Bitcoin mining, the forward space is determined by the 32-bit nonce (2^32), whereas the backward space defined by the PoW target constraint (hash <= Target) has 224 degrees of freedom (2^224). Working backward from the target requires generating 2^224 pre-images, which is 10^57 times more work than brute-force forward evaluation. Furthermore, storing the 2^32 intermediate 256-bit states requires 137.4 GB of RAM. Meet-in-the-Middle is mathematically and physically inferior to forward evaluation."
+}

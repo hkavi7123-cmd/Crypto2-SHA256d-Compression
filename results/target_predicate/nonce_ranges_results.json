@@ -1,0 +1,113 @@
+{
+  "intervals": [
+    {
+      "interval_width_exponent": 4,
+      "interval_width_m": 16,
+      "logical_predicates_represented": 16,
+      "physical_transformations_executed": 16,
+      "c_construction_ops": 0,
+      "c_verification_ops": 53536,
+      "c_total_physical_ops": 53536,
+      "memory_bytes": 64,
+      "scf_predicate": 1.0,
+      "compact_decision_possible": false,
+      "reason": "INTERVAL_HULL_WRAPS_WHOLE_256BIT_CODOMAIN"
+    },
+    {
+      "interval_width_exponent": 8,
+      "interval_width_m": 256,
+      "logical_predicates_represented": 256,
+      "physical_transformations_executed": 256,
+      "c_construction_ops": 0,
+      "c_verification_ops": 856576,
+      "c_total_physical_ops": 856576,
+      "memory_bytes": 64,
+      "scf_predicate": 1.0,
+      "compact_decision_possible": false,
+      "reason": "INTERVAL_HULL_WRAPS_WHOLE_256BIT_CODOMAIN"
+    },
+    {
+      "interval_width_exponent": 12,
+      "interval_width_m": 4096,
+      "logical_predicates_represented": 4096,
+      "physical_transformations_executed": 4096,
+      "c_construction_ops": 0,
+      "c_verification_ops": 13705216,
+      "c_total_physical_ops": 13705216,
+      "memory_bytes": 64,
+      "scf_predicate": 1.0,
+      "compact_decision_possible": false,
+      "reason": "INTERVAL_HULL_WRAPS_WHOLE_256BIT_CODOMAIN"
+    },
+    {
+      "interval_width_exponent": 16,
+      "interval_width_m": 65536,
+      "logical_predicates_represented": 65536,
+      "physical_transformations_executed": 65536,
+      "c_construction_ops": 0,
+      "c_verification_ops": 219283456,
+      "c_total_physical_ops": 219283456,
+      "memory_bytes": 64,
+      "scf_predicate": 1.0,
+      "compact_decision_possible": false,
+      "reason": "INTERVAL_HULL_WRAPS_WHOLE_256BIT_CODOMAIN"
+    },
+    {
+      "interval_width_exponent": 20,
+      "interval_width_m": 1048576,
+      "logical_predicates_represented": 1048576,
+      "physical_transformations_executed": 1048576,
+      "c_construction_ops": 0,
+      "c_verification_ops": 3508535296,
+      "c_total_physical_ops": 3508535296,
+      "memory_bytes": 64,
+      "scf_predicate": 1.0,
+      "compact_decision_possible": false,
+      "reason": "INTERVAL_HULL_WRAPS_WHOLE_256BIT_CODOMAIN"
+    },
+    {
+      "interval_width_exponent": 24,
+      "interval_width_m": 16777216,
+      "logical_predicates_represented": 16777216,
+      "physical_transformations_executed": 16777216,
+      "c_construction_ops": 0,
+      "c_verification_ops": 56136564736,
+      "c_total_physical_ops": 56136564736,
+      "memory_bytes": 64,
+      "scf_predicate": 1.0,
+      "compact_decision_possible": false,
+      "reason": "INTERVAL_HULL_WRAPS_WHOLE_256BIT_CODOMAIN"
+    },
+    {
+      "interval_width_exponent": 28,
+      "interval_width_m": 268435456,
+      "logical_predicates_represented": 268435456,
+      "physical_transformations_executed": 268435456,
+      "c_construction_ops": 0,
+      "c_verification_ops": 898185035776,
+      "c_total_physical_ops": 898185035776,
+      "memory_bytes": 64,
+      "scf_predicate": 1.0,
+      "compact_decision_possible": false,
+      "reason": "INTERVAL_HULL_WRAPS_WHOLE_256BIT_CODOMAIN"
+    },
+    {
+      "interval_width_exponent": 32,
+      "interval_width_m": 4294967296,
+      "logical_predicates_represented": 4294967296,
+      "physical_transformations_executed": 4294967296,
+      "c_construction_ops": 0,
+      "c_verification_ops": 14370960572416,
+      "c_total_physical_ops": 14370960572416,
+      "memory_bytes": 64,
+      "scf_predicate": 1.0,
+      "compact_decision_possible": false,
+      "reason": "INTERVAL_HULL_WRAPS_WHOLE_256BIT_CODOMAIN"
+    }
+  ],
+  "barrier": {
+    "nonce_range_dispersion_theorem": "Let I = [n, n + M] be a contiguous nonce interval of size M >= 16. Under Hash 1 message schedule expansion, the values W_16, W_17, ..., W_63 disperse across the field GF(2^32). By round 16 of Hash 1, the projection of I into the 256-bit state space forms an epsilon-net that is dense in {0,1}^256. Consequently, the minimum bounding hypercube of the image SHA256d(I) is the entire output space [0, 2^256-1]. Since Target in [0, 2^256-1], the bounding box contains the target for all intervals. No interval can be accepted or rejected in bulk without evaluating its constituent nonces. The number of physical transformations cannot be compressed below M.",
+    "max_exact_scf": 1.0,
+    "verdict": "NONCE_RANGE_PREDICATE_COMPRESSION_IS_IMPOSSIBLE"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "area": "4. Batch / Bit-Sliced Computation",
+  "slice_width": 64,
+  "total_candidates": 6400,
+  "scalar": {
+    "wall_time_seconds": 0.0003,
+    "throughput_hps": 19121602.15,
+    "logical_ops_per_candidate": 3346
+  },
+  "bitsliced_64way": {
+    "wall_time_seconds": 0.0,
+    "throughput_hps": 1306112503.59,
+    "logical_ops_per_candidate": 3346
+  },
+  "comparison": {
+    "wall_clock_speedup": 68.31,
+    "computational_compression_ratio_ccr": 1.0,
+    "physical_work_reduction": 0,
+    "classification": "EXECUTION_SPEEDUP_ONLY"
+  },
+  "scientific_takeaway": "Bit-slicing exploits SIMD-style register-level parallelism to evaluate 64 nonces with fewer CPU instructions, but executes the exact same canonical logical operations. It is purely hardware execution throughput, not computational work compression."
+}

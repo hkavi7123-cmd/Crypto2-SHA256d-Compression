@@ -1,0 +1,352 @@
+{
+  "aggregate": {
+    "CCF": 0.8556440500224367,
+    "FN": 0,
+    "FP": 0,
+    "cube_sizes": [
+      8,
+      10,
+      12
+    ],
+    "exact": true,
+    "predicate_mismatches": 0,
+    "same_model_canonical_baseline_work": 50419440,
+    "templates": 2,
+    "total_anf_application_work": 8297472,
+    "total_anf_construction_work": 50494614,
+    "total_anf_evaluation_work": 8420352,
+    "total_anf_monomials_by_cube_size": {
+      "10": 192,
+      "12": 576,
+      "8": 144
+    },
+    "total_candidate_evaluations": 10752,
+    "total_canonical_label_generation_work": 50419440,
+    "total_input_extraction_work": 122880,
+    "total_mobius_construction_work": 61440,
+    "total_verification_work": 10752,
+    "total_work": 58925718,
+    "work_saved_vs_canonical_baseline": -8506278
+  },
+  "monomial_count_scaling": {
+    "block1": {
+      "beta": 0.5000000000000001,
+      "extrapolation": "None; the fit describes only N=256, 1,024, and 4,096.",
+      "intercept": 1.8483924814931867,
+      "measured_points": [
+        {
+          "N": 256,
+          "monomials": 128
+        },
+        {
+          "N": 1024,
+          "monomials": 128
+        },
+        {
+          "N": 4096,
+          "monomials": 512
+        }
+      ],
+      "model": "M(N) = exp(intercept) * N^beta; descriptive log-log fit over three measured cube sizes",
+      "r_squared": 0.7499999999999996,
+      "ratios": [
+        1.0,
+        4.0
+      ]
+    },
+    "genesis": {
+      "beta": 0.5,
+      "extrapolation": "None; the fit describes only N=256, 1,024, and 4,096.",
+      "intercept": 0.23104906018664817,
+      "measured_points": [
+        {
+          "N": 256,
+          "monomials": 16
+        },
+        {
+          "N": 1024,
+          "monomials": 64
+        },
+        {
+          "N": 4096,
+          "monomials": 64
+        }
+      ],
+      "model": "M(N) = exp(intercept) * N^beta; descriptive log-log fit over three measured cube sizes",
+      "r_squared": 0.7500000000000002,
+      "ratios": [
+        4.0,
+        1.0
+      ]
+    }
+  },
+  "operation_model": {
+    "accounting_note": "Canonical truth-label generation, transform, support/degree scans, plan construction, ANF evaluation, nonce-bit extraction, and verification are all charged. No representation-width credit is used.",
+    "anf_evaluator": "Part 1 memoized square-free monomial DAG; monomial plan construction is counted once per cube.",
+    "compression_work": 2344,
+    "input_extraction": "One operation per varied nonce bit per candidate",
+    "mobius_work": "k*2^(k-1) XORs per truth table",
+    "same_model_canonical_baseline": "One shared first-block midstate plus two complete SHA-256 compressions per candidate.",
+    "verification": "One predicate equality comparison per candidate"
+  },
+  "per_template_and_cube": {
+    "block1_k10": {
+      "CCF": 0.9211692890634575,
+      "FN": 0,
+      "FP": 0,
+      "algebraic_degree": 10,
+      "anf_application_work": 393216,
+      "anf_construction_work": 4809389,
+      "anf_evaluation_work": 403456,
+      "anf_evaluation_work_per_nonce": {
+        "input_bit_extraction_ops": 10,
+        "monomial_and_ops": 257,
+        "total_ops": 394,
+        "xor_accumulation_ops": 127
+      },
+      "anf_monomial_count": 128,
+      "candidate_count": 1024,
+      "canonical_false_count": 1023,
+      "canonical_label_generation_work": 4802856,
+      "canonical_true_count": 1,
+      "coefficient_support_extraction_work": 1024,
+      "compact_bits": 486604799,
+      "cube_bits": 10,
+      "degree_scan_work": 128,
+      "exact": true,
+      "header76_hex": "010000006fe28c0ab6f1b372c1a6a246ae63f74f931e8365e15a089c68d6190000000000982051fd1e4ba744bbbe680e1fee14677ba1a3c3540bf7b1cdb606e857233e0e61bc6649ffff001d",
+      "input_extraction_work": 10240,
+      "mobius_construction_work": 5120,
+      "monomial_plan_construction_work": 257,
+      "nonce_base": 2573393920,
+      "original_nonce": 2573394689,
+      "predicate_mismatches": 0,
+      "representation_size_bits": {
+        "dense_coefficient_vector": 1024,
+        "sparse_term_mask_list": 1280
+      },
+      "same_model_canonical_baseline_work": 4802856,
+      "target_decode_work": 4,
+      "target_int": 26959535291011309493156476344723991336010898738574164086137773096960,
+      "template": "block1",
+      "total_work": 5213869,
+      "verification_work": 1024,
+      "work_saved_vs_canonical_baseline": -411013
+    },
+    "block1_k12": {
+      "CCF": 0.7500575596107638,
+      "FN": 0,
+      "FP": 0,
+      "algebraic_degree": 12,
+      "anf_application_work": 6316032,
+      "anf_construction_work": 19234611,
+      "anf_evaluation_work": 6365184,
+      "anf_evaluation_work_per_nonce": {
+        "input_bit_extraction_ops": 12,
+        "monomial_and_ops": 1031,
+        "total_ops": 1554,
+        "xor_accumulation_ops": 511
+      },
+      "anf_monomial_count": 512,
+      "candidate_count": 4096,
+      "canonical_false_count": 4095,
+      "canonical_label_generation_work": 19204392,
+      "canonical_true_count": 1,
+      "coefficient_support_extraction_work": 4096,
+      "compact_bits": 486604799,
+      "cube_bits": 12,
+      "degree_scan_work": 512,
+      "exact": true,
+      "header76_hex": "010000006fe28c0ab6f1b372c1a6a246ae63f74f931e8365e15a089c68d6190000000000982051fd1e4ba744bbbe680e1fee14677ba1a3c3540bf7b1cdb606e857233e0e61bc6649ffff001d",
+      "input_extraction_work": 49152,
+      "mobius_construction_work": 24576,
+      "monomial_plan_construction_work": 1031,
+      "nonce_base": 2573393920,
+      "original_nonce": 2573394689,
+      "predicate_mismatches": 0,
+      "representation_size_bits": {
+        "dense_coefficient_vector": 4096,
+        "sparse_term_mask_list": 6144
+      },
+      "same_model_canonical_baseline_work": 19204392,
+      "target_decode_work": 4,
+      "target_int": 26959535291011309493156476344723991336010898738574164086137773096960,
+      "template": "block1",
+      "total_work": 25603891,
+      "verification_work": 4096,
+      "work_saved_vs_canonical_baseline": -6399499
+    },
+    "block1_k8": {
+      "CCF": 0.9219749508332471,
+      "FN": 0,
+      "FP": 0,
+      "algebraic_degree": 8,
+      "anf_application_work": 97792,
+      "anf_construction_work": 1204139,
+      "anf_evaluation_work": 99840,
+      "anf_evaluation_work_per_nonce": {
+        "input_bit_extraction_ops": 8,
+        "monomial_and_ops": 255,
+        "total_ops": 390,
+        "xor_accumulation_ops": 127
+      },
+      "anf_monomial_count": 128,
+      "candidate_count": 256,
+      "canonical_false_count": 255,
+      "canonical_label_generation_work": 1202472,
+      "canonical_true_count": 1,
+      "coefficient_support_extraction_work": 256,
+      "compact_bits": 486604799,
+      "cube_bits": 8,
+      "degree_scan_work": 128,
+      "exact": true,
+      "header76_hex": "010000006fe28c0ab6f1b372c1a6a246ae63f74f931e8365e15a089c68d6190000000000982051fd1e4ba744bbbe680e1fee14677ba1a3c3540bf7b1cdb606e857233e0e61bc6649ffff001d",
+      "input_extraction_work": 2048,
+      "mobius_construction_work": 1024,
+      "monomial_plan_construction_work": 255,
+      "nonce_base": 2573394688,
+      "original_nonce": 2573394689,
+      "predicate_mismatches": 0,
+      "representation_size_bits": {
+        "dense_coefficient_vector": 256,
+        "sparse_term_mask_list": 1024
+      },
+      "same_model_canonical_baseline_work": 1202472,
+      "target_decode_work": 4,
+      "target_int": 26959535291011309493156476344723991336010898738574164086137773096960,
+      "template": "block1",
+      "total_work": 1304235,
+      "verification_work": 256,
+      "work_saved_vs_canonical_baseline": -101763
+    },
+    "genesis_k10": {
+      "CCF": 0.9392650983617811,
+      "FN": 0,
+      "FP": 0,
+      "algebraic_degree": 10,
+      "anf_application_work": 292864,
+      "anf_construction_work": 4809291,
+      "anf_evaluation_work": 303104,
+      "anf_evaluation_work_per_nonce": {
+        "input_bit_extraction_ops": 10,
+        "monomial_and_ops": 223,
+        "total_ops": 296,
+        "xor_accumulation_ops": 63
+      },
+      "anf_monomial_count": 64,
+      "candidate_count": 1024,
+      "canonical_false_count": 1023,
+      "canonical_label_generation_work": 4802856,
+      "canonical_true_count": 1,
+      "coefficient_support_extraction_work": 1024,
+      "compact_bits": 486604799,
+      "cube_bits": 10,
+      "degree_scan_work": 64,
+      "exact": true,
+      "header76_hex": "0100000000000000000000000000000000000000000000000000000000000000000000003ba3edfd7a7b12b27ac72c3e67768f617fc81bc3888a51323a9fb8aa4b1e5e4a29ab5f49ffff001d",
+      "input_extraction_work": 10240,
+      "mobius_construction_work": 5120,
+      "monomial_plan_construction_work": 223,
+      "nonce_base": 2083236864,
+      "original_nonce": 2083236893,
+      "predicate_mismatches": 0,
+      "representation_size_bits": {
+        "dense_coefficient_vector": 1024,
+        "sparse_term_mask_list": 640
+      },
+      "same_model_canonical_baseline_work": 4802856,
+      "target_decode_work": 4,
+      "target_int": 26959535291011309493156476344723991336010898738574164086137773096960,
+      "template": "genesis",
+      "total_work": 5113419,
+      "verification_work": 1024,
+      "work_saved_vs_canonical_baseline": -310563
+    },
+    "genesis_k12": {
+      "CCF": 0.9383443075779431,
+      "FN": 0,
+      "FP": 0,
+      "algebraic_degree": 12,
+      "anf_application_work": 1179648,
+      "anf_construction_work": 19233357,
+      "anf_evaluation_work": 1228800,
+      "anf_evaluation_work_per_nonce": {
+        "input_bit_extraction_ops": 12,
+        "monomial_and_ops": 225,
+        "total_ops": 300,
+        "xor_accumulation_ops": 63
+      },
+      "anf_monomial_count": 64,
+      "candidate_count": 4096,
+      "canonical_false_count": 4095,
+      "canonical_label_generation_work": 19204392,
+      "canonical_true_count": 1,
+      "coefficient_support_extraction_work": 4096,
+      "compact_bits": 486604799,
+      "cube_bits": 12,
+      "degree_scan_work": 64,
+      "exact": true,
+      "header76_hex": "0100000000000000000000000000000000000000000000000000000000000000000000003ba3edfd7a7b12b27ac72c3e67768f617fc81bc3888a51323a9fb8aa4b1e5e4a29ab5f49ffff001d",
+      "input_extraction_work": 49152,
+      "mobius_construction_work": 24576,
+      "monomial_plan_construction_work": 225,
+      "nonce_base": 2083233792,
+      "original_nonce": 2083236893,
+      "predicate_mismatches": 0,
+      "representation_size_bits": {
+        "dense_coefficient_vector": 4096,
+        "sparse_term_mask_list": 768
+      },
+      "same_model_canonical_baseline_work": 19204392,
+      "target_decode_work": 4,
+      "target_int": 26959535291011309493156476344723991336010898738574164086137773096960,
+      "template": "genesis",
+      "total_work": 20466253,
+      "verification_work": 4096,
+      "work_saved_vs_canonical_baseline": -1261861
+    },
+    "genesis_k8": {
+      "CCF": 0.9823708325878578,
+      "FN": 0,
+      "FP": 0,
+      "algebraic_degree": 8,
+      "anf_application_work": 17920,
+      "anf_construction_work": 1203827,
+      "anf_evaluation_work": 19968,
+      "anf_evaluation_work_per_nonce": {
+        "input_bit_extraction_ops": 8,
+        "monomial_and_ops": 55,
+        "total_ops": 78,
+        "xor_accumulation_ops": 15
+      },
+      "anf_monomial_count": 16,
+      "candidate_count": 256,
+      "canonical_false_count": 255,
+      "canonical_label_generation_work": 1202472,
+      "canonical_true_count": 1,
+      "coefficient_support_extraction_work": 256,
+      "compact_bits": 486604799,
+      "cube_bits": 8,
+      "degree_scan_work": 16,
+      "exact": true,
+      "header76_hex": "0100000000000000000000000000000000000000000000000000000000000000000000003ba3edfd7a7b12b27ac72c3e67768f617fc81bc3888a51323a9fb8aa4b1e5e4a29ab5f49ffff001d",
+      "input_extraction_work": 2048,
+      "mobius_construction_work": 1024,
+      "monomial_plan_construction_work": 55,
+      "nonce_base": 2083236864,
+      "original_nonce": 2083236893,
+      "predicate_mismatches": 0,
+      "representation_size_bits": {
+        "dense_coefficient_vector": 256,
+        "sparse_term_mask_list": 128
+      },
+      "same_model_canonical_baseline_work": 1202472,
+      "target_decode_work": 4,
+      "target_int": 26959535291011309493156476344723991336010898738574164086137773096960,
+      "template": "genesis",
+      "total_work": 1224051,
+      "verification_work": 256,
+      "work_saved_vs_canonical_baseline": -21579
+    }
+  }
+}

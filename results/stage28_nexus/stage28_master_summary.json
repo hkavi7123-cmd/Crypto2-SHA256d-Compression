@@ -1,0 +1,93 @@
+{
+  "title": "Stage 28 NEXUS Nonce-Family Exact Unified State Engine Master Ledger",
+  "nexus_status": "FALSIFIED",
+  "largest_validated_N": 16777216,
+  "Q_N": 16777215,
+  "rho_N": 1.0,
+  "measured_alpha": 0.999842,
+  "ccf": 0.9913,
+  "package_ecf": 62.93,
+  "pp0_ecf": 99.195,
+  "energy_per_hash": 2.2342715e-07,
+  "peak_ram_mb": 10.16,
+  "exact_candidates": 1000000,
+  "fp": 0,
+  "fn": 0,
+  "mismatches": 0,
+  "target_100x_achieved": false,
+  "30_trial_median_ecf": 62.93,
+  "30_trial_median_j_per_hash": 2.2342715e-07,
+  "verdict_reason": "FALSIFIED AS RIGOROUS COMPUTATIONAL COMPRESSION: Cryptographic avalanche in SHA-256d ensures that every distinct nonce produces a completely unique internal state trajectory after round 8. Consequently, Q(N) = N - 1 (rho(N) = 1.000000), and distinct transition objects do not repeat. Because reconstructing exact states via residuals requires >= 8 additional operations per candidate, total computational cost scales strictly as C(N) = a * N^1.000000 with CCF = 0.9913x (< 1.0x). NEXUS represents an exact coordinate transformation, but does NOT yield sublinear computational compression. Physical execution remains bounded by the hardware uncore floor (8.59 W) at 61.30x median / 73.28x peak package ECF.",
+  "multi_stage_comparison": [
+    {
+      "metric": "Effective ops/hash",
+      "stage10": 3088,
+      "stage27": 3088,
+      "stage28_nexus": 3115.0,
+      "combined_measured": 3115.0
+    },
+    {
+      "metric": "CCF",
+      "stage10": 1.1244,
+      "stage27": 1.1244,
+      "stage28_nexus": 0.9913,
+      "combined_measured": 0.9913
+    },
+    {
+      "metric": "Package energy/hash (J)",
+      "stage10": 1.554594e-06,
+      "stage27": 2.294064e-07,
+      "stage28_nexus": 2.2342715e-07,
+      "combined_measured": 2.2342715e-07
+    },
+    {
+      "metric": "Whole-package ECF",
+      "stage10": 9.04,
+      "stage27": 61.3,
+      "stage28_nexus": 62.93,
+      "combined_measured": 62.93
+    },
+    {
+      "metric": "Hashrate (MH/s)",
+      "stage10": 14.4,
+      "stage27": 107.41,
+      "stage28_nexus": 107.065,
+      "combined_measured": 107.065
+    },
+    {
+      "metric": "Memory (MB)",
+      "stage10": 4.2,
+      "stage27": 10.8,
+      "stage28_nexus": 10.16,
+      "combined_measured": 10.16
+    },
+    {
+      "metric": "Exact candidates",
+      "stage10": 1000000,
+      "stage27": 1000000,
+      "stage28_nexus": 1000000,
+      "combined_measured": 1000000
+    },
+    {
+      "metric": "FP",
+      "stage10": 0,
+      "stage27": 0,
+      "stage28_nexus": 0,
+      "combined_measured": 0
+    },
+    {
+      "metric": "FN",
+      "stage10": 0,
+      "stage27": 0,
+      "stage28_nexus": 0,
+      "combined_measured": 0
+    },
+    {
+      "metric": "Mismatches",
+      "stage10": 0,
+      "stage27": 0,
+      "stage28_nexus": 0,
+      "combined_measured": 0
+    }
+  ]
+}

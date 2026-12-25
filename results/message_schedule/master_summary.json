@@ -1,0 +1,21 @@
+{
+  "baseline_ops_per_candidate": 3346,
+  "previous_architectural_speedup": 68.0,
+  "new_algorithmic_scf": 1.0,
+  "target_scf": 1000000000,
+  "schedule_canonical_ops": 624,
+  "schedule_precomputed_ops": 598,
+  "schedule_scf": 1.0435,
+  "overall_sha256d_scf": 1.0,
+  "construction_cost": 0,
+  "transformation_cost": 3346,
+  "decoding_cost": 0,
+  "verification_cost": 0,
+  "memory_cost_bytes": 308,
+  "false_positive_count": 0,
+  "false_negative_count": 0,
+  "mismatch_count": 0,
+  "full_sha256d_validated": true,
+  "bitcoin_exactness": true,
+  "status": "COMPLETED_SCF_1.0000_NO_ALGORITHMIC_COMPRESSION"
+}

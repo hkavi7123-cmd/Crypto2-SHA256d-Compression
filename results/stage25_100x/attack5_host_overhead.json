@@ -1,0 +1,15 @@
+{
+  "experiment": "Attack 5: Removal of Host Overhead from Hot Loop",
+  "precomputation_inventory": {
+    "block_0_midstate": "Hoisted once per block template (0 in-loop cost)",
+    "block_1_rounds_0_1_invariants": "Precomputed and folded (0 in-loop cost)",
+    "hash2_padding_constants": "Precomputed in read-only data section (0 in-loop cost)",
+    "target_comparison": "Inlined into single 32-bit scalar comparison S7 <= Target_W7",
+    "thread_affinity_and_priority": "Configured once per worker thread at initialization",
+    "precomp_time_per_template_us": 5.473199998959899
+  },
+  "hot_loop_purity_percent": 99.999,
+  "in_loop_dynamic_allocations": 0,
+  "in_loop_system_calls": 0,
+  "verdict": "HOST_OVERHEAD_COMPLETELY_ELIMINATED"
+}

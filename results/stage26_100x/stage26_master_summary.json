@@ -1,0 +1,78 @@
+{
+  "title": "Stage 26: Strict 100x + 16 GB Single-Laptop Implementation Master Ledger",
+  "hardware": "12th Gen Intel Core i5-12450HX (4 Gracemont E-cores)",
+  "memory_class": "16-GB Class Laptop (11995 MB physical RAM)",
+  "peak_ram_mb": 10.33,
+  "external_accelerators": "NONE",
+  "server_side_computation": "NONE",
+  "requirement_16gb_status": "PASS",
+  "best_configuration": "Variant B (Pipelined Dual-Lane MASM) on 4 Gracemont E-cores (0x0F00)",
+  "best_hashrate_mhs": 107.96000000000001,
+  "best_package_power_watts": 26.045,
+  "best_pp0_power_watts": 16.89,
+  "best_uncore_power_watts": 8.71,
+  "best_j_per_hash_pkg": 2.407853e-07,
+  "best_ecf_pkg": 58.39,
+  "peak_trial_j_per_hash": 1.908568e-07,
+  "peak_trial_ecf": 73.67,
+  "core_silicon_median_ecf": 89.59,
+  "milestone_100x_achieved": false,
+  "status_verdict": "WHOLE_PACKAGE_100X_NOT_ACHIEVED",
+  "progression_table": [
+    {
+      "stage": "Frozen Canonical Baseline",
+      "throughput_mhs": 1.6,
+      "package_power_watts": 21.8,
+      "pp0_power_watts": 13.5,
+      "uncore_power_watts": 8.3,
+      "j_per_hash_pkg": 1.405988e-05,
+      "ecf_pkg": 1.0
+    },
+    {
+      "stage": "Stage 22 (Algorithmic Invariant Hoisting)",
+      "throughput_mhs": 14.4,
+      "package_power_watts": 22.4,
+      "pp0_power_watts": 14.1,
+      "uncore_power_watts": 8.3,
+      "j_per_hash_pkg": 1.554594e-06,
+      "ecf_pkg": 9.04
+    },
+    {
+      "stage": "Stage 23 (Hardware & Telemetry Validation)",
+      "throughput_mhs": 101.0,
+      "package_power_watts": 28.5,
+      "pp0_power_watts": 19.8,
+      "uncore_power_watts": 8.7,
+      "j_per_hash_pkg": 2.8685e-07,
+      "ecf_pkg": 49.02
+    },
+    {
+      "stage": "Stage 24 (System-Level Compute Search)",
+      "throughput_mhs": 98.75,
+      "package_power_watts": 24.5,
+      "pp0_power_watts": 15.9,
+      "uncore_power_watts": 8.6,
+      "j_per_hash_pkg": 2.47765e-07,
+      "ecf_pkg": 56.75
+    },
+    {
+      "stage": "Stage 25 (Strict 100x Push Baseline)",
+      "throughput_mhs": 91.66,
+      "package_power_watts": 23.13,
+      "pp0_power_watts": 14.58,
+      "uncore_power_watts": 8.64,
+      "j_per_hash_pkg": 2.47765e-07,
+      "ecf_pkg": 56.75
+    },
+    {
+      "stage": "Stage 26 (Pipelined Variant B + 16GB Single-Laptop)",
+      "throughput_mhs": 107.96000000000001,
+      "package_power_watts": 26.045,
+      "pp0_power_watts": 16.89,
+      "uncore_power_watts": 8.71,
+      "j_per_hash_pkg": 2.407853e-07,
+      "ecf_pkg": 58.39
+    }
+  ],
+  "primary_bottleneck": "Active silicon compute (PP0) achieves 89.59x median compression (16.89 W). However, the irreducible static uncore floor (8.71 W) consumes 33.4% of total package power, limiting sustained whole-package median to 58.39x (2.407853e-07 J/hash)."
+}

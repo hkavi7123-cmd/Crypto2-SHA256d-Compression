@@ -1,0 +1,9 @@
+{
+  "stage": "Stage 68",
+  "p1_nonce_words": 46,
+  "p1_header_words": 2,
+  "p2_nonce_words": 48,
+  "additional_cse_ops_eliminated": 0,
+  "hypothesis_status": "FALSIFIED",
+  "outcome": "PASS"
+}

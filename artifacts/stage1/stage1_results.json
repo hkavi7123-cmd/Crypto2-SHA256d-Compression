@@ -1,0 +1,265 @@
+{
+  "classification": "STAGE1_ACCOUNTING_ENGINE_VERIFIED",
+  "date": "2026-09-28",
+  "determinism": {
+    "is_deterministic": true,
+    "run1_alu": 2.0,
+    "run1_nodes": 6,
+    "run2_alu": 2.0,
+    "run2_nodes": 6,
+    "workload_tested": "Scalar Arithmetic (x=42)"
+  },
+  "energy_model": {
+    "mode_a": {
+      "measured_joules": null,
+      "mode": "Mode A \u2014 Hardware Measured",
+      "rationale": "No physical RAPL or hardware energy counter instrumented in execution environment.",
+      "reference_model": false,
+      "status": "NOT_MEASURED"
+    },
+    "mode_b": {
+      "alu_energy_pj": 5.0,
+      "dram_pj": 10240.0,
+      "measured_physical_energy": "NOT_MEASURED",
+      "mode": "Mode B \u2014 Reference Model",
+      "overhead_pj": 25.1,
+      "reference_model": true,
+      "sram_l1_pj": 10.0,
+      "sram_l2_pj": 0.0,
+      "sram_l3_pj": 0.0,
+      "total_reference_energy_joules": 1.02801e-08,
+      "total_reference_energy_pj": 10280.1
+    }
+  },
+  "negative_control": {
+    "ccr": 1.0,
+    "classification": "NO_COMPUTATIONAL_REDUCTION",
+    "experiment": "Negative Control \u2014 Independent Random Workload",
+    "genuinely_new_count": 100,
+    "no_false_compression": true,
+    "num_candidates": 20,
+    "ops_per_candidate": 5,
+    "overlap_count": 0,
+    "residual_work": 100.0,
+    "shared_work": 0.0,
+    "total_independent_work": 100.0
+  },
+  "resource_table": [
+    {
+      "ALU": 2,
+      "Construction": 0,
+      "Lookup": 0,
+      "Memory": 0,
+      "Total": 2,
+      "Transfer": 0,
+      "Verification": 0,
+      "Workload": "Workload 1"
+    },
+    {
+      "ALU": 3,
+      "Construction": 0,
+      "Lookup": 0,
+      "Memory": 0,
+      "Total": 3,
+      "Transfer": 0,
+      "Verification": 0,
+      "Workload": "Workload 2"
+    },
+    {
+      "ALU": 4,
+      "Construction": 0,
+      "Lookup": 0,
+      "Memory": 0,
+      "Total": 4,
+      "Transfer": 0,
+      "Verification": 0,
+      "Workload": "Workload 3"
+    },
+    {
+      "ALU": 4,
+      "Construction": 0,
+      "Lookup": 0,
+      "Memory": 0,
+      "Total": 4,
+      "Transfer": 0,
+      "Verification": 0,
+      "Workload": "Workload 4 & 5"
+    },
+    {
+      "ALU": 0,
+      "Construction": 0,
+      "Lookup": 0,
+      "Memory": 2,
+      "Total": 2,
+      "Transfer": 0,
+      "Verification": 0,
+      "Workload": "Workload 6"
+    },
+    {
+      "ALU": 3,
+      "Construction": 1,
+      "Lookup": 1,
+      "Memory": 0,
+      "Total": 6,
+      "Transfer": 0,
+      "Verification": 1,
+      "Workload": "Synthetic (N=2)"
+    },
+    {
+      "ALU": 17,
+      "Construction": 1,
+      "Lookup": 2,
+      "Memory": 0,
+      "Total": 22,
+      "Transfer": 0,
+      "Verification": 2,
+      "Workload": "Synthetic (N=16)"
+    },
+    {
+      "ALU": 100,
+      "Construction": 0,
+      "Lookup": 0,
+      "Memory": 0,
+      "Total": 100,
+      "Transfer": 0,
+      "Verification": 0,
+      "Workload": "Negative Control"
+    },
+    {
+      "ALU": 13384,
+      "Construction": 0,
+      "Lookup": 0,
+      "Memory": 0,
+      "Total": 13384,
+      "Transfer": 0,
+      "Verification": 0,
+      "Workload": "SHA-256d Control"
+    }
+  ],
+  "results_table": [
+    {
+      "CCR": 1.0,
+      "Classification": "NO_COMPUTATIONAL_REDUCTION",
+      "Exact": "YES",
+      "Independent_Work": 2,
+      "Overhead": 0,
+      "Residual_Work": 2,
+      "Shared_Work": 0,
+      "Total_Work": 2,
+      "Workload": "Workload 1 (Scalar)",
+      "mu_N": 1.0
+    },
+    {
+      "CCR": 1.333,
+      "Classification": "COMPRESSION_DEMONSTRATED",
+      "Exact": "YES",
+      "Independent_Work": 4,
+      "Overhead": 0,
+      "Residual_Work": 2,
+      "Shared_Work": 1,
+      "Total_Work": 3,
+      "Workload": "Workload 2 (Repeated Subexpr)",
+      "mu_N": 1.0
+    },
+    {
+      "CCR": 1.0,
+      "Classification": "NO_COMPUTATIONAL_REDUCTION",
+      "Exact": "YES",
+      "Independent_Work": 4,
+      "Overhead": 0,
+      "Residual_Work": 4,
+      "Shared_Work": 0,
+      "Total_Work": 4,
+      "Workload": "Workload 3 (Independent)",
+      "mu_N": 1.0
+    },
+    {
+      "CCR": 1.333,
+      "Classification": "COMPRESSION_DEMONSTRATED",
+      "Exact": "YES",
+      "Independent_Work": 4,
+      "Overhead": 0,
+      "Residual_Work": 2,
+      "Shared_Work": 1,
+      "Total_Work": 3,
+      "Workload": "Workload 4 & 5 (Commutativity)",
+      "mu_N": 1.0
+    },
+    {
+      "CCR": 1.0,
+      "Classification": "NO_COMPUTATIONAL_REDUCTION",
+      "Exact": "YES",
+      "Independent_Work": 2,
+      "Overhead": 0,
+      "Residual_Work": 2,
+      "Shared_Work": 0,
+      "Total_Work": 2,
+      "Workload": "Workload 6 (Memory Ops)",
+      "mu_N": 1.0
+    },
+    {
+      "CCR": 0.667,
+      "Classification": "OVERHEAD_DOMINATED",
+      "Exact": "YES",
+      "Independent_Work": 4,
+      "Overhead": 3,
+      "Residual_Work": 2,
+      "Shared_Work": 1,
+      "Total_Work": 6,
+      "Workload": "Synthetic (N=2)",
+      "mu_N": 1.0
+    },
+    {
+      "CCR": 1.455,
+      "Classification": "COMPRESSION_DEMONSTRATED",
+      "Exact": "YES",
+      "Independent_Work": 32,
+      "Overhead": 5,
+      "Residual_Work": 16,
+      "Shared_Work": 1,
+      "Total_Work": 22,
+      "Workload": "Synthetic (N=16)",
+      "mu_N": 0.5
+    },
+    {
+      "CCR": 1.0,
+      "Classification": "NO_COMPUTATIONAL_REDUCTION",
+      "Exact": "YES",
+      "Independent_Work": 100,
+      "Overhead": 0,
+      "Residual_Work": 100,
+      "Shared_Work": 0,
+      "Total_Work": 100,
+      "Workload": "Negative Control",
+      "mu_N": 1.0
+    },
+    {
+      "CCR": 1.0,
+      "Classification": "NO_COMPUTATIONAL_REDUCTION",
+      "Exact": "YES",
+      "Independent_Work": 13384,
+      "Overhead": 0,
+      "Residual_Work": 13384,
+      "Shared_Work": 0,
+      "Total_Work": 13384,
+      "Workload": "SHA-256d Control (N=4)",
+      "mu_N": 1.0
+    }
+  ],
+  "sha256_control": {
+    "authoritative_baseline_per_cand": 3346,
+    "ccr": 1.0,
+    "classification": "NO_COMPUTATIONAL_REDUCTION",
+    "exact": true,
+    "fn": 0,
+    "fp": 0,
+    "historical_consistency": true,
+    "mismatches": 0,
+    "num_candidates": 4,
+    "total_independent_work": 13384.0,
+    "total_transformed_work": 13384.0,
+    "workload": "SHA-256d Control Workload Adapter"
+  },
+  "stage": "STAGE 1 \u2014 ENTROPY-IR & ACCOUNTING ENGINE",
+  "status": "COMPLETE"
+}

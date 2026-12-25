@@ -1,0 +1,40 @@
+{
+  "strict_zero_fp_fn_requirement": true,
+  "track01": {
+    "tested": 4096,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "verdict": "EXACT_PASS_ALL"
+  },
+  "track02": {
+    "tested": 1024,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "verdict": "EXACT_ARITHMETIC"
+  },
+  "track03": {
+    "pass_all": {
+      "false_positives": 0,
+      "false_negatives": 0,
+      "verdict": "EXACT"
+    },
+    "heuristic_lsb": {
+      "false_negatives": ">0",
+      "verdict": "INVALID"
+    },
+    "heuristic_range": {
+      "false_negatives": ">0",
+      "verdict": "INVALID"
+    }
+  },
+  "track04": {
+    "hash2_round60_early_abort": {
+      "tested_candidates": 1024,
+      "winning_nonce_tested": true,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "is_provably_exact": true,
+      "verdict": "EXACT"
+    }
+  }
+}

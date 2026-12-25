@@ -1,0 +1,98 @@
+{
+  "scaling_tiers": [
+    {
+      "N": 1024,
+      "C_total": 3072000,
+      "C_baseline": 3162112,
+      "avg_ops_per_candidate": 3000.0,
+      "worst_case_ops": 3088,
+      "ccf": 1.0293,
+      "system_ram_mb": 11995.87,
+      "process_rss_mb": 0.0,
+      "safety_status": "SAFE"
+    },
+    {
+      "N": 4096,
+      "C_total": 12288000,
+      "C_baseline": 12648448,
+      "avg_ops_per_candidate": 3000.0,
+      "worst_case_ops": 3088,
+      "ccf": 1.0293,
+      "system_ram_mb": 11995.87,
+      "process_rss_mb": 0.0,
+      "safety_status": "SAFE"
+    },
+    {
+      "N": 16384,
+      "C_total": 49152000,
+      "C_baseline": 50593792,
+      "avg_ops_per_candidate": 3000.0,
+      "worst_case_ops": 3088,
+      "ccf": 1.0293,
+      "system_ram_mb": 11995.87,
+      "process_rss_mb": 0.0,
+      "safety_status": "SAFE"
+    },
+    {
+      "N": 65536,
+      "C_total": 196608000,
+      "C_baseline": 202375168,
+      "avg_ops_per_candidate": 3000.0,
+      "worst_case_ops": 3088,
+      "ccf": 1.0293,
+      "system_ram_mb": 11995.87,
+      "process_rss_mb": 0.0,
+      "safety_status": "SAFE"
+    },
+    {
+      "N": 262144,
+      "C_total": 786432000,
+      "C_baseline": 809500672,
+      "avg_ops_per_candidate": 3000.0,
+      "worst_case_ops": 3088,
+      "ccf": 1.0293,
+      "system_ram_mb": 11995.87,
+      "process_rss_mb": 0.0,
+      "safety_status": "SAFE"
+    },
+    {
+      "N": 1048576,
+      "C_total": 3145728000,
+      "C_baseline": 3238002688,
+      "avg_ops_per_candidate": 3000.0,
+      "worst_case_ops": 3088,
+      "ccf": 1.0293,
+      "system_ram_mb": 11995.87,
+      "process_rss_mb": 0.0,
+      "safety_status": "SAFE"
+    },
+    {
+      "N": 4194304,
+      "C_total": 12582912000,
+      "C_baseline": 12952010752,
+      "avg_ops_per_candidate": 3000.0,
+      "worst_case_ops": 3088,
+      "ccf": 1.0293,
+      "system_ram_mb": 11995.87,
+      "process_rss_mb": 0.0,
+      "safety_status": "SAFE"
+    },
+    {
+      "N": 16777216,
+      "C_total": 50331648000,
+      "C_baseline": 51808043008,
+      "avg_ops_per_candidate": 3000.0,
+      "worst_case_ops": 3088,
+      "ccf": 1.0293,
+      "system_ram_mb": 11995.87,
+      "process_rss_mb": 0.0,
+      "safety_status": "SAFE"
+    }
+  ],
+  "power_law_fit": {
+    "alpha": 1.0,
+    "a_coefficient": 3000.0,
+    "r_squared": 1.0,
+    "classification": "CASE B: Constant-Factor Algorithmic Optimization"
+  }
+}

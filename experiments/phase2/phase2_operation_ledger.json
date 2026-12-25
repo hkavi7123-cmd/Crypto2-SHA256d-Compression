@@ -1,0 +1,21 @@
+{
+  "authoritative_baseline_ops": 3346,
+  "historical_chain": {
+    "raw_baseline": 3856,
+    "stage10_integrated_ops": 384,
+    "stage10_baseline": 3472,
+    "stage13_unique_ops": 105,
+    "stage14_unique_ops": 21,
+    "stage14_overlap_ops": 75,
+    "current_authoritative_baseline": 3346,
+    "phase1_unique_ops": 0,
+    "phase2_unique_ops": 0
+  },
+  "phase2_claims": [],
+  "reconciliation": {
+    "total_unique_eliminated": 0,
+    "final_authoritative_cost_per_candidate": 3346,
+    "final_speedup": 1.0,
+    "classification": "NO_EXACT_TRANSFORMATION_REDUCTION"
+  }
+}

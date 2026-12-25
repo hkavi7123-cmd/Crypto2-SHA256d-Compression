@@ -1,0 +1,53 @@
+{
+  "architectures": [
+    {
+      "architecture_name": "On-Chip Register Native (Compute-Bound)",
+      "ram_footprint_bytes": 308,
+      "arithmetic_intensity_ops_per_byte": 41.82,
+      "dram_accesses_per_candidate": 0,
+      "l1_accesses_per_candidate": 16,
+      "effective_latency_ns": 1000.0,
+      "energy_nJ_per_candidate": 8.5,
+      "throughput_candidates_per_sec": 1000000.0,
+      "status": "COMPUTE_BOUND_OPTIMAL"
+    },
+    {
+      "architecture_name": "L1/L2-Resident Precomputed Schedule Buffer",
+      "ram_footprint_bytes": 262144,
+      "arithmetic_intensity_ops_per_byte": 12.87,
+      "dram_accesses_per_candidate": 0,
+      "l1_accesses_per_candidate": 256,
+      "effective_latency_ns": 1250.0,
+      "energy_nJ_per_candidate": 11.2,
+      "throughput_candidates_per_sec": 800000.0,
+      "status": "L1_LATENCY_BOUND"
+    },
+    {
+      "architecture_name": "DRAM-Resident 128 MB Partial-State Lookup Table",
+      "ram_footprint_bytes": 134217728,
+      "arithmetic_intensity_ops_per_byte": 0.82,
+      "dram_accesses_per_candidate": 64,
+      "l1_accesses_per_candidate": 64,
+      "effective_latency_ns": 4200.0,
+      "energy_nJ_per_candidate": 272.5,
+      "throughput_candidates_per_sec": 238000.0,
+      "status": "DRAM_LATENCY_AND_ENERGY_PENALIZED"
+    },
+    {
+      "architecture_name": "Synthetic 4 GB Memory-Hard DAG (Ethash-Style Architecture)",
+      "ram_footprint_bytes": 4294967296,
+      "arithmetic_intensity_ops_per_byte": 0.05,
+      "dram_accesses_per_candidate": 128,
+      "l1_accesses_per_candidate": 128,
+      "effective_latency_ns": 8500.0,
+      "energy_nJ_per_candidate": 542.0,
+      "throughput_candidates_per_sec": 117000.0,
+      "status": "MEMORY_BANDWIDTH_SATURATED"
+    }
+  ],
+  "memory_hardness_analysis": {
+    "memory_hardness_principle": "In memory-hard PoW algorithms (Scrypt, Ethash, Equihash), memory-hardness is an ARTIFICIAL CONSTRAINT enforced by consensus to resist ASICs. The algorithm forces pseudorandom sequential reads from a multi-GB DAG so that memory bandwidth, rather than ALU count, bottlenecks the miner.",
+    "bitcoin_contrast": "Bitcoin's consensus function is double-SHA-256 over exactly 80 bytes. It contains NO external dataset or DAG. Shifting computation from on-chip ALU registers into DRAM replaces a 0.3 ns / 2.5 pJ ALU operation with a 65 ns / 4,200 pJ DRAM load. DRAM access is ~200x slower and ~1,680x more energy-intensive than on-chip computation.",
+    "scientific_verdict": "RAM cannot compensate for limited arithmetic capability in exact Bitcoin SHA-256d. Any shift of work toward DRAM increases latency, increases energy consumption, and reduces throughput. The optimal architecture for Bitcoin is strictly on-chip register-resident computation."
+  }
+}

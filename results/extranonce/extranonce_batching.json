@@ -1,0 +1,24 @@
+{
+  "orientation_1": {
+    "orientation": "Orientation 1: Fixed Extranonce E, Sweeping Nonce N",
+    "setup_cost_ops": 97280,
+    "fitted_alpha": 0.8904,
+    "scaling_regime": "LINEAR_SCALING (alpha = 1.0000)",
+    "effective_ops_at_M_65536": 3347.4844,
+    "effective_ops_at_M_2pow32": 3346.00002,
+    "logical_operation_reduction": 0.0,
+    "machine_instruction_reduction_via_simd": "68x (via 64-way AVX2 bit-slicing)",
+    "wallclock_speedup": "68.31x (bitsliced CPU)",
+    "energy_efficiency_gain": "68x (joules/hash on CPU)",
+    "classification": "ARCHITECTURAL_THROUGHPUT_SPEEDUP_PRESERVED"
+  },
+  "orientation_2": {
+    "orientation": "Orientation 2: Fixed Nonce N, Sweeping Extranonce E",
+    "cost_per_candidate_ops": 100626,
+    "fitted_alpha": 1.0,
+    "scaling_regime": "LINEAR_SCALING (alpha = 1.0000)",
+    "slowdown_factor_vs_canonical": 30.07,
+    "logical_operation_reduction": "NEGATIVE (30x more work per candidate)",
+    "classification": "INEFFICIENT_SEARCH_ORIENTATION"
+  }
+}

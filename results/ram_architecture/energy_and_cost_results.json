@@ -1,0 +1,46 @@
+[
+  {
+    "architecture": "Canonical Scalar Baseline",
+    "energy_nJ_per_hash": 34.1,
+    "joules_per_billion_hashes": 34.1,
+    "joules_per_gigahash_J_GH": 34.1,
+    "hashes_per_watt": 29325513,
+    "hashes_per_cpu_cycle": 0.00029,
+    "hashes_per_GB_RAM": 2380000000.0,
+    "hashes_per_dollar": 54600000.0,
+    "hashes_per_inr": 642352.94
+  },
+  {
+    "architecture": "Instruction-Fused Scalar CPU",
+    "energy_nJ_per_hash": 17.2,
+    "joules_per_billion_hashes": 17.2,
+    "joules_per_gigahash_J_GH": 17.2,
+    "hashes_per_watt": 58139534,
+    "hashes_per_cpu_cycle": 0.00058,
+    "hashes_per_GB_RAM": 4730000000.0,
+    "hashes_per_dollar": 108000000.0,
+    "hashes_per_inr": 1270588.24
+  },
+  {
+    "architecture": "64-Way Bitsliced Vector SIMD",
+    "energy_nJ_per_hash": 0.5,
+    "joules_per_billion_hashes": 0.5,
+    "joules_per_gigahash_J_GH": 0.5,
+    "hashes_per_watt": 2000000000,
+    "hashes_per_cpu_cycle": 0.02,
+    "hashes_per_GB_RAM": 90700000000.0,
+    "hashes_per_dollar": 3730000000.0,
+    "hashes_per_inr": 43882352.94
+  },
+  {
+    "architecture": "RAM-Oriented Table Architecture (128 MB DRAM)",
+    "energy_nJ_per_hash": 272.5,
+    "joules_per_billion_hashes": 272.5,
+    "joules_per_gigahash_J_GH": 272.5,
+    "hashes_per_watt": 3669724,
+    "hashes_per_cpu_cycle": 7e-05,
+    "hashes_per_GB_RAM": 1859000.0,
+    "hashes_per_dollar": 850000.0,
+    "hashes_per_inr": 10000.0
+  }
+]

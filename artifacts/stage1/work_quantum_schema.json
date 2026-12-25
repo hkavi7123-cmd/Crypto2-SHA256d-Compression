@@ -1,0 +1,92 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "properties": {
+    "F": {
+      "type": "string"
+    },
+    "Gamma": {
+      "properties": {
+        "constants": {
+          "type": "array"
+        },
+        "cost": {
+          "type": "number"
+        },
+        "dependency_depth": {
+          "type": "integer"
+        },
+        "execution_order": {
+          "type": "integer"
+        },
+        "resource_type": {
+          "type": "string"
+        },
+        "signature": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "resource_type",
+        "cost",
+        "signature"
+      ],
+      "type": "object"
+    },
+    "I": {
+      "items": {
+        "properties": {
+          "bit_width": {
+            "type": "integer"
+          },
+          "concrete_value": {},
+          "data_type": {
+            "type": "string"
+          },
+          "val_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "val_id",
+          "data_type",
+          "bit_width"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "O": {
+      "properties": {
+        "bit_width": {
+          "type": "integer"
+        },
+        "concrete_value": {},
+        "data_type": {
+          "type": "string"
+        },
+        "val_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "val_id",
+        "data_type",
+        "bit_width"
+      ],
+      "type": "object"
+    },
+    "wq_id": {
+      "pattern": "^[0-9A-Za-z_.-]*WQ\\.[0-9A-Za-z_.-]+$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "wq_id",
+    "I",
+    "F",
+    "O",
+    "Gamma"
+  ],
+  "title": "WorkQuantum",
+  "type": "object"
+}

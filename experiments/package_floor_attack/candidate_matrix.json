@@ -1,0 +1,526 @@
+{
+  "frozen_baseline": 1.405988e-05,
+  "target_100x": 1.405988e-07,
+  "ranked_candidates": [
+    {
+      "candidate_id": "CANDIDATE_2_EXTENDED_128M",
+      "name": "Candidate 2: Extended Batch Low-Variance (128M Batch, Time-Critical)",
+      "settings": {
+        "id": "CANDIDATE_2_EXTENDED_128M",
+        "name": "Candidate 2: Extended Batch Low-Variance (128M Batch, Time-Critical)",
+        "threads": 4,
+        "count": 128000000,
+        "affinity": "0F00",
+        "priority": "critical"
+      },
+      "summary": {
+        "mean_mhs": 108.9,
+        "mean_pkg_power_w": 22.014,
+        "median_pkg_j_per_hash": 1.95079e-07,
+        "min_pkg_j_per_hash": 1.900712e-07,
+        "median_pkg_compression": 72.07275001409685,
+        "peak_pkg_compression": 73.97164851908127,
+        "median_pp0_j_per_hash": 1.406555e-07,
+        "median_pp0_compression": 99.95968874306372,
+        "mean_non_pp0_power_w": 6.047999999999999,
+        "is_100x_package": false,
+        "is_100x_pp0": false
+      },
+      "trials": [
+        {
+          "mhs": 108.87,
+          "pkg_power_w": 21.24,
+          "pp0_power_w": 15.21,
+          "non_pp0_power_w": 6.029999999999998,
+          "pkg_j_per_hash": 1.95079e-07,
+          "pp0_j_per_hash": 1.397e-07,
+          "non_pp0_j_per_hash": 5.538715899696884e-08,
+          "pkg_compression": 72.07,
+          "pp0_compression": 100.64,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 108.99,
+          "pkg_power_w": 20.72,
+          "pp0_power_w": 14.68,
+          "non_pp0_power_w": 6.039999999999999,
+          "pkg_j_per_hash": 1.900712e-07,
+          "pp0_j_per_hash": 1.346694e-07,
+          "non_pp0_j_per_hash": 5.541792825029819e-08,
+          "pkg_compression": 73.97,
+          "pp0_compression": 104.4,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 109.07,
+          "pkg_power_w": 21.16,
+          "pp0_power_w": 15.34,
+          "non_pp0_power_w": 5.82,
+          "pkg_j_per_hash": 1.940324e-07,
+          "pp0_j_per_hash": 1.406555e-07,
+          "non_pp0_j_per_hash": 5.336022737691391e-08,
+          "pkg_compression": 72.46,
+          "pp0_compression": 99.96,
+          "trial_idx": 3
+        },
+        {
+          "mhs": 108.76,
+          "pkg_power_w": 24.16,
+          "pp0_power_w": 17.98,
+          "non_pp0_power_w": 6.18,
+          "pkg_j_per_hash": 2.221553e-07,
+          "pp0_j_per_hash": 1.65341e-07,
+          "non_pp0_j_per_hash": 5.6822361162191977e-08,
+          "pkg_compression": 63.29,
+          "pp0_compression": 85.04,
+          "trial_idx": 4
+        },
+        {
+          "mhs": 108.81,
+          "pkg_power_w": 22.79,
+          "pp0_power_w": 16.62,
+          "non_pp0_power_w": 6.169999999999998,
+          "pkg_j_per_hash": 2.094707e-07,
+          "pp0_j_per_hash": 1.527874e-07,
+          "non_pp0_j_per_hash": 5.670434702692766e-08,
+          "pkg_compression": 67.12,
+          "pp0_compression": 92.02,
+          "trial_idx": 5
+        }
+      ],
+      "pre_validation_10_trials": {
+        "trials": [
+          {
+            "mhs": 108.93,
+            "pkg_power_w": 21.19,
+            "pp0_power_w": 15.13,
+            "non_pp0_power_w": 6.0600000000000005,
+            "pkg_j_per_hash": 1.945323e-07,
+            "pp0_j_per_hash": 1.388598e-07,
+            "non_pp0_j_per_hash": 5.5632057284494637e-08,
+            "pkg_compression": 72.28,
+            "pp0_compression": 101.25,
+            "trial_idx": 1
+          },
+          {
+            "mhs": 109.01,
+            "pkg_power_w": 22.0,
+            "pp0_power_w": 15.72,
+            "non_pp0_power_w": 6.279999999999999,
+            "pkg_j_per_hash": 2.0186e-07,
+            "pp0_j_per_hash": 1.441725e-07,
+            "non_pp0_j_per_hash": 5.760939363361159e-08,
+            "pkg_compression": 69.65,
+            "pp0_compression": 97.52,
+            "trial_idx": 2
+          },
+          {
+            "mhs": 109.07,
+            "pkg_power_w": 21.96,
+            "pp0_power_w": 16.01,
+            "non_pp0_power_w": 5.949999999999999,
+            "pkg_j_per_hash": 2.013214e-07,
+            "pp0_j_per_hash": 1.468122e-07,
+            "non_pp0_j_per_hash": 5.4552122490143937e-08,
+            "pkg_compression": 69.84,
+            "pp0_compression": 95.77,
+            "trial_idx": 3
+          },
+          {
+            "mhs": 108.68,
+            "pkg_power_w": 23.3,
+            "pp0_power_w": 17.19,
+            "non_pp0_power_w": 6.109999999999999,
+            "pkg_j_per_hash": 2.143859e-07,
+            "pp0_j_per_hash": 1.581301e-07,
+            "non_pp0_j_per_hash": 5.62200956937799e-08,
+            "pkg_compression": 65.58,
+            "pp0_compression": 88.91,
+            "trial_idx": 4
+          },
+          {
+            "mhs": 108.97,
+            "pkg_power_w": 22.62,
+            "pp0_power_w": 16.61,
+            "non_pp0_power_w": 6.010000000000002,
+            "pkg_j_per_hash": 2.075973e-07,
+            "pp0_j_per_hash": 1.524666e-07,
+            "non_pp0_j_per_hash": 5.5152794347068016e-08,
+            "pkg_compression": 67.73,
+            "pp0_compression": 92.22,
+            "trial_idx": 5
+          },
+          {
+            "mhs": 108.75,
+            "pkg_power_w": 21.16,
+            "pp0_power_w": 15.13,
+            "non_pp0_power_w": 6.029999999999999,
+            "pkg_j_per_hash": 1.9454e-07,
+            "pp0_j_per_hash": 1.391682e-07,
+            "non_pp0_j_per_hash": 5.544827586206896e-08,
+            "pkg_compression": 72.27,
+            "pp0_compression": 101.03,
+            "trial_idx": 6
+          },
+          {
+            "mhs": 108.99,
+            "pkg_power_w": 21.6,
+            "pp0_power_w": 15.54,
+            "non_pp0_power_w": 6.060000000000002,
+            "pkg_j_per_hash": 1.981819e-07,
+            "pp0_j_per_hash": 1.426204e-07,
+            "non_pp0_j_per_hash": 5.5601431323974695e-08,
+            "pkg_compression": 70.94,
+            "pp0_compression": 98.58,
+            "trial_idx": 7
+          },
+          {
+            "mhs": 108.92,
+            "pkg_power_w": 21.0,
+            "pp0_power_w": 14.94,
+            "non_pp0_power_w": 6.0600000000000005,
+            "pkg_j_per_hash": 1.927648e-07,
+            "pp0_j_per_hash": 1.37189e-07,
+            "non_pp0_j_per_hash": 5.563716489166361e-08,
+            "pkg_compression": 72.94,
+            "pp0_compression": 102.49,
+            "trial_idx": 8
+          },
+          {
+            "mhs": 108.88,
+            "pkg_power_w": 20.37,
+            "pp0_power_w": 14.52,
+            "non_pp0_power_w": 5.850000000000001,
+            "pkg_j_per_hash": 1.870689e-07,
+            "pp0_j_per_hash": 1.333913e-07,
+            "non_pp0_j_per_hash": 5.37288758265981e-08,
+            "pkg_compression": 75.16,
+            "pp0_compression": 105.4,
+            "trial_idx": 9
+          },
+          {
+            "mhs": 108.7,
+            "pkg_power_w": 19.46,
+            "pp0_power_w": 13.76,
+            "non_pp0_power_w": 5.700000000000001,
+            "pkg_j_per_hash": 1.790488e-07,
+            "pp0_j_per_hash": 1.265431e-07,
+            "non_pp0_j_per_hash": 5.2437902483900656e-08,
+            "pkg_compression": 78.53,
+            "pp0_compression": 111.11,
+            "trial_idx": 10
+          }
+        ],
+        "median_pkg_j_per_hash": 1.981819e-07,
+        "median_pkg_compression": 70.94431933491403,
+        "min_pkg_j_per_hash": 1.790488e-07,
+        "peak_pkg_compression": 78.52540759837541,
+        "meets_100x_gate": false
+      }
+    },
+    {
+      "candidate_id": "CANDIDATE_3_LOW_VOLT_98TH",
+      "name": "Candidate 3: Low-Voltage Scaled E-Cluster (98% Throttle, 30M Batch)",
+      "settings": {
+        "id": "CANDIDATE_3_LOW_VOLT_98TH",
+        "name": "Candidate 3: Low-Voltage Scaled E-Cluster (98% Throttle, 30M Batch)",
+        "threads": 4,
+        "count": 30000000,
+        "affinity": "0F00",
+        "priority": "critical"
+      },
+      "summary": {
+        "mean_mhs": 108.68199999999999,
+        "mean_pkg_power_w": 21.652,
+        "median_pkg_j_per_hash": 2.000068e-07,
+        "min_pkg_j_per_hash": 1.892911e-07,
+        "median_pkg_compression": 70.29700990166334,
+        "peak_pkg_compression": 74.27649794417171,
+        "median_pp0_j_per_hash": 1.433175e-07,
+        "median_pp0_compression": 98.10302300835556,
+        "mean_non_pp0_power_w": 6.122,
+        "is_100x_package": false,
+        "is_100x_pp0": false
+      },
+      "trials": [
+        {
+          "mhs": 108.34,
+          "pkg_power_w": 21.67,
+          "pp0_power_w": 15.53,
+          "non_pp0_power_w": 6.140000000000002,
+          "pkg_j_per_hash": 2.000068e-07,
+          "pp0_j_per_hash": 1.433175e-07,
+          "non_pp0_j_per_hash": 5.66734354808935e-08,
+          "pkg_compression": 70.3,
+          "pp0_compression": 98.1,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 108.75,
+          "pkg_power_w": 23.43,
+          "pp0_power_w": 17.21,
+          "non_pp0_power_w": 6.219999999999999,
+          "pkg_j_per_hash": 2.154439e-07,
+          "pp0_j_per_hash": 1.58234e-07,
+          "non_pp0_j_per_hash": 5.719540229885057e-08,
+          "pkg_compression": 65.26,
+          "pp0_compression": 88.85,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 108.82,
+          "pkg_power_w": 21.83,
+          "pp0_power_w": 15.63,
+          "non_pp0_power_w": 6.1999999999999975,
+          "pkg_j_per_hash": 2.006107e-07,
+          "pp0_j_per_hash": 1.436021e-07,
+          "non_pp0_j_per_hash": 5.697482080499906e-08,
+          "pkg_compression": 70.09,
+          "pp0_compression": 97.91,
+          "trial_idx": 3
+        },
+        {
+          "mhs": 108.65,
+          "pkg_power_w": 20.73,
+          "pp0_power_w": 14.78,
+          "non_pp0_power_w": 5.950000000000001,
+          "pkg_j_per_hash": 1.90808e-07,
+          "pp0_j_per_hash": 1.360036e-07,
+          "non_pp0_j_per_hash": 5.476300046019329e-08,
+          "pkg_compression": 73.69,
+          "pp0_compression": 103.38,
+          "trial_idx": 4
+        },
+        {
+          "mhs": 108.85,
+          "pkg_power_w": 20.6,
+          "pp0_power_w": 14.5,
+          "non_pp0_power_w": 6.100000000000001,
+          "pkg_j_per_hash": 1.892911e-07,
+          "pp0_j_per_hash": 1.332138e-07,
+          "non_pp0_j_per_hash": 5.6040422599908146e-08,
+          "pkg_compression": 74.28,
+          "pp0_compression": 105.54,
+          "trial_idx": 5
+        }
+      ]
+    },
+    {
+      "candidate_id": "CANDIDATE_1_HIGH_TP_40M",
+      "name": "Candidate 1: High-Throughput E-Cluster (40M Batch, Time-Critical)",
+      "settings": {
+        "id": "CANDIDATE_1_HIGH_TP_40M",
+        "name": "Candidate 1: High-Throughput E-Cluster (40M Batch, Time-Critical)",
+        "threads": 4,
+        "count": 40000000,
+        "affinity": "0F00",
+        "priority": "critical"
+      },
+      "summary": {
+        "mean_mhs": 108.41199999999999,
+        "mean_pkg_power_w": 22.328,
+        "median_pkg_j_per_hash": 2.035951e-07,
+        "min_pkg_j_per_hash": 1.868903e-07,
+        "median_pkg_compression": 69.05804707480681,
+        "peak_pkg_compression": 75.23065670074904,
+        "median_pp0_j_per_hash": 1.481599e-07,
+        "median_pp0_compression": 94.89666232226128,
+        "mean_non_pp0_power_w": 6.280000000000001,
+        "is_100x_package": false,
+        "is_100x_pp0": false
+      },
+      "trials": [
+        {
+          "mhs": 108.52,
+          "pkg_power_w": 22.09,
+          "pp0_power_w": 16.08,
+          "non_pp0_power_w": 6.010000000000002,
+          "pkg_j_per_hash": 2.035951e-07,
+          "pp0_j_per_hash": 1.481599e-07,
+          "non_pp0_j_per_hash": 5.5381496498341337e-08,
+          "pkg_compression": 69.06,
+          "pp0_compression": 94.9,
+          "trial_idx": 1
+        },
+        {
+          "mhs": 108.5,
+          "pkg_power_w": 21.11,
+          "pp0_power_w": 14.87,
+          "non_pp0_power_w": 6.24,
+          "pkg_j_per_hash": 1.945366e-07,
+          "pp0_j_per_hash": 1.370685e-07,
+          "non_pp0_j_per_hash": 5.751152073732719e-08,
+          "pkg_compression": 72.27,
+          "pp0_compression": 102.58,
+          "trial_idx": 2
+        },
+        {
+          "mhs": 107.66,
+          "pkg_power_w": 24.69,
+          "pp0_power_w": 18.16,
+          "non_pp0_power_w": 6.530000000000001,
+          "pkg_j_per_hash": 2.293341e-07,
+          "pp0_j_per_hash": 1.686665e-07,
+          "non_pp0_j_per_hash": 6.065391045885195e-08,
+          "pkg_compression": 61.31,
+          "pp0_compression": 83.36,
+          "trial_idx": 3
+        },
+        {
+          "mhs": 108.63,
+          "pkg_power_w": 23.43,
+          "pp0_power_w": 17.02,
+          "non_pp0_power_w": 6.41,
+          "pkg_j_per_hash": 2.156899e-07,
+          "pp0_j_per_hash": 1.567227e-07,
+          "non_pp0_j_per_hash": 5.900764061493142e-08,
+          "pkg_compression": 65.19,
+          "pp0_compression": 89.71,
+          "trial_idx": 4
+        },
+        {
+          "mhs": 108.75,
+          "pkg_power_w": 20.32,
+          "pp0_power_w": 14.11,
+          "non_pp0_power_w": 6.210000000000001,
+          "pkg_j_per_hash": 1.868903e-07,
+          "pp0_j_per_hash": 1.297531e-07,
+          "non_pp0_j_per_hash": 5.7103448275862076e-08,
+          "pkg_compression": 75.23,
+          "pp0_compression": 108.36,
+          "trial_idx": 5
+        }
+      ]
+    }
+  ],
+  "best_candidate_id": "CANDIDATE_2_EXTENDED_128M",
+  "pre_validation_result": {
+    "trials": [
+      {
+        "mhs": 108.93,
+        "pkg_power_w": 21.19,
+        "pp0_power_w": 15.13,
+        "non_pp0_power_w": 6.0600000000000005,
+        "pkg_j_per_hash": 1.945323e-07,
+        "pp0_j_per_hash": 1.388598e-07,
+        "non_pp0_j_per_hash": 5.5632057284494637e-08,
+        "pkg_compression": 72.28,
+        "pp0_compression": 101.25,
+        "trial_idx": 1
+      },
+      {
+        "mhs": 109.01,
+        "pkg_power_w": 22.0,
+        "pp0_power_w": 15.72,
+        "non_pp0_power_w": 6.279999999999999,
+        "pkg_j_per_hash": 2.0186e-07,
+        "pp0_j_per_hash": 1.441725e-07,
+        "non_pp0_j_per_hash": 5.760939363361159e-08,
+        "pkg_compression": 69.65,
+        "pp0_compression": 97.52,
+        "trial_idx": 2
+      },
+      {
+        "mhs": 109.07,
+        "pkg_power_w": 21.96,
+        "pp0_power_w": 16.01,
+        "non_pp0_power_w": 5.949999999999999,
+        "pkg_j_per_hash": 2.013214e-07,
+        "pp0_j_per_hash": 1.468122e-07,
+        "non_pp0_j_per_hash": 5.4552122490143937e-08,
+        "pkg_compression": 69.84,
+        "pp0_compression": 95.77,
+        "trial_idx": 3
+      },
+      {
+        "mhs": 108.68,
+        "pkg_power_w": 23.3,
+        "pp0_power_w": 17.19,
+        "non_pp0_power_w": 6.109999999999999,
+        "pkg_j_per_hash": 2.143859e-07,
+        "pp0_j_per_hash": 1.581301e-07,
+        "non_pp0_j_per_hash": 5.62200956937799e-08,
+        "pkg_compression": 65.58,
+        "pp0_compression": 88.91,
+        "trial_idx": 4
+      },
+      {
+        "mhs": 108.97,
+        "pkg_power_w": 22.62,
+        "pp0_power_w": 16.61,
+        "non_pp0_power_w": 6.010000000000002,
+        "pkg_j_per_hash": 2.075973e-07,
+        "pp0_j_per_hash": 1.524666e-07,
+        "non_pp0_j_per_hash": 5.5152794347068016e-08,
+        "pkg_compression": 67.73,
+        "pp0_compression": 92.22,
+        "trial_idx": 5
+      },
+      {
+        "mhs": 108.75,
+        "pkg_power_w": 21.16,
+        "pp0_power_w": 15.13,
+        "non_pp0_power_w": 6.029999999999999,
+        "pkg_j_per_hash": 1.9454e-07,
+        "pp0_j_per_hash": 1.391682e-07,
+        "non_pp0_j_per_hash": 5.544827586206896e-08,
+        "pkg_compression": 72.27,
+        "pp0_compression": 101.03,
+        "trial_idx": 6
+      },
+      {
+        "mhs": 108.99,
+        "pkg_power_w": 21.6,
+        "pp0_power_w": 15.54,
+        "non_pp0_power_w": 6.060000000000002,
+        "pkg_j_per_hash": 1.981819e-07,
+        "pp0_j_per_hash": 1.426204e-07,
+        "non_pp0_j_per_hash": 5.5601431323974695e-08,
+        "pkg_compression": 70.94,
+        "pp0_compression": 98.58,
+        "trial_idx": 7
+      },
+      {
+        "mhs": 108.92,
+        "pkg_power_w": 21.0,
+        "pp0_power_w": 14.94,
+        "non_pp0_power_w": 6.0600000000000005,
+        "pkg_j_per_hash": 1.927648e-07,
+        "pp0_j_per_hash": 1.37189e-07,
+        "non_pp0_j_per_hash": 5.563716489166361e-08,
+        "pkg_compression": 72.94,
+        "pp0_compression": 102.49,
+        "trial_idx": 8
+      },
+      {
+        "mhs": 108.88,
+        "pkg_power_w": 20.37,
+        "pp0_power_w": 14.52,
+        "non_pp0_power_w": 5.850000000000001,
+        "pkg_j_per_hash": 1.870689e-07,
+        "pp0_j_per_hash": 1.333913e-07,
+        "non_pp0_j_per_hash": 5.37288758265981e-08,
+        "pkg_compression": 75.16,
+        "pp0_compression": 105.4,
+        "trial_idx": 9
+      },
+      {
+        "mhs": 108.7,
+        "pkg_power_w": 19.46,
+        "pp0_power_w": 13.76,
+        "non_pp0_power_w": 5.700000000000001,
+        "pkg_j_per_hash": 1.790488e-07,
+        "pp0_j_per_hash": 1.265431e-07,
+        "non_pp0_j_per_hash": 5.2437902483900656e-08,
+        "pkg_compression": 78.53,
+        "pp0_compression": 111.11,
+        "trial_idx": 10
+      }
+    ],
+    "median_pkg_j_per_hash": 1.981819e-07,
+    "median_pkg_compression": 70.94431933491403,
+    "min_pkg_j_per_hash": 1.790488e-07,
+    "peak_pkg_compression": 78.52540759837541,
+    "meets_100x_gate": false
+  }
+}

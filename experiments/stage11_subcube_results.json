@@ -1,0 +1,1499 @@
+{
+  "w_4": {
+    "T_unbiased_50pct": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 11,
+          "accepted_leaves": 6,
+          "rejected_leaves": 5,
+          "mixed_splits": 10,
+          "min_depth": 2,
+          "max_depth": 4,
+          "mean_depth": 3.6364,
+          "compression_ratio": 1.4545,
+          "tree_structure_summary": "Leaves=11 (Acc=6, Rej=5), Splits=10"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 11,
+          "accepted_leaves": 6,
+          "rejected_leaves": 5,
+          "mixed_splits": 10,
+          "min_depth": 2,
+          "max_depth": 4,
+          "mean_depth": 3.6364,
+          "compression_ratio": 1.4545,
+          "tree_structure_summary": "Leaves=11 (Acc=6, Rej=5), Splits=10"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 12,
+          "accepted_leaves": 7,
+          "rejected_leaves": 5,
+          "mixed_splits": 11,
+          "min_depth": 3,
+          "max_depth": 4,
+          "mean_depth": 3.6667,
+          "compression_ratio": 1.3333,
+          "tree_structure_summary": "Leaves=12 (Acc=7, Rej=5), Splits=11"
+        },
+        "order_gray": {
+          "total_leaves": 9,
+          "accepted_leaves": 5,
+          "rejected_leaves": 4,
+          "mixed_splits": 8,
+          "min_depth": 2,
+          "max_depth": 4,
+          "mean_depth": 3.3333,
+          "compression_ratio": 1.7778,
+          "tree_structure_summary": "Leaves=9 (Acc=5, Rej=4), Splits=8"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 9,
+          "accepted_leaves": 5,
+          "rejected_leaves": 4,
+          "mixed_splits": 8,
+          "min_depth": 2,
+          "max_depth": 4,
+          "mean_depth": 3.3333,
+          "compression_ratio": 1.7778,
+          "tree_structure_summary": "Leaves=9 (Acc=5, Rej=4), Splits=8"
+        },
+        "best_leaf_count": 9,
+        "worst_leaf_count": 12
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 10,
+        "num_cubes": 9,
+        "dim1_cubes_used": 9,
+        "dim0_points_used": 0,
+        "max_cube_dim": 1,
+        "avg_cube_dim": 1.0,
+        "compression_ratio": 1.1111,
+        "verdict": "UNCOMPRESSED_MONOCHROMATIC_COVER"
+      }
+    },
+    "T_medium_252": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_gray": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "best_leaf_count": 1,
+        "worst_leaf_count": 1
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 0,
+        "num_cubes": 0,
+        "max_cube_dim": 0,
+        "avg_cube_dim": 0.0,
+        "compression_ratio": 1.0,
+        "verdict": "EMPTY_SET"
+      }
+    },
+    "T_byte_248": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_gray": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "best_leaf_count": 1,
+        "worst_leaf_count": 1
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 0,
+        "num_cubes": 0,
+        "max_cube_dim": 0,
+        "avg_cube_dim": 0.0,
+        "compression_ratio": 1.0,
+        "verdict": "EMPTY_SET"
+      }
+    },
+    "T_sparse_240": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_gray": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "best_leaf_count": 1,
+        "worst_leaf_count": 1
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 0,
+        "num_cubes": 0,
+        "max_cube_dim": 0,
+        "avg_cube_dim": 0.0,
+        "compression_ratio": 1.0,
+        "verdict": "EMPTY_SET"
+      }
+    },
+    "T_genesis": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_gray": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "best_leaf_count": 1,
+        "worst_leaf_count": 1
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 0,
+        "num_cubes": 0,
+        "max_cube_dim": 0,
+        "avg_cube_dim": 0.0,
+        "compression_ratio": 1.0,
+        "verdict": "EMPTY_SET"
+      }
+    },
+    "T_zero": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_gray": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "best_leaf_count": 1,
+        "worst_leaf_count": 1
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 0,
+        "num_cubes": 0,
+        "max_cube_dim": 0,
+        "avg_cube_dim": 0.0,
+        "compression_ratio": 1.0,
+        "verdict": "EMPTY_SET"
+      }
+    },
+    "T_max": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 1,
+          "accepted_leaves": 1,
+          "rejected_leaves": 0,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=1, Rej=0), Splits=0"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 1,
+          "accepted_leaves": 1,
+          "rejected_leaves": 0,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=1, Rej=0), Splits=0"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 1,
+          "accepted_leaves": 1,
+          "rejected_leaves": 0,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=1, Rej=0), Splits=0"
+        },
+        "order_gray": {
+          "total_leaves": 1,
+          "accepted_leaves": 1,
+          "rejected_leaves": 0,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=1, Rej=0), Splits=0"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 1,
+          "accepted_leaves": 1,
+          "rejected_leaves": 0,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 16.0,
+          "tree_structure_summary": "Leaves=1 (Acc=1, Rej=0), Splits=0"
+        },
+        "best_leaf_count": 1,
+        "worst_leaf_count": 1
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 16,
+        "num_cubes": 1,
+        "max_cube_dim": 4,
+        "avg_cube_dim": 4.0,
+        "compression_ratio": 16.0,
+        "verdict": "FULL_CUBE"
+      }
+    }
+  },
+  "w_8": {
+    "T_unbiased_50pct": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 177,
+          "accepted_leaves": 85,
+          "rejected_leaves": 92,
+          "mixed_splits": 176,
+          "min_depth": 5,
+          "max_depth": 8,
+          "mean_depth": 7.6215,
+          "compression_ratio": 1.4463,
+          "tree_structure_summary": "Leaves=177 (Acc=85, Rej=92), Splits=176"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 187,
+          "accepted_leaves": 90,
+          "rejected_leaves": 97,
+          "mixed_splits": 186,
+          "min_depth": 5,
+          "max_depth": 8,
+          "mean_depth": 7.6845,
+          "compression_ratio": 1.369,
+          "tree_structure_summary": "Leaves=187 (Acc=90, Rej=97), Splits=186"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 189,
+          "accepted_leaves": 90,
+          "rejected_leaves": 99,
+          "mixed_splits": 188,
+          "min_depth": 6,
+          "max_depth": 8,
+          "mean_depth": 7.6825,
+          "compression_ratio": 1.3545,
+          "tree_structure_summary": "Leaves=189 (Acc=90, Rej=99), Splits=188"
+        },
+        "order_gray": {
+          "total_leaves": 176,
+          "accepted_leaves": 85,
+          "rejected_leaves": 91,
+          "mixed_splits": 175,
+          "min_depth": 6,
+          "max_depth": 8,
+          "mean_depth": 7.6136,
+          "compression_ratio": 1.4545,
+          "tree_structure_summary": "Leaves=176 (Acc=85, Rej=91), Splits=175"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 169,
+          "accepted_leaves": 80,
+          "rejected_leaves": 89,
+          "mixed_splits": 168,
+          "min_depth": 5,
+          "max_depth": 8,
+          "mean_depth": 7.568,
+          "compression_ratio": 1.5148,
+          "tree_structure_summary": "Leaves=169 (Acc=80, Rej=89), Splits=168"
+        },
+        "best_leaf_count": 169,
+        "worst_leaf_count": 189
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 114,
+        "num_cubes": 108,
+        "dim1_cubes_used": 107,
+        "dim0_points_used": 1,
+        "max_cube_dim": 1,
+        "avg_cube_dim": 0.9907,
+        "compression_ratio": 1.0556,
+        "verdict": "UNCOMPRESSED_MONOCHROMATIC_COVER"
+      }
+    },
+    "T_medium_252": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 50,
+          "accepted_leaves": 11,
+          "rejected_leaves": 39,
+          "mixed_splits": 49,
+          "min_depth": 3,
+          "max_depth": 8,
+          "mean_depth": 6.58,
+          "compression_ratio": 5.12,
+          "tree_structure_summary": "Leaves=50 (Acc=11, Rej=39), Splits=49"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 58,
+          "accepted_leaves": 12,
+          "rejected_leaves": 46,
+          "mixed_splits": 57,
+          "min_depth": 3,
+          "max_depth": 8,
+          "mean_depth": 6.6724,
+          "compression_ratio": 4.4138,
+          "tree_structure_summary": "Leaves=58 (Acc=12, Rej=46), Splits=57"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 58,
+          "accepted_leaves": 12,
+          "rejected_leaves": 46,
+          "mixed_splits": 57,
+          "min_depth": 3,
+          "max_depth": 8,
+          "mean_depth": 6.6379,
+          "compression_ratio": 4.4138,
+          "tree_structure_summary": "Leaves=58 (Acc=12, Rej=46), Splits=57"
+        },
+        "order_gray": {
+          "total_leaves": 53,
+          "accepted_leaves": 11,
+          "rejected_leaves": 42,
+          "mixed_splits": 52,
+          "min_depth": 3,
+          "max_depth": 8,
+          "mean_depth": 6.566,
+          "compression_ratio": 4.8302,
+          "tree_structure_summary": "Leaves=53 (Acc=11, Rej=42), Splits=52"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 49,
+          "accepted_leaves": 11,
+          "rejected_leaves": 38,
+          "mixed_splits": 48,
+          "min_depth": 3,
+          "max_depth": 8,
+          "mean_depth": 6.5714,
+          "compression_ratio": 5.2245,
+          "tree_structure_summary": "Leaves=49 (Acc=11, Rej=38), Splits=48"
+        },
+        "best_leaf_count": 49,
+        "worst_leaf_count": 58
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 12,
+        "num_cubes": 10,
+        "dim1_cubes_used": 4,
+        "dim0_points_used": 6,
+        "max_cube_dim": 1,
+        "avg_cube_dim": 0.4,
+        "compression_ratio": 1.2,
+        "verdict": "UNCOMPRESSED_MONOCHROMATIC_COVER"
+      }
+    },
+    "T_byte_248": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 9,
+          "accepted_leaves": 1,
+          "rejected_leaves": 8,
+          "mixed_splits": 8,
+          "min_depth": 1,
+          "max_depth": 8,
+          "mean_depth": 4.8889,
+          "compression_ratio": 28.4444,
+          "tree_structure_summary": "Leaves=9 (Acc=1, Rej=8), Splits=8"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 9,
+          "accepted_leaves": 1,
+          "rejected_leaves": 8,
+          "mixed_splits": 8,
+          "min_depth": 1,
+          "max_depth": 8,
+          "mean_depth": 4.8889,
+          "compression_ratio": 28.4444,
+          "tree_structure_summary": "Leaves=9 (Acc=1, Rej=8), Splits=8"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 9,
+          "accepted_leaves": 1,
+          "rejected_leaves": 8,
+          "mixed_splits": 8,
+          "min_depth": 1,
+          "max_depth": 8,
+          "mean_depth": 4.8889,
+          "compression_ratio": 28.4444,
+          "tree_structure_summary": "Leaves=9 (Acc=1, Rej=8), Splits=8"
+        },
+        "order_gray": {
+          "total_leaves": 9,
+          "accepted_leaves": 1,
+          "rejected_leaves": 8,
+          "mixed_splits": 8,
+          "min_depth": 1,
+          "max_depth": 8,
+          "mean_depth": 4.8889,
+          "compression_ratio": 28.4444,
+          "tree_structure_summary": "Leaves=9 (Acc=1, Rej=8), Splits=8"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 9,
+          "accepted_leaves": 1,
+          "rejected_leaves": 8,
+          "mixed_splits": 8,
+          "min_depth": 1,
+          "max_depth": 8,
+          "mean_depth": 4.8889,
+          "compression_ratio": 28.4444,
+          "tree_structure_summary": "Leaves=9 (Acc=1, Rej=8), Splits=8"
+        },
+        "best_leaf_count": 9,
+        "worst_leaf_count": 9
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 1,
+        "num_cubes": 1,
+        "dim1_cubes_used": 0,
+        "dim0_points_used": 1,
+        "max_cube_dim": 0,
+        "avg_cube_dim": 0.0,
+        "compression_ratio": 1.0,
+        "verdict": "UNCOMPRESSED_MONOCHROMATIC_COVER"
+      }
+    },
+    "T_sparse_240": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 256.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 256.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 256.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_gray": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 256.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 256.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "best_leaf_count": 1,
+        "worst_leaf_count": 1
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 0,
+        "num_cubes": 0,
+        "max_cube_dim": 0,
+        "avg_cube_dim": 0.0,
+        "compression_ratio": 1.0,
+        "verdict": "EMPTY_SET"
+      }
+    },
+    "T_genesis": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 256.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 256.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 256.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_gray": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 256.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 256.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "best_leaf_count": 1,
+        "worst_leaf_count": 1
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 0,
+        "num_cubes": 0,
+        "max_cube_dim": 0,
+        "avg_cube_dim": 0.0,
+        "compression_ratio": 1.0,
+        "verdict": "EMPTY_SET"
+      }
+    },
+    "T_zero": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 256.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 256.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 256.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_gray": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 256.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 256.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "best_leaf_count": 1,
+        "worst_leaf_count": 1
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 0,
+        "num_cubes": 0,
+        "max_cube_dim": 0,
+        "avg_cube_dim": 0.0,
+        "compression_ratio": 1.0,
+        "verdict": "EMPTY_SET"
+      }
+    },
+    "T_max": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 1,
+          "accepted_leaves": 1,
+          "rejected_leaves": 0,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 256.0,
+          "tree_structure_summary": "Leaves=1 (Acc=1, Rej=0), Splits=0"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 1,
+          "accepted_leaves": 1,
+          "rejected_leaves": 0,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 256.0,
+          "tree_structure_summary": "Leaves=1 (Acc=1, Rej=0), Splits=0"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 1,
+          "accepted_leaves": 1,
+          "rejected_leaves": 0,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 256.0,
+          "tree_structure_summary": "Leaves=1 (Acc=1, Rej=0), Splits=0"
+        },
+        "order_gray": {
+          "total_leaves": 1,
+          "accepted_leaves": 1,
+          "rejected_leaves": 0,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 256.0,
+          "tree_structure_summary": "Leaves=1 (Acc=1, Rej=0), Splits=0"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 1,
+          "accepted_leaves": 1,
+          "rejected_leaves": 0,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 256.0,
+          "tree_structure_summary": "Leaves=1 (Acc=1, Rej=0), Splits=0"
+        },
+        "best_leaf_count": 1,
+        "worst_leaf_count": 1
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 256,
+        "num_cubes": 1,
+        "max_cube_dim": 8,
+        "avg_cube_dim": 8.0,
+        "compression_ratio": 256.0,
+        "verdict": "FULL_CUBE"
+      }
+    }
+  },
+  "w_12": {
+    "T_unbiased_50pct": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 2991,
+          "accepted_leaves": 1498,
+          "rejected_leaves": 1493,
+          "mixed_splits": 2990,
+          "min_depth": 9,
+          "max_depth": 12,
+          "mean_depth": 11.673,
+          "compression_ratio": 1.3694,
+          "tree_structure_summary": "Leaves=2991 (Acc=1498, Rej=1493), Splits=2990"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 2924,
+          "accepted_leaves": 1459,
+          "rejected_leaves": 1465,
+          "mixed_splits": 2923,
+          "min_depth": 9,
+          "max_depth": 12,
+          "mean_depth": 11.6501,
+          "compression_ratio": 1.4008,
+          "tree_structure_summary": "Leaves=2924 (Acc=1459, Rej=1465), Splits=2923"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 2967,
+          "accepted_leaves": 1484,
+          "rejected_leaves": 1483,
+          "mixed_splits": 2966,
+          "min_depth": 9,
+          "max_depth": 12,
+          "mean_depth": 11.6653,
+          "compression_ratio": 1.3805,
+          "tree_structure_summary": "Leaves=2967 (Acc=1484, Rej=1483), Splits=2966"
+        },
+        "order_gray": {
+          "total_leaves": 2924,
+          "accepted_leaves": 1459,
+          "rejected_leaves": 1465,
+          "mixed_splits": 2923,
+          "min_depth": 9,
+          "max_depth": 12,
+          "mean_depth": 11.6501,
+          "compression_ratio": 1.4008,
+          "tree_structure_summary": "Leaves=2924 (Acc=1459, Rej=1465), Splits=2923"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 2889,
+          "accepted_leaves": 1445,
+          "rejected_leaves": 1444,
+          "mixed_splits": 2888,
+          "min_depth": 9,
+          "max_depth": 12,
+          "mean_depth": 11.6331,
+          "compression_ratio": 1.4178,
+          "tree_structure_summary": "Leaves=2889 (Acc=1445, Rej=1444), Splits=2888"
+        },
+        "best_leaf_count": 2889,
+        "worst_leaf_count": 2991
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 2049,
+        "num_cubes": 2036,
+        "dim1_cubes_used": 2035,
+        "dim0_points_used": 1,
+        "max_cube_dim": 1,
+        "avg_cube_dim": 0.9995,
+        "compression_ratio": 1.0064,
+        "verdict": "UNCOMPRESSED_MONOCHROMATIC_COVER"
+      }
+    },
+    "T_medium_252": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 1077,
+          "accepted_leaves": 251,
+          "rejected_leaves": 826,
+          "mixed_splits": 1076,
+          "min_depth": 6,
+          "max_depth": 12,
+          "mean_depth": 10.8301,
+          "compression_ratio": 3.8032,
+          "tree_structure_summary": "Leaves=1077 (Acc=251, Rej=826), Splits=1076"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 1083,
+          "accepted_leaves": 250,
+          "rejected_leaves": 833,
+          "mixed_splits": 1082,
+          "min_depth": 6,
+          "max_depth": 12,
+          "mean_depth": 10.8255,
+          "compression_ratio": 3.7821,
+          "tree_structure_summary": "Leaves=1083 (Acc=250, Rej=833), Splits=1082"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 1083,
+          "accepted_leaves": 254,
+          "rejected_leaves": 829,
+          "mixed_splits": 1082,
+          "min_depth": 6,
+          "max_depth": 12,
+          "mean_depth": 10.8476,
+          "compression_ratio": 3.7821,
+          "tree_structure_summary": "Leaves=1083 (Acc=254, Rej=829), Splits=1082"
+        },
+        "order_gray": {
+          "total_leaves": 1081,
+          "accepted_leaves": 250,
+          "rejected_leaves": 831,
+          "mixed_splits": 1080,
+          "min_depth": 6,
+          "max_depth": 12,
+          "mean_depth": 10.8298,
+          "compression_ratio": 3.7891,
+          "tree_structure_summary": "Leaves=1081 (Acc=250, Rej=831), Splits=1080"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 1064,
+          "accepted_leaves": 246,
+          "rejected_leaves": 818,
+          "mixed_splits": 1063,
+          "min_depth": 7,
+          "max_depth": 12,
+          "mean_depth": 10.812,
+          "compression_ratio": 3.8496,
+          "tree_structure_summary": "Leaves=1064 (Acc=246, Rej=818), Splits=1063"
+        },
+        "best_leaf_count": 1064,
+        "worst_leaf_count": 1083
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 260,
+        "num_cubes": 213,
+        "dim1_cubes_used": 90,
+        "dim0_points_used": 123,
+        "max_cube_dim": 1,
+        "avg_cube_dim": 0.4225,
+        "compression_ratio": 1.2207,
+        "verdict": "UNCOMPRESSED_MONOCHROMATIC_COVER"
+      }
+    },
+    "T_byte_248": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 147,
+          "accepted_leaves": 19,
+          "rejected_leaves": 128,
+          "mixed_splits": 146,
+          "min_depth": 3,
+          "max_depth": 12,
+          "mean_depth": 9.1973,
+          "compression_ratio": 27.8639,
+          "tree_structure_summary": "Leaves=147 (Acc=19, Rej=128), Splits=146"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 143,
+          "accepted_leaves": 19,
+          "rejected_leaves": 124,
+          "mixed_splits": 142,
+          "min_depth": 3,
+          "max_depth": 12,
+          "mean_depth": 9.2657,
+          "compression_ratio": 28.6434,
+          "tree_structure_summary": "Leaves=143 (Acc=19, Rej=124), Splits=142"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 145,
+          "accepted_leaves": 19,
+          "rejected_leaves": 126,
+          "mixed_splits": 144,
+          "min_depth": 3,
+          "max_depth": 12,
+          "mean_depth": 9.1862,
+          "compression_ratio": 28.2483,
+          "tree_structure_summary": "Leaves=145 (Acc=19, Rej=126), Splits=144"
+        },
+        "order_gray": {
+          "total_leaves": 142,
+          "accepted_leaves": 19,
+          "rejected_leaves": 123,
+          "mixed_splits": 141,
+          "min_depth": 3,
+          "max_depth": 12,
+          "mean_depth": 9.2958,
+          "compression_ratio": 28.8451,
+          "tree_structure_summary": "Leaves=142 (Acc=19, Rej=123), Splits=141"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 132,
+          "accepted_leaves": 18,
+          "rejected_leaves": 114,
+          "mixed_splits": 131,
+          "min_depth": 3,
+          "max_depth": 12,
+          "mean_depth": 9.2273,
+          "compression_ratio": 31.0303,
+          "tree_structure_summary": "Leaves=132 (Acc=18, Rej=114), Splits=131"
+        },
+        "best_leaf_count": 132,
+        "worst_leaf_count": 147
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 19,
+        "num_cubes": 18,
+        "dim1_cubes_used": 1,
+        "dim0_points_used": 17,
+        "max_cube_dim": 1,
+        "avg_cube_dim": 0.0556,
+        "compression_ratio": 1.0556,
+        "verdict": "UNCOMPRESSED_MONOCHROMATIC_COVER"
+      }
+    },
+    "T_sparse_240": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 4096.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 4096.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 4096.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_gray": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 4096.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 4096.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "best_leaf_count": 1,
+        "worst_leaf_count": 1
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 0,
+        "num_cubes": 0,
+        "max_cube_dim": 0,
+        "avg_cube_dim": 0.0,
+        "compression_ratio": 1.0,
+        "verdict": "EMPTY_SET"
+      }
+    },
+    "T_genesis": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 4096.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 4096.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 4096.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_gray": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 4096.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 4096.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "best_leaf_count": 1,
+        "worst_leaf_count": 1
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 0,
+        "num_cubes": 0,
+        "max_cube_dim": 0,
+        "avg_cube_dim": 0.0,
+        "compression_ratio": 1.0,
+        "verdict": "EMPTY_SET"
+      }
+    },
+    "T_zero": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 4096.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 4096.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 4096.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_gray": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 4096.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 1,
+          "accepted_leaves": 0,
+          "rejected_leaves": 1,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 4096.0,
+          "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+        },
+        "best_leaf_count": 1,
+        "worst_leaf_count": 1
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 0,
+        "num_cubes": 0,
+        "max_cube_dim": 0,
+        "avg_cube_dim": 0.0,
+        "compression_ratio": 1.0,
+        "verdict": "EMPTY_SET"
+      }
+    },
+    "T_max": {
+      "decision_tree_orderings": {
+        "order_msb_to_lsb": {
+          "total_leaves": 1,
+          "accepted_leaves": 1,
+          "rejected_leaves": 0,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 4096.0,
+          "tree_structure_summary": "Leaves=1 (Acc=1, Rej=0), Splits=0"
+        },
+        "order_lsb_to_msb": {
+          "total_leaves": 1,
+          "accepted_leaves": 1,
+          "rejected_leaves": 0,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 4096.0,
+          "tree_structure_summary": "Leaves=1 (Acc=1, Rej=0), Splits=0"
+        },
+        "order_bit_reversal": {
+          "total_leaves": 1,
+          "accepted_leaves": 1,
+          "rejected_leaves": 0,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 4096.0,
+          "tree_structure_summary": "Leaves=1 (Acc=1, Rej=0), Splits=0"
+        },
+        "order_gray": {
+          "total_leaves": 1,
+          "accepted_leaves": 1,
+          "rejected_leaves": 0,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 4096.0,
+          "tree_structure_summary": "Leaves=1 (Acc=1, Rej=0), Splits=0"
+        },
+        "order_influence_ranked": {
+          "total_leaves": 1,
+          "accepted_leaves": 1,
+          "rejected_leaves": 0,
+          "mixed_splits": 0,
+          "min_depth": 0,
+          "max_depth": 0,
+          "mean_depth": 0.0,
+          "compression_ratio": 4096.0,
+          "tree_structure_summary": "Leaves=1 (Acc=1, Rej=0), Splits=0"
+        },
+        "best_leaf_count": 1,
+        "worst_leaf_count": 1
+      },
+      "monochromatic_cover": {
+        "num_satisfying": 4096,
+        "num_cubes": 1,
+        "max_cube_dim": 12,
+        "avg_cube_dim": 12.0,
+        "compression_ratio": 4096.0,
+        "verdict": "FULL_CUBE"
+      }
+    }
+  },
+  "w_16": {
+    "T_unbiased_50pct": {
+      "decision_tree": {
+        "total_leaves": 47367,
+        "accepted_leaves": 23703,
+        "rejected_leaves": 23664,
+        "mixed_splits": 47366,
+        "min_depth": 13,
+        "max_depth": 16,
+        "mean_depth": 15.6599,
+        "compression_ratio": 1.3836,
+        "tree_structure_summary": "Leaves=47367 (Acc=23703, Rej=23664), Splits=47366"
+      }
+    },
+    "T_genesis": {
+      "decision_tree": {
+        "total_leaves": 1,
+        "accepted_leaves": 0,
+        "rejected_leaves": 1,
+        "mixed_splits": 0,
+        "min_depth": 0,
+        "max_depth": 0,
+        "mean_depth": 0.0,
+        "compression_ratio": 65536.0,
+        "tree_structure_summary": "Leaves=1 (Acc=0, Rej=1), Splits=0"
+      }
+    }
+  }
+}

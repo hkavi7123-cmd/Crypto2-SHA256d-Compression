@@ -1,0 +1,49 @@
+{
+  "aggregate": {
+    "CCF": 0.39677373372612373,
+    "CCF_factorized_engine": 1.0059496720653192,
+    "FN": 0,
+    "FP": 0,
+    "alpha_measured": 0.9940855171679673,
+    "candidates_tested": 512,
+    "canonical_oracle_verification_work": 3604992,
+    "digest_mismatches": 0,
+    "exact": true,
+    "factorized_execution_work": 2390720,
+    "headers_tested": 2,
+    "largest_reusable_group": 256,
+    "predicate_mismatches": 0,
+    "reusable_intermediate_groups": 4,
+    "same_model_canonical_baseline_work": 2404944,
+    "schedule_operations_eliminated": 14280,
+    "schedule_reconstruction_mismatches": 0,
+    "schedule_verification_work": 65536,
+    "schedule_words_evaluated": 65536,
+    "state_mismatches": 0,
+    "total_experimental_work": 6061248,
+    "total_sha256_operations_eliminated": 14280
+  },
+  "header_results": [
+    {
+      "candidates_count": 256,
+      "digest_mismatches": 0,
+      "factorized_words_per_candidate": 2,
+      "largest_reusable_group": 256,
+      "reusable_groups": 2,
+      "schedule_ops_eliminated": 7140,
+      "schedule_words_evaluated": 32768,
+      "template_name": "genesis"
+    },
+    {
+      "candidates_count": 256,
+      "digest_mismatches": 0,
+      "factorized_words_per_candidate": 2,
+      "largest_reusable_group": 256,
+      "reusable_groups": 2,
+      "schedule_ops_eliminated": 7140,
+      "schedule_words_evaluated": 32768,
+      "template_name": "block1"
+    }
+  ],
+  "interpretation": "Successfully factorized 2 Chunk-2 schedule words (W[16] and W[17]) into header-level pre-computations across 512 candidates. Eliminated 14,280 actual SHA-256 schedule operations (28 ops saved per non-reference candidate). Factorized engine CCF = 1.005950, alpha = 0.994086 (< 1.0). Zero schedule reconstruction, state, digest, or predicate mismatches."
+}

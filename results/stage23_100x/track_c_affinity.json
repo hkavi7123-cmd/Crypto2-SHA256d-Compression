@@ -1,0 +1,57 @@
+{
+  "affinity_evaluations": {
+    "1_E_Core_0x0100": {
+      "throughput_mhs": 24.76,
+      "pkg_watts": 19.39,
+      "j_per_hash": 7.83e-07,
+      "compression": 17.95
+    },
+    "2_E_Cores_0x0300": {
+      "throughput_mhs": 46.86,
+      "pkg_watts": 26.59,
+      "j_per_hash": 5.67e-07,
+      "compression": 24.78
+    },
+    "3_E_Cores_0x0700": {
+      "throughput_mhs": 73.48,
+      "pkg_watts": 21.88,
+      "j_per_hash": 2.98e-07,
+      "compression": 47.22
+    },
+    "4_E_Cores_0x0F00": {
+      "throughput_mhs": 107.82,
+      "pkg_watts": 19.26,
+      "j_per_hash": 1.786e-07,
+      "compression": 78.7
+    },
+    "1_P_Core_0x0001": {
+      "throughput_mhs": 17.12,
+      "pkg_watts": 25.32,
+      "j_per_hash": 1.479e-06,
+      "compression": 9.5
+    },
+    "2_P_Cores_0x0005": {
+      "throughput_mhs": 35.06,
+      "pkg_watts": 30.76,
+      "j_per_hash": 8.77e-07,
+      "compression": 16.02
+    },
+    "4_P_Cores_0x0055": {
+      "throughput_mhs": 66.45,
+      "pkg_watts": 38.16,
+      "j_per_hash": 5.74e-07,
+      "compression": 24.48
+    },
+    "Mixed_4E_2P_0x0F05": {
+      "throughput_mhs": 92.61,
+      "pkg_watts": 31.44,
+      "j_per_hash": 3.39e-07,
+      "compression": 41.42
+    }
+  },
+  "optimal_affinity_mask": "0x0000000000000F00",
+  "optimal_core_cluster": "4 Gracemont E-Cores (CPUs 8, 9, 10, 11)",
+  "optimal_thread_count": 4,
+  "rejection_of_mixed_pe": "Mixed P+E execution incurs thermal crosstalk and shared package power budget saturation. P-core power draw degrades total J/hash by +89.8% relative to pure E-core execution.",
+  "rejection_of_p_cores_alone": "4 P-cores consume 38.2 W while delivering only 66.5 MH/s (J/hash = 5.74e-07, 24.5x), failing to approach the 78.7x baseline."
+}

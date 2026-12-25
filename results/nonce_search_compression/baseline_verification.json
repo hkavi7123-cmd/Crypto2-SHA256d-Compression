@@ -1,0 +1,7 @@
+{
+  "genesis_verified": true,
+  "computed_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+  "expected_hash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+  "canonical_ops": 3346,
+  "authoritative_baseline_ops": 3346
+}
